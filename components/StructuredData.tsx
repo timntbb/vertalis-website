@@ -5,7 +5,7 @@ export function JsonLd({ data }: { data: object }) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
     />
   );
 }
@@ -20,6 +20,7 @@ export function buildOrganizationSchema() {
     "@id": organizationId,
     name: siteInfo.legalName,
     alternateName: siteInfo.brandName,
+    description: "Business legal counsel for companies across Frisco and North Texas, including ownership, contracts, employment, financing and commercial disputes.",
     url: siteInfo.url,
     logo: siteInfo.logo,
     email: siteInfo.email,
@@ -42,6 +43,7 @@ export function buildPersonSchema() {
     sameAs: siteInfo.founder.sameAs,
     email: siteInfo.email,
     jobTitle: "Business Attorney",
+    honorificSuffix: "JD, MBA",
     worksFor: { "@id": organizationId },
     areaServed: siteInfo.areaServed,
     hasCredential: {
