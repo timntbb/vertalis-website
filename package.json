@@ -5,13 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "prebuild": "node scripts/check-insight-h1.mjs && node scripts/check-glossary.mjs",
-    "build": "next build",
+    "build": "next build && python3 scripts/generate-ai-content.py",
     "start": "next start",
     "lint": "eslint",
     "check:h1": "node scripts/check-insight-h1.mjs",
     "check:glossary": "node scripts/check-glossary.mjs",
     "test:analytics": "node --test tests/analytics.test.mjs",
-    "check:seo": "node scripts/check-built-seo.mjs"
+    "check:seo": "node scripts/check-built-seo.mjs",
+    "generate:ai": "python3 scripts/generate-ai-content.py"
   },
   "dependencies": {
     "@calcom/embed-react": "^1.5.3",
