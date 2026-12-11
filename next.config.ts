@@ -1,7 +1,24 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async headers() {
+    return [
+      { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
+      ...["services", "insights", "glossary", "consultation", "terms-of-use"].map((path) => ({ source: `/${path}`, headers: [{ key: "Link", value: `</${path}.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
+      ...["services", "insights", "glossary", "about"].map((section) => ({ source: `/${section}/:slug([a-z0-9-]+)`, headers: [{ key: "Link", value: `</${section}/:slug.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
+      {
+        source: "/:path*.md",
+        headers: [
+          { key: "Content-Type", value: "text/markdown; charset=utf-8" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+        ],
+      },
+      ...["/llms.txt", "/llms-full.txt"].map((source) => ({
+        source,
+        headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
+      })),
+    ];
+  },
   async redirects() {
     return [
       {
