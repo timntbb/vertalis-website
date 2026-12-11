@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
 import json
+import hashlib
 import re
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree as ET
@@ -273,7 +274,20 @@ def generate():
                 raise ValueError(f"Invalid Markdown output: {relative}")
         elif not actual.startswith("# "):
             raise ValueError(f"Invalid directory output: {relative}")
-    print(f"Generated and validated {len(entries)} Markdown pages, llms.txt and llms-full.txt.")
+    # Fingerprints are derived exclusively from canonical public page content.
+    # This allows the production-only IndexNow job to compare deployed releases
+    # without reading preview deployments or repeatedly fetching every page.
+    manifest = {
+        "version": 1,
+        "pages": {
+            SITE + path: hashlib.sha256(content.encode("utf-8")).hexdigest()
+            for path, _, content in entries
+        },
+    }
+    (PUBLIC / "indexnow-manifest.json").write_text(
+        json.dumps(manifest, sort_keys=True, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"Generated and validated {len(entries)} Markdown pages, llms.txt, llms-full.txt and IndexNow manifest.")
 
 
 if __name__ == "__main__":
