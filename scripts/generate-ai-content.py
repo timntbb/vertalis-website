@@ -64,7 +64,7 @@ def find_all(node, tag):
 def text(node):
     if isinstance(node, str):
         return node
-    if node.tag in SKIP or node.attrs.get("aria-hidden") == "true":
+    if node.tag in SKIP or node.attrs.get("aria-hidden") == "true" or "hidden" in node.attrs:
         return ""
     if node.tag == "br":
         return " "
@@ -96,7 +96,7 @@ def markdown(node, canonical, heading_seen):
         return ""
     # Site navigation is often wrapped in a header within main; retain article headers.
     if tag == "header" and ("sticky" in (node.attrs.get("class") or "").split() or
-                            any(find_all(node, "nav"))):
+                            (any(find_all(node, "nav")) and not any(find_all(node, "h1")))):
         return ""
     if tag == "br":
         return "  \n"
@@ -138,7 +138,8 @@ def markdown(node, canonical, heading_seen):
         return f"[{md_label(label)}]({href})" if href and label else label
     if tag in ("strong", "b", "em", "i"):
         marker = "**" if tag in ("strong", "b") else "*"
-        return marker + body.strip() + marker if body.strip() else ""
+        return ((" " if body[:1].isspace() else "") + marker + body.strip() + marker +
+                (" " if body[-1:].isspace() else "")) if body.strip() else body
     if tag == "blockquote":
         return "\n\n" + "\n".join("> " + line for line in body.strip().splitlines()) + "\n\n"
     if tag in ("p", "div", "section", "article", "header", "main", "aside", "details", "summary", "dl", "dt", "dd", "figure", "figcaption", "address"):
@@ -150,6 +151,10 @@ def parse_page(html, canonical):
     parser = Parser()
     parser.feed(html)
     root = parser.root
+    canonical_links = [tag.attrs.get("href") for tag in find_all(root, "link")
+                       if tag.attrs.get("rel") == "canonical"]
+    if len(canonical_links) != 1 or not canonical_links[0] or canonical_links[0].rstrip("/") != canonical.rstrip("/"):
+        raise ValueError(f"Canonical mismatch: {canonical}")
     mains = list(find_all(root, "main"))
     content = mains[0] if mains else next(find_all(root, "body"), root)
     h1 = next(find_all(content, "h1"), None)
@@ -261,7 +266,14 @@ def generate():
         else:
             value = MARKER + "\n" + content
         destination.write_text(value, encoding="utf-8")
-    print(f"Generated {len(entries)} Markdown pages, llms.txt and llms-full.txt.")
+    for relative, content in output.items():
+        actual = (PUBLIC / relative.lstrip("/")).read_text(encoding="utf-8")
+        if relative.endswith(".md"):
+            if not actual.startswith(MARKER + "\n# ") or "Canonical source: " not in actual:
+                raise ValueError(f"Invalid Markdown output: {relative}")
+        elif not actual.startswith("# "):
+            raise ValueError(f"Invalid directory output: {relative}")
+    print(f"Generated and validated {len(entries)} Markdown pages, llms.txt and llms-full.txt.")
 
 
 if __name__ == "__main__":
