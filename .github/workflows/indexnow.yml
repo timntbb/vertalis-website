@@ -1,0 +1,61 @@
+name: IndexNow production notifications
+
+on:
+  repository_dispatch:
+    types: [vercel.deployment.success, vercel.deployment.promoted]
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/submit-indexnow.py'
+      - 'scripts/generate-ai-content.py'
+      - '.github/workflows/indexnow.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/submit-indexnow.py --self-test
+      - run: python3 -m py_compile scripts/generate-ai-content.py
+
+  submit:
+    if: >-
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'repository_dispatch' &&
+      github.event.client_payload.environment == 'production' &&
+      github.event.client_payload.project.id == 'prj_c6rGk3MJdlpfKmwijhcbvFIztkOm')) &&
+      github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/submit-indexnow.py --self-test
+      - name: Restore last accepted production page fingerprints
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684
+        with:
+          path: .indexnow-state/pages.json
+          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            indexnow-v1-
+      - name: Submit changed production URLs
+        run: python3 scripts/submit-indexnow.py
+      - name: Save accepted production page fingerprints
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684
+        with:
+          path: .indexnow-state/pages.json
+          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
