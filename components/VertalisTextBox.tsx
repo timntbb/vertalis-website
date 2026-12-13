@@ -25,7 +25,7 @@ export default function VertalisTextBox() {
         </div>
         <div className="flex flex-col items-start gap-4 lg:items-end">
           <Link
-            href="/consultation"
+            href="/consultation?view=schedule"
             className="button-primary w-full bg-[#df9865] text-center text-[#170f0a] sm:w-auto"
           >
             Schedule a Free Consultation

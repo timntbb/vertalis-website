@@ -19,7 +19,7 @@ const resourceLinks = [
 const firmLinks = [
   { label: "Our Approach", href: "/#about" },
   { label: "Meet Tim Nichols", href: "/about/tim-nichols" },
-  { label: "Contact Vertalis", href: "/consultation" },
+  { label: "Contact Vertalis", href: "/consultation?view=message" },
 ] as const;
 
 const socialLinks = [

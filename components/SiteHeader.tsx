@@ -117,12 +117,6 @@ function HeaderContent({ pathname }: { pathname: string }) {
           if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
             setDesktopOpen(current => current === id ? null : current);
           }
-        }}
-        onPointerEnter={event => { if (event.pointerType === "mouse") setDesktopOpen(id); }}
-        onPointerLeave={event => {
-          if (event.pointerType === "mouse" && !event.currentTarget.contains(document.activeElement)) {
-            setDesktopOpen(current => current === id ? null : current);
-          }
         }}>
         <div className="flex items-center">
           {href && <Link href={href} onClick={closeNavigation} aria-current={pathname === href ? "page" : undefined}

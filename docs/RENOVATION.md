@@ -18,8 +18,8 @@
 | Phase | Work | Validation gate | Status |
 | --- | --- | --- | --- |
 | 1 — Baseline and preview safety | Record production state, audit code and live pages, capture representative screenshots, install dependencies, strengthen preview safeguards. | Initial build/content checks; verify index policy and unchanged production ref. | Complete |
-| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Core gate complete; browser checks follow in preview |
-| 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Pending |
+| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Complete; desktop keyboard/disclosure checks recorded below |
+| 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Complete; preview browser review continues in final QA |
 | 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Pending |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Pending |
 | 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, mobile/desktop/keyboard checks, accessibility scan, noindex verification, ready preview deployment, production unchanged. | Pending |
@@ -84,12 +84,23 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Canvas pauses offscreen/hidden, responds to reduced-motion changes, cleans up listeners; breadcrumb UI links remain on preview while schema uses production canonical URLs.
 - Preview build passed; 145 static outputs and 136 Markdown pages generated. SEO: all 136 pages passed. Safety/analytics: 7/7 tests passed. TypeScript and focused ESLint passed.
 - Built-HTML audit: all 136 sitemap pages and /connect have exactly one main/site-header/footer/skip link, valid skip target and no duplicate IDs.
-- Remaining browser checks: menu interactions, keyboard, responsive layouts and screenshots on Vercel preview. Known final-QA task: custom 404 with main/skip target.
+- Browser preview verified desktop menu expansion/Escape/focus return and skip-link navigation to MAIN#main-content. Found pointer-hover/click competition on About and removed hover toggling; click is the intentional disclosure interaction. Recheck on next preview. Desktop document has no horizontal overflow.
+- Browser platform exposes no viewport-emulation API; mobile breakpoint/source review is available, but real mobile-device rendering must not be claimed as tested. No unsupported browser workaround will be used. Known final-QA task: custom 404 with main/skip target.
+
+### Phase 3
+
+- Refined the existing network hero, preserved its core headline and brand, and established a clear consultation/services action hierarchy.
+- Five readable service rows use existing illustrations; real attorney portrait and verified credentials support trust. Added an explicit three-step engagement overview and three existing Insights for useful onward reading.
+- Consultation offers direct scheduling or a short message using shareable `?view=schedule` / `?view=message` links. Only name, email and a brief message are required; optional business details are collapsed. Field labels, validation feedback, status messages and entry retention improve recovery.
+- Corrected the fixed-header offset centrally on the body so page headings cannot sit behind navigation; legacy page-specific compensation will be normalized in Phase 4.
+- Calendar loads only in scheduling mode with loading, delayed, failure and direct-link fallbacks. Existing Cal.com booking destination and API integrations retained; no appointment or real inquiry submitted in QA.
+- Preview build passed; 136 Markdown pages and matching SEO assertions passed. TypeScript, focused ESLint, whitespace checks and the 7 safety/analytics tests passed. All 15 mocked consultation tests passed (22 total including safety/analytics): required values, confirmed delivery, failure/uncertain delivery with retained entries, retry, pending states and concurrent-submit protection. Email/URL native browser constraints were inspected in rendered props; these tests do not claim browser-native validity coverage.
 
 ## Commit milestones
 
 - Phase 1: `ff040e1ee09d0e330dce67a488939d900a6b7522` — baseline documentation and preview safeguards.
-- Phase 2: this milestone — shared design system, navigation, accessible page shell.
+- Phase 2: `a5d924f05191c12f9fb4949ef366a54fb5c1eec3` — shared design system, navigation, accessible page shell.
+- Phase 3: this milestone — homepage conversion paths and consultation flow.
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 

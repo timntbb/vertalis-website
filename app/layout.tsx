@@ -68,7 +68,7 @@ export default function RootLayout({
         </>}
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} pt-[76px] antialiased lg:pt-[84px]`}
       >
         {isProduction && <AnalyticsEvents />}
         <a href="#main-content" className="skip-link">Skip to main content</a>
