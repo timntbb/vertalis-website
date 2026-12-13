@@ -18,7 +18,7 @@
 | Phase | Work | Validation gate | Status |
 | --- | --- | --- | --- |
 | 1 — Baseline and preview safety | Record production state, audit code and live pages, capture representative screenshots, install dependencies, strengthen preview safeguards. | Initial build/content checks; verify index policy and unchanged production ref. | Complete |
-| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Pending |
+| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Core gate complete; browser checks follow in preview |
 | 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Pending |
 | 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Pending |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Pending |
@@ -75,9 +75,23 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - `node --test tests/preview-safety.test.mjs tests/analytics.test.mjs`: 7/7 passed. TypeScript and `git diff --check`: passed.
 - Local Playwright browser installation was unavailable (download denied); browser-based visual inspection and screenshots use the available cloud browser. No alternate access/protection settings were changed.
 
+### Phase 2
+
+- Global site header/footer, one focusable main per route, keyboard-visible skip link, consistent contact destination and glossary discovery.
+- Shared buttons, Geist typography, charcoal/copper tokens, readable focus treatment, reduced-motion styles. Existing logo/wordmark preserved.
+- Homepage converted to a server component; reduced from 1,409 to 411 lines by extracting shared shell and removing dormant helpers/duplicate styles. Shared contact callout reduced from 418 to 43 lines.
+- Fixed Tim bio nested main and removed redundant page footers and Terms-only navigation.
+- Canvas pauses offscreen/hidden, responds to reduced-motion changes, cleans up listeners; breadcrumb UI links remain on preview while schema uses production canonical URLs.
+- Preview build passed; 145 static outputs and 136 Markdown pages generated. SEO: all 136 pages passed. Safety/analytics: 7/7 tests passed. TypeScript and focused ESLint passed.
+- Built-HTML audit: all 136 sitemap pages and /connect have exactly one main/site-header/footer/skip link, valid skip target and no duplicate IDs.
+- Remaining browser checks: menu interactions, keyboard, responsive layouts and screenshots on Vercel preview. Known final-QA task: custom 404 with main/skip target.
+
 ## Commit milestones
 
-Record each validated milestone commit here or in the following commit (a commit cannot contain its own SHA). The Git history is authoritative.
+- Phase 1: `ff040e1ee09d0e330dce67a488939d900a6b7522` — baseline documentation and preview safeguards.
+- Phase 2: this milestone — shared design system, navigation, accessible page shell.
+
+The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 
 ## Final audit and preview
 

@@ -5,13 +5,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, BookOpen, Scale } from "lucide-react";
 import PracticeArtwork from "@/components/PracticeArtwork";
-import { Header } from "../../page";
 import { getInsightPost } from "../../insights/data";
 import { practices } from "../../services/data";
 import { JsonLd, getArticleAuthor } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
 import { glossaryTerms, getGlossaryTerm, getRelatedTerms, glossaryDescription, getGlossaryServiceSlug } from "../data";
-import GlossaryFooter from "../GlossaryFooter";
 import TermSections from "../TermSections";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -34,12 +32,12 @@ export default async function GlossaryTermPage({ params }: Props) {
   const url = `${siteUrl}/glossary/${term.slug}`;
   return (
     <div className="min-h-screen overflow-x-hidden bg-[#0a0a0c] font-sans text-white">
-      <Header />
+
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [
         { "@type": "DefinedTerm", "@id": `${url}#term`, name: term.name, alternateName: term.aliases, description: term.definition, url, inDefinedTermSet: { "@id": `${siteUrl}/glossary#terms` } },
         { "@type": "WebPage", "@id": url, url, name: term.name, description: glossaryDescription(term), mainEntity: { "@id": `${url}#term` }, author: getArticleAuthor(), breadcrumb: { "@id": `${url}#breadcrumb` } },
       ] }} />
-      <main id="main-content" className="min-h-[calc(100vh-84px)] pb-20 pt-32 md:pb-24 md:pt-40">
+      <main id="main-content" tabIndex={-1} className="min-h-[calc(100vh-84px)] pb-20 pt-32 md:pb-24 md:pt-40">
         <div className="mx-auto max-w-6xl px-6">
         <Breadcrumbs items={[
           { name: "Home", url: `${siteUrl}/` },
@@ -102,7 +100,7 @@ export default async function GlossaryTermPage({ params }: Props) {
           </div>
         </article>
       </main>
-      <GlossaryFooter />
+
     </div>
   );
 }

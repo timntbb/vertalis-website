@@ -61,7 +61,7 @@ export default function ConnectClient() {
   }
 
   return (
-    <main className={styles.page}>
+    <main id="main-content" tabIndex={-1} className={styles.page}>
       <div className={styles.shell}>
         <section className={`${styles.card} ${styles.identity}`} aria-labelledby="tim-nichols">
           <div className={styles.logo}>
@@ -119,11 +119,11 @@ export default function ConnectClient() {
           </form>
         </section>
 
-        <footer className={styles.footer}>
+        <div className={styles.footer}>
           <strong>Vertalis Legal Counsel, PLLC</strong>
           <p>Frisco · McKinney · Plano · Prosper · Dallas</p>
           <nav aria-label="Connect page footer"><Link href="/">Home</Link><Link href="/services">Services</Link><Link href="/insights">Insights</Link></nav>
-        </footer>
+        </div>
       </div>
     </main>
   );

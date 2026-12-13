@@ -8,7 +8,6 @@ import VertalisWord from "@/components/VertalisWord";
 import RelatedGlossaryTerms from "@/components/RelatedGlossaryTerms";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import { getArticleAuthor, getArticlePublisher } from "@/components/StructuredData";
-import { Header } from "../../page";
 import { getInsightPost, insightPosts } from "../data";
 import { practices } from "../../services/data";
 
@@ -159,13 +158,12 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     .filter((practice): practice is (typeof practices)[number] => Boolean(practice));
 
   return (
-    <main className="min-h-screen bg-[#0a0a0c] text-white">
+    <main id="main-content" tabIndex={-1} className="min-h-screen bg-[#0a0a0c] text-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
 
-      <Header />
 
       <section className="relative overflow-hidden border-b border-white/8 bg-[radial-gradient(circle_at_top_left,rgba(192,96,32,0.16),transparent_26%),linear-gradient(180deg,#0d0d10_0%,#09090b_100%)]">
         <div className="pointer-events-none absolute inset-0 opacity-[0.08] [background-image:linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] [background-size:64px_64px]" />

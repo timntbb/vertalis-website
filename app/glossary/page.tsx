@@ -1,12 +1,10 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Header } from "../page";
 import { insightPosts } from "../insights/data";
 import { JsonLd } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
 import { glossaryTerms } from "./data";
 import GlossaryLibrary from "./GlossaryLibrary";
-import GlossaryFooter from "./GlossaryFooter";
 
 const title = "Business Law Glossary | Vertalis Legal Counsel";
 const description = "Plain-language definitions of 84 business law terms covering Texas LLCs, contracts, ownership, intellectual property, financing, and business disputes.";
@@ -19,7 +17,7 @@ export default function GlossaryPage() {
   const insights = Object.fromEntries(insightPosts.map((post) => [post.slug, post.title]));
   return (
     <div className="min-h-screen bg-[#0a0a0c] font-sans text-white">
-      <Header />
+
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "DefinedTermSet", "@id": `${siteUrl}/glossary#terms`,
         name: "Vertalis Business Law Glossary", description, url: `${siteUrl}/glossary`,
@@ -28,7 +26,7 @@ export default function GlossaryPage() {
           name: term.name, url: `${siteUrl}/glossary/${term.slug}`, description: term.definition,
         })),
       }} />
-      <main id="main-content" className="mx-auto max-w-6xl px-6 pb-20 pt-36 md:pt-44">
+      <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-6 pb-20 pt-36 md:pt-44">
         <section className="mb-10 md:mb-12">
           <p className="text-xs font-medium uppercase tracking-[0.24em] text-[#d77938]">Vertalis Glossary</p>
           <div className="mt-4 flex flex-col justify-between gap-7 md:flex-row md:items-end">
@@ -48,7 +46,7 @@ export default function GlossaryPage() {
         </section>
         <GlossaryLibrary terms={glossaryTerms} insights={insights} />
       </main>
-      <GlossaryFooter />
+
     </div>
   );
 }

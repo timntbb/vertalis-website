@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Header, Button } from "../../page";
+import { Button } from "@/components/Button";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import VertalisWord from "@/components/VertalisWord";
 import {
@@ -123,11 +123,11 @@ const troublePoints = [
 
 export default function EmployeesPage() {
   return (
-    <main
+    <main id="main-content" tabIndex={-1}
       className="min-h-screen overflow-x-hidden text-neutral-100"
       style={{ backgroundColor: tokens.bg }}
     >
-      <Header />
+
 
       <section className="relative isolate overflow-hidden pt-2 md:pt-4">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">

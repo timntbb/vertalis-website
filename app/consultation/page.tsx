@@ -1,6 +1,5 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Header } from "../page";
 import ConsultationClient from "./ConsultationClient";
 
 const title = "Schedule a Free Business Law Consultation | Vertalis Legal Counsel";
@@ -16,8 +15,8 @@ export const metadata: Metadata = {
 
 export default function ConsultationPage() {
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
-      <Header />
+    <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
+
       <section className="border-b border-white/[0.08] bg-[radial-gradient(circle_at_72%_35%,rgba(214,111,36,0.10),transparent_32%),#07080a] py-10 md:py-12">
         <div className="mx-auto w-full max-w-6xl px-6">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#d66f24]">Start a conversation</p>

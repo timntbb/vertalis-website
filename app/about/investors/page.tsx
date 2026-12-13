@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Header, Button } from "../../page";
+import { Button } from "@/components/Button";
 import VertalisCapTableCard from "@/components/VertalisCapTableCard";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import VertalisWord from "@/components/VertalisWord";
@@ -129,11 +129,11 @@ const troublePoints = [
 
 export default function InvestorsPage() {
   return (
-    <main
+    <main id="main-content" tabIndex={-1}
       className="min-h-screen overflow-x-hidden text-neutral-100"
       style={{ backgroundColor: tokens.bg }}
     >
-      <Header />
+
 
       <section className="relative isolate overflow-hidden pt-2 md:pt-4">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">

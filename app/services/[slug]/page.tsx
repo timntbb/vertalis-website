@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
-import { Header } from "../../page";
 import { getPractice, practices } from "../data";
 import { getInsightPost } from "../../insights/data";
 import { organizationId, siteInfo } from "@/lib/site";
@@ -75,11 +74,11 @@ export default async function PracticePage({ params }: PageProps) {
   };
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
+    <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
       <JsonLd data={breadcrumbSchema} />
       <JsonLd data={buildOrganizationSchema()} />
       <JsonLd data={serviceSchema} />
-      <Header />
+
 
       <section className="relative isolate overflow-hidden border-b border-white/[0.10] bg-[#08080a] py-12 md:py-20">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_81%_42%,rgba(182,94,46,0.16),transparent_50%)]" />

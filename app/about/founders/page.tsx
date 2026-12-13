@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { Header, Button } from "@/app/page";
+import { Button } from "@/components/Button";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import VertalisNeuralNetworkAbout from "@/components/VertalisNeuralNetworkAbout";
 import VertalisWord from "@/components/VertalisWord";
@@ -168,11 +168,11 @@ export default function FoundersPage() {
   const reduce = useReducedMotion();
 
   return (
-    <main
+    <main id="main-content" tabIndex={-1}
       className="min-h-screen overflow-x-hidden text-neutral-100"
       style={{ backgroundColor: tokens.bg }}
     >
-      <Header />
+
 
       <section className="relative isolate overflow-hidden pt-2 md:pt-4">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">

@@ -157,9 +157,9 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
           </p>
 
           <nav aria-label="Insights resources" className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3 border-b border-white/10 pb-4">
-            <a href="/insights" aria-current="page" className="border-b-2 border-[#d77938] pb-2 text-sm font-medium text-white">
+            <Link href="/insights" aria-current="page" className="border-b-2 border-[#d77938] pb-2 text-sm font-medium text-white">
               Articles
-            </a>
+            </Link>
             <Link href="/glossary" className="group inline-flex items-center gap-3 pb-2 text-sm text-neutral-400 transition-colors hover:text-[#e38a4e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d77938]">
               Business Law Glossary
               <span className="text-xs text-neutral-500">{glossaryTermCount} terms</span>
@@ -382,24 +382,6 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
         </section>
       </div>
 
-      <footer className="border-t border-white/10 bg-black/25">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-6 py-6 text-sm md:flex-row md:items-center md:justify-between">
-          <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-5 gap-y-2 text-white/65">
-            <Link href="/" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Home
-            </Link>
-            <Link href="/insights" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Insights
-            </Link>
-            <Link href="/terms-of-use" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Privacy / Terms of Use
-            </Link>
-          </nav>
-          <p className="text-xs tracking-[0.08em] text-white/50 md:text-sm">
-            © 2026, Vertalis Legal Counsel, PLLC
-          </p>
-        </div>
-      </footer>
     </>
   );
 }

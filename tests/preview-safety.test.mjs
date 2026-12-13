@@ -22,6 +22,8 @@ function loadModule(path, environment) {
     "next/font/google": { Geist: () => ({ variable: "sans" }), Geist_Mono: () => ({ variable: "mono" }) },
     "next/script": { __esModule: true, default: "GoogleAnalyticsScript" },
     "@/components/AnalyticsEvents": { __esModule: true, default: "AnalyticsEvents" },
+    "@/components/SiteHeader": { Header: "SiteHeader" },
+    "@/components/SiteFooter": { __esModule: true, default: "SiteFooter" },
     "@/lib/social-metadata": { sharedOpenGraph: {}, sharedTwitter: {} },
     "./globals.css": {},
   };

@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import PracticeArtwork from "@/components/PracticeArtwork";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Header } from "../page";
 import { practices } from "./data";
 
 const title = "Business Attorney Services in Frisco, TX | Vertalis";
@@ -27,8 +26,8 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
-      <Header />
+    <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-neutral-100">
+
 
       <section className="relative isolate overflow-hidden border-b border-white/[0.08] bg-[#07080a] py-9 md:py-11">
         <div className="pointer-events-none absolute inset-0 opacity-70" aria-hidden="true">

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
-import { Header } from "@/app/page";
 import { JsonLd, buildPersonSchema } from "@/components/StructuredData";
 import "./bio-editorial.css";
 
@@ -15,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 // This is trusted, static editorial page markup. No user-controlled content is injected.
-const editorialMarkup = String.raw`<main>
+const editorialMarkup = String.raw`<div>
 <section class="hero"><div class="wrap"><div class="topline">The person behind the counsel</div><div class="hero-grid"><div class="hero-copy"><p class="hero-number">Founder / Texas Business Attorney</p><h1>Tim<br/><span class="last">Nichols.</span></h1><p class="hero-role">Vertalis Legal Counsel, PLLC</p><p class="hero-intro">Legal counsel shaped by experience in business operations, military leadership, and litigation. Practical guidance for the people making consequential business decisions.</p><div class="hero-bottom"><a class="button" href="/consultation">Schedule a Consultation <span aria-hidden="true">→</span></a><a class="inline-link" href="#perspective">Get to know Tim ↓</a></div></div><div class="hero-image"><div class="portrait-frame"><img alt="Black and white portrait of Tim Nichols" fetchpriority="high" src="/about/tim-nichols/tim-headshot.jpg"/></div><div class="headshot-caption">TIM NICHOLS / FOUNDER</div></div></div><div class="credential-bar"><span><b>●</b> Licensed in Texas</span><span><b>●</b> JD + MBA</span><span><b>●</b> U.S. Air Force Veteran</span><span><b>●</b> North Texas</span></div></div></section>
 <section class="statement" id="perspective"><div class="wrap"><div class="number-row"><span>01 / PERSPECTIVE</span></div><div class="statement-layout"><h2 class="editorial-title">Before there is a legal issue, there is a <em>business decision.</em></h2><div class="statement-copy"><p>Tim Nichols founded Vertalis to provide business owners with counsel that considers the reality behind the paperwork: the people, competing priorities, operational pressures, and uncertainty that come with running a company.</p><p>His approach is informed by a career that began in the U.S. Air Force and continued through corporate quality engineering and technical project management before he entered legal practice. He brings that practical perspective to contracts, ownership issues, growth plans, and commercial disputes.</p><a href="/services">Explore Vertalis services →</a></div></div></div></section>
 <section aria-label="Business-minded attorney approach" class="photo-story"><img alt="Tim Nichols speaking in front of a projection screen at an entrepreneurship workshop" class="story-image" src="/about/tim-nichols/talk-frisco.jpg"/><div class="wrap"><div class="story-content"><div class="mini-kicker">From the room to the conference table</div><h2>Clear guidance.<br/>Useful decisions.</h2><p>Tim works with founders and established business owners to translate legal complexity into decisions they can act on. The objective is to protect the business while keeping its work moving.</p><div class="little-rule"></div><p>The same straightforward approach guides his presentations to entrepreneurs and business communities across North Texas.</p></div></div><span class="photo-credit">In practice / Speaking with entrepreneurs</span></section>
@@ -23,13 +22,13 @@ const editorialMarkup = String.raw`<main>
 <section class="bio-stripe"><img alt="Tim Nichols discussing legal readiness for entrepreneurs in a conference room" class="stripe-image" src="/about/tim-nichols/talk-legal-readiness.jpg"/><div class="wrap bio-stripe-grid"><div class="bio-stripe-copy"><div class="mini-kicker">03 / A PRACTICAL APPROACH</div><h2>Experience beyond the legal profession.</h2><p>Leading teams, managing complex projects, and working in operational environments taught Tim that the best solution on paper is not always the best one for a business.</p><p>In his practice, he aims to give clients direct advice, meaningful options, and an understanding of both the risk and the next step.</p><div class="micro">BUSINESS-MINDED. DIRECT. PRACTICAL.</div></div></div></section>
 <section class="credentials"><div class="wrap"><div class="number-row"><span>04 / BACKGROUND</span></div><div class="credentials-grid"><div><h2 class="editorial-title">The experience behind the advice.</h2><p class="under-title">A combination of legal training, commercial experience, and service that informs how Tim advises growing companies.</p></div><ol class="cred-list"><li><span class="date">Practice</span><div class="fact">Texas attorney<span>Licensed to practice law in Texas</span></div></li><li><span class="date">Education</span><div class="fact">Juris Doctor<span>University of Missouri–Kansas City School of Law</span></div></li><li><span class="date">Education</span><div class="fact">Master of Business Administration<span>Rockhurst University</span></div></li><li><span class="date">Education</span><div class="fact">Bachelor of Science in Public Administration<span>Northern Arizona University</span></div></li><li><span class="date">Earlier career</span><div class="fact">U.S. Air Force · Corporate operations<span>Military leadership, quality engineering, and technical project management</span></div></li></ol></div></div></section>
 <section class="final-photo"><img alt="Tim Nichols presenting on commercial disputes" src="/about/tim-nichols/talk-disputes.jpg"/><div class="wrap"><div class="final-copy"><div class="mini-kicker">Start the conversation</div><h2>Legal counsel should move your business forward.</h2><p>Whether you are facing an important agreement, ownership question, growth decision, or dispute, start with a conversation about what matters to your company.</p><a class="button" href="/consultation">Schedule a Free Consultation <span aria-hidden="true">→</span></a></div></div></section>
-</main>`;
+</div>`;
 
 export default function TimNicholsPage() {
   return (
-    <main className="min-h-screen bg-[#0a0a0c] text-neutral-100">
+    <main id="main-content" tabIndex={-1} className="min-h-screen bg-[#0a0a0c] text-neutral-100">
       <JsonLd data={buildPersonSchema()} />
-      <Header />
+
       <div className="tim-editorial-bio" dangerouslySetInnerHTML={{ __html: editorialMarkup }} />
     </main>
   );

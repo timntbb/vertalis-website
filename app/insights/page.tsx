@@ -1,6 +1,5 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Header } from "../page";
 import { insightPosts } from "./data";
 import { glossaryTerms } from "../glossary/data";
 import InsightsLibrary, { type InsightListItem } from "./InsightsLibrary";
@@ -100,12 +99,12 @@ export default function InsightsPage() {
   };
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-white">
+    <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
       />
-      <Header />
+
       <InsightsLibrary posts={indexedPosts} glossaryTermCount={glossaryTerms.length} />
     </main>
   );

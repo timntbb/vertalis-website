@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
+import { Header } from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
 
 const isProduction = process.env.VERCEL_ENV === "production";
@@ -69,7 +71,10 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {isProduction && <AnalyticsEvents />}
+        <a href="#main-content" className="skip-link">Skip to main content</a>
+        <Header />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );
