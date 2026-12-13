@@ -5,6 +5,19 @@ const read = path => readFileSync(new URL(`../.next/${path}`, import.meta.url), 
 const sitemap = read("server/app/sitemap.xml.body");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
 const manifest = JSON.parse(read("prerender-manifest.json"));
+const isProduction = process.env.VERCEL_ENV === "production";
+const routesManifest = JSON.parse(read("routes-manifest.json"));
+const previewHeaders = routesManifest.headers.find(rule => rule.source === "/:path*" && rule.headers.some(header => header.key.toLowerCase() === "x-robots-tag"));
+const robots = read("server/app/robots.txt.body");
+if (isProduction) {
+  assert.ok(!previewHeaders, "Production must not inherit preview noindex headers");
+  assert.match(robots, /Allow: \/(?:\r?\n|$)/, "Production crawler access must remain enabled");
+  assert.match(robots, /Sitemap: https:\/\/vertalislegal.com\/sitemap.xml/);
+} else {
+  assert.match(previewHeaders?.headers.find(header => header.key.toLowerCase() === "x-robots-tag")?.value ?? "", /\bnoindex\b/, "Every preview response needs a noindex header");
+  assert.match(robots, /Disallow: \/(?:\r?\n|$)/, "Preview robots must disallow crawling");
+  assert.doesNotMatch(robots, /Sitemap:/, "Preview robots must not advertise a sitemap");
+}
 let breadcrumbs = 0;
 let services = 0;
 for (const url of urls) {
@@ -15,7 +28,12 @@ for (const url of urls) {
   assert.equal([...html.matchAll(/<h1[ >]/g)].length, 1, url);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)[1];
   assert.equal(canonical.replace(/\/$/, ""), url.replace(/\/$/, ""), url);
-  assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, url);
+  if (isProduction) {
+    assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/, url);
+  } else {
+    assert.match(html, /<meta name="robots" content="[^"]*noindex/, `${url}: preview noindex`);
+    assert.doesNotMatch(html, /googletagmanager\.com\/gtag\/js|gtag\('config', 'G-FJRW82VFMM'\)/, `${url}: preview analytics must be disabled`);
+  }
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
   if (path.startsWith("/insights/") || path.startsWith("/glossary/")) {
     assert.match(html, /<nav aria-label="Breadcrumb"/, url);
@@ -37,4 +55,4 @@ const connect = read("server/app/connect.html");
 assert.match(connect, /<meta name="robots" content="noindex, nofollow"/);
 assert.match(connect, /<link rel="canonical" href="https:\/\/vertalislegal.com\/connect"/);
 assert.ok(!urls.some(url => url.endsWith("/connect")), "QR page must stay outside sitemap");
-console.log(`SEO checks passed: ${urls.length} pages, ${breadcrumbs} article/glossary breadcrumbs, ${services} service entities; QR exclusion and test-route removal verified.`);
+console.log(`SEO checks passed (${isProduction ? "production" : "preview"}): ${urls.length} pages, ${breadcrumbs} article/glossary breadcrumbs, ${services} service entities; crawler policy, analytics isolation, QR exclusion and test-route removal verified.`);

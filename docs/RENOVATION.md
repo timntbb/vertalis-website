@@ -1,0 +1,97 @@
+# Vertalis website renovation
+
+## Status and authorization
+
+- Started: December 13, 2026 (America/Chicago).
+- Repository: `timntbb/vertalis-website`.
+- Dedicated branch: `renovation/vertalis-2026-12`.
+- Production baseline: `6b28fa131298eeb0be8ada92c1099104ffd777c1` on `main`.
+- Baseline production deployment: `dpl_G5VxnRvsrK1jXERxJhKw529cM46s`.
+- Vercel project: `prj_c6rGk3MJdlpfKmwijhcbvFIztkOm`, team `team_3kKY2kTdTnTgGGqT4rJoez0d`.
+- Scope: improve the existing site, its usability, conversion paths, technical quality, content discovery, and SEO while retaining the Vertalis shield, wordmark, charcoal/copper palette, network motif, photography, and business-focused positioning.
+- **Production approval is NOT granted.** Do not merge to `main`, publish to the production domain, promote a deployment, or change production deployment settings. Tests passing are not deployment authorization. Only a Vercel preview is authorized.
+- Keep preview pages out of search engines. Preserve the existing Vercel authentication protection. Apply noindex headers across HTML and static content, robots exclusions, and preview metadata. Do not send preview pageviews to production analytics.
+- Do not send real contact requests, subscriptions, or booking confirmations during automated QA. Test interface states with intercepted requests and separately verify integration configuration without exposing secrets.
+
+## Phased plan and review gates
+
+| Phase | Work | Validation gate | Status |
+| --- | --- | --- | --- |
+| 1 — Baseline and preview safety | Record production state, audit code and live pages, capture representative screenshots, install dependencies, strengthen preview safeguards. | Initial build/content checks; verify index policy and unchanged production ref. | Complete |
+| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Pending |
+| 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Pending |
+| 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Pending |
+| 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Pending |
+| 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, mobile/desktop/keyboard checks, accessibility scan, noindex verification, ready preview deployment, production unchanged. | Pending |
+
+Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
+
+## Baseline findings
+
+### Preserve
+
+- Next.js App Router; five established practice areas; current service and article URLs.
+- Existing logo assets, copper/charcoal visual identity, neural-network motif, attorney photos, and founder-side positioning.
+- Existing page-specific metadata, canonical production URLs, organization/person/service/article/breadcrumb schema, sitemap, Markdown alternates and AI-readable content generation.
+- Existing Cal.com booking and contact integrations, privacy cautions, and analytics event names.
+- IndexNow workflow is already limited to `main` and production events. No production workflow/settings change is needed.
+
+### Concrete issues observed
+
+1. `app/page.tsx` exports Header/Button used by most other routes, coupling the site shell to a very large client homepage. A separate legacy Header also remains in `app/components`.
+2. Homepage contains hundreds of lines of scoped contact CSS duplicating global CSS and a separate contact component.
+3. Preview HTML has partial robots metadata, but static Markdown/LLM files lack an explicit noindex header and preview robots currently allows crawling.
+4. GA4 and event listeners run in preview environments, mixing review traffic with production measurements.
+5. Header Contact goes to the homepage footer instead of the direct consultation page; hidden dropdown keyboard behavior needs review.
+6. Services and consultation lack a consistent footer. Service naming differs between navigation and the contact panel (Disputes & Litigation / Disputes & Risk).
+7. The Tim Nichols page contains nested `main` landmarks.
+8. The network animation runs offscreen/in hidden tabs and does not respond to changed reduced-motion preferences.
+9. Breadcrumb UI links use canonical absolute URLs, taking preview visitors to the production site.
+10. Smaller supporting text, repeated CTA styling, and uneven page spacing weaken consistency and readability.
+
+Additional live/code audit findings, baseline measurements and screenshot paths will be appended as verified.
+
+## Design decisions
+
+- Evolution of the existing identity: retain the actual shield and wordmark, dark neutral backgrounds, copper accents, existing network artwork and real attorney photography.
+- Primary action: free consultation. Secondary actions: browse services, explore relevant guidance, or send a message. Use one consistent visual hierarchy.
+- Keep the five service categories intact; do not invent new credentials, testimonials, guarantees, prices, or response commitments.
+- Reuse shared navigation, buttons, spacing, headings and footer. Keep essential text visible without animation or JavaScript.
+- Improve legibility and touch targets; support visible keyboard focus and reduced motion. Avoid decorative motion dominating reading.
+- Retain substantive legal article text; focus this renovation on presentation, findability, and infrastructure.
+
+## Implementation and validation log
+
+### Phase 1
+
+- Confirmed the correct website repository and Vercel project by matching the live domains, production commit and deployment.
+- Created the dedicated branch from the production baseline.
+- Installed locked dependencies with `npm ci --no-audit --no-fund`.
+- Baseline live crawl: 136/136 sitemap pages HTTP 200; exactly one H1, description and canonical per page; no broken internal page targets/fragments or missing image-alt attributes. No skip link on any page. Nested main on Tim bio. Full evidence: `renovation/baseline-audit.json`.
+- Captured original desktop home, services and consultation views in `renovation/screenshots/`.
+- Added preview-wide X-Robots-Tag, nonproduction metadata, robots exclusions, and production-only GA. Existing Vercel authentication protection remains enabled. These are layered controls; robots exclusion alone is not an indexing guarantee.
+- Initial build succeeded; fresh explicit preview build succeeded and generated all 136 Markdown pages.
+- `VERCEL_ENV=preview npm run check:seo`: passed 136 pages, 119 article/glossary breadcrumbs, 5 service entities, crawler policy and analytics isolation.
+- `node --test tests/preview-safety.test.mjs tests/analytics.test.mjs`: 7/7 passed. TypeScript and `git diff --check`: passed.
+- Local Playwright browser installation was unavailable (download denied); browser-based visual inspection and screenshots use the available cloud browser. No alternate access/protection settings were changed.
+
+## Commit milestones
+
+Record each validated milestone commit here or in the following commit (a commit cannot contain its own SHA). The Git history is authoritative.
+
+## Final audit and preview
+
+- Preview URL: pending.
+- Preview commit/deployment: pending.
+- Screenshot comparisons: pending.
+- Production ref/deployment after work: pending verification.
+- Approval: awaiting the user's review after the completed preview is delivered.
+
+## Continuation instructions
+
+1. Read this document and inspect `git status`, branch, and recent history before editing.
+2. Verify the branch remains `renovation/vertalis-2026-12`; never continue on `main`.
+3. Resume at the first incomplete phase. Keep completed improvements and avoid repeating verified work unless source changes invalidate a check.
+4. Use the recorded Vercel project/team and a preview target only. Preserve authentication protection and non-indexing measures.
+5. Update this document with exact tests, observed results, remaining tasks and any preview URL before pausing.
+6. Never interpret approval of a routine phase or successful QA as permission to publish. Production requires separate explicit written user approval.

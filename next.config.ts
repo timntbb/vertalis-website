@@ -1,8 +1,16 @@
 import type { NextConfig } from "next";
 
+// Fail closed outside an explicitly identified Vercel production deployment.
+// The HTTP directive also covers static Markdown, AI resources, and error pages.
+const isProduction = process.env.VERCEL_ENV === "production";
+
 const nextConfig: NextConfig = {
   async headers() {
     return [
+      ...(!isProduction ? [{
+        source: "/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
+      }] : []),
       { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
       ...["services", "insights", "glossary", "consultation", "terms-of-use"].map((path) => ({ source: `/${path}`, headers: [{ key: "Link", value: `</${path}.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
       ...["services", "insights", "glossary", "about"].map((section) => ({ source: `/${section}/:slug([a-z0-9-]+)`, headers: [{ key: "Link", value: `</${section}/:slug.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),

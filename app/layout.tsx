@@ -5,6 +5,8 @@ import Script from "next/script";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 import "./globals.css";
 
+const isProduction = process.env.VERCEL_ENV === "production";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -16,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  ...(process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production"
+  ...(!isProduction
     ? { robots: { index: false, follow: false } }
     : {}),
   metadataBase: new URL("https://vertalislegal.com"),
@@ -48,6 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {isProduction && <>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-FJRW82VFMM"
           strategy="afterInteractive"
@@ -60,11 +63,12 @@ export default function RootLayout({
             gtag('config', 'G-FJRW82VFMM');
           `}
         </Script>
+        </>}
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <AnalyticsEvents />
+        {isProduction && <AnalyticsEvents />}
         {children}
       </body>
     </html>
