@@ -1,5 +1,7 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/StructuredData";
+import { siteUrl } from "@/lib/site";
 import { insightPosts } from "./data";
 import { glossaryTerms } from "../glossary/data";
 import InsightsLibrary, { type InsightListItem } from "./InsightsLibrary";
@@ -11,7 +13,7 @@ import {
 const title = "Vertalis Insights | Practical Legal Guidance for Growing Companies";
 const description =
   "Practical legal guidance for growing companies on contracts, ownership, governance, employees, intellectual property, capital, risk, and business disputes.";
-const canonicalUrl = "https://vertalislegal.com/insights";
+const canonicalUrl = `${siteUrl}/insights`;
 
 export const metadata: Metadata = {
   title,
@@ -100,10 +102,7 @@ export default function InsightsPage() {
 
   return (
     <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
+      <JsonLd data={collectionSchema} />
 
       <InsightsLibrary posts={indexedPosts} glossaryTermCount={glossaryTerms.length} />
     </main>

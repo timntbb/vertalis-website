@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { FormEvent, useState } from "react";
+import { type FormEvent, useRef, useState } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -19,15 +19,17 @@ const contactLinks = [
   { label: "Call", detail: "(469) 731-4109", href: "tel:+14697314109", icon: Phone },
   { label: "LinkedIn", detail: "Connect", href: "https://www.linkedin.com/in/timntbb/", icon: AtSign },
   { label: "Instagram", detail: "Follow Vertalis", href: "https://www.instagram.com/tim_vertalis/", icon: Camera },
-  { label: "Website", detail: "VertalisLegal.com", href: "https://vertalislegal.com", icon: Globe2 },
+  { label: "Website", detail: "VertalisLegal.com", href: "/", icon: Globe2 },
 ];
 
 export default function ConnectClient() {
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const sending = useRef(false);
 
   async function submitSignup(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (sending.current || status === "success") return;
     const form = event.currentTarget;
     const data = new FormData(form);
     const email = data.get("email")?.toString().trim() || "";
@@ -38,6 +40,7 @@ export default function ConnectClient() {
       return;
     }
 
+    sending.current = true;
     setStatus("sending");
     setMessage("");
 
@@ -48,15 +51,17 @@ export default function ConnectClient() {
         body: JSON.stringify({ email, website: data.get("website") }),
       });
 
-      const result = (await response.json()) as { error?: string };
-      if (!response.ok) throw new Error(result.error || "Submission failed.");
+      const result = await response.json();
+      if (!response.ok || result?.success !== true) throw new Error("Delivery was not confirmed.");
 
       setStatus("success");
-      setMessage("Thank you — you’re on the Vertalis updates list.");
+      setMessage("Thank you — your request for Vertalis updates has been sent.");
       form.reset();
     } catch {
       setStatus("error");
-      setMessage("Something went wrong. Please try again or email tim@vertalislegal.com.");
+      setMessage("We couldn’t confirm delivery. Your email is still here. Please try again or email tim@vertalislegal.com.");
+    } finally {
+      sending.current = false;
     }
   }
 
@@ -109,13 +114,13 @@ export default function ConnectClient() {
           <p className={styles.eyebrow}>Stay Connected</p>
           <h2 id="vertalis-insights">Get New Insights From Vertalis</h2>
           <p>Practical legal insights for business owners, founders, and growing companies — delivered occasionally when there is something worth sharing.</p>
-          <form className={styles.form} onSubmit={submitSignup} noValidate>
-            <input className={styles.honeypot} type="text" name="website" tabIndex={-1} autoComplete="off" />
+          <form className={styles.form} onSubmit={submitSignup} aria-busy={status === "sending"}>
+            <div hidden aria-hidden="true"><label>Website<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label></div>
             <label htmlFor="connect-email">Email Address</label>
-            <input id="connect-email" name="email" type="email" inputMode="email" autoComplete="email" placeholder="you@company.com" required />
-            <button type="submit" disabled={status === "sending"}>{status === "sending" ? "Sending…" : "Get Vertalis Updates"}</button>
-            <p className={styles.support}>No spam. Just useful legal and business insights from Vertalis.</p>
-            <p className={`${styles.formStatus} ${styles[status]}`} aria-live="polite">{message}</p>
+            <input id="connect-email" name="email" type="email" inputMode="email" autoComplete="email" placeholder="you@company.com" maxLength={254} required disabled={status === "sending"} onChange={() => { setStatus("idle"); setMessage(""); }} />
+            <button type="submit" disabled={status === "sending" || status === "success"}>{status === "sending" ? "Sending…" : status === "success" ? "Request sent" : "Request Vertalis Updates"}</button>
+            <p className={styles.support}>Your request will be sent to Vertalis. <Link href="/terms-of-use#privacy-policy">Read the privacy policy</Link>.</p>
+            <p className={`${styles.formStatus} ${styles[status]}`} role={status === "error" ? "alert" : "status"}>{message}</p>
           </form>
         </section>
 

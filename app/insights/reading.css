@@ -1,0 +1,40 @@
+/* Scope reading typography to published article bodies; interactive tools keep their own layout. */
+.insight-reading {
+  color: #d4d4d4;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  overflow-wrap: break-word;
+}
+.insight-reading :where(article) { color: inherit; line-height: inherit; }
+.insight-reading :where(p, li) { font-size: 1.0625rem; line-height: 1.85; }
+.insight-reading :where(p) { margin-block: 1.15rem; }
+.insight-reading :where(h2) {
+  margin-block: 2.75rem 1rem;
+  color: #f5f2ef;
+  font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  scroll-margin-top: 7rem;
+}
+.insight-reading :where(h3) {
+  margin-block: 2rem 0.75rem;
+  color: #f5f2ef;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 7rem;
+}
+.insight-reading > article > :first-child { margin-top: 0; }
+.insight-reading > article > section:first-child > h2:first-child { margin-top: 0; }
+.insight-reading :where(li) { margin-block: 0.5rem; }
+.insight-reading :where(li)::marker { color: #d58b55; }
+.insight-reading :where(a) {
+  color: #efb184;
+  text-decoration: underline;
+  text-decoration-color: #c0602070;
+  text-underline-offset: 0.25em;
+}
+.insight-reading :where(a:hover) { color: #f7d2b8; text-decoration-color: currentColor; }
+.insight-reading :where(table) { font-size: 1rem; line-height: 1.6; }
+.insight-reading :where(figcaption) { color: #a3a3a3; font-size: 0.875rem; line-height: 1.7; }

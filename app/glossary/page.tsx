@@ -1,5 +1,6 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { insightPosts } from "../insights/data";
 import { JsonLd } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
@@ -26,23 +27,27 @@ export default function GlossaryPage() {
           name: term.name, url: `${siteUrl}/glossary/${term.slug}`, description: term.definition,
         })),
       }} />
-      <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-6 pb-20 pt-36 md:pt-44">
+      <main id="main-content" tabIndex={-1} className="site-container pb-16 pt-12 md:pb-20 md:pt-16">
         <section className="mb-10 md:mb-12">
-          <p className="text-xs font-medium uppercase tracking-[0.24em] text-[#d77938]">Vertalis Glossary</p>
+          <p className="eyebrow">Vertalis Glossary</p>
           <div className="mt-4 flex flex-col justify-between gap-7 md:flex-row md:items-end">
             <div>
-              <h1 className="text-5xl font-semibold leading-[1.06] tracking-[-0.045em] sm:text-6xl lg:text-7xl">
-                Business law.<br /><span className="text-[#d77938]">In plain English.</span>
+              <h1 className="text-[clamp(2.5rem,5vw,4.25rem)] font-semibold leading-[1.1] tracking-[-0.04em]">
+                Business law.<br /><span className="text-[#efb184]">In plain English.</span>
               </h1>
-              <p className="mt-5 max-w-2xl text-base leading-8 text-neutral-400 sm:text-lg">
+              <p className="mt-5 max-w-2xl text-base leading-8 text-neutral-300 sm:text-lg">
                 Clear definitions for the terms that shape your company, your contracts, and your next decision.
               </p>
             </div>
             <div className="shrink-0 border-l border-white/15 pl-5 md:mb-2 md:py-3">
               <p className="text-lg text-neutral-200">{glossaryTerms.length} essential terms</p>
-              <p className="mt-1 text-sm text-neutral-500">Connected to Vertalis Insights</p>
+              <p className="mt-1 text-sm text-neutral-400">Connected to Vertalis Insights</p>
             </div>
           </div>
+          <nav aria-label="Business law resources" className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-2 border-b border-white/15">
+            <Link href="/insights" className="inline-flex min-h-12 items-center text-base text-neutral-300 hover:text-[#efb184]">Articles & guides</Link>
+            <Link href="/glossary" aria-current="page" className="inline-flex min-h-12 items-center border-b-2 border-[#efb184] text-base font-medium text-white">Business law glossary</Link>
+          </nav>
         </section>
         <GlossaryLibrary terms={glossaryTerms} insights={insights} />
       </main>

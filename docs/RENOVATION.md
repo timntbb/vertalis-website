@@ -20,7 +20,7 @@
 | 1 — Baseline and preview safety | Record production state, audit code and live pages, capture representative screenshots, install dependencies, strengthen preview safeguards. | Initial build/content checks; verify index policy and unchanged production ref. | Complete |
 | 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Complete; desktop keyboard/disclosure checks recorded below |
 | 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Complete; preview browser review continues in final QA |
-| 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Pending |
+| 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete; browser interactions rechecked during preview QA |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Pending |
 | 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, mobile/desktop/keyboard checks, accessibility scan, noindex verification, ready preview deployment, production unchanged. | Pending |
 
@@ -96,11 +96,32 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Calendar loads only in scheduling mode with loading, delayed, failure and direct-link fallbacks. Existing Cal.com booking destination and API integrations retained; no appointment or real inquiry submitted in QA.
 - Preview build passed; 136 Markdown pages and matching SEO assertions passed. TypeScript, focused ESLint, whitespace checks and the 7 safety/analytics tests passed. All 15 mocked consultation tests passed (22 total including safety/analytics): required values, confirmed delivery, failure/uncertain delivery with retained entries, retry, pending states and concurrent-submit protection. Email/URL native browser constraints were inspected in rendered props; these tests do not claim browser-native validity coverage.
 
+- Phase 3 Vercel preview `dpl_D5QEDGMxumtcmhv5oyTysDdmchgX` reached READY for the exact milestone commit. Browser verified About opens on first click and closes on Escape, Contact opens message view, empty submit triggers native required focus, malformed email triggers native typeMismatch, optional fields expand, and switching to scheduling updates the URL and loads real available Cal.com dates/times. No inquiry/booking was sent.
+- Read-only Vercel environment metadata confirms RESEND_API_KEY, RESEND_FROM_EMAIL and CONTACT_TO_EMAIL already target preview as well as production; no secret values were decrypted or changed. Live delivery remains intentionally unsubmitted.
+- Consultation heading starts below the fixed header (H1 top 183.5px; header bottom 84px); no desktop horizontal overflow. Preview meta is noindex/nofollow, no Google tag scripts; no site JavaScript errors observed (browser extension noise excluded).
+
+### Phase 4
+
+- Services now have readable cards, early consultation actions, section navigation and relevant existing Insights. All five practices, substantive service data and URLs remain intact.
+- Five About topic pages now use shared server-rendered presentation components; the introduction precedes navigation on small screens. Founders content no longer depends on entrance animation for visibility. All 64 original topic paragraphs, 44 section title/description attributes and data arrays were preserved.
+- Tim’s editorial serif headings, all 12 paragraphs, six H2s, five credential entries and four original photos/alts remain. Body/meta/button typography is aligned; below-fold photos have dimensions and lazy loading.
+- Insights adds multiword search, clear filter/result feedback, compact discovery cards and query restoration. Article templates improve line length/reading order and derive a keyboard-usable table of contents from actual headings; keyed per article. Glossary search, aliases, term disclosures and related reading remain with improved labeling/legibility.
+- Central canonical origin and escaped JsonLd renderer now cover Insights. Published article/glossary data and legal text were not modified.
+- Removed verified-unused duplicate Insight dataset/test editor, GlossaryFooter, AboutNodeRail and ExpandableCard. The generic Button now honors its supplied href instead of silently rewriting fragment links to the homepage.
+- A rendered-site audit exposed 84 glossary return links with JavaScript-only hash handling. Native canonical slug IDs now match those links. Below 640px the alphabet filter uses a labeled select instead of six rows of letter buttons.
+- Privacy/Terms title and existing legal text now appear immediately; the existing arcade remains available in an optional native disclosure. Authored legal content is unchanged.
+- Added a branded 404 with a valid main/skip target and useful recovery links.
+- Connect updates form now requires explicit delivery confirmation, prevents concurrent submits, retains email on failure, and accurately confirms a request was sent. Readability and native input constraints improved; 10 mocked client tests pass. The active signup API remains in scope for Phase 5 validation/hardening.
+
+- Combined Phase 4 preview build passed after the glossary fix. SEO checks passed all 136 sitemap pages; the rendered-site audit checked 138 pages (including Connect and 404), with zero issues in links/fragments, unique titles/descriptions, canonical targets, main/header/footer/skip structure and text alternatives. Evidence: `renovation/phase-4-audit.json`. TypeScript passed.
+- All 32 current safety/analytics/client-flow tests and focused lint on 22 changed JS/TS files pass. Broader repository lint identified 78 pre-existing quote/apostrophe escaping errors and two warnings; scheduled for Phase 5 markup-only cleanup with decoded-text preservation.
+
 ## Commit milestones
 
 - Phase 1: `ff040e1ee09d0e330dce67a488939d900a6b7522` — baseline documentation and preview safeguards.
 - Phase 2: `a5d924f05191c12f9fb4949ef366a54fb5c1eec3` — shared design system, navigation, accessible page shell.
-- Phase 3: this milestone — homepage conversion paths and consultation flow.
+- Phase 3: `e66369f15f9bdeb9fdb9c51f851a8cafdc70e59f` — homepage conversion paths and consultation flow.
+- Phase 4: this milestone — service templates, content discovery and reading experience.
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 

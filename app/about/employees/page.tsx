@@ -1,94 +1,13 @@
-"use client";
-
+import { Card, Container, SectionHeading, TopicNavigation, TopicResources, TopicSectionLinks } from "../components/TopicPageParts";
 import Image from "next/image";
 import { Button } from "@/components/Button";
 import VertalisTextBox from "@/components/VertalisTextBox";
-import VertalisWord from "@/components/VertalisWord";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Check,
-  Users,
-  BadgeDollarSign,
-  ShieldCheck,
-  FileCheck,
-  Sparkles,
-} from "lucide-react";
+import { Check, Users, BadgeDollarSign, ShieldCheck, Sparkles } from "lucide-react";
 
 const tokens = {
   bg: "#0a0a0c",
   accent: "#c06020",
 };
-
-function cx(...classes: Array<string | false | null | undefined>) {
-  return classes.filter(Boolean).join(" ");
-}
-
-function Container({ children }: { children: React.ReactNode }) {
-  return <div className="mx-auto w-full max-w-[1320px] px-6">{children}</div>;
-}
-
-function Card({
-  children,
-  className,
-}: {
-  children: React.ReactNode;
-  className?: string;
-}) {
-  return (
-    <div
-      className={cx(
-        "relative overflow-hidden rounded-[1.9rem] border border-white/10 bg-[linear-gradient(145deg,rgba(255,255,255,0.04),rgba(255,255,255,0.015))] shadow-[0_24px_70px_-42px_rgba(0,0,0,0.82)]",
-        className
-      )}
-    >
-      <div className="pointer-events-none absolute inset-0 rounded-[1.9rem] ring-1 ring-inset ring-white/6" />
-      <div className="relative z-10">{children}</div>
-    </div>
-  );
-}
-
-function StatPill({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
-      {children}
-    </div>
-  );
-}
-
-function SectionHeading({
-  eyebrow,
-  title,
-  desc,
-}: {
-  eyebrow?: string;
-  title: string;
-  desc?: string;
-}) {
-  return (
-    <div className="max-w-[1100px]">
-      {eyebrow ? (
-        <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
-          <span
-            className="h-2 w-2 rounded-full"
-            style={{ backgroundColor: tokens.accent }}
-          />
-          {eyebrow}
-        </div>
-      ) : null}
-
-      <h2 className="mt-4 max-w-4xl text-3xl font-semibold leading-[1.05] tracking-[-0.03em] text-white md:text-[2.2rem]">
-        {title}
-      </h2>
-
-      {desc ? (
-        <p className="mt-4 max-w-4xl text-[1.02rem] leading-8 text-neutral-300">
-          {desc}
-        </p>
-      ) : null}
-    </div>
-  );
-}
 
 const pillars = [
   {
@@ -128,7 +47,6 @@ export default function EmployeesPage() {
       style={{ backgroundColor: tokens.bg }}
     >
 
-
       <section className="relative isolate overflow-hidden pt-2 md:pt-4">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
           <div className="absolute inset-0 bg-[#0a0a0c]" />
@@ -161,85 +79,15 @@ export default function EmployeesPage() {
 
         <Container>
           <div className="relative z-10 py-8 md:py-12">
-            <Card className="px-6 py-8 md:px-10 md:py-10">
-            <div className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center opacity-[0.06]">
-              <img
-                src="/logo-final.png"
-                alt=""
-                className="h-[560px] w-[560px] object-contain blur-[0.2px]"
-              />
-            </div>
+            <Card className="px-6 py-8 md:px-8 md:py-10">
+              <div className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center opacity-[0.06]">
+                <Image width={560} height={560} aria-hidden="true" src="/logo-final.png"
+                  alt=""
+                  className="h-[560px] w-[560px] object-contain blur-[0.2px]"
+                />
+              </div>
 
-            <div className="relative z-10 grid gap-10 lg:grid-cols-[280px_minmax(0,1fr)]">
-                <aside className="rounded-[1.7rem] border border-white/8 bg-[linear-gradient(160deg,rgba(255,255,255,0.04),rgba(255,255,255,0.015))] p-6 shadow-[0_22px_60px_-38px_rgba(0,0,0,0.75)]">
-                  <div className="relative">
-                    <div
-                      className="absolute -left-8 -top-10 h-24 w-24 rounded-full blur-2xl"
-                      style={{ background: "rgba(192,96,32,0.18)" }}
-                    />
-                    <div className="relative z-10">
-                      <Image
-                        src="/logo.png"
-                        alt="Vertalis shield"
-                        width={56}
-                        height={56}
-                        className="h-auto w-[52px] opacity-90"
-                      />
-
-                      <div className="mt-4">
-                        <VertalisWord
-                          className="font-semibold tracking-tight"
-                          style={{
-                            fontSize: "34pt",
-                            filter:
-                              "drop-shadow(0 10px 26px rgba(192,96,32,0.18))",
-                          }}
-                        >
-                          Vertalis
-                        </VertalisWord>
-
-                        <div className="mt-1 text-[0.76rem] uppercase tracking-[0.22em] text-neutral-500">
-                          Legal Counsel
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="mt-8 text-[0.8rem] font-semibold uppercase tracking-[0.18em] text-neutral-400">
-                    Navigate
-                  </div>
-
-                  <nav className="mt-4 flex flex-col gap-3 text-[1rem]">
-                    {[
-                      ["Founders", "/about/founders"],
-                      ["Capital Strategy", "/about/investors"],
-                      ["Governance", "/about/governance"],
-                      ["Employees", "/about/employees"],
-                      ["Intellectual Property", "/about/ip"],
-                    ].map(([label, href], i) => (
-                      <a
-                        key={href}
-                        href={href}
-                        className={cx(
-                          "inline-flex items-center justify-between rounded-xl px-3 py-2.5 transition-all duration-200",
-                          i === 3
-                            ? "bg-white/[0.06] text-white"
-                            : "text-neutral-400 hover:bg-white/[0.04] hover:text-white"
-                        )}
-                      >
-                        <span>{label}</span>
-                        <ArrowRight className="h-4 w-4 opacity-70" />
-                      </a>
-                    ))}
-                  </nav>
-
-                  <div className="mt-8">
-                    <Button href="#contact" className="w-full rounded-full">
-                      Contact
-                    </Button>
-                  </div>
-                </aside>
-
+              <div className="relative z-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-10">
                 <div className="min-w-0">
                   <header className="max-w-4xl">
                     <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
@@ -250,7 +98,7 @@ export default function EmployeesPage() {
                       Employees
                     </div>
 
-                    <h1 className="mt-5 text-5xl font-semibold tracking-[-0.04em] text-white md:text-[4.35rem] md:leading-[0.98]">
+                    <h1 className="mt-5 text-[clamp(2.4rem,5vw,4rem)] font-semibold leading-[1.08] tracking-[-0.04em] text-white">
                       Employees
                     </h1>
 
@@ -258,6 +106,11 @@ export default function EmployeesPage() {
                       Building the human infrastructure that allows the company
                       to grow without hidden risk.
                     </p>
+
+                    <div className="mt-7 flex flex-wrap gap-3">
+                      <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
+                      <Button href="/services/people-operations" variant="secondary">People &amp; Operations services</Button>
+                    </div>
 
                     <div className="mt-6 max-w-[58rem] space-y-5 text-[1.05rem] leading-8 text-neutral-300">
                       <p>
@@ -278,10 +131,12 @@ export default function EmployeesPage() {
                     </div>
                   </header>
                 </div>
+                <TopicNavigation current="/about/employees" />
               </div>
+              <TopicSectionLinks links={[{ href: "#overview", label: "Overview" }, { href: "#focus", label: "Focus areas" }, { href: "#considerations", label: "Key considerations" }, { href: "#resources", label: "Related reading" }]} />
             </Card>
 
-            <section className="py-8 md:py-10">
+            <section id="overview" className="scroll-mt-32 py-8 md:py-10">
               <Card className="p-6 md:p-8">
                 <SectionHeading
                   eyebrow="What this means"
@@ -297,8 +152,8 @@ export default function EmployeesPage() {
               </Card>
             </section>
 
-            <section className="py-8 md:py-10">
-              <Card className="p-7 md:p-9">
+            <section id="focus" className="scroll-mt-32 py-8 md:py-10">
+              <Card className="p-6 md:p-8">
                 <SectionHeading
                   eyebrow="What disciplined team-building looks like"
                   title="Growth hiring should strengthen the company, not create future friction."
@@ -319,7 +174,7 @@ export default function EmployeesPage() {
                         {item.title}
                       </div>
 
-                      <p className="mt-3 text-sm leading-7 text-neutral-300">
+                      <p className="mt-3 text-base leading-7 text-neutral-300">
                         {item.desc}
                       </p>
                     </div>
@@ -334,9 +189,9 @@ export default function EmployeesPage() {
               </Card>
             </section>
 
-            <section className="py-8 md:py-10">
+            <section id="considerations" className="scroll-mt-32 py-8 md:py-10">
               <div className="grid gap-6 lg:grid-cols-[1fr_1fr]">
-                <Card className="p-7 md:p-8">
+                <Card className="p-6 md:p-8">
                   <SectionHeading
                     eyebrow="Where founders get into trouble"
                     title="People systems often break where growth happens fastest."
@@ -353,7 +208,7 @@ export default function EmployeesPage() {
                           className="mt-0.5 h-5 w-5 shrink-0"
                           style={{ color: tokens.accent }}
                         />
-                        <span className="text-sm leading-7">{point}</span>
+                        <span className="text-base leading-7">{point}</span>
                       </div>
                     ))}
                   </div>
@@ -365,7 +220,7 @@ export default function EmployeesPage() {
                   </p>
                 </Card>
 
-                <Card className="p-7 md:p-8">
+                <Card className="p-6 md:p-8">
                   <SectionHeading
                     eyebrow="How Vertalis helps"
                     title="Employment architecture for founder-led companies."
@@ -394,10 +249,10 @@ export default function EmployeesPage() {
                   </div>
 
                   <div className="mt-8 rounded-[1.45rem] border border-white/10 bg-[linear-gradient(145deg,rgba(255,255,255,0.045),rgba(255,255,255,0.02))] p-5">
-                    <div className="text-[0.82rem] font-semibold uppercase tracking-[0.18em] text-neutral-500">
+                    <div className="text-sm font-semibold uppercase tracking-[0.18em] text-neutral-400">
                       Vertalis employment lens
                     </div>
-                    <p className="mt-3 text-sm leading-7 text-neutral-300">
+                    <p className="mt-3 text-base leading-7 text-neutral-300">
                       Build the team with clear hiring structure, aligned
                       incentives, protected ownership, and the legal systems
                       needed to scale people without structural drag.
@@ -406,6 +261,8 @@ export default function EmployeesPage() {
                 </Card>
               </div>
             </section>
+
+            <TopicResources service="people-operations" insightSlugs={["first-employee-texas-legal-checklist", "employee-vs-contractor-structure"]} />
 
             <section id="contact" className="py-10 md:py-14">
               <VertalisTextBox />

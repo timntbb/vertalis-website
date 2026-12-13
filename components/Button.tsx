@@ -10,10 +10,8 @@ type ButtonProps = {
 };
 
 export function Button({ href, children, variant = "primary", className = "", style }: ButtonProps) {
-  // Existing section links refer to the homepage from every page template.
-  const destination = href.startsWith("#") ? `/${href}` : href;
   return (
-    <Link href={destination} className={`button-${variant} ${className}`} style={style}>
+    <Link href={href} className={`button-${variant} ${className}`} style={style}>
       {children}
     </Link>
   );
