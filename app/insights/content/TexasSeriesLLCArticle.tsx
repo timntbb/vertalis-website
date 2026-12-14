@@ -86,10 +86,10 @@ export default function TexasSeriesLLCArticle() {
         The Separation Has to Exist in Practice
       </h2>
       <p className="mt-6 leading-8">
-        The internal liability protection of a Series LLC depends on more than simply creating several series on paper. Texas law requires specific language in the company's <Link href="/glossary/certificate-of-formation">certificate of formation</Link> and <Link href="/insights/operating-agreement-backbone-of-your-company">operating agreement</Link>, and the company must maintain records that separately account for the assets associated with each series.
+        The internal liability protection of a Series LLC depends on more than simply creating several series on paper. Texas law requires specific language in the company&#39;s <Link href="/glossary/certificate-of-formation">certificate of formation</Link> and <Link href="/insights/operating-agreement-backbone-of-your-company">operating agreement</Link>, and the company must maintain records that separately account for the assets associated with each series.
       </p>
       <p className="mt-4 leading-8">
-        That means the day-to-day operation of the business matters. If Series A owns one property and Series B owns another, the company's records should clearly identify which property belongs to which series, which income is attributable to each series, and which expenses were incurred by each one.
+        That means the day-to-day operation of the business matters. If Series A owns one property and Series B owns another, the company&#39;s records should clearly identify which property belongs to which series, which income is attributable to each series, and which expenses were incurred by each one.
       </p>
       <p className="mt-4 leading-8">In practice, each series should have clearly separated records for matters such as:</p>
       <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
@@ -130,10 +130,10 @@ export default function TexasSeriesLLCArticle() {
       </h2>
       <p className="mt-6 leading-8">Texas recognizes both protected series and registered series.</p>
       <p className="mt-4 leading-8">
-        A protected series can generally be established through the Series LLC's operating agreement without filing a separate certificate for that particular series with the Texas Secretary of State.
+        A protected series can generally be established through the Series LLC&#39;s operating agreement without filing a separate certificate for that particular series with the Texas Secretary of State.
       </p>
       <p className="mt-4 leading-8">
-        A registered series, by contrast, is evidenced by a separate filing with the Secretary of State and appears in the state's public records.
+        A registered series, by contrast, is evidenced by a separate filing with the Secretary of State and appears in the state&#39;s public records.
       </p>
       <p className="mt-4 leading-8">The distinction can matter when a series regularly deals with third parties such as:</p>
       <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">

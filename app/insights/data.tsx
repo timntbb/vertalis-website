@@ -693,10 +693,10 @@ export const insightPosts: InsightPost[] = [
         </h2>
         <p className="mt-4">
           Founders move fast. Early hires come through networks, introductions, and
-          "we'll figure it out later" conversations. A developer on a short-term
+          &quot;we&#39;ll figure it out later&quot; conversations. A developer on a short-term
           build, a marketer from Upwork, a friend helping with operations, it all
           starts informally. But worker classification is one of those areas where
-          informality doesn't scale. What begins as a handshake can quickly turn
+          informality doesn&#39;t scale. What begins as a handshake can quickly turn
           into tax exposure, liability, and regulatory friction that hits at
           exactly the wrong time.
         </p>
@@ -738,11 +738,11 @@ export const insightPosts: InsightPost[] = [
           Texas follows the same logic. Under the Texas Unemployment Compensation
           Act, a worker is presumed to be an employee when three elements exist:
           service, wages, and the right of direction and control. The key word is
-          "right." You do not need to actively control the work. If you have the
+          &quot;right.&quot; You do not need to actively control the work. If you have the
           ability to, that is enough.
         </p>
         <p className="mt-4">
-          What is often described as a "20-factor test" is better understood as a
+          What is often described as a &quot;20-factor test&quot; is better understood as a
           control analysis across three categories:
         </p>
         <ul className="mt-4 ml-6 list-disc space-y-2">
@@ -776,7 +776,7 @@ export const insightPosts: InsightPost[] = [
         </p>
         <p className="mt-4">
           Early-stage companies rely on speed. Roles are loosely defined.
-          Expectations evolve in real time. A contractor becomes "part of the team."
+          Expectations evolve in real time. A contractor becomes &quot;part of the team.&quot;
           They join Slack, attend meetings, take direction, and suddenly, without
           anyone realizing it, they are no longer operating independently.
         </p>
@@ -822,7 +822,7 @@ export const insightPosts: InsightPost[] = [
           The Vertalis View
         </h2>
         <p className="mt-4">
-          Classification is not a compliance box. It is part of your company's legal
+          Classification is not a compliance box. It is part of your company&#39;s legal
           architecture.
         </p>
         <p className="mt-4">

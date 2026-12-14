@@ -16,67 +16,67 @@ type NodeItem = {
   pop: "right" | "left" | "down";
 };
 
+const nodes: NodeItem[] = [
+  {
+    id: "founders",
+    slug: "founders",
+    label: "Founders",
+    title: "Founder alignment",
+    subtitle: "Defining the relationships that determine everything else.",
+    details: ["Equity splits", "Vesting", "Roles", "Decision rights"],
+    x: 50,
+    y: 12,
+    pop: "down",
+  },
+  {
+    id: "governance",
+    slug: "governance",
+    label: "Governance",
+    title: "Decision structure",
+    subtitle: "Keeping authority, control, and accountability clean.",
+    details: ["Board mechanics", "Manager authority", "Approvals", "Operating rules"],
+    x: 18,
+    y: 34,
+    pop: "right",
+  },
+  {
+    id: "investors",
+    slug: "investors",
+    label: "Capital Strategy",
+    title: "Capital Strategy",
+    subtitle: "Positioning companies for disciplined growth.",
+    details: ["Fundraising structure", "Investor readiness", "Term sheet risk", "Dilution awareness"],
+    x: 82,
+    y: 34,
+    pop: "left",
+  },
+  {
+    id: "employees",
+    slug: "employees",
+    label: "Employees",
+    title: "People Architecture",
+    subtitle: "Building legal infrastructure around the team.",
+    details: ["Hiring frameworks", "Equity incentives", "Offer letters", "Contractor risk"],
+    x: 24,
+    y: 74,
+    pop: "right",
+  },
+  {
+    id: "ip",
+    slug: "ip",
+    label: "Intellectual Property",
+    title: "Intellectual Property",
+    subtitle: "Protecting the assets that create leverage.",
+    details: ["Assignment hygiene", "Brand protection", "IP ownership", "Commercial rights"],
+    x: 76,
+    y: 74,
+    pop: "left",
+  },
+];
+
 export default function VertalisNeuralNetworkAbout() {
   const [activeNode, setActiveNode] = React.useState<string | null>(null);
   const closeTimerRef = React.useRef<number | null>(null);
-
-  const nodes: NodeItem[] = [
-    {
-      id: "founders",
-      slug: "founders",
-      label: "Founders",
-      title: "Founder alignment",
-      subtitle: "Defining the relationships that determine everything else.",
-      details: ["Equity splits", "Vesting", "Roles", "Decision rights"],
-      x: 50,
-      y: 12,
-      pop: "down",
-    },
-    {
-      id: "governance",
-      slug: "governance",
-      label: "Governance",
-      title: "Decision structure",
-      subtitle: "Keeping authority, control, and accountability clean.",
-      details: ["Board mechanics", "Manager authority", "Approvals", "Operating rules"],
-      x: 18,
-      y: 34,
-      pop: "right",
-    },
-    {
-      id: "investors",
-      slug: "investors",
-      label: "Capital Strategy",
-      title: "Capital Strategy",
-      subtitle: "Positioning companies for disciplined growth.",
-      details: ["Fundraising structure", "Investor readiness", "Term sheet risk", "Dilution awareness"],
-      x: 82,
-      y: 34,
-      pop: "left",
-    },
-    {
-      id: "employees",
-      slug: "employees",
-      label: "Employees",
-      title: "People Architecture",
-      subtitle: "Building legal infrastructure around the team.",
-      details: ["Hiring frameworks", "Equity incentives", "Offer letters", "Contractor risk"],
-      x: 24,
-      y: 74,
-      pop: "right",
-    },
-    {
-      id: "ip",
-      slug: "ip",
-      label: "Intellectual Property",
-      title: "Intellectual Property",
-      subtitle: "Protecting the assets that create leverage.",
-      details: ["Assignment hygiene", "Brand protection", "IP ownership", "Commercial rights"],
-      x: 76,
-      y: 74,
-      pop: "left",
-    },
-  ];
 
   const sideConnectorNodes = ["governance", "investors", "employees", "ip"];
   const center = { x: 50, y: 50 };
@@ -115,7 +115,7 @@ export default function VertalisNeuralNetworkAbout() {
 
   const activeNodeData = React.useMemo(
     () => nodes.find((node) => node.id === activeNode) ?? null,
-    [nodes, activeNode]
+    [activeNode]
   );
 
   React.useEffect(() => {

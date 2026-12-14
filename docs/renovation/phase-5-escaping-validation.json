@@ -1,0 +1,65 @@
+{
+  "compilerVersion": "5.9.3",
+  "files": [
+    {
+      "file": "app/insights/content/ContractRedFlagsChecklistArticle.tsx",
+      "escapedCharacters": 11,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "56430c7324700f94b29d17799f1c6df88fd2d28c545525bfb126a2f7fd3b4788"
+    },
+    {
+      "file": "app/insights/content/FirstEmployeeTexasChecklistArticle.tsx",
+      "escapedCharacters": 15,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "552d83189e243a2657a79629d6427578ee354ac6c851fcb8fdbd12f4b44949fd"
+    },
+    {
+      "file": "app/insights/content/FractionalGeneralCounselArticle.tsx",
+      "escapedCharacters": 5,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "debd87ccea2115ff66a273e749c864d576d54eab83fe71a1f12d217c0bb9e1e5"
+    },
+    {
+      "file": "app/insights/content/IpEmployeesOwnershipArticle.tsx",
+      "escapedCharacters": 5,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "c0d9dcda4043caffdd3597ec1d9d39ebc1bb8c27d7ae414aa1be387af7cd31bc"
+    },
+    {
+      "file": "app/insights/content/TexasLLCAgreementChecklistArticle.tsx",
+      "escapedCharacters": 10,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "a21670127a693baddf724df9089e66783b963e6f8f30e9215c13274a5dc995d2"
+    },
+    {
+      "file": "app/insights/content/TexasPartnershipDisputeChecklistArticle.tsx",
+      "escapedCharacters": 14,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "65c07cbd56266f2b98dbdeb4db7a85e0c6f552a73002fb2f03322600d0734dce"
+    },
+    {
+      "file": "app/insights/content/TexasSeriesLLCArticle.tsx",
+      "escapedCharacters": 4,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "b0a39cc4457aff83bdec658b4878bde8d098675ebf61d5a676b8000b6064e065"
+    },
+    {
+      "file": "app/insights/contractArticles.tsx",
+      "escapedCharacters": 1,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "ed6f171a1b854371d2f16d748c6c2931649ce58c99ea1cf80fc21d6d856bcdec"
+    },
+    {
+      "file": "app/insights/data.tsx",
+      "escapedCharacters": 11,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "6aed55f19ef35e1f7acf621f8addfbb5260d8da2c7b1225fed8e60eba2aa1ea9"
+    },
+    {
+      "file": "app/terms-of-use/LegalContent.tsx",
+      "escapedCharacters": 2,
+      "beforeAndAfterEmittedJavaScriptIdentical": true,
+      "emittedSha256": "a09705fdc3064c6eb5ad8fa38464982c40addd2dbd87116360753d0920a8b4c6"
+    }
+  ]
+}

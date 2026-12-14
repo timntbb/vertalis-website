@@ -1,28 +1,34 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { readEmailField, readJsonObject, readStringField, RequestValidationError } from "@/lib/request-validation";
 
 const DEFAULT_FROM_EMAIL = "Vertalis <onboarding@resend.dev>";
 const DEFAULT_TO_EMAIL = "tim@vertalislegal.com";
 
-type SignupPayload = { email?: string; website?: string };
+function deliveryFailure() {
+  // Log only a static category, never provider diagnostics or signup details.
+  console.error("Insights signup delivery was not confirmed.");
+  return NextResponse.json(
+    { error: "Unable to confirm delivery. Please try again later." },
+    { status: 503 },
+  );
+}
 
 export async function POST(req: Request) {
   try {
-    const body = (await req.json()) as SignupPayload;
-    const email = body.email?.trim() || "";
+    const body = await readJsonObject(req);
+    const website = readStringField(body, "website", { maxLength: 500 });
 
-    if (body.website?.trim()) return NextResponse.json({ success: true });
-    if (!/^\S+@\S+\.\S+$/.test(email)) {
-      return NextResponse.json({ error: "A valid email is required." }, { status: 400 });
-    }
+    if (website) return NextResponse.json({ success: true });
+    const email = readEmailField(body);
 
     const apiKey = process.env.RESEND_API_KEY?.trim();
     if (!apiKey) {
-      return NextResponse.json({ error: "Email service is not configured." }, { status: 500 });
+      return deliveryFailure();
     }
 
     const resend = new Resend(apiKey);
-    const { error } = await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: process.env.RESEND_FROM_EMAIL?.trim() || DEFAULT_FROM_EMAIL,
       to: [process.env.CONTACT_TO_EMAIL?.trim() || DEFAULT_TO_EMAIL],
       replyTo: email,
@@ -30,13 +36,15 @@ export async function POST(req: Request) {
       text: `A visitor requested Vertalis updates.\n\nEmail: ${email}`,
     });
 
-    if (error) {
-      console.error("Insights signup email failed", { error: error.message });
-      return NextResponse.json({ error: "Email failed to send." }, { status: 500 });
+    if (error || typeof data?.id !== "string" || !data.id.trim()) {
+      return deliveryFailure();
     }
 
     return NextResponse.json({ success: true });
-  } catch {
-    return NextResponse.json({ error: "Invalid request." }, { status: 400 });
+  } catch (error) {
+    if (error instanceof RequestValidationError) {
+      return NextResponse.json({ error: error.message }, { status: error.status });
+    }
+    return deliveryFailure();
   }
 }

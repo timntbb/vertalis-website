@@ -45,6 +45,9 @@ function HeaderContent({ pathname }: { pathname: string }) {
   const [mobileSection, setMobileSection] = useState<"services" | "about" | null>(null);
   const headerRef = useRef<HTMLElement>(null);
   const mobileToggle = useRef<HTMLButtonElement>(null);
+  const mobileNavigation = useRef<HTMLDivElement>(null);
+  const desktopNavigation = useRef<HTMLElement>(null);
+  const desktopBooking = useRef<HTMLDivElement>(null);
   const desktopToggles = useRef<Partial<Record<Disclosure, HTMLButtonElement | null>>>({});
   const mobileToggles = useRef<Partial<Record<"services" | "about", HTMLButtonElement | null>>>({});
 
@@ -62,8 +65,17 @@ function HeaderContent({ pathname }: { pathname: string }) {
         setMobileSection(null);
       }
     };
-    const breakpoint = window.matchMedia("(min-width: 1024px)");
-    const onBreakpointChange = () => {
+    // Match Tailwind's lg breakpoint, including browser font-size preferences.
+    const breakpoint = window.matchMedia("(min-width: 64rem)");
+    const onBreakpointChange = (event: MediaQueryListEvent) => {
+      const focused = document.activeElement;
+      if (event.matches) {
+        if (focused === mobileToggle.current || mobileNavigation.current?.contains(focused)) {
+          desktopToggles.current.services?.focus({ preventScroll: true });
+        }
+      } else if (desktopNavigation.current?.contains(focused) || desktopBooking.current?.contains(focused)) {
+        mobileToggle.current?.focus({ preventScroll: true });
+      }
       setDesktopOpen(null);
       setMobileOpen(false);
       setMobileSection(null);
@@ -131,7 +143,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
           </button>
         </div>
         <div id={`desktop-${id}-links`} hidden={!expanded} className="absolute left-0 top-full z-50 w-[290px] pt-3">
-          <ul className="rounded-2xl border border-white/[0.13] bg-[#111115] p-2 shadow-[0_18px_50px_rgba(0,0,0,0.45)]" aria-label={`${label} links`}>
+          <ul className="max-h-[calc(100dvh-120px)] overflow-y-auto overscroll-contain rounded-2xl border border-white/[0.13] bg-[#111115] p-2 shadow-[0_18px_50px_rgba(0,0,0,0.45)]" aria-label={`${label} links`}>
             {navigationLinks(items)}
           </ul>
         </div>
@@ -156,13 +168,13 @@ function HeaderContent({ pathname }: { pathname: string }) {
           </div>
         </Link>
 
-        <nav aria-label="Main navigation" className="ml-auto hidden items-center gap-1 lg:flex xl:gap-2">
+        <nav ref={desktopNavigation} aria-label="Main navigation" className="ml-auto hidden items-center gap-1 lg:flex xl:gap-2">
           {desktopDisclosure("services", "Services", services, "/services")}
           {desktopDisclosure("about", "About", about)}
           {desktopDisclosure("resources", "Insights", resources, "/insights")}
           <Link href={contactHref} onClick={closeNavigation} className={`${navLinkClass} text-neutral-200`}>Contact</Link>
         </nav>
-        <div className="hidden shrink-0 lg:block">
+        <div ref={desktopBooking} className="hidden shrink-0 lg:block">
           <Link href={bookingHref} onClick={closeNavigation} className="button-primary px-5 text-sm">
             Free consultation
           </Link>
@@ -177,7 +189,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
         </button>
       </div>
 
-      <div id="mobile-navigation" hidden={!mobileOpen}
+      <div ref={mobileNavigation} id="mobile-navigation" hidden={!mobileOpen}
         className="absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto overscroll-contain border-b border-white/15 bg-[#0d0d11] shadow-[0_20px_40px_rgba(0,0,0,0.3)] lg:hidden">
         <div className="site-container py-5">
           <nav aria-label="Mobile navigation">

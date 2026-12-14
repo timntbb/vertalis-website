@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function SeriesVsSeparateLLCsTexasArticle() {
   return (
@@ -39,9 +40,11 @@ export default function SeriesVsSeparateLLCsTexasArticle() {
 
       <figure className="mt-10">
         <div className="overflow-hidden rounded-[1.5rem] border border-white/10 bg-black/20">
-          <img
+          <Image
             src="/images/insights/series-llc-vs-separate-llcs-in-texas-decision-matrix.svg"
             alt="Decision matrix comparing a Texas Series LLC with separate LLCs for multiple properties and similar assets."
+            width={1456}
+            height={1024}
             className="h-auto w-full"
           />
         </div>

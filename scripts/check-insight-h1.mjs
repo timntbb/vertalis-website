@@ -39,8 +39,6 @@ if (dataH1Count !== 0) {
 
 for (const file of readdirSync(contentDir)) {
   if (!file.endsWith(".tsx")) continue;
-  // TestCarouselArticle is not wired into any published post; skip it.
-  if (file === "TestCarouselArticle.tsx") continue;
 
   const filePath = path.join(contentDir, file);
   const source = readFileSync(filePath, "utf8");

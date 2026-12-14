@@ -21,8 +21,8 @@
 | 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Complete; desktop keyboard/disclosure checks recorded below |
 | 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Complete; preview browser review continues in final QA |
 | 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete; browser interactions rechecked during preview QA |
-| 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Pending |
-| 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, mobile/desktop/keyboard checks, accessibility scan, noindex verification, ready preview deployment, production unchanged. | Pending |
+| 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Complete |
+| 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | In progress |
 
 Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
 
@@ -116,12 +116,32 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Combined Phase 4 preview build passed after the glossary fix. SEO checks passed all 136 sitemap pages; the rendered-site audit checked 138 pages (including Connect and 404), with zero issues in links/fragments, unique titles/descriptions, canonical targets, main/header/footer/skip structure and text alternatives. Evidence: `renovation/phase-4-audit.json`. TypeScript passed.
 - All 32 current safety/analytics/client-flow tests and focused lint on 22 changed JS/TS files pass. Broader repository lint identified 78 pre-existing quote/apostrophe escaping errors and two warnings; scheduled for Phase 5 markup-only cleanup with decoded-text preservation.
 
+### Phase 5
+
+- Removed the unused unauthenticated carousel generation endpoint; retained and hardened both real email endpoints. Requests are JSON objects capped at 16 KiB of received UTF-8 bytes, with type/email/field validation and no reliance on declared Content-Length.
+- Genuine email success requires the provider to return a nonempty message ID. Provider failures/configuration gaps return generic 503 responses; logs contain static categories without submitted personal data or raw provider diagnostics. Honeypot behavior is preserved. All 31 mocked API tests pass; no external messages were sent.
+- Local production-equivalent build passed after the update; all 136 SEO routes and 138 rendered-page checks passed. This was a local validation build, not a production deployment. All 63 tests and full repository ESLint passed (0 warnings).
+- Updated Next and its matching ESLint config to 16.4.5, the documented security baseline in the [official November release](https://nextjs.org/blog/november-2026-security-release). Removed the unused html-to-image dependency and updated affected transitive packages within compatible declared ranges without forced major upgrades. Final full `npm audit --json`: zero reported vulnerabilities across runtime and development dependencies. Evidence: `renovation/phase-5-dependency-audit.json`. This reports the registry audit at validation time, not a guarantee against unknown vulnerabilities.
+- Removed the unused legacy Header/Motion and empty blog file; removed the obsolete test-article exclusion; added precise ignores for generated Markdown/LLM/IndexNow outputs and Python caches.
+- Fixed 78 existing JSX punctuation lint errors at verified JSXText locations. All 10 affected legal/content modules emit byte-identical JavaScript before/after these markup-only escapes. Evidence: `renovation/phase-5-escaping-validation.json`. Also optimized the existing SVG article image and stabilized static neural-network data. No substantive legal wording changed.
+- Corrected header focus when responsive navigation becomes hidden, limited desktop dropdown height with scrolling, and removed the doubled fragment offset (browser confirmed 224px before this fix). Canvas lifecycle cleanup independently reviewed.
+- Phase 4 browser checks verified service navigation, multiword search (3 operating-agreement results), topic filter (2 Employee results), empty-state recovery, article keyboard jumps, and fresh contents headings on cross-article navigation. Tool clicks at the union center of a wrapped inline link hit the paragraph gap; keyboard Enter followed the actual link correctly. No site errors observed.
+- Glossary browser check: searching “personal guarantee” returns two relevant entries; opening the definition then following “Piercing the Corporate Veil” clears the filter, restores all 84 terms, opens the correct native disclosure and updates the canonical hash.
+- Final Phase 5 preview build and generated AI content succeeded. Preview SEO passed 136 pages, 119 article/glossary breadcrumbs and five service entities. TypeScript, full ESLint (zero warnings), all 63 tests and whitespace checks passed after the final lockfile update.
+- Built/HTTP audit checked 138 rendered pages and 138 GET routes (137 HTTP 200 plus the intended HTTP 404), with zero issues. Evidence: `renovation/phase-5-preview-audit.json`. The local server and audit ran within one execution session because separate command sessions have isolated networking; no deployment settings were changed. Production-equivalent evidence: `renovation/phase-5-production-audit.json`.
+
+### Phase 6
+
+- Started independent, read-only reviews of completed homepage/conversion/navigation; service/About/content templates; and API/SEO/preview safeguards. Review assignments cross the implementation scopes to provide a fresh assessment.
+- Final browser review, comparison screenshots and unchanged-production checks are in progress. Real mobile-device rendering and end-to-end email delivery are explicitly outside completed validation; the available browser has no viewport control and QA sends no real client inquiries.
+
 ## Commit milestones
 
 - Phase 1: `ff040e1ee09d0e330dce67a488939d900a6b7522` — baseline documentation and preview safeguards.
 - Phase 2: `a5d924f05191c12f9fb4949ef366a54fb5c1eec3` — shared design system, navigation, accessible page shell.
 - Phase 3: `e66369f15f9bdeb9fdb9c51f851a8cafdc70e59f` — homepage conversion paths and consultation flow.
-- Phase 4: this milestone — service templates, content discovery and reading experience.
+- Phase 4: `f3d48a37029517dc46af72fda648ce793d3ddde5` — service templates, content discovery and reading experience.
+- Phase 5: this milestone — technical, API and dependency cleanup.
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 
