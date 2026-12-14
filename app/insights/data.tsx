@@ -123,7 +123,7 @@ export const insightPosts: InsightPost[] = [
           <VertalisSAFETableCard />
         </div>
 
-        <article className="mx-auto max-w-4xl text-neutral-300">
+        <article className="insight-reading mx-auto max-w-[70ch] text-neutral-300">
           <h2 className="text-4xl font-semibold tracking-[-0.035em] text-white md:text-5xl">
             Post-Money SAFEs: Ownership, Dilution, and the Structure Founders Get Wrong
           </h2>

@@ -19,7 +19,11 @@ function loadModule(path, environment) {
   const jsx = (type, props) => ({ type, props });
   const imports = {
     "react/jsx-runtime": { jsx, jsxs: jsx, Fragment: "Fragment" },
-    "next/font/google": { Geist: () => ({ variable: "sans" }), Geist_Mono: () => ({ variable: "mono" }) },
+    "next/font/google": {
+      DM_Sans: () => ({ variable: "sans" }),
+      Instrument_Serif: () => ({ variable: "display" }),
+      Geist_Mono: () => ({ variable: "mono" }),
+    },
     "next/script": { __esModule: true, default: "GoogleAnalyticsScript" },
     "@/components/AnalyticsEvents": { __esModule: true, default: "AnalyticsEvents" },
     "@/components/SiteHeader": { Header: "SiteHeader" },

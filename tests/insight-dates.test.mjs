@@ -12,6 +12,7 @@ function compile(path) {
 }
 
 const helperCode = compile("../lib/insight-dates.ts");
+const categoryCode = compile("../app/insights/categories.ts");
 const pageCode = compile("../app/insights/[slug]/page.tsx");
 const helper = vm.createContext({ exports: {} });
 vm.runInContext(helperCode, helper);
@@ -36,9 +37,11 @@ for (const path of ["../app/insights/data.tsx", "../app/insights/contractArticle
 const renderScript = String.raw`
   const fs = require("node:fs");
   const vm = require("node:vm");
-  const { helperCode, pageCode, posts } = JSON.parse(fs.readFileSync(0, "utf8"));
+  const { helperCode, categoryCode, pageCode, posts } = JSON.parse(fs.readFileSync(0, "utf8"));
   const helper = vm.createContext({ exports: {} });
   vm.runInContext(helperCode, helper);
+  const categories = vm.createContext({ exports: {} });
+  vm.runInContext(categoryCode, categories);
   const jsx = (type, props) => ({ type, props });
   const imports = {
     "react/jsx-runtime": { jsx, jsxs: jsx, Fragment: "Fragment" },
@@ -53,6 +56,7 @@ const renderScript = String.raw`
     "@/lib/insight-dates": helper.exports,
     "../ArticleContents": { __esModule: true, default: "ArticleContents" },
     "../reading.css": {},
+    "../categories": categories.exports,
     "../data": { insightPosts: posts, getInsightPost: slug => posts.find(post => post.slug === slug) },
     "../../services/data": { practices: [] },
   };
@@ -95,7 +99,7 @@ const renderScript = String.raw`
 function renderIn(timezone) {
   const result = spawnSync(process.execPath, ["-e", renderScript], {
     env: { ...process.env, TZ: timezone },
-    input: JSON.stringify({ helperCode, pageCode, posts }),
+    input: JSON.stringify({ helperCode, categoryCode, pageCode, posts }),
     encoding: "utf8",
   });
   assert.equal(result.status, 0, result.stderr);

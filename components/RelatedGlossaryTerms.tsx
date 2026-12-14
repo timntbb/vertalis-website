@@ -6,7 +6,7 @@ export default function RelatedGlossaryTerms({ insightSlug }: { insightSlug: str
   if (!terms.length) return null;
   return (
     <section className="border-t border-white/[0.07] py-8" aria-labelledby="glossary-terms-heading">
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="site-container">
         <h2 id="glossary-terms-heading" className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-400">Terms in this Insight</h2>
         <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
           {terms.slice(0, Math.max(6, terms.filter((term) => term.insightSlug === insightSlug).length)).map((term) => (

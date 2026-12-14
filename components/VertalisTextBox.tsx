@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { siteInfo } from "@/lib/site";
 
 /** Shared consultation callout. The contact form lives at /consultation. */
@@ -6,17 +7,16 @@ export default function VertalisTextBox() {
   return (
     <section
       aria-label="Talk with Vertalis"
-      className="relative overflow-hidden rounded-3xl border border-[#df9865]/25 bg-[#111216] px-6 py-9 sm:px-9 sm:py-11 lg:px-12 lg:py-12"
+      className="relative isolate overflow-hidden rounded-md border border-[#c06020]/30 bg-[#0a0a0c] px-6 py-10 sm:px-10 sm:py-14 lg:px-12 lg:py-16"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(192,96,32,0.12),transparent_65%)]"
-      />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 -z-10 w-2/3 opacity-20 [mask-image:linear-gradient(90deg,transparent,black)]">
+        <Image src="/design/structure.webp" alt="" fill sizes="(max-width: 768px) 80vw, 50vw" className="object-cover" />
+      </div>
       <div className="relative grid gap-8 lg:grid-cols-[1.55fr_1fr] lg:items-center lg:gap-12">
         <div>
-          <p className="eyebrow">Your next step</p>
+          <p className="section-kicker">Your next step</p>
           <h2 className="mt-4 max-w-2xl text-3xl font-semibold leading-[1.12] tracking-[-0.035em] text-white sm:text-4xl lg:text-[2.75rem]">
-            When the Next Move <span className="text-[#df9865]">Matters.</span>
+            When the Next Move <span className="display-accent">Matters.</span>
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-7 text-neutral-300">
             Talk with a Texas business attorney about the decision in front of
@@ -26,7 +26,7 @@ export default function VertalisTextBox() {
         <div className="flex flex-col items-start gap-4 lg:items-end">
           <Link
             href="/consultation?view=schedule"
-            className="button-primary w-full bg-[#df9865] text-center text-[#170f0a] sm:w-auto"
+            className="button-primary w-full text-center sm:w-auto"
           >
             Schedule a Free Consultation
           </Link>

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import VertalisWord from "@/components/VertalisWord";
 import { type FormEvent, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -73,7 +74,7 @@ export default function ConnectClient() {
             <Image src="/logo.png" alt="Vertalis Legal Counsel" width={110} height={110} priority />
           </div>
           <div className={styles.brandName} aria-label="Vertalis Legal Counsel, PLLC">
-            <strong>Vertalis</strong>
+            <VertalisWord as="strong" style={{ textShadow: "none" }} />
             <span>Legal Counsel, PLLC</span>
           </div>
           <h1 id="tim-nichols">Tim Nichols</h1>
@@ -103,27 +104,28 @@ export default function ConnectClient() {
           </div>
         </section>
 
-        <section className={`${styles.card} ${styles.contentCard}`} aria-labelledby="about-vertalis">
-          <p className={styles.eyebrow}>Vertalis Legal Counsel</p>
-          <h2 id="about-vertalis">Modern Counsel for Growing Companies.</h2>
-          <p>Vertalis helps business owners navigate contracts, ownership issues, employees, transactions, growth, and business disputes with practical legal counsel built around the company they are actually trying to build.</p>
-          <Link className={styles.textLink} href="/services">Explore Vertalis <ArrowUpRight aria-hidden="true" /></Link>
-        </section>
+        <div className={styles.details}>
+          <section className={`${styles.card} ${styles.contentCard}`} aria-labelledby="about-vertalis">
+            <p className={styles.eyebrow}>Vertalis Legal Counsel</p>
+            <h2 id="about-vertalis">Modern Counsel for Growing Companies.</h2>
+            <p>Vertalis helps business owners navigate contracts, ownership issues, employees, transactions, growth, and business disputes with practical legal counsel built around the company they are actually trying to build.</p>
+            <Link className={styles.textLink} href="/services">Explore Vertalis <ArrowUpRight aria-hidden="true" /></Link>
+          </section>
 
-        <section className={`${styles.card} ${styles.contentCard}`} aria-labelledby="vertalis-insights">
-          <p className={styles.eyebrow}>Stay Connected</p>
-          <h2 id="vertalis-insights">Get New Insights From Vertalis</h2>
-          <p>Practical legal insights for business owners, founders, and growing companies — delivered occasionally when there is something worth sharing.</p>
-          <form className={styles.form} onSubmit={submitSignup} aria-busy={status === "sending"}>
-            <div hidden aria-hidden="true"><label>Website<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label></div>
-            <label htmlFor="connect-email">Email Address</label>
-            <input id="connect-email" name="email" type="email" inputMode="email" autoComplete="email" placeholder="you@company.com" maxLength={254} required disabled={status === "sending"} onChange={() => { setStatus("idle"); setMessage(""); }} />
-            <button type="submit" disabled={status === "sending" || status === "success"}>{status === "sending" ? "Sending…" : status === "success" ? "Request sent" : "Request Vertalis Updates"}</button>
-            <p className={styles.support}>Your request will be sent to Vertalis. <Link href="/terms-of-use#privacy-policy">Read the privacy policy</Link>.</p>
-            <p className={`${styles.formStatus} ${styles[status]}`} role={status === "error" ? "alert" : "status"}>{message}</p>
-          </form>
-        </section>
-
+          <section className={`${styles.card} ${styles.contentCard}`} aria-labelledby="vertalis-insights">
+            <p className={styles.eyebrow}>Stay Connected</p>
+            <h2 id="vertalis-insights">Get New Insights From Vertalis</h2>
+            <p>Practical legal insights for business owners, founders, and growing companies — delivered occasionally when there is something worth sharing.</p>
+            <form className={styles.form} onSubmit={submitSignup} aria-busy={status === "sending"}>
+              <div hidden aria-hidden="true"><label>Website<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label></div>
+              <label htmlFor="connect-email">Email Address</label>
+              <input id="connect-email" name="email" type="email" inputMode="email" autoComplete="email" placeholder="you@company.com" maxLength={254} required disabled={status === "sending"} onChange={() => { setStatus("idle"); setMessage(""); }} />
+              <button type="submit" disabled={status === "sending" || status === "success"}>{status === "sending" ? "Sending…" : status === "success" ? "Request sent" : "Request Vertalis Updates"}</button>
+              <p className={styles.support}>Your request will be sent to Vertalis. <Link href="/terms-of-use#privacy-policy">Read the privacy policy</Link>.</p>
+              <p className={`${styles.formStatus} ${styles[status]}`} role={status === "error" ? "alert" : "status"}>{message}</p>
+            </form>
+          </section>
+        </div>
         <div className={styles.footer}>
           <strong>Vertalis Legal Counsel, PLLC</strong>
           <p>Frisco · McKinney · Plano · Prosper · Dallas</p>

@@ -18,6 +18,7 @@ const categoryLabels = new Map(
 
 const sourceCategoryMap: Record<string, DisplayInsightCategorySlug> = {
   Founders: "formation-ownership",
+  "Formation & Ownership": "formation-ownership",
   Governance: "governance",
   "Contract Strategy": "contracts-risk",
   Contracts: "contracts-risk",

@@ -11,6 +11,7 @@ import { insightDateToIso } from "@/lib/insight-dates";
 import ArticleContents from "../ArticleContents";
 import "../reading.css";
 import { getInsightPost, insightPosts } from "../data";
+import { getDisplayCategoryLabel, getDisplayCategorySlug } from "../categories";
 import { practices } from "../../services/data";
 
 // Curated relationships: only show relevant published articles, never generic recent posts.
@@ -128,17 +129,18 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     author: getArticleAuthor(),
     publisher: getArticlePublisher(),
   };
-  const relatedServiceSlugs = post.category === "Employment"
+  const displayCategory = getDisplayCategorySlug(post);
+  const relatedServiceSlugs = displayCategory === "employees"
     ? ["people-operations"]
-    : post.category === "Disputes"
+    : displayCategory === "business-disputes"
       ? ["disputes-litigation", "company-ownership"]
-      : post.category === "Contract Strategy"
+      : displayCategory === "contracts-risk"
     ? ["contracts-transactions"]
-    : post.category === "Intellectual Property"
+    : displayCategory === "intellectual-property"
       ? ["people-operations", "contracts-transactions"]
-      : post.category === "Capital Strategy"
+      : displayCategory === "capital-growth"
         ? ["growth-capital"]
-        : post.category === "Governance"
+        : displayCategory === "governance"
           ? ["company-ownership", "disputes-litigation"]
           : ["company-ownership"];
   const relatedServices = relatedServiceSlugs
@@ -146,20 +148,20 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     .filter((practice): practice is (typeof practices)[number] => Boolean(practice));
 
   return (
-    <main id="main-content" tabIndex={-1} className="min-h-screen bg-[#0a0a0c] text-white">
+    <main id="main-content" tabIndex={-1} className="insight-article-page min-h-screen">
       <JsonLd data={articleSchema} />
-      <header className="border-b border-white/10 bg-[radial-gradient(ellipse_at_10%_0%,rgba(192,96,32,0.12),transparent_55%)]">
-        <div className="site-container py-10 md:py-14">
+      <header className="insight-article-header">
+        <div className="site-container insight-article-heading">
           <Breadcrumbs items={[
             { name: "Home", url: `${siteUrl}/` },
             { name: "Insights", url: `${siteUrl}/insights` },
             { name: post.title, url: articleUrl },
           ]} />
-          <p className="eyebrow">{post.category}</p>
-          <h1 className="mt-4 max-w-5xl text-[clamp(2.25rem,4.4vw,3.8rem)] font-semibold leading-[1.12] tracking-[-0.04em] text-white">{post.title}</h1>
-          {heroSummary && <p className="mt-5 max-w-4xl text-base leading-8 text-neutral-300 md:text-lg">{heroSummary}</p>}
-          <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm leading-6 text-neutral-300">
-            <span>By <Link href="/about/tim-nichols" className="font-medium text-[#efb184] underline underline-offset-4">Tim Nichols</Link></span>
+          <p className="section-kicker">{getDisplayCategoryLabel(displayCategory)}</p>
+          <h1 className="insight-article-title">{post.title}</h1>
+          {heroSummary && <p className="insight-article-deck">{heroSummary}</p>}
+          <p className="insight-byline">
+            <span>By <Link href="/about/tim-nichols" className="font-medium text-[#e88d47] underline underline-offset-4">Tim Nichols</Link></span>
             {post.date && <><span aria-hidden="true">·</span><time dateTime={publishedIso}>{post.date}</time></>}
             {post.readTime && <><span aria-hidden="true">·</span><span>{post.readTime}</span></>}
             {post.updatedDate && <><span aria-hidden="true">·</span><span>Updated <time dateTime={updatedIso}>{post.updatedDate}</time></span></>}
@@ -170,9 +172,9 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
       {post.fullWidthTool ? (
         <section className="py-10 md:py-14"><div className="site-container">{post.content}</div></section>
       ) : (
-        <section className="py-8 md:py-12" aria-label="Article and reading navigation">
-          <div className="site-container grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
-            <aside className="lg:sticky lg:top-28 lg:col-start-2 lg:row-start-1 lg:self-start">
+        <section className="insight-reader-section" aria-label="Article and reading navigation">
+          <div className="site-container insight-reader-grid grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
+            <aside className="insight-reading-rail lg:sticky lg:top-28 lg:col-start-2 lg:row-start-1 lg:self-start">
               <div>
                 <ArticleContents key={post.slug} />
                 <div className="mt-8 hidden border-t border-white/15 pt-6 lg:block">
@@ -201,23 +203,23 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         </section>
       )}
 
-      {sidebarPosts.length > 0 && <section aria-labelledby="related-reading-heading" className="border-t border-white/10 py-10 md:py-12">
+      {sidebarPosts.length > 0 && <section aria-labelledby="related-reading-heading" className="insight-related border-t border-white/10 py-10 md:py-12">
         <div className="site-container">
           <h2 id="related-reading-heading" className="text-2xl font-semibold tracking-tight text-white">Continue reading</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {sidebarPosts.map(item => <Link key={item.slug} href={`/insights/${item.slug}`} className="flex h-full flex-col rounded-2xl border border-white/15 bg-[#111216] p-6 transition-colors hover:border-[#c06020]/55">
+            {sidebarPosts.map(item => <Link key={item.slug} href={`/insights/${item.slug}`} className="architectural-card flex h-full flex-col p-6 transition-colors hover:border-[#c06020]/55">
               <h3 className="text-lg font-semibold leading-7 text-white">{item.title}</h3>
               <p className="mt-3 line-clamp-3 text-base leading-7 text-neutral-300">{item.excerpt}</p>
-              <span className="mt-auto pt-5 text-sm font-medium text-[#efb184] underline underline-offset-4">Read insight</span>
+              <span className="mt-auto pt-5 text-sm font-medium text-[#e88d47] underline underline-offset-4">Read insight</span>
             </Link>)}
           </div>
         </div>
       </section>}
 
       <RelatedGlossaryTerms insightSlug={post.slug} />
-      <section className="border-y border-white/10 py-10" aria-labelledby="related-services-heading">
+      <section className="insight-related-services border-y border-white/10 py-10" aria-labelledby="related-services-heading">
         <div className="site-container">
-          <p className="eyebrow">Related legal services</p>
+          <p className="section-kicker">Related legal services</p>
           <h2 id="related-services-heading" className="mt-3 text-2xl font-semibold tracking-tight text-white">Practical counsel for the next step.</h2>
           <div className="mt-5 flex flex-wrap gap-3">{relatedServices.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="button-secondary">{service.title}</Link>)}</div>
         </div>

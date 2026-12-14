@@ -1,5 +1,6 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
+import "./library.css";
 import { JsonLd } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
 import { insightPosts } from "./data";
@@ -101,7 +102,7 @@ export default function InsightsPage() {
   };
 
   return (
-    <main id="main-content" tabIndex={-1} className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-white">
+    <main id="main-content" tabIndex={-1} className="insights-hub min-h-screen overflow-x-clip">
       <JsonLd data={collectionSchema} />
 
       <InsightsLibrary posts={indexedPosts} glossaryTermCount={glossaryTerms.length} />

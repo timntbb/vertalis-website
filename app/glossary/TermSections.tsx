@@ -19,11 +19,11 @@ export default function TermSections({ sections }: { sections: GlossarySection[]
   }, [sections]);
   if (!sections.length) return null;
   return (
-    <details ref={disclosure} className="group mt-6 overflow-hidden rounded-2xl border border-white/15 bg-[#111216] px-6 py-4 md:px-8">
-      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-white transition-colors hover:text-[#efb184] [&::-webkit-details-marker]:hidden">
+    <details ref={disclosure} className="glossary-distinctions group mt-6 overflow-hidden px-6 py-4 md:px-8">
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-white transition-colors hover:text-[#e88d47] [&::-webkit-details-marker]:hidden">
         <span>Types and key distinctions</span>
-        <span aria-hidden="true" className="text-2xl text-[#d77938] group-open:hidden">+</span>
-        <span aria-hidden="true" className="hidden text-2xl text-[#d77938] group-open:inline">−</span>
+        <span aria-hidden="true" className="text-2xl text-[#e88d47] group-open:hidden">+</span>
+        <span aria-hidden="true" className="hidden text-2xl text-[#e88d47] group-open:inline">−</span>
       </summary>
       <div className="mt-4 space-y-6 border-t border-white/10 pb-3 pt-6">
         {sections.map((section) => (

@@ -30,6 +30,7 @@ function connect(deliver = async () => ({ ok: true, json: async () => ({ success
     react: { useState, useRef: initial => useState(() => ({ current: initial }))[0] },
     "next/image": { __esModule: true, default: "Image" },
     "next/link": { __esModule: true, default: "Link" },
+    "@/components/VertalisWord": { __esModule: true, default: "VertalisWord" },
     "lucide-react": Object.fromEntries(["ArrowRight", "ArrowUpRight", "AtSign", "Camera", "Globe2", "Mail", "Phone"].map(name => [name, name])),
     "./connect.module.css": { __esModule: true, default: new Proxy({}, { get: (_, key) => key }) },
   };

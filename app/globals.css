@@ -12,8 +12,8 @@
   --action: #b3510b;
   --border: #ffffff24;
   --muted: #c5c0bb;
-  --font-dm-sans: var(--font-geist-sans);
-  --font-instrument-serif: var(--font-display);
+  --site-max-width: 100rem;
+  --site-gutter: clamp(1.5rem, 6.25vw, 6rem);
 }
 
 @theme inline {
@@ -25,6 +25,8 @@
 
 @layer base {
   body {
+    --font-dm-sans: var(--font-geist-sans);
+    --font-instrument-serif: var(--font-display);
     margin: 0;
     background: var(--background);
     color: var(--foreground);
@@ -49,9 +51,9 @@
 @layer components {
   .site-container {
     width: 100%;
-    max-width: 100rem;
+    max-width: var(--site-max-width);
     margin-inline: auto;
-    padding-inline: clamp(1.5rem, 6.25vw, 6rem);
+    padding-inline: var(--site-gutter);
   }
   .eyebrow {
     color: var(--accent-light);
@@ -129,11 +131,13 @@
 
 /* Shared architectural design language; route-specific layouts stay scoped. */
 @layer components {
-  .page-content { width:100%; max-width:100rem; margin-inline:auto; padding:clamp(3.5rem,7vw,7rem) clamp(1.5rem,6.25vw,6rem); }
+  .page-content { width:100%; max-width:var(--site-max-width); margin-inline:auto; padding:clamp(3.5rem,7vw,7rem) var(--site-gutter); }
   .section-kicker { display:flex; align-items:center; gap:1rem; color:var(--accent-light); font-size:.75rem; font-weight:600; letter-spacing:.17em; line-height:1.6; text-transform:uppercase; }
   .section-kicker::before { content:""; flex:0 0 2.5rem; height:1px; background:var(--accent); }
   .display-accent { color:var(--accent-light); font-family:var(--font-display),Georgia,serif; font-style:italic; font-weight:400; letter-spacing:-.025em; }
-  .editorial-panel { border-block:1px solid #d9d1c8; background:#f5f2ef; color:#1b1b1d; }
+  .editorial-panel { --accent-light:#9d450c; --muted:#504b46; border-block:1px solid #d9d1c8; background:#f5f2ef; color:#1b1b1d; }
+  .editorial-panel :focus-visible { outline-color:#9d450c; }
+  .editorial-panel .text-link:hover { color:#6d2f07; }
   .architectural-card { border:1px solid var(--border); border-radius:5px; background:linear-gradient(125deg,#151619,#0c0d0f); }
   .page-hero { position:relative; isolation:isolate; overflow:hidden; border-bottom:1px solid var(--border); background:#0a0a0c; }
   .page-hero__art { position:absolute; inset:0 0 0 42%; z-index:-1; opacity:.38; pointer-events:none; mask-image:linear-gradient(90deg,transparent,#000 55%); }

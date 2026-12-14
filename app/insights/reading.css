@@ -1,40 +1,65 @@
-/* Scope reading typography to published article bodies; interactive tools keep their own layout. */
+/* Article surfaces and typography stay scoped; authored bodies and tools retain their content. */
+.insight-article-page { background: var(--background, #0a0a0c); color: var(--foreground, #f5f2ef); }
+.insight-article-page .insight-article-header { border-bottom: 1px solid #ffffff26; background: linear-gradient(115deg, #19191d, #0d0e11 75%); }
+.insight-article-page .insight-article-heading { padding-block: clamp(2rem, 5vw, 5rem); }
+.insight-article-page .insight-article-heading > nav { margin-bottom: 2.5rem; }
+.insight-article-page .insight-article-title { max-width: 28ch; margin-top: 1.4rem; color: #f5f2ef; font-size: clamp(2.2rem, 4.5vw, 4.5rem); font-weight: 500; line-height: 1.13; letter-spacing: -.045em; }
+.insight-article-page .insight-article-deck { max-width: 67ch; margin-top: 1.5rem; color: #c7c2bc; font-size: clamp(1.0625rem, 1.3vw, 1.25rem); line-height: 1.85; }
+.insight-article-page .insight-byline { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .8rem; margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid #ffffff20; color: #bab4ad; font-size: .875rem; line-height: 1.7; }
+.insight-article-page .insight-reader-section { padding-block: clamp(2rem, 4.5vw, 4.5rem); }
+.insight-article-page .insight-reading-rail { border-top: 2px solid var(--accent, #c06020); padding-top: 1.25rem; }
+.insight-article-page .insight-toc-link { display: block; padding: .7rem .5rem; border-bottom: 1px solid #ffffff0d; color: #c7c2bc; font-size: .875rem; line-height: 1.75; transition: color .18s, background .18s; }
+.insight-article-page .insight-toc-link:hover { color: var(--accent-light, #e88d47); background: #ffffff05; }
+.insight-article-page .insight-toc-mobile { border: 1px solid #ffffff26; border-radius: 3px; background: #131417; }
+.insight-article-page .insight-related h2, .insight-article-page .insight-related-services h2 { font-weight: 500; letter-spacing: -.035em; }
+.insight-article-page .insight-related .architectural-card { border-top: 2px solid #c0602080; }
+.insight-article-page .insight-related .architectural-card h3 { font-weight: 500; }
+.insight-article-page [aria-labelledby="glossary-terms-heading"] a { color: var(--accent-light, #e88d47); }
 .insight-reading {
-  color: #d4d4d4;
-  font-size: 1.0625rem;
-  line-height: 1.85;
+  color: #d2cdc6;
+  font-size: 1.125rem;
+  line-height: 1.9;
   overflow-wrap: break-word;
 }
 .insight-reading :where(article) { color: inherit; line-height: inherit; }
-.insight-reading :where(p, li) { font-size: 1.0625rem; line-height: 1.85; }
-.insight-reading :where(p) { margin-block: 1.15rem; }
+.insight-reading :where(p, li) { font-size: 1.125rem; line-height: 1.9; }
+.insight-reading :where(p) { margin-block: 1.3rem; }
 .insight-reading :where(h2) {
-  margin-block: 2.75rem 1rem;
+  margin-block: 3.25rem 1.2rem;
   color: #f5f2ef;
-  font-size: clamp(1.45rem, 2.3vw, 1.9rem);
-  font-weight: 600;
+  font-size: clamp(1.55rem, 2.3vw, 2rem);
+  font-weight: 500;
   line-height: 1.3;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.035em;
   scroll-margin-top: 7rem;
 }
 .insight-reading :where(h3) {
   margin-block: 2rem 0.75rem;
   color: #f5f2ef;
   font-size: 1.3rem;
+  font-weight: 500;
   line-height: 1.4;
   letter-spacing: -0.015em;
   scroll-margin-top: 7rem;
 }
 .insight-reading > article > :first-child { margin-top: 0; }
+.insight-reading:where(article) > :first-child { margin-top: 0; }
 .insight-reading > article > section:first-child > h2:first-child { margin-top: 0; }
 .insight-reading :where(li) { margin-block: 0.5rem; }
-.insight-reading :where(li)::marker { color: #d58b55; }
+.insight-reading :where(li)::marker { color: var(--accent-light, #e88d47); }
 .insight-reading :where(a) {
-  color: #efb184;
+  color: var(--accent-light, #e88d47);
   text-decoration: underline;
   text-decoration-color: #c0602070;
   text-underline-offset: 0.25em;
 }
-.insight-reading :where(a:hover) { color: #f7d2b8; text-decoration-color: currentColor; }
+.insight-reading :where(a:hover) { color: #f7ba88; text-decoration-color: currentColor; }
 .insight-reading :where(table) { font-size: 1rem; line-height: 1.6; }
 .insight-reading :where(figcaption) { color: #a3a3a3; font-size: 0.875rem; line-height: 1.7; }
+@media (min-width: 1024px) {
+  .insight-article-page .insight-reader-grid { grid-template-columns: minmax(0, 70ch) 250px; justify-content: space-between; column-gap: clamp(3rem, 6vw, 6rem); }
+}
+@media (max-width: 640px) {
+  .insight-reading, .insight-reading :where(p, li) { font-size: 1.0625rem; line-height: 1.85; }
+  .insight-article-page .insight-reading-rail { border-top: 0; padding-top: 0; }
+}
