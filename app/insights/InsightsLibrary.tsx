@@ -63,7 +63,8 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
     else url.searchParams.set("category", selectedCategory);
     if (query.trim()) url.searchParams.set("q", query.trim());
     else url.searchParams.delete("q");
-    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+    // Let Next synchronize useSearchParams; its internal history marker skips that update.
+    window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
   }, [query, selectedCategory, urlStateReady]);
 
   const filteredPosts = useMemo(() => {

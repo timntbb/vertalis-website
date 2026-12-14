@@ -7,6 +7,7 @@ import RelatedGlossaryTerms from "@/components/RelatedGlossaryTerms";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import { JsonLd, getArticleAuthor, getArticlePublisher } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
+import { insightDateToIso } from "@/lib/insight-dates";
 import ArticleContents from "../ArticleContents";
 import "../reading.css";
 import { getInsightPost, insightPosts } from "../data";
@@ -114,14 +115,8 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     seoDescription?: string;
   };
   const articleUrl = `${siteUrl}/insights/${post.slug}`;
-  const parsedPublished = post.date ? Date.parse(post.date) : Number.NaN;
-  const publishedIso = Number.isNaN(parsedPublished)
-    ? undefined
-    : new Date(parsedPublished).toISOString();
-  const parsedUpdated = post.updatedDate ? Date.parse(post.updatedDate) : Number.NaN;
-  const updatedIso = Number.isNaN(parsedUpdated)
-    ? publishedIso
-    : new Date(parsedUpdated).toISOString();
+  const publishedIso = insightDateToIso(post.date);
+  const updatedIso = insightDateToIso(post.updatedDate) ?? publishedIso;
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
