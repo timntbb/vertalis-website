@@ -14,6 +14,7 @@
   --muted: #c5c0bb;
   --site-max-width: 100rem;
   --site-gutter: clamp(1.5rem, 6.25vw, 6rem);
+  --site-header-height: 4.75rem;
 }
 
 @theme inline {
@@ -44,8 +45,13 @@
   select option { background: #15151a; color: #f5f2ef; }
   :focus-visible { outline: 2px solid var(--accent-light); outline-offset: 4px; }
   main:focus { outline: none; }
+  main { scroll-margin-top: var(--site-header-height); }
   :target, input, textarea, select, button, a { scroll-margin-top: 7rem; }
   ::selection { background: #c0602060; color: white; }
+}
+
+@media (min-width: 64rem) {
+  :root { --site-header-height: 5.25rem; }
 }
 
 @layer components {
