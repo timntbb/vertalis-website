@@ -3,7 +3,7 @@
 ## Status and authorization
 
 - Started: December 13, 2026 (America/Chicago).
-- Status: **All six phases complete; final preview delivered for owner review. Production approval remains pending.**
+- Status: **The technical/UI baseline is complete. A substantially expanded Lovable visual study is complete and ready for owner review; its design has not yet been integrated into the Next.js website. Production approval remains pending.**
 - Repository: `timntbb/vertalis-website`.
 - Dedicated branch: `renovation/vertalis-2026-12`.
 - Production baseline: `6b28fa131298eeb0be8ada92c1099104ffd777c1` on `main`.
@@ -24,6 +24,9 @@
 | 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Complete |
 | 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | Complete |
+| 7 — Expanded visual direction | Develop a substantially stronger brand-led design using Lovable for an isolated, unpublished visual study. Preserve the actual logos and original charcoal/copper palette. Keep the attorney portrait in a supporting About context. | Inspect the concrete prototype, interactions, links, accessibility behavior and non-indexing controls; record owner feedback. | Prototype complete; owner review pending |
+| 8 — Visual implementation | Bring the selected visual components and design into the existing Next.js renovation branch, retaining the completed technical work and established content. | Build/type/lint checks and focused page, navigation, interaction and responsive review at meaningful milestones. | Pending |
+| 9 — Renovated visual audit and Vercel preview | Audit the completed visual renovation afresh, resolve deficiencies, and provide new representative before/after screenshots and a protected, non-indexed Vercel preview. | Full relevant functional/SEO checks, visual review, preview controls, and unchanged production verification. | Pending |
 
 Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
 
@@ -152,6 +155,27 @@ Verified findings, measurements and screenshots are recorded below and in the li
 
 ## Commit milestones
 
+### Owner review and visual expansion — December 13, 2026
+
+- Owner feedback: the first pass looked too similar to the original and the lighter buttons drifted toward yellow. The aesthetic upgrade must be substantial while retaining the actual logo, wordmark, and original burnt copper-orange / charcoal identity.
+- Three static image concepts were delivered for comparison. They are design studies, not website implementations. The owner explicitly rejected making the attorney's face the main visual focus.
+- Current direction: a distinctive architectural copper network hero, stronger contemporary typography and section composition, an interactive five-practice service explorer, restrained coordinated motion, and editorial content presentation. No portrait in the homepage hero; use the real portrait in a supporting About context. Do not invent claims, clients, testimonials, outcomes, or credentials.
+- Lovable workspace access is confirmed. Created an isolated, **unpublished** frontend visual study: [Vertalis visual study](https://lovable.dev/projects/7ef386e3-0fa9-49ff-9fa8-b055c2036c37). Project ID: `7ef386e3-0fa9-49ff-9fa8-b055c2036c37`. Workspace ID: `b2b05656bf791bf31216`. Initial agent message: `umsg_01m9s1p6jteny9vxmsq850gtcc`.
+- The Lovable study is not a migration or a replacement for the existing site. It has no production domain, GitHub connection, database, authentication feature, live form submission, or production analytics authorized. Initial project metadata reports `is_published: false` and workspace editor visibility. The brief requires noindex metadata and a disallowing robots file; verify implementation before representing those controls as tested.
+- All changes to the existing website remain on `renovation/vertalis-2026-12`. The working Next.js technical foundation and production branch are untouched by visual prototyping.
+- Prototype is complete at Lovable commit `862b4bf0561801b345e0dbf7bebf99372a043346` (initial design: `b25274eb39d8753798df953734a001e459176dfe`). [Open the account-protected prototype](https://id-preview--7ef386e3-0fa9-49ff-9fa8-b055c2036c37.lovable.app). This is a homepage design study; service, About, article and consultation links navigate to the existing website. It is not the final renovated Vercel preview.
+- Design: large architectural charcoal/copper hero with animated drafting lines and pause control; original logo and wordmark; oversized modern heading with a restrained serif accent; five-practice explorer with coordinated layered artwork; mobile accordion; editorial approach, process, Insights and contact sections. No portraits or people on the homepage.
+- Actual prototype screenshots: [desktop hero](renovation/screenshots/lovable-vertalis-desktop-hero.png), [desktop services](renovation/screenshots/lovable-vertalis-desktop-services.png), [mobile](renovation/screenshots/lovable-vertalis-mobile.png). Sizes: 1440 x 1000, 1440 x 1000 and 390 x 844. Captured at the initial design commit; subsequent interaction fixes leave the closed-menu design unchanged. Original exports remain in the Lovable project's Files under the corresponding filenames without the `lovable-` prefix. PNG signatures and local/GitHub blob hashes were verified.
+- Independent source review confirmed noindex/nofollow/noarchive metadata, robots Disallow:/, no portrait or fabricated proof claims, and use of the original logo asset. Logo dimensions and byte count match the original; this is not binary hash verification. No GA/gtag/GTM code was found.
+- Review found a mobile dialog remaining open after crossing the desktop breakpoint and duplicate SVG gradient IDs across mounted desktop/mobile detail views. Both source fixes were independently confirmed at `862b4bf`: close above 800px with focus restoration, global base portal positioning, and per-instance gradient IDs using React `useId`.
+- Lovable reported successful build/types and its 1/1 routing test; desktop/mobile browser inspection; overflow checks at eight widths; keyboard service selection; menu/accordion behavior; pause/reduced-motion behavior; destination HTTP checks; and robots verification. Focused follow-up reported passing 800/801px and 390/1280px menu transitions, focus/scroll-lock restoration, unique SVG IDs with local references, console checks, and build/types/test. These are Lovable-agent results, not independently rerun root browser tests.
+- Root inspected exported screenshots and independent source findings. The cloud browser reached the expected Lovable login screen; authentication was not bypassed or weakened. No independent root live-interaction or physical-device test is claimed.
+- Project remains unpublished. Lovable rejected the agent's attempted private-publishing setting; it did not publish or change the eventual publishing audience. Existing Lovable platform analytics defaults were left unchanged, with no production GA added. No prototype HTTP X-Robots-Tag is established; retain the existing stronger Next.js/Vercel preview safeguards during integration.
+- Porting: carry over the artwork, explorer and design while retaining Next.js navigation, skip link, consultation handlers, metadata and preview controls. Replace TanStack hooks and hosted assets appropriately and use relative internal routes. Scope the new styles: copying prototype global CSS wholesale would affect existing article/service headers, headings and lists.
+- Remaining: visual feedback, integration on the dedicated website branch, affected validation, a fresh complete visual audit, and a new Vercel preview. Do not publish the Lovable study, migrate the production site, or merge to production. Explicit written production approval remains mandatory.
+
+### Completed baseline milestones
+
 - Phase 1: `ff040e1ee09d0e330dce67a488939d900a6b7522` — baseline documentation and preview safeguards.
 - Phase 2: `a5d924f05191c12f9fb4949ef366a54fb5c1eec3` — shared design system, navigation, accessible page shell.
 - Phase 3: `e66369f15f9bdeb9fdb9c51f851a8cafdc70e59f` — homepage conversion paths and consultation flow.
@@ -171,7 +195,7 @@ The Git history is authoritative. Milestones are synchronized using the authenti
 - The preview retains Vercel authentication. A temporary review-access URL is supplied privately in the delivery chat; the access token is intentionally omitted from this public repository. If it expires, use the owner's Vercel session or generate a fresh temporary review link without disabling protection.
 - [Before-and-after screenshots](renovation/COMPARISON.md) · [Browser QA](renovation/BROWSER_QA.md) · [Hosted checks](renovation/final-hosted-audit.json) · [Full rendered/HTTP audit](renovation/final-audit.json).
 - Final gates: preview build and TypeScript pass; ESLint zero errors/warnings; 69 JavaScript tests plus seven Python exporter tests pass; 138 rendered/HTTP routes with zero audit issues; SEO passes 136 pages, 119 article/glossary breadcrumb sets and five service entities; full dependency audit reports zero findings.
-- Production is unchanged at the recorded baseline commit and deployment. The only remaining task is owner review, any requested refinements, and separate explicit written production approval.
+- Production is unchanged at the recorded baseline commit and deployment. The baseline preview remains available for comparison. The owner's requested aesthetic expansion (Phases 7–9) is now the active work; separate explicit written production approval is still required.
 
 ### After owner review
 
