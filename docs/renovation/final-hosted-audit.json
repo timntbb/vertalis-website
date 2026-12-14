@@ -1,0 +1,84 @@
+{
+  "reviewedOn": "2026-12-13",
+  "timeZone": "America/Chicago",
+  "deploymentId": "dpl_8KRTvim2uEqE9eAP39Wr6VBNRRk5",
+  "commit": "949cfbdae5918cd198fe92c53ce4a023f4a90156",
+  "url": "https://vertalis-website-hoxvo5o76-timntbbs-projects.vercel.app",
+  "target": "preview",
+  "readyState": "READY",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "text/html; charset=utf-8",
+      "robotsMeta": "noindex, nofollow",
+      "googleAnalyticsPresent": false
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "text/plain; charset=utf-8",
+      "googleAnalyticsPresent": false,
+      "robotsText": "User-Agent: *\nDisallow: /\n\n"
+    },
+    {
+      "path": "/index.md",
+      "status": 200,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "text/markdown; charset=utf-8",
+      "googleAnalyticsPresent": false
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "text/plain; charset=utf-8",
+      "googleAnalyticsPresent": false
+    },
+    {
+      "path": "/renovation-qa-missing-page",
+      "status": 404,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "text/html; charset=utf-8",
+      "robotsMeta": "noindex",
+      "googleAnalyticsPresent": false
+    },
+    {
+      "path": "/indexnow-manifest.json",
+      "status": 200,
+      "robotsHeader": "noindex, nofollow, noarchive",
+      "contentType": "application/json; charset=utf-8",
+      "googleAnalyticsPresent": false
+    }
+  ],
+  "generatedContent": {
+    "hostedPages": 136,
+    "localPages": 136,
+    "fingerprintMismatches": 0
+  },
+  "protection": {
+    "enabled": true,
+    "deploymentType": "all_except_custom_domains"
+  },
+  "production": {
+    "branch": "main",
+    "sha": "6b28fa131298eeb0be8ada92c1099104ffd777c1",
+    "aliases": [
+      {
+        "alias": "vertalislegal.com",
+        "deploymentId": "dpl_G5VxnRvsrK1jXERxJhKw529cM46s",
+        "redirect": null,
+        "redirectStatusCode": null
+      },
+      {
+        "alias": "www.vertalislegal.com",
+        "deploymentId": "dpl_G5VxnRvsrK1jXERxJhKw529cM46s",
+        "redirect": "vertalislegal.com",
+        "redirectStatusCode": 308
+      }
+    ]
+  },
+  "scope": "Authenticated read-only GET requests to the final Vercel preview. No POST, email-provider submission, subscription or booking. Share-access credentials are excluded."
+}

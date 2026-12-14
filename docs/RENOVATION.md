@@ -3,6 +3,7 @@
 ## Status and authorization
 
 - Started: December 13, 2026 (America/Chicago).
+- Status: **All six phases complete; final preview delivered for owner review. Production approval remains pending.**
 - Repository: `timntbb/vertalis-website`.
 - Dedicated branch: `renovation/vertalis-2026-12`.
 - Production baseline: `6b28fa131298eeb0be8ada92c1099104ffd777c1` on `main`.
@@ -11,18 +12,18 @@
 - Scope: improve the existing site, its usability, conversion paths, technical quality, content discovery, and SEO while retaining the Vertalis shield, wordmark, charcoal/copper palette, network motif, photography, and business-focused positioning.
 - **Production approval is NOT granted.** Do not merge to `main`, publish to the production domain, promote a deployment, or change production deployment settings. Tests passing are not deployment authorization. Only a Vercel preview is authorized.
 - Keep preview pages out of search engines. Preserve the existing Vercel authentication protection. Apply noindex headers across HTML and static content, robots exclusions, and preview metadata. Do not send preview pageviews to production analytics.
-- Do not send real contact requests, subscriptions, or booking confirmations during automated QA. Test interface states with intercepted requests and separately verify integration configuration without exposing secrets.
+- Do not send real contact requests, subscriptions, or booking confirmations during automated QA. Test interface states with mocked requests/providers and separately verify integration configuration without exposing secrets.
 
 ## Phased plan and review gates
 
 | Phase | Work | Validation gate | Status |
 | --- | --- | --- | --- |
 | 1 — Baseline and preview safety | Record production state, audit code and live pages, capture representative screenshots, install dependencies, strengthen preview safeguards. | Initial build/content checks; verify index policy and unchanged production ref. | Complete |
-| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop and mobile layout; keyboard/menu behavior; route compatibility. | Complete; desktop keyboard/disclosure checks recorded below |
-| 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Responsive screenshots, CTA/link checks, form validation and mocked success/error states. | Complete; preview browser review continues in final QA |
-| 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete; browser interactions rechecked during preview QA |
+| 2 — Shared design and navigation | Extract shared components from the homepage; unify typography, spacing, accessible focus, navigation, footer, and motion behavior. Preserve all established brand assets. | Typecheck/build; desktop layout and mobile source review; keyboard/menu behavior; route compatibility. | Complete |
+| 3 — Homepage and conversion | Refine the hero and service discovery, establish clearer action hierarchy, explain the consultation process, reduce contact friction, and retain authentic attorney trust signals. | Desktop screenshots, responsive source review, CTA/link checks, form validation and mocked success/error states. | Complete |
+| 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Complete |
-| 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | In progress |
+| 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | Complete |
 
 Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
 
@@ -49,7 +50,7 @@ Each phase is committed separately after its validation gate. Later fixes may be
 9. Breadcrumb UI links use canonical absolute URLs, taking preview visitors to the production site.
 10. Smaller supporting text, repeated CTA styling, and uneven page spacing weaken consistency and readability.
 
-Additional live/code audit findings, baseline measurements and screenshot paths will be appended as verified.
+Verified findings, measurements and screenshots are recorded below and in the linked evidence files.
 
 ## Design decisions
 
@@ -85,7 +86,7 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Preview build passed; 145 static outputs and 136 Markdown pages generated. SEO: all 136 pages passed. Safety/analytics: 7/7 tests passed. TypeScript and focused ESLint passed.
 - Built-HTML audit: all 136 sitemap pages and /connect have exactly one main/site-header/footer/skip link, valid skip target and no duplicate IDs.
 - Browser preview verified desktop menu expansion/Escape/focus return and skip-link navigation to MAIN#main-content. Found pointer-hover/click competition on About and removed hover toggling; click is the intentional disclosure interaction. Recheck on next preview. Desktop document has no horizontal overflow.
-- Browser platform exposes no viewport-emulation API; mobile breakpoint/source review is available, but real mobile-device rendering must not be claimed as tested. No unsupported browser workaround will be used. Known final-QA task: custom 404 with main/skip target.
+- Browser platform exposes no viewport-emulation API; mobile breakpoint/source review is available, but real mobile-device rendering must not be claimed as tested. No unsupported browser workaround was used. The custom 404/main/skip-target task was completed in Phase 4 and verified in final QA.
 
 ### Phase 3
 
@@ -137,13 +138,17 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Independent content review checked all 35 Insights and 84 glossary terms without missing relationships or duplicate term section IDs. Services, About/Tim and content templates received a scoped source pass.
 - Addressed fresh audit findings: keyboard-operable and announced Before/After model controls; correct input-mode group semantics; readable related-glossary heading contrast; preserved focus when consultation panels change; retained focus in founder-diagram popups with Escape dismissal; restored native Enter/Space activation on the retained arcade's Start/Resume buttons. Existing legal content, model calculations and brand assets remain intact.
 - The first hosted Phase 5 build (`dpl_AdjF82v1BTRKBZWaJPE23VizghTB`) compiled successfully but failed in the post-build exporter because the native Vercel adapter uses a different rendered-output layout. Fixed the exporter to recognize `.next/output/config.json`, read the static sitemap and canonical HTML/fallbacks there, and mirror only its managed Markdown/LLM/IndexNow outputs into the adapter's static directory. Ordinary local builds still use `.next/server/app`. Missing hosted sources fail explicitly rather than using stale local files. Authored assets, platform routing and function bundles remain untouched. Exact format verified against the [official adapter source](https://github.com/nextjs/adapter-vercel/blob/main/packages/adapter/src/index.ts) and [output handling](https://github.com/nextjs/adapter-vercel/blob/main/packages/adapter/src/outputs.ts).
-- All seven offline export regression tests pass (`npm run test:ai`): local/hosted parity and fingerprints, root paths, safe obsolete-file cleanup, handwritten-file protection, missing sources, confined HTML fallbacks and canonical mismatch rejection. All 64 JavaScript tests and full ESLint pass. Final preview build, 136-page SEO gate, TypeScript and whitespace checks pass; hosted verification follows.
+- All seven offline export regression tests pass (`npm run test:ai`): local/hosted parity and fingerprints, root paths, safe obsolete-file cleanup, handwritten-file protection, missing sources, confined HTML fallbacks and canonical mismatch rejection. At this milestone, all 64 JavaScript tests and full ESLint passed. Final preview build, 136-page SEO gate, TypeScript and whitespace checks passed; hosted results follow below.
 - Fresh final built/HTTP audit: 138 rendered pages and 138 GET routes, zero issues. Evidence: `renovation/final-audit.json`. No real form submissions, subscriptions or bookings were made.
 - Hosted Phase 6 deployment `dpl_FC5y72uxvxhQk156PQL16YHPYN6D` reached READY at `3e8dc90a813a112c45cff34cc605f548d3ae108a`. Verified HTTP 200 for the homepage, robots, Markdown, LLM directory and IndexNow manifest; unknown route returns 404. Every sampled response includes noindex/nofollow/noarchive; HTML adds noindex metadata; no Google Analytics is loaded in preview. All 136 generated content fingerprints now match the final local build.
 - Hosted review exposed timezone-dependent article metadata in 34 of 35 articles. Calendar dates now parse explicitly to UTC; authored labels/content and the previous UTC-hosted timestamps are preserved. Five regression tests verify the actual article page across UTC, Chicago, Tokyo and Auckland. Month-only dates retain their existing first-of-month metadata convention; the one undated article remains undated.
-- Browser review exposed a same-route Insights filter reset issue: passing Next's internal history state bypassed its search-param synchronization. The native history update now follows the [documented Next integration](https://nextjs.org/docs/app/getting-started/linking-and-navigating) with a null state; live recheck is pending the next preview.
+- Browser review exposed a same-route Insights filter reset issue: passing Next's internal history state bypassed its search-param synchronization. The native history update now follows the [documented Next integration](https://nextjs.org/docs/app/getting-started/linking-and-navigating) with a null state. Rechecked on the final preview: Employees gives two results and its query parameter; Articles & guides resets the URL, selects All Insights and restores 35 results; searching “red flags” gives one result and survives reload.
 - Latest gate after these corrections: preview build and 136-page SEO checks, TypeScript, full ESLint, all 69 JavaScript tests, and refreshed 138-route audit pass. The seven exporter tests remain passing; no dependency changes since the zero-finding audit.
-- Final browser review, comparison screenshots and unchanged-production checks are in progress. Real mobile-device rendering and end-to-end email delivery are explicitly outside completed validation; the available browser has no viewport control and QA sends no real client inquiries.
+- Final implementation preview `dpl_8KRTvim2uEqE9eAP39Wr6VBNRRk5` reached READY at `949cfbdae5918cd198fe92c53ce4a023f4a90156`. Fresh hosted checks confirm homepage, robots, Markdown, LLM directory and IndexNow manifest return 200, the unknown route returns 404, all sampled responses include noindex/nofollow/noarchive, and preview HTML contains no Google Analytics loader. All 136 hosted fingerprints match the final local build. Evidence: [final hosted audit](renovation/final-hosted-audit.json).
+- Completed browser checks cover menu/skip navigation, native form validation, calendar loading, consultation focus transfer, Insights search/filter/reset/reload, article contents jumps, glossary related-term recovery, founder-popup Escape/focus, keyboard model controls, the optional arcade's native controls, Tim's page and custom 404. No site console errors were observed; extension-only metadata errors were excluded. Full scope and source revisions: [browser QA](renovation/BROWSER_QA.md).
+- Captured the final homepage, services and consultation views at the same 1348 × 926 desktop capture size as the originals. [Before-and-after comparisons](renovation/COMPARISON.md) contain all six screenshots. The original network motif, logos, palette, illustrations and portrait assets remain.
+- Final read-only checks confirm `main` remains `6b28fa131298eeb0be8ada92c1099104ffd777c1`; both production aliases remain on `dpl_G5VxnRvsrK1jXERxJhKw529cM46s`; www retains its 308 redirect to the apex. Existing Vercel authentication protection remains enabled. No production settings were changed.
+- No unresolved implementation finding remains from the completed audits. Real mobile-device rendering, a full accessibility certification and end-to-end email delivery are explicitly outside completed validation; the available browser has no viewport control and QA sends no real inquiries, subscriptions or bookings. No performance, conversion or ranking gain is claimed as measured.
 
 ## Commit milestones
 
@@ -153,18 +158,24 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Phase 4: `f3d48a37029517dc46af72fda648ce793d3ddde5` — service templates, content discovery and reading experience.
 - Phase 5: `e36cb7b1d00aeaf57642b3a4462d77fef35c0a8b` — technical, API and dependency cleanup.
 - Phase 6 implementation: `3e8dc90a813a112c45cff34cc605f548d3ae108a` — independent audit corrections and hosted-output compatibility.
-- Phase 6 deployed-review corrections: this milestone — deterministic dates and synchronized Insights filters.
-- Final preview evidence: in progress.
+- Phase 6 deployed-review corrections: `949cfbdae5918cd198fe92c53ce4a023f4a90156` — deterministic dates and synchronized Insights filters.
+- Final preview evidence: the subsequent documentation-only milestone — final hosted/browser results, production verification and three screenshot pairs. Exact commit is recorded in Git history; it does not change application code.
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 
 ## Final audit and preview
 
-- Preview URL: pending.
-- Preview commit/deployment: pending.
-- Screenshot comparisons: pending.
-- Production ref/deployment after work: pending verification.
-- Approval: awaiting the user's review after the completed preview is delivered.
+- Preview: [open the tested deployment](https://vertalis-website-hoxvo5o76-timntbbs-projects.vercel.app).
+- Exact implementation commit: `949cfbdae5918cd198fe92c53ce4a023f4a90156`.
+- Vercel deployment: `dpl_8KRTvim2uEqE9eAP39Wr6VBNRRk5`, target preview, READY.
+- The preview retains Vercel authentication. A temporary review-access URL is supplied privately in the delivery chat; the access token is intentionally omitted from this public repository. If it expires, use the owner's Vercel session or generate a fresh temporary review link without disabling protection.
+- [Before-and-after screenshots](renovation/COMPARISON.md) · [Browser QA](renovation/BROWSER_QA.md) · [Hosted checks](renovation/final-hosted-audit.json) · [Full rendered/HTTP audit](renovation/final-audit.json).
+- Final gates: preview build and TypeScript pass; ESLint zero errors/warnings; 69 JavaScript tests plus seven Python exporter tests pass; 138 rendered/HTTP routes with zero audit issues; SEO passes 136 pages, 119 article/glossary breadcrumb sets and five service entities; full dependency audit reports zero findings.
+- Production is unchanged at the recorded baseline commit and deployment. The only remaining task is owner review, any requested refinements, and separate explicit written production approval.
+
+### After owner review
+
+Apply requested refinements on this branch and repeat only the validation affected by the changes. Keep milestone commits and this log current. No merge, production promotion or publication is authorized by a successful preview or test run. If written production approval is later granted, build afresh for the production environment; do not promote this preview-built artifact, whose environment-specific output deliberately includes noindex and disables production analytics.
 
 ## Continuation instructions
 
