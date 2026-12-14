@@ -77,6 +77,9 @@ const nodes: NodeItem[] = [
 export default function VertalisNeuralNetworkAbout() {
   const [activeNode, setActiveNode] = React.useState<string | null>(null);
   const closeTimerRef = React.useRef<number | null>(null);
+  const cardRef = React.useRef<HTMLDivElement>(null);
+  const nodeRefs = React.useRef<Record<string, HTMLAnchorElement | null>>({});
+  const restoringFocusRef = React.useRef(false);
 
   const sideConnectorNodes = ["governance", "investors", "employees", "ip"];
   const center = { x: 50, y: 50 };
@@ -99,7 +102,7 @@ export default function VertalisNeuralNetworkAbout() {
   const handleNodeLeave = React.useCallback(() => {
     clearCloseTimer();
     closeTimerRef.current = window.setTimeout(() => {
-      setActiveNode(null);
+      if (!cardRef.current?.contains(document.activeElement)) setActiveNode(null);
       closeTimerRef.current = null;
     }, 140);
   }, [clearCloseTimer]);
@@ -110,8 +113,19 @@ export default function VertalisNeuralNetworkAbout() {
 
   const handleCardLeave = React.useCallback(() => {
     clearCloseTimer();
-    setActiveNode(null);
+    if (!cardRef.current?.contains(document.activeElement)) setActiveNode(null);
   }, [clearCloseTimer]);
+
+  function handleEscape(event: React.KeyboardEvent<HTMLDivElement>) {
+    if (event.key !== "Escape" || !activeNode) return;
+    event.preventDefault();
+    clearCloseTimer();
+    // Returning focus must not trigger the node's usual focus-to-open behavior.
+    restoringFocusRef.current = true;
+    nodeRefs.current[activeNode]?.focus({ preventScroll: true });
+    restoringFocusRef.current = false;
+    setActiveNode(null);
+  }
 
   const activeNodeData = React.useMemo(
     () => nodes.find((node) => node.id === activeNode) ?? null,
@@ -159,7 +173,7 @@ export default function VertalisNeuralNetworkAbout() {
         </div>
       </div>
 
-      <div className="relative hidden origin-top overflow-hidden rounded-[36px] border border-white/10 bg-[#060608] px-6 py-8 shadow-[0_30px_120px_rgba(0,0,0,0.58)] md:px-10 md:py-10 lg:block">
+      <div onKeyDown={handleEscape} className="relative hidden origin-top overflow-hidden rounded-[36px] border border-white/10 bg-[#060608] px-6 py-8 shadow-[0_30px_120px_rgba(0,0,0,0.58)] md:px-10 md:py-10 lg:block">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_16%_10%,rgba(192,96,32,0.24),transparent_28%),radial-gradient(circle_at_50%_48%,rgba(192,96,32,0.10),transparent_26%),radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.035),transparent_58%),linear-gradient(180deg,rgba(255,255,255,0.03),transparent_32%,transparent_74%,rgba(255,255,255,0.018))]" />
         <div className="absolute inset-0 opacity-[0.055] [background-image:linear-gradient(rgba(255,255,255,0.10)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.10)_1px,transparent_1px)] [background-size:38px_38px]" />
@@ -258,9 +272,10 @@ export default function VertalisNeuralNetworkAbout() {
                 <div className="relative z-10 flex flex-col items-center">
                   <div className="pointer-events-none absolute h-36 w-36 rounded-full bg-[#c06020]/14 blur-2xl transition duration-500 group-hover:scale-125 group-hover:bg-[#c06020]/22 group-focus-within:scale-125 group-focus-within:bg-[#c06020]/24" />
                   <Link
+                    ref={element => { nodeRefs.current[node.id] = element; }}
                     href={`/about/${node.slug}`}
                     aria-label={`${node.label} details`}
-                    onFocus={() => handleNodeEnter(node.id)}
+                    onFocus={() => { if (!restoringFocusRef.current) handleNodeEnter(node.id); }}
                     onBlur={handleNodeLeave}
                     className="relative flex h-[136px] w-[136px] cursor-pointer items-center justify-center rounded-full border border-white/14 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.14),rgba(255,255,255,0.045)_38%,rgba(255,255,255,0.01)_72%,rgba(0,0,0,0.38)_100%)] shadow-[0_18px_40px_rgba(0,0,0,0.42),inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-[10px] transition focus:outline-none focus-visible:border-[#c06020]/55 focus-visible:ring-2 focus-visible:ring-[#c06020]/35 group-hover:border-[#c06020]/45 group-hover:shadow-[0_18px_44px_rgba(192,96,32,0.14),inset_0_1px_0_rgba(255,255,255,0.16)] group-focus-within:border-[#c06020]/55 group-focus-within:shadow-[0_18px_48px_rgba(192,96,32,0.18),inset_0_1px_0_rgba(255,255,255,0.18)]"
                   >
@@ -292,12 +307,20 @@ export default function VertalisNeuralNetworkAbout() {
           })}
 
           <div
+            ref={cardRef}
             className={[
               "absolute left-1/2 top-1/2 z-30 w-[408px] -translate-x-1/2 -translate-y-1/2 rounded-[24px] border border-white/12 bg-[linear-gradient(180deg,rgba(15,15,18,0.985),rgba(9,9,11,0.97))] p-7 shadow-[0_30px_80px_rgba(0,0,0,0.58),inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-xl transition-all duration-300",
               activeNodeData ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0",
             ].join(" ")}
             onMouseEnter={handleCardEnter}
             onMouseLeave={handleCardLeave}
+            onFocus={handleCardEnter}
+            onBlur={event => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                clearCloseTimer();
+                setActiveNode(null);
+              }
+            }}
           >
             {activeNodeData ? (
               <>

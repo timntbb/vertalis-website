@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useRef, useState, type ChangeEvent, type FormEvent } from "react";
+import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { CalendarDays, ChevronDown, MessageSquare } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { siteInfo } from "@/lib/site";
@@ -14,6 +14,7 @@ const BookingCalendar = dynamic(() => import("./BookingCalendar"), {
   loading: () => <div className="flex min-h-80 items-center justify-center rounded-2xl border border-white/10 bg-[#101115]"><p role="status" className="text-base text-neutral-300">Loading available times…</p></div>,
 });
 
+type ConsultationView = "message" | "schedule";
 type FormState = {
   name: string; email: string; phone: string; company: string;
   companyWebsite: string; matterType: string; details: string; website: string;
@@ -28,14 +29,24 @@ const labelClass = "block text-sm font-medium leading-6 text-neutral-200";
 export default function ConsultationClient() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const view = searchParams.get("view") === "message" ? "message" : "schedule";
+  const view: ConsultationView = searchParams.get("view") === "message" ? "message" : "schedule";
   const [form, setForm] = useState<FormState>(initialForm);
   const [submitting, setSubmitting] = useState(false);
   const sending = useRef(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+  const modeButtons = useRef<Record<ConsultationView, HTMLButtonElement | null>>({ message: null, schedule: null });
+  const pendingModeFocus = useRef<ConsultationView | null>(null);
 
-  const chooseView = (nextView: "message" | "schedule") => {
+  useEffect(() => {
+    // Only a control inside a disappearing panel requests this focus transfer.
+    if (pendingModeFocus.current !== view) return;
+    pendingModeFocus.current = null;
+    modeButtons.current[view]?.focus();
+  }, [view]);
+
+  const chooseView = (nextView: ConsultationView, focusSelectedMode = false) => {
+    pendingModeFocus.current = focusSelectedMode ? nextView : null;
     const params = new URLSearchParams(searchParams.toString());
     params.set("view", nextView);
     router.replace(`/consultation?${params.toString()}`, { scroll: false });
@@ -87,11 +98,11 @@ export default function ConsultationClient() {
     <section className="py-9 md:py-12" aria-label="Contact Vertalis">
       <div className="site-container">
         <div role="group" aria-label="Choose how to connect" className="grid max-w-3xl gap-3 sm:grid-cols-2">
-          <button type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}
+          <button ref={element => { modeButtons.current.schedule = element; }} type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}
             className={`${view === "schedule" ? "button-primary" : "button-secondary"} min-h-14`}>
             <CalendarDays aria-hidden="true" className="h-5 w-5 shrink-0" /> Schedule a free consultation
           </button>
-          <button type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}
+          <button ref={element => { modeButtons.current.message = element; }} type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}
             className={`${view === "message" ? "button-primary" : "button-secondary"} min-h-14`}>
             <MessageSquare aria-hidden="true" className="h-5 w-5 shrink-0" /> Send a message
           </button>
@@ -163,7 +174,7 @@ export default function ConsultationClient() {
                 <p className="eyebrow">A conversation first</p>
                 <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white">Prefer to talk it through?</h2>
                 <p className="mt-4 text-base leading-8 text-neutral-300">Use the calendar to choose an available time for a free consultation. You do not need to send this form first.</p>
-                <button type="button" onClick={() => chooseView("schedule")} className="button-secondary mt-6">View available times</button>
+                <button type="button" onClick={() => chooseView("schedule", true)} className="button-secondary mt-6">View available times</button>
                 <p className="mt-6 text-sm leading-7 text-neutral-400">For business contracts, ownership, people, growth, and commercial disputes across Frisco and North Texas.</p>
               </aside>
             </div>
@@ -178,7 +189,7 @@ export default function ConsultationClient() {
                   onClick={() => trackEvent("consultation_click", { source: "consultation" })}>Open calendar in a new tab</a>
               </div>
               <BookingCalendar name={form.name.trim()} email={form.email.trim()} />
-              <p className="mt-5 text-base leading-7 text-neutral-300">Having trouble finding a time? <a href={`mailto:${siteInfo.email}`} className="text-link">Email Tim</a> or <button type="button" onClick={() => chooseView("message")} className="inline-flex min-h-11 items-center text-[#efb184] underline underline-offset-4">send a message</button>.</p>
+              <p className="mt-5 text-base leading-7 text-neutral-300">Having trouble finding a time? <a href={`mailto:${siteInfo.email}`} className="text-link">Email Tim</a> or <button type="button" onClick={() => chooseView("message", true)} className="inline-flex min-h-11 items-center text-[#efb184] underline underline-offset-4">send a message</button>.</p>
             </div>
           )}
         </div>

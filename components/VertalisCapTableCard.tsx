@@ -268,6 +268,7 @@ export default function VertalisCapTableCard() {
   const rafRef = useRef<number | null>(null);
   const currentRef = useRef(0);
   const targetRef = useRef(0);
+  const manualPhaseRef = useRef(false);
 
   const [progress, setProgress] = useState(0);
   const [isActive, setIsActive] = useState(false);
@@ -327,18 +328,29 @@ export default function VertalisCapTableCard() {
   };
 
   const handleMouseEnter = () => {
-    setIsActive(true);
-    animateTo(1);
+    if (!manualPhaseRef.current) {
+      setIsActive(true);
+      animateTo(1);
+    }
   };
 
   const handleMouseLeave = () => {
-    setIsActive(false);
-    animateTo(0);
+    if (!manualPhaseRef.current) {
+      setIsActive(false);
+      animateTo(0);
+    }
 
     if (cardRef.current) {
       cardRef.current.style.transform =
         "rotateX(0deg) rotateY(0deg) translateY(0px) scale(1)";
     }
+  };
+
+  const choosePhase = (after: boolean) => {
+    // An explicit keyboard, pointer, or touch choice takes precedence over hover.
+    manualPhaseRef.current = true;
+    setIsActive(after);
+    animateTo(after ? 1 : 0);
   };
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -524,9 +536,21 @@ export default function VertalisCapTableCard() {
                 className="builder-toggle"
                 onClick={() => setShowBuilder((v) => !v)}
                 type="button"
+                aria-expanded={showBuilder}
               >
                 {showBuilder ? "Hide custom builder" : "Build your own dilution scenario"}
               </button>
+
+              <div className="mode-toggle" role="group" aria-label="Funding round stage">
+                <button className={`mode-btn phase-btn ${!isActive ? "active" : ""}`} type="button"
+                  aria-pressed={!isActive} onClick={() => choosePhase(false)}>
+                  Before
+                </button>
+                <button className={`mode-btn phase-btn ${isActive ? "active" : ""}`} type="button"
+                  aria-pressed={isActive} onClick={() => choosePhase(true)}>
+                  After
+                </button>
+              </div>
 
               <div className="pill accent">
                 <span className="swap">
@@ -542,7 +566,7 @@ export default function VertalisCapTableCard() {
               <div className="pill">
                 <span className="swap">
                   <span className={`before ${isActive ? "hidden" : ""}`}>
-                    Hover to simulate round
+                    Choose before or after
                   </span>
                   <span className={`after ${isActive ? "shown" : ""}`}>
                     Dilution applied
@@ -559,7 +583,7 @@ export default function VertalisCapTableCard() {
                   <div className="builder-title">Custom shareholder builder</div>
                   <div className="builder-sub">
                     Enter the current stock situation, pre-money valuation, and expected
-                    investment. Resting state is pre-money, hover state is post-money.
+                    investment. Use Before and After to compare ownership across the round.
                   </div>
                 </div>
 
@@ -603,10 +627,11 @@ export default function VertalisCapTableCard() {
                 </div>
 
                 <div className="builder-actions">
-                  <div className="mode-toggle" role="tablist" aria-label="Input mode">
+                  <div className="mode-toggle" role="group" aria-label="Input mode">
                     <button
                       className={`mode-btn ${inputMode === "shares" ? "active" : ""}`}
                       type="button"
+                      aria-pressed={inputMode === "shares"}
                       onClick={() => setInputMode("shares")}
                     >
                       Current shares
@@ -614,6 +639,7 @@ export default function VertalisCapTableCard() {
                     <button
                       className={`mode-btn ${inputMode === "equity" ? "active" : ""}`}
                       type="button"
+                      aria-pressed={inputMode === "equity"}
                       onClick={() => setInputMode("equity")}
                     >
                       Equity percentage
@@ -1149,6 +1175,11 @@ export default function VertalisCapTableCard() {
             background: rgba(192, 96, 32, 0.18);
             border-color: rgba(224, 176, 135, 0.22);
             color: #fff4ea;
+          }
+
+          .phase-btn {
+            min-height: 44px;
+            font-size: 14px;
           }
 
           .ghost-btn {

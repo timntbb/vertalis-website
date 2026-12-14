@@ -1,0 +1,4017 @@
+{
+  "summary": {
+    "sitemap_pages": 136,
+    "rendered_pages_checked": 138,
+    "http_routes_checked": 138,
+    "issue_count": 0
+  },
+  "scope": "Built HTML, internal page/file links, fragment targets, metadata uniqueness, landmarks, basic text alternatives and optional local-server GET status. This is not a full browser accessibility or mobile-device audit.",
+  "pages": [
+    {
+      "path": "/",
+      "sitemap": true,
+      "bytes": 93421,
+      "title": [
+        "Frisco Business Attorney for Growing Companies | Vertalis"
+      ],
+      "h1": [
+        "Modern Counsel for Growing Companies."
+      ],
+      "canonical": [
+        "https://vertalislegal.com"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 1,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/tim-nichols",
+      "sitemap": true,
+      "bytes": 64061,
+      "title": [
+        "Tim Nichols | Frisco Business Attorney | Vertalis"
+      ],
+      "h1": [
+        "TimNichols."
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/tim-nichols"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 1,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/founders",
+      "sitemap": true,
+      "bytes": 128087,
+      "title": [
+        "Startup and Founder Legal Counsel in Texas | Vertalis"
+      ],
+      "h1": [
+        "Founders"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/founders"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/governance",
+      "sitemap": true,
+      "bytes": 92971,
+      "title": [
+        "Texas LLC Governance and Operating Agreements | Vertalis"
+      ],
+      "h1": [
+        "Governance"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/governance"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/investors",
+      "sitemap": true,
+      "bytes": 101770,
+      "title": [
+        "Startup Financing and SAFE Counsel | Vertalis"
+      ],
+      "h1": [
+        "Capital Strategy"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/investors"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/employees",
+      "sitemap": true,
+      "bytes": 92598,
+      "title": [
+        "Employment and Contractor Agreements | Vertalis"
+      ],
+      "h1": [
+        "Employees"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/employees"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/about/ip",
+      "sitemap": true,
+      "bytes": 92993,
+      "title": [
+        "Intellectual Property and IP Assignment Counsel | Vertalis"
+      ],
+      "h1": [
+        "Intellectual Property"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/about/ip"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services",
+      "sitemap": true,
+      "bytes": 74230,
+      "title": [
+        "Business Attorney Services in Frisco, TX | Vertalis"
+      ],
+      "h1": [
+        "Business legal services for growing companies."
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/consultation",
+      "sitemap": true,
+      "bytes": 47722,
+      "title": [
+        "Schedule a Free Business Law Consultation | Vertalis Legal Counsel"
+      ],
+      "h1": [
+        "Let\u2019s talk about your business."
+      ],
+      "canonical": [
+        "https://vertalislegal.com/consultation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services/company-ownership",
+      "sitemap": true,
+      "bytes": 76693,
+      "title": [
+        "Business Formation & Ownership Attorney Frisco, TX | Vertalis"
+      ],
+      "h1": [
+        "Business Formation, Ownership & Governance Counsel"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services/company-ownership"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 3,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services/contracts-transactions",
+      "sitemap": true,
+      "bytes": 78625,
+      "title": [
+        "Business Contract Attorney Frisco, TX | Vertalis"
+      ],
+      "h1": [
+        "Business Contracts & Commercial Transactions"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services/contracts-transactions"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 3,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services/people-operations",
+      "sitemap": true,
+      "bytes": 76599,
+      "title": [
+        "Employment & Business Operations Attorney | Vertalis"
+      ],
+      "h1": [
+        "Employment, Contractors & Business Operations Counsel"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services/people-operations"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 3,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services/growth-capital",
+      "sitemap": true,
+      "bytes": 76359,
+      "title": [
+        "Startup Financing & M&A Attorney Frisco, TX | Vertalis"
+      ],
+      "h1": [
+        "Startup Financing, Investment & Strategic Transactions"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services/growth-capital"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 3,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/services/disputes-litigation",
+      "sitemap": true,
+      "bytes": 78544,
+      "title": [
+        "Business Litigation Attorney Frisco, TX | Vertalis"
+      ],
+      "h1": [
+        "Business Disputes & Commercial Litigation"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/services/disputes-litigation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 3,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights",
+      "sitemap": true,
+      "bytes": 158318,
+      "title": [
+        "Vertalis Insights | Practical Legal Guidance for Growing Companies"
+      ],
+      "h1": [
+        "Practical legal insight for growing companies."
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 1,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary",
+      "sitemap": true,
+      "bytes": 478566,
+      "title": [
+        "Business Law Glossary | Vertalis Legal Counsel"
+      ],
+      "h1": [
+        "Business law.In plain English."
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 1,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/terms-of-use",
+      "sitemap": true,
+      "bytes": 90659,
+      "title": [
+        "Privacy / Terms of Use | Vertalis Legal Counsel"
+      ],
+      "h1": [
+        "Privacy / Terms of Use"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/terms-of-use"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/contract-red-flags-texas-business-owners",
+      "sitemap": true,
+      "bytes": 91901,
+      "title": [
+        "10 Contract Red Flags for Texas Business Owners | Vertalis"
+      ],
+      "h1": [
+        "10 Contract Red Flags Every Texas Business Owner Should Recognize"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/contract-red-flags-texas-business-owners"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/texas-llc-operating-agreement-checklist",
+      "sitemap": true,
+      "bytes": 94200,
+      "title": [
+        "Texas LLC Operating Agreement Checklist: 12 Key Provisions"
+      ],
+      "h1": [
+        "12 Things Every Texas LLC Operating Agreement Should Address"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/texas-llc-operating-agreement-checklist"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/first-employee-texas-legal-checklist",
+      "sitemap": true,
+      "bytes": 89665,
+      "title": [
+        "Hiring Your First Employee in Texas: 9 Legal Steps"
+      ],
+      "h1": [
+        "9 Legal Steps to Take Before Hiring Your First Employee in Texas"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/first-employee-texas-legal-checklist"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/business-partnership-falling-apart-texas",
+      "sitemap": true,
+      "bytes": 92312,
+      "title": [
+        "Business Partnership Falling Apart in Texas? 8 Steps"
+      ],
+      "h1": [
+        "8 Steps to Take When a Business Partnership Starts Falling Apart in Texas"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/business-partnership-falling-apart-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/master-services-agreement-drafting",
+      "sitemap": true,
+      "bytes": 88790,
+      "title": [
+        "Master Services Agreement Drafting Guide | Vertalis"
+      ],
+      "h1": [
+        "Master Services Agreement Drafting: Building a Contract That Protects Your Business"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/master-services-agreement-drafting"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/statement-of-work-drafting",
+      "sitemap": true,
+      "bytes": 81876,
+      "title": [
+        "Statement of Work (SOW) Drafting Guide | Vertalis"
+      ],
+      "h1": [
+        "Statement of Work Drafting: Defining Project Scope, Deliverables, and Expectations"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/statement-of-work-drafting"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/customer-order-form-drafting",
+      "sitemap": true,
+      "bytes": 77299,
+      "title": [
+        "Customer Order Form Drafting Guide | Vertalis"
+      ],
+      "h1": [
+        "Customer Order Form Drafting: Defining Services, Pricing, and Customer Commitments"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/customer-order-form-drafting"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/three-contracts-before-your-first-customer",
+      "sitemap": true,
+      "bytes": 84126,
+      "title": [
+        "3 Contracts Before Your First Customer | Vertalis"
+      ],
+      "h1": [
+        "3 Contracts to Understand Before Signing Your First Customer"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/three-contracts-before-your-first-customer"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/post-money-safe-ownership-dilution",
+      "sitemap": true,
+      "bytes": 79996,
+      "title": [
+        "Post-Money SAFEs: Ownership, Dilution, and the Structure Founders Get Wrong | Vertalis Insights"
+      ],
+      "h1": [
+        "Post-Money SAFEs: Ownership, Dilution, and the Structure Founders Get Wrong"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/post-money-safe-ownership-dilution"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/operating-agreement-backbone-of-your-company",
+      "sitemap": true,
+      "bytes": 75038,
+      "title": [
+        "The Operating Agreement: The Backbone of Your Company | Vertalis Insights"
+      ],
+      "h1": [
+        "The Operating Agreement: The Backbone of Your Company"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/operating-agreement-backbone-of-your-company"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/intellectual-property-risks-startups",
+      "sitemap": true,
+      "bytes": 98644,
+      "title": [
+        "Intellectual Property Risks in Startups: Five Ways IP Quietly Breaks a Company | Vertalis Insights"
+      ],
+      "h1": [
+        "Intellectual Property Risks in Startups: Five Ways IP Quietly Breaks a Company"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/intellectual-property-risks-startups"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/llc-vs-c-corp",
+      "sitemap": true,
+      "bytes": 84125,
+      "title": [
+        "LLC vs C-Corp | How to Choose the Right Business Entity for Your Startup"
+      ],
+      "h1": [
+        "LLC vs C-Corp"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/llc-vs-c-corp"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/employee-vs-contractor-structure",
+      "sitemap": true,
+      "bytes": 76517,
+      "title": [
+        "Employee vs. Independent Contractor: Structure, Not Labels | Vertalis Insights"
+      ],
+      "h1": [
+        "Employee vs. Independent Contractor: Structure, Not Labels"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/employee-vs-contractor-structure"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/fractional-general-counsel",
+      "sitemap": true,
+      "bytes": 82318,
+      "title": [
+        "What Exactly Is Fractional General Counsel? | Vertalis Insights"
+      ],
+      "h1": [
+        "What Exactly Is Fractional General Counsel?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/fractional-general-counsel"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/contract-chaos",
+      "sitemap": true,
+      "bytes": 85875,
+      "title": [
+        "Contract Chaos | Vertalis Insights"
+      ],
+      "h1": [
+        "Contract Chaos"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/contract-chaos"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/intellectual-property-employees-ownership-problem",
+      "sitemap": true,
+      "bytes": 93483,
+      "title": [
+        "Intellectual Property, Employees, and the Ownership Problem That Can Kill a Startup | Vertalis Insights"
+      ],
+      "h1": [
+        "Intellectual Property, Employees, and the Ownership Problem That Can Kill a Startup"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/intellectual-property-employees-ownership-problem"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/what-is-vesting-and-why-founders-should-implement-it-early",
+      "sitemap": true,
+      "bytes": 83174,
+      "title": [
+        "What Is Vesting and Why Founders Should Implement It Early | Vertalis Insights"
+      ],
+      "h1": [
+        "What Is Vesting and Why Founders Should Implement It Early"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/what-is-vesting-and-why-founders-should-implement-it-early"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/50-50-founder-equity-splits-hidden-risk-startup-deadlocks",
+      "sitemap": true,
+      "bytes": 96352,
+      "title": [
+        "50/50 LLC Deadlock in Texas: What Happens When Neither Owner Can Decide? | Vertalis Insights"
+      ],
+      "h1": [
+        "50/50 LLC Deadlock in Texas: What Happens When Neither Owner Can Decide?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/50-50-founder-equity-splits-hidden-risk-startup-deadlocks"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/can-a-business-cancel-a-contract-after-signing-it-in-texas",
+      "sitemap": true,
+      "bytes": 91472,
+      "title": [
+        "Can a Business Cancel a Contract After Signing It in Texas? | Vertalis Insights"
+      ],
+      "h1": [
+        "Can a Business Cancel a Contract After Signing It in Texas?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/can-a-business-cancel-a-contract-after-signing-it-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/business-partner-taking-money-from-company-texas",
+      "sitemap": true,
+      "bytes": 92357,
+      "title": [
+        "What Can I Do If My Business Partner Is Taking Money From the Company in Texas? | Vertalis Insights"
+      ],
+      "h1": [
+        "What Can I Do If My Business Partner Is Taking Money From the Company in Texas?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/business-partner-taking-money-from-company-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/what-happens-to-a-texas-llc-when-a-member-dies",
+      "sitemap": true,
+      "bytes": 91398,
+      "title": [
+        "What Happens to a Texas LLC When a Member Dies? | Vertalis Insights"
+      ],
+      "h1": [
+        "What Happens to a Texas LLC When a Member Dies?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/what-happens-to-a-texas-llc-when-a-member-dies"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/what-to-review-before-signing-a-commercial-lease-in-texas",
+      "sitemap": true,
+      "bytes": 94747,
+      "title": [
+        "What Texas Business Owners Should Review Before Signing a Commercial Lease | Vertalis Insights"
+      ],
+      "h1": [
+        "What Texas Business Owners Should Review Before Signing a Commercial Lease"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/what-to-review-before-signing-a-commercial-lease-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/you-paid-a-developer-to-build-your-app",
+      "sitemap": true,
+      "bytes": 90883,
+      "title": [
+        "You Paid a Developer to Build Your App\u2014but Does Your Company Own It? | Vertalis Insights"
+      ],
+      "h1": [
+        "You Paid a Developer to Build Your App\u2014but Does Your Company Own It?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/you-paid-a-developer-to-build-your-app"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/personal-guarantee-for-a-business-loan",
+      "sitemap": true,
+      "bytes": 92635,
+      "title": [
+        "What Happens When You Sign a Personal Guarantee for a Business Loan? | Vertalis Insights"
+      ],
+      "h1": [
+        "What Happens When You Sign a Personal Guarantee for a Business Loan?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/personal-guarantee-for-a-business-loan"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/are-oral-email-and-text-agreements-enforceable-in-texas",
+      "sitemap": true,
+      "bytes": 91746,
+      "title": [
+        "Are Oral, Email, and Text Agreements Enforceable in Texas? | Vertalis Insights"
+      ],
+      "h1": [
+        "Are Oral, Email, and Text Agreements Enforceable in Texas?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/are-oral-email-and-text-agreements-enforceable-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/when-can-a-texas-llc-owner-be-held-personally-liable",
+      "sitemap": true,
+      "bytes": 94445,
+      "title": [
+        "When Can a Texas LLC Owner Be Held Personally Liable? | Vertalis Insights"
+      ],
+      "h1": [
+        "When Can a Texas LLC Owner Be Held Personally Liable?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/when-can-a-texas-llc-owner-be-held-personally-liable"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/can-a-business-get-out-of-a-commercial-lease-in-texas",
+      "sitemap": true,
+      "bytes": 93431,
+      "title": [
+        "Can a Business Get Out of a Commercial Lease in Texas? | Vertalis Insights"
+      ],
+      "h1": [
+        "Can a Business Get Out of a Commercial Lease in Texas?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/can-a-business-get-out-of-a-commercial-lease-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/client-wont-pay-invoice-texas",
+      "sitemap": true,
+      "bytes": 94763,
+      "title": [
+        "A Client Won't Pay Your Invoice in Texas\u2014What Can Your Business Do? | Vertalis Insights"
+      ],
+      "h1": [
+        "A Client Won't Pay Your Invoice in Texas\u2014What Can Your Business Do?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/client-wont-pay-invoice-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/can-my-business-partner-make-decisions-without-me",
+      "sitemap": true,
+      "bytes": 96687,
+      "title": [
+        "Can My Business Partner Make Decisions Without Me? | Vertalis Insights"
+      ],
+      "h1": [
+        "Can My Business Partner Make Decisions Without Me?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/can-my-business-partner-make-decisions-without-me"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/how-can-a-member-leave-a-texas-llc",
+      "sitemap": true,
+      "bytes": 95553,
+      "title": [
+        "How Can a Member Leave a Texas LLC\u2014and Can They Force a Buyout? | Vertalis Insights"
+      ],
+      "h1": [
+        "How Can a Member Leave a Texas LLC\u2014and Can They Force a Buyout?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/how-can-a-member-leave-a-texas-llc"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/can-my-business-partner-force-me-out-of-a-texas-llc",
+      "sitemap": true,
+      "bytes": 93304,
+      "title": [
+        "Can My Business Partner Force Me Out of a Texas LLC? | Vertalis Insights"
+      ],
+      "h1": [
+        "Can My Business Partner Force Me Out of a Texas LLC?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/can-my-business-partner-force-me-out-of-a-texas-llc"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/how-to-remove-a-member-from-a-texas-llc",
+      "sitemap": true,
+      "bytes": 97810,
+      "title": [
+        "How to Remove a Member From a Texas LLC\u2014Even If They Refuse to Leave | Vertalis Insights"
+      ],
+      "h1": [
+        "How to Remove a Member From a Texas LLC\u2014Even If They Refuse to Leave"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/how-to-remove-a-member-from-a-texas-llc"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/what-is-a-series-llc-in-texas",
+      "sitemap": true,
+      "bytes": 99857,
+      "title": [
+        "Texas Series LLC: How It Works, Benefits, and When to Use One"
+      ],
+      "h1": [
+        "What Is a Series LLC in Texas, and When Does It Make Sense?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/what-is-a-series-llc-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/series-llc-vs-separate-llcs-in-texas",
+      "sitemap": true,
+      "bytes": 88299,
+      "title": [
+        "Series LLC vs. Separate LLCs in Texas | Vertalis Legal Counsel"
+      ],
+      "h1": [
+        "Should I Use a Series LLC or Separate LLCs for Multiple Properties in Texas?"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/series-llc-vs-separate-llcs-in-texas"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/insights/veteran-owned-business-texas-legal-guide",
+      "sitemap": true,
+      "bytes": 88110,
+      "title": [
+        "Veteran-Owned Business Lawyer Texas | Legal Guide for Veteran Entrepreneurs"
+      ],
+      "h1": [
+        "Veteran-Owned Businesses in Texas: Building the Legal Foundation Behind the Business"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/insights/veteran-owned-business-texas-legal-guide"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/arbitration",
+      "sitemap": true,
+      "bytes": 61556,
+      "title": [
+        "Arbitration: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Arbitration"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/arbitration"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/authority-to-bind-a-company",
+      "sitemap": true,
+      "bytes": 65778,
+      "title": [
+        "Authority to Bind a Company: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Authority to Bind a Company"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/authority-to-bind-a-company"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/breach-of-contract",
+      "sitemap": true,
+      "bytes": 63517,
+      "title": [
+        "Breach of Contract: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Breach of Contract"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/breach-of-contract"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/buy-sell-agreement",
+      "sitemap": true,
+      "bytes": 61908,
+      "title": [
+        "Buy-Sell Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Buy-Sell Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/buy-sell-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/buyout",
+      "sitemap": true,
+      "bytes": 66438,
+      "title": [
+        "Buyout: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Buyout"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/buyout"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/c-corporation",
+      "sitemap": true,
+      "bytes": 63547,
+      "title": [
+        "C Corporation: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "C Corporation"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/c-corporation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/cap-table",
+      "sitemap": true,
+      "bytes": 61882,
+      "title": [
+        "Cap Table: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Cap Table"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/cap-table"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/capital-contribution",
+      "sitemap": true,
+      "bytes": 62163,
+      "title": [
+        "Capital Contribution: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Capital Contribution"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/capital-contribution"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/certificate-of-formation",
+      "sitemap": true,
+      "bytes": 62596,
+      "title": [
+        "Certificate of Formation: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Certificate of Formation"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/certificate-of-formation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/collateral",
+      "sitemap": true,
+      "bytes": 62985,
+      "title": [
+        "Collateral: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Collateral"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/collateral"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/commercial-lease",
+      "sitemap": true,
+      "bytes": 65140,
+      "title": [
+        "Commercial Lease: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Commercial Lease"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/commercial-lease"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/commingling",
+      "sitemap": true,
+      "bytes": 61791,
+      "title": [
+        "Commingling: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Commingling"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/commingling"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/confidentiality-agreement",
+      "sitemap": true,
+      "bytes": 62760,
+      "title": [
+        "Confidentiality Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Confidentiality Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/confidentiality-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/contract-formation",
+      "sitemap": true,
+      "bytes": 65290,
+      "title": [
+        "Contract Formation: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Contract Formation"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/contract-formation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/contract-modification",
+      "sitemap": true,
+      "bytes": 65186,
+      "title": [
+        "Contract Modification: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Contract Modification"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/contract-modification"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/contract-renewal",
+      "sitemap": true,
+      "bytes": 61894,
+      "title": [
+        "Contract Renewal: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Contract Renewal"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/contract-renewal"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/contract-termination",
+      "sitemap": true,
+      "bytes": 66146,
+      "title": [
+        "Contract Termination: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Contract Termination"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/contract-termination"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/copyright",
+      "sitemap": true,
+      "bytes": 61670,
+      "title": [
+        "Copyright: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Copyright"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/copyright"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/cure-period",
+      "sitemap": true,
+      "bytes": 61866,
+      "title": [
+        "Cure Period: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Cure Period"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/cure-period"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/customer-order-form",
+      "sitemap": true,
+      "bytes": 62297,
+      "title": [
+        "Customer Order Form: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Customer Order Form"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/customer-order-form"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/deadlock",
+      "sitemap": true,
+      "bytes": 62277,
+      "title": [
+        "Deadlock: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Deadlock"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/deadlock"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/demand-letter",
+      "sitemap": true,
+      "bytes": 63924,
+      "title": [
+        "Demand Letter: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Demand Letter"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/demand-letter"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/dilution",
+      "sitemap": true,
+      "bytes": 61559,
+      "title": [
+        "Dilution: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Dilution"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/dilution"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/direct-vs-derivative-claims",
+      "sitemap": true,
+      "bytes": 65719,
+      "title": [
+        "Direct vs. Derivative Claims: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Direct vs. Derivative Claims"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/direct-vs-derivative-claims"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/disregarded-entity",
+      "sitemap": true,
+      "bytes": 63891,
+      "title": [
+        "Disregarded Entity: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Disregarded Entity"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/disregarded-entity"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/distribution",
+      "sitemap": true,
+      "bytes": 62021,
+      "title": [
+        "Distribution: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Distribution"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/distribution"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/due-diligence",
+      "sitemap": true,
+      "bytes": 62040,
+      "title": [
+        "Due Diligence: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Due Diligence"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/due-diligence"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/electronic-signature",
+      "sitemap": true,
+      "bytes": 62244,
+      "title": [
+        "Electronic Signature: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Electronic Signature"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/electronic-signature"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/employment-agreement",
+      "sitemap": true,
+      "bytes": 62296,
+      "title": [
+        "Employment Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Employment Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/employment-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/entity-conversion",
+      "sitemap": true,
+      "bytes": 61954,
+      "title": [
+        "Entity Conversion: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Entity Conversion"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/entity-conversion"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/fiduciary-duty",
+      "sitemap": true,
+      "bytes": 62294,
+      "title": [
+        "Fiduciary Duty: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Fiduciary Duty"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/fiduciary-duty"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/force-majeure",
+      "sitemap": true,
+      "bytes": 62161,
+      "title": [
+        "Force Majeure: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Force Majeure"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/force-majeure"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/founder-agreement",
+      "sitemap": true,
+      "bytes": 62252,
+      "title": [
+        "Founder Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Founder Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/founder-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/fractional-general-counsel",
+      "sitemap": true,
+      "bytes": 65646,
+      "title": [
+        "Fractional General Counsel: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Fractional General Counsel"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/fractional-general-counsel"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/fraudulent-inducement",
+      "sitemap": true,
+      "bytes": 62213,
+      "title": [
+        "Fraudulent Inducement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Fraudulent Inducement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/fraudulent-inducement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/governing-law",
+      "sitemap": true,
+      "bytes": 61554,
+      "title": [
+        "Governing Law: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Governing Law"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/governing-law"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/ip-assignment",
+      "sitemap": true,
+      "bytes": 68381,
+      "title": [
+        "IP Assignment: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "IP Assignment"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/ip-assignment"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/incorporation-by-reference-and-order-of-precedence",
+      "sitemap": true,
+      "bytes": 65908,
+      "title": [
+        "Incorporation by Reference & Order of Precedence: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Incorporation by Reference & Order of Precedence"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/incorporation-by-reference-and-order-of-precedence"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/indemnification",
+      "sitemap": true,
+      "bytes": 61887,
+      "title": [
+        "Indemnification: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Indemnification"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/indemnification"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/independent-contractor",
+      "sitemap": true,
+      "bytes": 62199,
+      "title": [
+        "Independent Contractor: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Independent Contractor"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/independent-contractor"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/inspection-rights",
+      "sitemap": true,
+      "bytes": 62395,
+      "title": [
+        "Inspection Rights: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Inspection Rights"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/inspection-rights"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/judicial-winding-up",
+      "sitemap": true,
+      "bytes": 62026,
+      "title": [
+        "Judicial Winding Up: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Judicial Winding Up"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/judicial-winding-up"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/lease-assignment",
+      "sitemap": true,
+      "bytes": 61796,
+      "title": [
+        "Lease Assignment: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Lease Assignment"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/lease-assignment"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/lease-surrender",
+      "sitemap": true,
+      "bytes": 61818,
+      "title": [
+        "Lease Surrender: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Lease Surrender"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/lease-surrender"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/limitation-of-liability",
+      "sitemap": true,
+      "bytes": 62335,
+      "title": [
+        "Limitation of Liability: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Limitation of Liability"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/limitation-of-liability"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/limited-liability-company",
+      "sitemap": true,
+      "bytes": 64740,
+      "title": [
+        "Limited Liability Company: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Limited Liability Company"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/limited-liability-company"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/liquidated-damages",
+      "sitemap": true,
+      "bytes": 61986,
+      "title": [
+        "Liquidated Damages: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Liquidated Damages"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/liquidated-damages"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/master-services-agreement",
+      "sitemap": true,
+      "bytes": 64983,
+      "title": [
+        "Master Services Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Master Services Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/master-services-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/mediation",
+      "sitemap": true,
+      "bytes": 63162,
+      "title": [
+        "Mediation: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Mediation"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/mediation"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/member-expulsion",
+      "sitemap": true,
+      "bytes": 61945,
+      "title": [
+        "Member Expulsion: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Member Expulsion"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/member-expulsion"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/member-withdrawal",
+      "sitemap": true,
+      "bytes": 61831,
+      "title": [
+        "Member Withdrawal: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Member Withdrawal"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/member-withdrawal"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/llc-management-structure",
+      "sitemap": true,
+      "bytes": 65575,
+      "title": [
+        "Member-Managed vs. Manager-Managed LLC: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Member-Managed vs. Manager-Managed LLC"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/llc-management-structure"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/membership-interest",
+      "sitemap": true,
+      "bytes": 67154,
+      "title": [
+        "Membership Interest: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Membership Interest"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/membership-interest"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/open-source-license",
+      "sitemap": true,
+      "bytes": 62126,
+      "title": [
+        "Open-Source License: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Open-Source License"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/open-source-license"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/operating-agreement",
+      "sitemap": true,
+      "bytes": 62388,
+      "title": [
+        "Operating Agreement: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Operating Agreement"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/operating-agreement"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/option-pool",
+      "sitemap": true,
+      "bytes": 61618,
+      "title": [
+        "Option Pool: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Option Pool"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/option-pool"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/payment-terms",
+      "sitemap": true,
+      "bytes": 63261,
+      "title": [
+        "Payment Terms: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Payment Terms"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/payment-terms"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/personal-guarantee",
+      "sitemap": true,
+      "bytes": 69270,
+      "title": [
+        "Personal Guarantee: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Personal Guarantee"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/personal-guarantee"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/piercing-the-corporate-veil",
+      "sitemap": true,
+      "bytes": 65141,
+      "title": [
+        "Piercing the Corporate Veil: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Piercing the Corporate Veil"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/piercing-the-corporate-veil"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/priced-round",
+      "sitemap": true,
+      "bytes": 63951,
+      "title": [
+        "Priced Round: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Priced Round"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/priced-round"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/pro-rata-rights",
+      "sitemap": true,
+      "bytes": 61875,
+      "title": [
+        "Pro Rata Rights: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Pro Rata Rights"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/pro-rata-rights"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/related-party-transaction",
+      "sitemap": true,
+      "bytes": 62711,
+      "title": [
+        "Related-Party Transaction: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Related-Party Transaction"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/related-party-transaction"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/release",
+      "sitemap": true,
+      "bytes": 61357,
+      "title": [
+        "Release: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Release"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/release"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/rescission",
+      "sitemap": true,
+      "bytes": 61789,
+      "title": [
+        "Rescission: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Rescission"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/rescission"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/reserved-matters",
+      "sitemap": true,
+      "bytes": 61989,
+      "title": [
+        "Reserved Matters: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Reserved Matters"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/reserved-matters"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/restrictive-covenant",
+      "sitemap": true,
+      "bytes": 62407,
+      "title": [
+        "Restrictive Covenant: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Restrictive Covenant"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/restrictive-covenant"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/right-of-first-refusal",
+      "sitemap": true,
+      "bytes": 62323,
+      "title": [
+        "Right of First Refusal: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Right of First Refusal"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/right-of-first-refusal"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/safe",
+      "sitemap": true,
+      "bytes": 64665,
+      "title": [
+        "SAFE: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "SAFE"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/safe"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/scope-creep",
+      "sitemap": true,
+      "bytes": 61822,
+      "title": [
+        "Scope Creep: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Scope Creep"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/scope-creep"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/series-llc",
+      "sitemap": true,
+      "bytes": 65852,
+      "title": [
+        "Series LLC: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Series LLC"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/series-llc"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/statement-of-work",
+      "sitemap": true,
+      "bytes": 66443,
+      "title": [
+        "Statement of Work: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Statement of Work"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/statement-of-work"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/statute-of-frauds",
+      "sitemap": true,
+      "bytes": 63542,
+      "title": [
+        "Statute of Frauds: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Statute of Frauds"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/statute-of-frauds"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/statute-of-limitations",
+      "sitemap": true,
+      "bytes": 62084,
+      "title": [
+        "Statute of Limitations: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Statute of Limitations"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/statute-of-limitations"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/sublease",
+      "sitemap": true,
+      "bytes": 61669,
+      "title": [
+        "Sublease: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Sublease"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/sublease"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/texas-franchise-tax",
+      "sitemap": true,
+      "bytes": 63912,
+      "title": [
+        "Texas Franchise Tax: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Texas Franchise Tax"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/texas-franchise-tax"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/transfer-restrictions",
+      "sitemap": true,
+      "bytes": 62356,
+      "title": [
+        "Transfer Restrictions: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Transfer Restrictions"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/transfer-restrictions"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/triple-net-lease",
+      "sitemap": true,
+      "bytes": 63853,
+      "title": [
+        "Triple-Net Lease: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Triple-Net Lease"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/triple-net-lease"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/valuation-cap",
+      "sitemap": true,
+      "bytes": 61850,
+      "title": [
+        "Valuation Cap: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Valuation Cap"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/valuation-cap"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/vesting",
+      "sitemap": true,
+      "bytes": 64080,
+      "title": [
+        "Vesting: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Vesting"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/vesting"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/vesting-acceleration",
+      "sitemap": true,
+      "bytes": 67976,
+      "title": [
+        "Vesting Acceleration: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Vesting Acceleration"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/vesting-acceleration"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/vetcert",
+      "sitemap": true,
+      "bytes": 66853,
+      "title": [
+        "VetCert: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "VetCert"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/vetcert"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/voting-rights",
+      "sitemap": true,
+      "bytes": 64929,
+      "title": [
+        "Voting Rights: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Voting Rights"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/voting-rights"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/work-made-for-hire",
+      "sitemap": true,
+      "bytes": 62174,
+      "title": [
+        "Work Made for Hire: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Work Made for Hire"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/work-made-for-hire"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/glossary/worker-misclassification",
+      "sitemap": true,
+      "bytes": 65934,
+      "title": [
+        "Worker Misclassification: Definition | Vertalis Glossary"
+      ],
+      "h1": [
+        "Worker Misclassification"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/glossary/worker-misclassification"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 2,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/connect",
+      "sitemap": false,
+      "bytes": 51580,
+      "title": [
+        "Tim Nichols | Vertalis Legal Counsel"
+      ],
+      "h1": [
+        "Tim Nichols"
+      ],
+      "canonical": [
+        "https://vertalislegal.com/connect"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    },
+    {
+      "path": "/_not-found",
+      "sitemap": false,
+      "bytes": 45553,
+      "title": [
+        "Frisco Business Attorney for Growing Companies | Vertalis"
+      ],
+      "h1": [
+        "Let\u2019s find the right starting point."
+      ],
+      "canonical": [
+        "https://vertalislegal.com"
+      ],
+      "robots": [
+        "noindex",
+        "noindex, nofollow"
+      ],
+      "schema_count": 0,
+      "h1_count": 1,
+      "main_count": 1,
+      "site_header_count": 1,
+      "footer_count": 1,
+      "skip_link_count": 1
+    }
+  ],
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/tim-nichols",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/founders",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/governance",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/investors",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/employees",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/about/ip",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/consultation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services/company-ownership",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services/contracts-transactions",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services/people-operations",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services/growth-capital",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/services/disputes-litigation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/terms-of-use",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/contract-red-flags-texas-business-owners",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/texas-llc-operating-agreement-checklist",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/first-employee-texas-legal-checklist",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/business-partnership-falling-apart-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/master-services-agreement-drafting",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/statement-of-work-drafting",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/customer-order-form-drafting",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/three-contracts-before-your-first-customer",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/post-money-safe-ownership-dilution",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/operating-agreement-backbone-of-your-company",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/intellectual-property-risks-startups",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/llc-vs-c-corp",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/employee-vs-contractor-structure",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/fractional-general-counsel",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/contract-chaos",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/intellectual-property-employees-ownership-problem",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/what-is-vesting-and-why-founders-should-implement-it-early",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/50-50-founder-equity-splits-hidden-risk-startup-deadlocks",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/can-a-business-cancel-a-contract-after-signing-it-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/business-partner-taking-money-from-company-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/what-happens-to-a-texas-llc-when-a-member-dies",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/what-to-review-before-signing-a-commercial-lease-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/you-paid-a-developer-to-build-your-app",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/personal-guarantee-for-a-business-loan",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/are-oral-email-and-text-agreements-enforceable-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/when-can-a-texas-llc-owner-be-held-personally-liable",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/can-a-business-get-out-of-a-commercial-lease-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/client-wont-pay-invoice-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/can-my-business-partner-make-decisions-without-me",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/how-can-a-member-leave-a-texas-llc",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/can-my-business-partner-force-me-out-of-a-texas-llc",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/how-to-remove-a-member-from-a-texas-llc",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/what-is-a-series-llc-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/series-llc-vs-separate-llcs-in-texas",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/insights/veteran-owned-business-texas-legal-guide",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/arbitration",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/authority-to-bind-a-company",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/breach-of-contract",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/buy-sell-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/buyout",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/c-corporation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/cap-table",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/capital-contribution",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/certificate-of-formation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/collateral",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/commercial-lease",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/commingling",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/confidentiality-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/contract-formation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/contract-modification",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/contract-renewal",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/contract-termination",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/copyright",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/cure-period",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/customer-order-form",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/deadlock",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/demand-letter",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/dilution",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/direct-vs-derivative-claims",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/disregarded-entity",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/distribution",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/due-diligence",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/electronic-signature",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/employment-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/entity-conversion",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/fiduciary-duty",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/force-majeure",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/founder-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/fractional-general-counsel",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/fraudulent-inducement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/governing-law",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/ip-assignment",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/incorporation-by-reference-and-order-of-precedence",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/indemnification",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/independent-contractor",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/inspection-rights",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/judicial-winding-up",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/lease-assignment",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/lease-surrender",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/limitation-of-liability",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/limited-liability-company",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/liquidated-damages",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/master-services-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/mediation",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/member-expulsion",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/member-withdrawal",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/llc-management-structure",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/membership-interest",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/open-source-license",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/operating-agreement",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/option-pool",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/payment-terms",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/personal-guarantee",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/piercing-the-corporate-veil",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/priced-round",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/pro-rata-rights",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/related-party-transaction",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/release",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/rescission",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/reserved-matters",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/restrictive-covenant",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/right-of-first-refusal",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/safe",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/scope-creep",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/series-llc",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/statement-of-work",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/statute-of-frauds",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/statute-of-limitations",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/sublease",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/texas-franchise-tax",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/transfer-restrictions",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/triple-net-lease",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/valuation-cap",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/vesting",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/vesting-acceleration",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/vetcert",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/voting-rights",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/work-made-for-hire",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/glossary/worker-misclassification",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/connect",
+      "status": 200,
+      "expected": 200,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/renovation-qa-missing-page",
+      "status": 404,
+      "expected": 404,
+      "x_robots_tag": "noindex, nofollow, noarchive"
+    }
+  ],
+  "issues": []
+}

@@ -133,6 +133,12 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 ### Phase 6
 
 - Started independent, read-only reviews of completed homepage/conversion/navigation; service/About/content templates; and API/SEO/preview safeguards. Review assignments cross the implementation scopes to provide a fresh assessment.
+- Independent technical review passed the API boundaries, preview/production isolation, canonical/schema relationships and dependency consistency. All 136 Markdown exports and IndexNow fingerprints matched the rendered source in a separate in-memory comparison; no private/API/Connect export found.
+- Independent content review checked all 35 Insights and 84 glossary terms without missing relationships or duplicate term section IDs. Services, About/Tim and content templates received a scoped source pass.
+- Addressed fresh audit findings: keyboard-operable and announced Before/After model controls; correct input-mode group semantics; readable related-glossary heading contrast; preserved focus when consultation panels change; retained focus in founder-diagram popups with Escape dismissal; restored native Enter/Space activation on the retained arcade's Start/Resume buttons. Existing legal content, model calculations and brand assets remain intact.
+- The first hosted Phase 5 build (`dpl_AdjF82v1BTRKBZWaJPE23VizghTB`) compiled successfully but failed in the post-build exporter because the native Vercel adapter uses a different rendered-output layout. Fixed the exporter to recognize `.next/output/config.json`, read the static sitemap and canonical HTML/fallbacks there, and mirror only its managed Markdown/LLM/IndexNow outputs into the adapter's static directory. Ordinary local builds still use `.next/server/app`. Missing hosted sources fail explicitly rather than using stale local files. Authored assets, platform routing and function bundles remain untouched. Exact format verified against the [official adapter source](https://github.com/nextjs/adapter-vercel/blob/main/packages/adapter/src/index.ts) and [output handling](https://github.com/nextjs/adapter-vercel/blob/main/packages/adapter/src/outputs.ts).
+- All seven offline export regression tests pass (`npm run test:ai`): local/hosted parity and fingerprints, root paths, safe obsolete-file cleanup, handwritten-file protection, missing sources, confined HTML fallbacks and canonical mismatch rejection. All 64 JavaScript tests and full ESLint pass. Final preview build, 136-page SEO gate, TypeScript and whitespace checks pass; hosted verification follows.
+- Fresh final built/HTTP audit: 138 rendered pages and 138 GET routes, zero issues. Evidence: `renovation/final-audit.json`. No real form submissions, subscriptions or bookings were made.
 - Final browser review, comparison screenshots and unchanged-production checks are in progress. Real mobile-device rendering and end-to-end email delivery are explicitly outside completed validation; the available browser has no viewport control and QA sends no real client inquiries.
 
 ## Commit milestones
@@ -141,7 +147,8 @@ Additional live/code audit findings, baseline measurements and screenshot paths 
 - Phase 2: `a5d924f05191c12f9fb4949ef366a54fb5c1eec3` — shared design system, navigation, accessible page shell.
 - Phase 3: `e66369f15f9bdeb9fdb9c51f851a8cafdc70e59f` — homepage conversion paths and consultation flow.
 - Phase 4: `f3d48a37029517dc46af72fda648ce793d3ddde5` — service templates, content discovery and reading experience.
-- Phase 5: this milestone — technical, API and dependency cleanup.
+- Phase 5: `e36cb7b1d00aeaf57642b3a4462d77fef35c0a8b` — technical, API and dependency cleanup.
+- Phase 6: in progress — independent audit corrections, hosted-output compatibility and final preview evidence.
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 

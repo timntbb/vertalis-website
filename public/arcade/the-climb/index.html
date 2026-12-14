@@ -515,6 +515,8 @@ function frame(ts){if(!lastTime)lastTime=ts;accumulator+=Math.min(50,ts-lastTime
 // Input focus deliberately restricted to the game surface / its controls.
 function focused(){return document.activeElement===stage||stage.contains(document.activeElement)}
 function keydown(e){const code=e.code;if(!focused())return;
+  // Preserve native keyboard activation of Start, Try Again and Resume buttons.
+  if((code==='Enter'||code==='Space')&&document.activeElement?.closest('button'))return;
   if(['ArrowLeft','ArrowRight','ArrowUp','Space','KeyA','KeyD','KeyW','KeyP','Escape','Enter','KeyR'].includes(code))e.preventDefault();
   if(code==='ArrowLeft'||code==='KeyA')keys.left=true;if(code==='ArrowRight'||code==='KeyD')keys.right=true;if(code==='Space'||code==='ArrowUp'||code==='KeyW')keys.jump=true;
   if((code==='KeyP'||code==='Escape')&&!e.repeat)pause();

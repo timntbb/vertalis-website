@@ -24,6 +24,8 @@ function consultation(deliver = async () => ({ ok: true, json: async () => ({ su
   const hooks = [];
   const requests = [];
   const events = [];
+  const effects = [];
+  const focusEvents = [];
   let cursor = 0;
   let tree;
   let query = "view=message";
@@ -38,7 +40,18 @@ function consultation(deliver = async () => ({ ok: true, json: async () => ({ su
   }
   const imports = {
     "react/jsx-runtime": { jsx, jsxs: jsx, Fragment: "Fragment" },
-    react: { useState, useRef: initial => useState(() => ({ current: initial }))[0] },
+    react: {
+      useState,
+      useRef: initial => useState(() => ({ current: initial }))[0],
+      useEffect: (effect, dependencies) => {
+        const index = cursor++;
+        const previous = hooks[index];
+        if (!previous || dependencies.some((value, index) => !Object.is(value, previous[index]))) {
+          hooks[index] = dependencies;
+          effects.push(effect);
+        }
+      },
+    },
     "next/dynamic": { __esModule: true, default: () => "BookingCalendar" },
     "next/link": { __esModule: true, default: "Link" },
     "next/navigation": {
@@ -65,6 +78,12 @@ function consultation(deliver = async () => ({ ok: true, json: async () => ({ su
   function render() {
     cursor = 0;
     tree = context.exports.default();
+    for (const node of nodes()) {
+      if (typeof node.props.ref === "function") {
+        node.props.ref({ focus: () => focusEvents.push(text(node).trim()) });
+      }
+    }
+    for (const effect of effects.splice(0)) effect();
   }
   function nodes() {
     function visit(node) {
@@ -87,6 +106,7 @@ function consultation(deliver = async () => ({ ok: true, json: async () => ({ su
   const api = {
     requests,
     events,
+    focusEvents,
     render,
     find,
     nodes,
@@ -102,6 +122,13 @@ function consultation(deliver = async () => ({ ok: true, json: async () => ({ su
     fill(values) {
       for (const [name, value] of Object.entries(values)) api.change(name, value);
     },
+    activate(label) {
+      find(node => node.type === "button" && text(node).trim() === label).props.onClick();
+    },
+    navigate(nextQuery) {
+      query = nextQuery;
+      render();
+    },
   };
   render();
   return api;
@@ -112,6 +139,30 @@ const valid = {
   company: "  Example Company  ", phone: "  555-0100  ", companyWebsite: " https://example.test ",
   matterType: "Contracts & Transactions",
 };
+
+test("panel mode switches restore focus after navigation without moving focus on initial load, top controls, or history navigation", () => {
+  const ui = consultation();
+  assert.deepEqual(ui.focusEvents, []);
+
+  ui.activate("View available times");
+  assert.deepEqual(ui.focusEvents, [], "Focus waits until the selected view renders");
+  ui.render();
+  assert.deepEqual(ui.focusEvents, ["Schedule a free consultation"]);
+
+  ui.activate("send a message");
+  assert.equal(ui.focusEvents.length, 1);
+  ui.render();
+  assert.deepEqual(ui.focusEvents, ["Schedule a free consultation", "Send a message"]);
+
+  ui.activate("Schedule a free consultation");
+  ui.render();
+  ui.navigate("view=message");
+  ui.navigate("view=schedule");
+  ui.activate("Send a message");
+  ui.render();
+  assert.equal(ui.focusEvents.length, 2, "Persistent controls and browser navigation keep their normal focus behavior");
+  assert.equal(ui.requests.length, 0);
+});
 
 test("renders native required, email, URL, and length constraints without bypass flags", () => {
   const ui = consultation();
