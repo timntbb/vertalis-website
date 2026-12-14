@@ -3,7 +3,7 @@
 ## Status and authorization
 
 - Started: December 13, 2026 (America/Chicago).
-- Status: **The technical/UI baseline is complete. A substantially expanded Lovable visual study is complete and ready for owner review; its design has not yet been integrated into the Next.js website. Production approval remains pending.**
+- Status: **The technical/UI baseline is complete. The owner approved the Lovable aesthetic. Sitewide Next.js integration is in progress, with Insights required as a standalone destination. Production approval remains pending.**
 - Repository: `timntbb/vertalis-website`.
 - Dedicated branch: `renovation/vertalis-2026-12`.
 - Production baseline: `6b28fa131298eeb0be8ada92c1099104ffd777c1` on `main`.
@@ -24,8 +24,8 @@
 | 4 — Services and content discovery | Cohesive service templates, useful service-to-Insight links, article navigation/reading experience, glossary and About-page consistency. Preserve existing URLs and substantive legal content. | Service/Insight/glossary page samples; search/filter controls; headings and internal links. | Complete |
 | 5 — Technical and SEO cleanup | Remove verified unused code; reduce unnecessary client dependencies; improve animation cost; verify titles/canonicals/social data/schema/sitemap/AI content and production-only IndexNow. | Production-equivalent and preview build checks; existing analytics tests; content and metadata audits. | Complete |
 | 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | Complete |
-| 7 — Expanded visual direction | Develop a substantially stronger brand-led design using Lovable for an isolated, unpublished visual study. Preserve the actual logos and original charcoal/copper palette. Keep the attorney portrait in a supporting About context. | Inspect the concrete prototype, interactions, links, accessibility behavior and non-indexing controls; record owner feedback. | Prototype complete; owner review pending |
-| 8 — Visual implementation | Bring the selected visual components and design into the existing Next.js renovation branch, retaining the completed technical work and established content. | Build/type/lint checks and focused page, navigation, interaction and responsive review at meaningful milestones. | Pending |
+| 7 — Expanded visual direction | Develop a substantially stronger brand-led design using Lovable for an isolated, unpublished visual study. Preserve the actual logos and original charcoal/copper palette. Keep the attorney portrait in a supporting About context. | Inspect the concrete prototype, interactions, links, accessibility behavior and non-indexing controls; record owner feedback. | Approved by owner |
+| 8 — Visual implementation | Bring the selected visual components and design into the existing Next.js renovation branch, retaining the completed technical work and established content. | Build/type/lint checks and focused page, navigation, interaction and responsive review at meaningful milestones. | In progress |
 | 9 — Renovated visual audit and Vercel preview | Audit the completed visual renovation afresh, resolve deficiencies, and provide new representative before/after screenshots and a protected, non-indexed Vercel preview. | Full relevant functional/SEO checks, visual review, preview controls, and unchanged production verification. | Pending |
 
 Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
@@ -209,3 +209,12 @@ Apply requested refinements on this branch and repeat only the validation affect
 4. Use the recorded Vercel project/team and a preview target only. Preserve authentication protection and non-indexing measures.
 5. Update this document with exact tests, observed results, remaining tasks and any preview URL before pausing.
 6. Never interpret approval of a routine phase or successful QA as permission to publish. Production requires separate explicit written user approval.
+
+
+### Phase 8A — Approved design foundation
+
+- Owner approved the Lovable aesthetic and explicitly requested it across every page. Insights must be its own page, not an extension/feed on the homepage. This approves visual implementation on the renovation branch; production approval remains withheld.
+- Ported the original approved architectural asset into `public/design/structure.webp`, byte-identical SHA-256 `ab9315479237ce2d42aa20742e1124d5c7d640fef7d999435f626025eac42248`, 1440 x 1152, 262,712 bytes. No asset regeneration or external asset dependency.
+- Shared foundation: DM Sans plus restrained Instrument Serif italic accents; original logo/copper retained; deeper copper actions, fine rules, squarer panels, wider editorial gutters and a reusable interior PageHero. Header/footer and consultation surfaces adopt the same system while retaining working navigation and form behavior.
+- Gate: focused ESLint passed for the shared shell, PageHero and consultation changes. All 16 existing consultation behavior tests passed, including required fields, confirmed delivery, errors/retry, concurrent-submit guards and focus behavior. No real messages or bookings sent.
+- Remaining Phase 8 work: homepage, five practices/service index, About, Insights hub/articles, glossary and utility templates; then integrated build/content/SEO/browser review and a new protected Vercel preview.

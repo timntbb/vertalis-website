@@ -1,6 +1,6 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, Instrument_Serif, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 import { Header } from "@/components/SiteHeader";
@@ -9,8 +9,15 @@ import "./globals.css";
 
 const isProduction = process.env.VERCEL_ENV === "production";
 
-const geistSans = Geist({
+const geistSans = DM_Sans({
   variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const displaySerif = Instrument_Serif({
+  variable: "--font-display",
+  weight: "400",
+  style: "italic",
   subsets: ["latin"],
 });
 
@@ -68,7 +75,7 @@ export default function RootLayout({
         </>}
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} pt-[76px] antialiased lg:pt-[84px]`}
+        className={`${geistSans.variable} ${geistMono.variable} ${displaySerif.variable} pt-[76px] antialiased lg:pt-[84px]`}
       >
         {isProduction && <AnalyticsEvents />}
         <a href="#main-content" className="skip-link">Skip to main content</a>

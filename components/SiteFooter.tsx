@@ -43,7 +43,7 @@ function FooterLinks({ title, links, className = "" }: FooterLinksProps) {
           <li key={href}>
             <Link
               href={href}
-              className="inline-flex min-h-9 items-center rounded-sm py-1 text-sm leading-6 text-neutral-300 transition-colors hover:text-[#f3d2b7]"
+              className="inline-flex min-h-9 items-center rounded-sm py-1 text-sm leading-6 text-neutral-300 transition-colors hover:text-[#e88d47]"
             >
               {label}
             </Link>
@@ -56,8 +56,8 @@ function FooterLinks({ title, links, className = "" }: FooterLinksProps) {
 
 export default function SiteFooter() {
   return (
-    <footer className="border-t border-white/10 bg-[#0a0a0c] text-neutral-300">
-      <div className="site-container py-12 sm:py-14">
+    <footer className="site-footer border-t border-white/10 bg-[#0a0a0c] text-neutral-300">
+      <div className="site-container py-14 sm:py-20">
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 lg:grid-cols-[1.35fr_1.1fr_0.9fr_0.85fr] lg:gap-x-10">
           <div className="col-span-2 lg:col-span-1">
             <Link
@@ -76,7 +76,7 @@ export default function SiteFooter() {
                 <VertalisWord
                   as="span"
                   className="block text-3xl font-semibold leading-none tracking-tight"
-                  style={{ color: "#df9865", textShadow: "none" }}
+                  style={{ color: "#c06020", textShadow: "none" }}
                 />
                 <span className="mt-2 block text-sm tracking-[0.1em] text-neutral-300">
                   Legal Counsel, PLLC
@@ -100,7 +100,7 @@ export default function SiteFooter() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-9 items-center rounded-sm text-sm text-neutral-300 transition-colors hover:text-[#f3d2b7]"
+                  className="inline-flex min-h-9 items-center rounded-sm text-sm text-neutral-300 transition-colors hover:text-[#e88d47]"
                 >
                   {label}
                   <span className="sr-only"> (opens in a new tab)</span>
@@ -124,7 +124,7 @@ export default function SiteFooter() {
             </p>
             <Link
               href="/terms-of-use"
-              className="inline-flex min-h-9 items-center self-start rounded-sm text-sm text-neutral-300 transition-colors hover:text-[#f3d2b7]"
+              className="inline-flex min-h-9 items-center self-start rounded-sm text-sm text-neutral-300 transition-colors hover:text-[#e88d47]"
             >
               Privacy / Terms of Use
             </Link>

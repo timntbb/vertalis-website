@@ -55,13 +55,13 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
   }, []);
 
   if (unavailable) {
-    return <div role="status" className="rounded-2xl border border-white/15 bg-[#111216] p-6 text-base leading-8 text-neutral-300">The embedded calendar is unavailable. Please use the direct calendar link above, email Tim, or switch to “Send a message.”</div>;
+    return <div role="status" className="rounded-md border border-white/15 bg-[#111216] p-6 text-base leading-8 text-neutral-300">The embedded calendar is unavailable. Please use the direct calendar link above, email Tim, or switch to “Send a message.”</div>;
   }
 
   return (
     <div>
-      {slow && !ready && <p role="status" className="mb-4 rounded-xl border border-[#c06020]/35 bg-[#c06020]/10 px-4 py-3 text-sm leading-6 text-neutral-200">The calendar is taking longer to load. You can use the direct calendar link above or send a message instead.</p>}
-      <div className="relative min-h-[760px] overflow-hidden rounded-2xl border border-white/[0.12] bg-[#0b0b0d]" aria-label="Consultation booking calendar">
+      {slow && !ready && <p role="status" className="mb-4 rounded-md border border-[#c06020]/35 bg-[#c06020]/10 px-4 py-3 text-sm leading-6 text-neutral-200">The calendar is taking longer to load. You can use the direct calendar link above or send a message instead.</p>}
+      <div className="relative min-h-[760px] overflow-hidden rounded-md border border-white/[0.12] bg-[#0b0b0d]" aria-label="Consultation booking calendar">
         {!ready && <p role="status" className="pointer-events-none absolute inset-x-4 top-10 text-center text-base text-neutral-300">Loading available times…</p>}
         <Cal namespace="legal-consultation" calLink="vertalislc/legal-consultation"
           style={{ width: "100%", height: "760px", overflow: "auto" }}

@@ -35,9 +35,9 @@ type NavigationItems = ReadonlyArray<readonly [string, string]>;
 const contactHref = "/consultation?view=message";
 const bookingHref = "/consultation?view=schedule";
 
-const navLinkClass = "inline-flex min-h-11 items-center rounded-lg px-2.5 text-sm font-medium transition-colors hover:text-[#efb184] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#efb184]";
-const submenuLinkClass = "flex min-h-11 items-center rounded-lg px-3.5 py-2.5 text-sm leading-6 transition-colors hover:bg-white/[0.06] hover:text-[#efb184] focus-visible:bg-white/[0.06] focus-visible:outline-2 focus-visible:outline-[#efb184]";
-const toggleClass = "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-neutral-300 transition-colors hover:bg-white/[0.06] hover:text-[#efb184] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#efb184]";
+const navLinkClass = "inline-flex min-h-11 items-center rounded-md px-2.5 text-sm font-medium transition-colors hover:text-[#e88d47] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e88d47]";
+const submenuLinkClass = "flex min-h-11 items-center rounded-md px-3.5 py-2.5 text-sm leading-6 transition-colors hover:bg-white/[0.06] hover:text-[#e88d47] focus-visible:bg-white/[0.06] focus-visible:outline-2 focus-visible:outline-[#e88d47]";
+const toggleClass = "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-neutral-300 transition-colors hover:bg-white/[0.06] hover:text-[#e88d47] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e88d47]";
 
 function HeaderContent({ pathname }: { pathname: string }) {
   const [desktopOpen, setDesktopOpen] = useState<Disclosure | null>(null);
@@ -113,7 +113,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
     return items.map(([label, href]) => (
       <li key={href}>
         <Link href={href} onClick={closeNavigation} aria-current={pathname === href ? "page" : undefined}
-          className={`${submenuLinkClass} ${active(href) ? "bg-white/[0.05] text-[#efb184]" : "text-neutral-300"} ${mobile ? "pl-5" : ""}`}>
+          className={`${submenuLinkClass} ${active(href) ? "bg-white/[0.05] text-[#e88d47]" : "text-neutral-300"} ${mobile ? "pl-5" : ""}`}>
           {label}
         </Link>
       </li>
@@ -132,18 +132,18 @@ function HeaderContent({ pathname }: { pathname: string }) {
         }}>
         <div className="flex items-center">
           {href && <Link href={href} onClick={closeNavigation} aria-current={pathname === href ? "page" : undefined}
-            className={`${navLinkClass} pr-0.5 ${selected ? "text-[#efb184]" : "text-neutral-200"}`}>{label}</Link>}
+            className={`${navLinkClass} pr-0.5 ${selected ? "text-[#e88d47]" : "text-neutral-200"}`}>{label}</Link>}
           <button type="button" ref={element => { desktopToggles.current[id] = element; }}
             onClick={() => setDesktopOpen(expanded ? null : id)}
             aria-label={href ? `${expanded ? "Close" : "Show"} ${id === "resources" ? "resource" : "service"} links` : undefined}
             aria-expanded={expanded} aria-controls={`desktop-${id}-links`}
-            className={href ? toggleClass : `${navLinkClass} gap-2 ${selected || expanded ? "text-[#efb184]" : "text-neutral-200"}`}>
+            className={href ? toggleClass : `${navLinkClass} gap-2 ${selected || expanded ? "text-[#e88d47]" : "text-neutral-200"}`}>
             {!href && label}
             <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${expanded ? "rotate-180" : ""}`} />
           </button>
         </div>
         <div id={`desktop-${id}-links`} hidden={!expanded} className="absolute left-0 top-full z-50 w-[290px] pt-3">
-          <ul className="max-h-[calc(100dvh-120px)] overflow-y-auto overscroll-contain rounded-2xl border border-white/[0.13] bg-[#111115] p-2 shadow-[0_18px_50px_rgba(0,0,0,0.45)]" aria-label={`${label} links`}>
+          <ul className="max-h-[calc(100dvh-120px)] overflow-y-auto overscroll-contain rounded-md border border-white/[0.13] bg-[#111115] p-2 shadow-[0_18px_50px_rgba(0,0,0,0.45)]" aria-label={`${label} links`}>
             {navigationLinks(items)}
           </ul>
         </div>
@@ -156,10 +156,10 @@ function HeaderContent({ pathname }: { pathname: string }) {
       onBlur={event => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) closeNavigation();
       }}
-      className="site-header fixed inset-x-0 top-0 z-50 h-[76px] border-b border-white/[0.09] bg-[#0a0a0c]/95 shadow-[0_4px_24px_rgba(0,0,0,0.18)] backdrop-blur-xl lg:h-[84px]">
+      className="site-header fixed inset-x-0 top-0 z-50 h-[76px] border-b border-white/[0.09] bg-[#0a0a0c]/95 shadow-[0_4px_24px_rgba(0,0,0,0.18)] backdrop-blur-md lg:h-[84px]">
       <div className="site-container flex h-full items-center justify-between gap-4">
         <Link href="/" onClick={closeNavigation} aria-label="Vertalis Legal Counsel home"
-          className="flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#efb184] lg:gap-3">
+          className="flex shrink-0 items-center gap-2.5 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#e88d47] lg:gap-3">
           <Image src="/logo.png" alt="" width={58} height={58} priority sizes="58px"
             className="h-[50px] w-[50px] object-contain lg:h-[58px] lg:w-[58px]" />
           <div className="leading-tight">
@@ -175,8 +175,8 @@ function HeaderContent({ pathname }: { pathname: string }) {
           <Link href={contactHref} onClick={closeNavigation} className={`${navLinkClass} text-neutral-200`}>Contact</Link>
         </nav>
         <div ref={desktopBooking} className="hidden shrink-0 lg:block">
-          <Link href={bookingHref} onClick={closeNavigation} className="button-primary px-5 text-sm">
-            Free consultation
+          <Link href={bookingHref} onClick={closeNavigation} className="button-primary header-booking px-5 text-sm">
+            Book a consultation <span aria-hidden="true">↗</span>
           </Link>
         </div>
         <button ref={mobileToggle} type="button" onClick={() => {
@@ -194,7 +194,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
         <div className="site-container py-5">
           <nav aria-label="Mobile navigation">
             <Link href="/" onClick={closeNavigation} className={`${submenuLinkClass} text-neutral-300`}>Home</Link>
-            <div className="my-1 rounded-xl border border-white/10">
+            <div className="my-1 rounded-md border border-white/10">
               <div className="flex items-center justify-between">
                 <Link href="/services" onClick={closeNavigation} className={`${submenuLinkClass} flex-1 font-medium text-white`}>Services</Link>
                 <button ref={element => { mobileToggles.current.services = element; }} type="button"
@@ -205,7 +205,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
               </div>
               <ul id="mobile-service-links" hidden={mobileSection !== "services"} className="border-t border-white/[0.07] p-1.5">{navigationLinks(services, true)}</ul>
             </div>
-            <div className="my-1 rounded-xl border border-white/10">
+            <div className="my-1 rounded-md border border-white/10">
               <button ref={element => { mobileToggles.current.about = element; }} type="button"
                 onClick={() => setMobileSection(current => current === "about" ? null : "about")}
                 aria-expanded={mobileSection === "about"} aria-controls="mobile-about-links"
