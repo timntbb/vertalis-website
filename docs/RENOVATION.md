@@ -3,7 +3,7 @@
 ## Status and authorization
 
 - Started: December 13, 2026 (America/Chicago).
-- Status: **The technical/UI baseline is complete. The owner approved the Lovable aesthetic. Sitewide Next.js integration is implemented. The final independent audit and updated protected preview are in progress; Insights is now a standalone destination. Production approval remains pending.**
+- Status: **The technical/UI baseline is complete. The owner approved the Lovable aesthetic. Sitewide visual integration and the tool-supported final audit are complete. The protected Vercel preview is ready for owner review; Insights is a standalone destination. Final-site mobile-device testing remains unverified, as documented below. Production approval remains pending.**
 - Repository: `timntbb/vertalis-website`.
 - Dedicated branch: `renovation/vertalis-2026-12`.
 - Production baseline: `6b28fa131298eeb0be8ada92c1099104ffd777c1` on `main`.
@@ -13,6 +13,13 @@
 - **Production approval is NOT granted.** Do not merge to `main`, publish to the production domain, promote a deployment, or change production deployment settings. Tests passing are not deployment authorization. Only a Vercel preview is authorized.
 - Keep preview pages out of search engines. Preserve the existing Vercel authentication protection. Apply noindex headers across HTML and static content, robots exclusions, and preview metadata. Do not send preview pageviews to production analytics.
 - Do not send real contact requests, subscriptions, or booking confirmations during automated QA. Test interface states with mocked requests/providers and separately verify integration configuration without exposing secrets.
+
+## Current visual preview
+
+- [Open the final architectural preview](https://vertalis-website-330pnpy9r-timntbbs-projects.vercel.app) · [Standalone Insights](https://vertalis-website-330pnpy9r-timntbbs-projects.vercel.app/insights).
+- Final application revision: `8fd0136fd9baa7c0321b64346526518028461684`; Vercel deployment `dpl_Cyo9pWGXSCfqTgkKoXHSX6JoSu9g`, READY.
+- [Before-and-after gallery](renovation/VISUAL_COMPARISON.md) · [Final visual QA and limitations](renovation/VISUAL_QA.md) · [Hosted evidence](renovation/visual-hosted-audit.json).
+- Temporary review-access links are provided privately in chat. Existing Vercel protection and layered noindex controls remain enabled.
 
 ## Phased plan and review gates
 
@@ -26,7 +33,7 @@
 | 6 — Fresh audit and final preview | Independently re-audit the renovated result, resolve observed deficiencies, create/verify Vercel preview, capture comparisons, and provide review instructions. | Route crawl, desktop/keyboard checks, mobile source review, accessibility checks, noindex verification, ready preview deployment, production unchanged. | Complete |
 | 7 — Expanded visual direction | Develop a substantially stronger brand-led design using Lovable for an isolated, unpublished visual study. Preserve the actual logos and original charcoal/copper palette. Keep the attorney portrait in a supporting About context. | Inspect the concrete prototype, interactions, links, accessibility behavior and non-indexing controls; record owner feedback. | Approved by owner |
 | 8 — Visual implementation | Bring the selected visual components and design into the existing Next.js renovation branch, retaining the completed technical work and established content. | Build/type/lint checks and focused page, navigation, interaction and responsive review at meaningful milestones. | Complete |
-| 9 — Renovated visual audit and Vercel preview | Audit the completed visual renovation afresh, resolve deficiencies, and provide new representative before/after screenshots and a protected, non-indexed Vercel preview. | Full relevant functional/SEO checks, visual review, preview controls, and unchanged production verification. | In progress |
+| 9 — Renovated visual audit and Vercel preview | Audit the completed visual renovation afresh, resolve deficiencies, and provide new representative before/after screenshots and a protected, non-indexed Vercel preview. | Full relevant functional/SEO checks, visual review, preview controls, and unchanged production verification. | Complete within documented tool limits |
 
 Each phase is committed separately after its validation gate. Later fixes may be additional clearly named commits. Record observations and limits instead of claiming unperformed tests.
 
@@ -187,7 +194,7 @@ Verified findings, measurements and screenshots are recorded below and in the li
 
 The Git history is authoritative. Milestones are synchronized using the authenticated GitHub connector because this execution environment does not have Git CLI write authentication; source trees are verified identical before advancing the dedicated branch.
 
-## Final audit and preview
+## Baseline audit and preview (before the expanded visual design)
 
 - Preview: [open the tested deployment](https://vertalis-website-hoxvo5o76-timntbbs-projects.vercel.app).
 - Exact implementation commit: `949cfbdae5918cd198fe92c53ce4a023f4a90156`.
@@ -242,3 +249,13 @@ Apply requested refinements on this branch and repeat only the validation affect
 - Root browser verified the actual architectural homepage/art loading, no homepage portrait or Insights feed, pause/resume control, keyboard practice selection and query/route synchronization, service detail navigation, and standalone Insights destination. Search for `operating agreement` returned three results and survived reload; Employees filter returned two results. The employee/contractor article displays Employees and links People & Operations. Article contents jumped below the header with the reading rail at 112px. Glossary search/disclosure/full-term navigation and the cream definition/About panels rendered correctly.
 - Live navigation exposed a fixed-header overlap: after a route transition, the main began at viewport 0 and breadcrumbs at 68px, behind the 84px fixed header. Added a responsive header-height token and matching main scroll margin so route scrolling can account for the fixed header. Build/types, SEO and whitespace checks pass; hosted regression verification is next.
 - Root captures remain desktop 1348 x 926, matching the baseline capture size. This browser has no viewport control. Do not represent mobile source/harness checks or the earlier Lovable prototype's mobile screenshots as mobile testing of the final Next.js implementation. The additional external Lovable QA request did not execute; project history confirmed no new QA run.
+
+
+### Phase 9 completion
+
+- Final application milestone: `8fd0136fd9baa7c0321b64346526518028461684`. The new preview reached READY with the correct branch/commit. Root verified the header-clearance correction on a real hub-to-article transition: main top 84px, breadcrumbs approximately 152px, scrollY 0. Existing contents anchors remain unobscured.
+- Final desktop checks also verified skip-link focus, sticky Insights/topic reading rails, consultation required-field focus and mode switching, live Cal.com calendar loading, all four biography photographs, Connect required-email focus, legal/404 presentation and recovery, and the SAFE model's before/after interaction with separately styled prose. No site console errors observed; extension noise excluded.
+- Hosted checks pass for HTML, Insights, robots, Markdown, llms directory, manifest and 404. All sampled responses carry noindex/nofollow/noarchive; robots disallows all paths; no production GA loader. All 136 hosted generated-content fingerprints match the final build.
+- Captured six final desktop screenshots at 1348 x 926, including three before/after pairs and the standalone Insights library/article template. See the new visual comparison and QA documents linked above.
+- Final read-only verification confirms main remains `6b28fa131298eeb0be8ada92c1099104ffd777c1`, production domains remain on `dpl_G5VxnRvsrK1jXERxJhKw529cM46s`, and Vercel authentication protection is unchanged.
+- Current remaining work: owner exploration/refinements and separate production approval. Final-site mobile-device testing remains a disclosed validation limitation; no live delivery, full accessibility certification or measured SEO/conversion gain is claimed. No production merge, promotion, publication or settings change has occurred.
