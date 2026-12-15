@@ -368,3 +368,9 @@ Apply requested refinements on this branch and repeat only the validation affect
 - a52d52c9b92fe70d27eeb2c2af8980a604efd54d gives all five Explore practice links a copper button, separated arrow and visible keyboard focus. Buttons span the panel’s inner width on phones up to 600px. Existing destinations and artwork preserved.
 - [Protected preview](https://vertalis-website-mkqexxlcg-timntbbs-projects.vercel.app/#services) (dpl_A2KAiv6hGSK5t7d61DygWHJR9fXU) reached READY. Verified protection, noindex and no GA loader on homepage and Company & Ownership. Production unchanged at 6b28fa131298eeb0be8ada92c1099104ffd777c1.
 - Build, lint, 76 tests, SEO checks and 163 local routes passed. Local Chromium verified each destination and nine points per button at 320, 360, 390, 768, 801, 1001, 1024 and 1440px. Corner clicks opened Disputes & Litigation at each width. Physical devices untested.
+
+## Phase 27 — Selected Google reviews
+
+- 1230abd5f990cc9c7765db6a2e49d822591c0af1 adds four owner-supplied five-star reviews between Approach and Consultation. Original wording and contributor links retained. Grant’s review expands after two sentences. Two columns stack on phones. No Google API, aggregate rating, widget or review schema.
+- [Protected preview](https://vertalis-website-2jgk6tok9-timntbbs-projects.vercel.app/#reviews) (dpl_B5jzJUwfmYrC5dBH5G9s9EMBNovE) reached READY. Verified four names, noindex, preview authentication settings and no GA loader. Production unchanged at 6b28fa131298eeb0be8ada92c1099104ffd777c1.
+- Build, lint, 76 tests, SEO checks and 163 local routes passed. Chromium checked links against supplied IDs, ratings, keyboard expansion, click collapse and horizontal fit at eight widths from 320 to 1440px. Physical devices untested. Confirm reviewer permission for named reuse before publication.
