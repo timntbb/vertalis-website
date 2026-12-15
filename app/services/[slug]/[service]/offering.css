@@ -67,10 +67,6 @@
   font-weight: 500;
 }
 .offering-consult:hover { text-decoration: underline; text-underline-offset: .3em; }
-.offering-questions {
-  border-top: 1px solid var(--border);
-  background: linear-gradient(115deg, #c060200d, transparent 60%);
-}
 .offering-answers {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

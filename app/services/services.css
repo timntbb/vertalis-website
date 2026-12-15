@@ -16,13 +16,16 @@
   outline-offset: 3px;
 }
 .service-opening {
+  isolation: isolate;
+  overflow: clip;
   border-block: 1px solid var(--border);
   background: linear-gradient(90deg, #0a0a0cd9, var(--background) 50%), url("/design/structure.webp") left center / 55% auto no-repeat;
 }
 .service-spread {
   display: grid;
   grid-template-columns: minmax(0, .93fr) minmax(0, 1.25fr);
-  gap: clamp(2rem,6vw,6rem);
+  --spread-gap: clamp(2rem,6vw,6rem);
+  gap: var(--spread-gap);
   align-items: start;
 }
 .services-page .service-opening .page-content { padding-block: clamp(2.25rem, 4.5vw, 4.75rem); }
@@ -96,14 +99,14 @@
 .practice-context li::marker { color: var(--accent-light); }
 .practice-context li + li { margin-top: .5rem; }
 .practice-context a, .practice-reading .text-link, #common-needs > a { margin-top: .75rem; }
-.services-page .practice-reading { padding-top: .5rem; }
+
 .services-invitation { border-block: 1px solid var(--border); background: linear-gradient(105deg,#c0602017,transparent), var(--surface); }
 .services-callout { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
 .services-callout h2, .services-heading { font-size: clamp(1.55rem,2.3vw,2.25rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
 .services-heading { margin-block: .9rem; }
 .services-callout p { margin-top: .55rem; }
 @media (max-width: 860px) {
-  .service-spread { grid-template-columns: minmax(0,1fr); gap: 1.65rem; }
+  .service-spread { grid-template-columns: minmax(0,1fr); --spread-gap: 1.65rem; }
   .services-page .service-opening .page-content { padding-block: 1.65rem; }
   .service-opening { background-size: auto, 100% auto; background-position: center, center top; }
   .service-intro h1 { margin-block: .8rem; font-size: clamp(1.95rem,6vw,2.5rem); }
@@ -118,4 +121,64 @@
 @media (max-width: 480px) {
   .service-actions .text-link { display: none; }
   .service-actions .button-primary, .services-callout .button-primary { width: 100%; }
+}
+
+/* The opening keeps its existing grid and gutters. The paper extends to the
+   edge of the screen, including when a longer answer expands the column. */
+.service-opening .service-spread > section,
+.services-page .practice-reading,
+.services-page .offering-questions {
+  color-scheme: light;
+  --paper: #f5f2ef;
+  --muted: #504b46;
+  --accent: #ac501d;
+  --accent-light: #914013;
+  --border: #cfc6bc;
+  color: #1b1b1d;
+}
+.service-opening .service-spread > section {
+  position: relative;
+}
+.service-opening .service-spread > section::before {
+  content: "";
+  position: absolute;
+  inset: -100vh -100vw -100vh calc(var(--spread-gap) / -2);
+  z-index: -1;
+  pointer-events: none;
+  background: var(--paper);
+  border-left: 1px solid #bf764b;
+}
+.services-page .practice-reading,
+.services-page .offering-questions {
+  background: var(--paper);
+  border-block: 1px solid var(--border);
+}
+.services-page .practice-reading {
+  box-shadow: 0 0 0 100vmax var(--paper);
+  clip-path: inset(0 -100vmax);
+}
+.services-page :is(.practice-reading, #common-needs) .text-link:hover {
+  color: #642b0b;
+}
+.services-page :is(.practice-reading, .offering-questions) h2 {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.9rem, 2.65vw, 2.65rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  text-transform: none;
+  color: #1b1b1d;
+}
+.services-page :is(.practice-reading, .offering-questions) h2::before {
+  flex-basis: 1.75rem;
+}
+.practice-directory summary:hover .practice-mark,
+.practice-directory details[open] .practice-mark { color: #70310d; }
+@media (max-width: 860px) {
+  .service-opening .service-spread { gap: calc(2 * var(--spread-gap)); }
+  .service-opening .service-spread > section::before {
+    inset: calc(-1 * var(--spread-gap)) -100vw -100vh;
+    border-left: 0;
+    border-top: 1px solid #bf764b;
+  }
 }
