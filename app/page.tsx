@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import ArchitecturalScene from "@/components/home/ArchitecturalScene";
+import Skyline from "@/components/home/skyline/Skyline";
 import PracticeExplorer, { type HomePractice } from "@/components/home/PracticeExplorer";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
 import { practices } from "./services/data";
@@ -66,15 +66,12 @@ export default function Home() {
       <JsonLd data={buildOrganizationSchema()} />
 
       <section id="top" aria-labelledby="home-title" className={styles.hero}>
-        <ArchitecturalScene />
         <div className={`${styles.wrap} ${styles.intro}`}>
           <p className={styles.kicker}>Frisco · North Texas</p>
           <h1 id="home-title" className={styles.title}>
             Modern Counsel
             <br />
-            <em>for</em> Growing
-            <br />
-            Companies<span>.</span>
+            <em>for</em> Growing Companies<span>.</span>
           </h1>
           <p className={styles.summary}>
             Practical legal guidance for Texas business owners. Contracts, ownership, growth,
@@ -87,6 +84,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
+        <Skyline />
       </section>
 
       <section id="services" aria-labelledby="home-services-title" className={`${styles.block} ${styles.services}`}>
