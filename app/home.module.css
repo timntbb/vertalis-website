@@ -334,7 +334,31 @@
 .detail ul { list-style: none; margin: 0; padding: 0; }
 .detail li { margin: 6px 0; color: var(--home-muted); }
 .detail li::before { content: "—"; margin-right: 10px; color: var(--home-primary); }
-.detail .textLink,
+.practiceButton {
+  justify-content: center;
+  min-height: 50px;
+  margin-top: 20px;
+  padding: 12px 18px;
+  gap: 14px;
+  border-color: #d77c40;
+  background: linear-gradient(115deg, #ad4a0d, #91370b);
+  color: white;
+  box-shadow: inset 0 1px #ffffff24, 0 4px 16px #a54d171f;
+}
+.practiceButton svg {
+  box-sizing: content-box;
+  padding-left: 12px;
+  border-left: 1px solid #ffffff55;
+}
+.home .practiceButton:is(:hover, :focus-visible) {
+  background: #813207;
+  border-color: #ffc59a;
+  color: white;
+}
+@media (max-width: 1100px) {
+  .practiceButton { padding-inline: 12px; gap: 9px; }
+}
+
 .editorial .textLink { margin-top: 26px; }
 
 .layers {
@@ -484,7 +508,9 @@
   .practiceSummary { gap: 12px; }
   .practiceSummary svg { width: 20px; height: 20px; }
   .detail { padding: 20px 14px; }
-  .detailCopy { max-width: 76%; }
+  .detailCopy { max-width: 100%; width: 100%; }
+  .detailCopy > :is(p, ul) { max-width: 76%; }
+  .practiceButton { width: 100%; }
   .detail li,
   .detail p { font-size: 14px; }
   .layers { right: -3%; width: 31%; top: 30%; }
@@ -497,7 +523,7 @@
 @media (max-width: 359px) {
   .actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .actions a { font-size: 14px; }
-  .detailCopy { max-width: 100%; }
+  .detailCopy > :is(p, ul) { max-width: 100%; }
   .layers { opacity: 0.25; }
 }
 

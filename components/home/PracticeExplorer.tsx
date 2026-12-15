@@ -50,7 +50,7 @@ function PracticeDetail({ practice, index, showArtwork }: { practice: HomePracti
         <ul>
           {practice.examples.map((example) => <li key={example}>{example}</li>)}
         </ul>
-        <Link href={`/services/${practice.slug}`} className={styles.textLink}>
+        <Link href={`/services/${practice.slug}`} className={`${styles.book} ${styles.practiceButton}`} aria-label={`Explore practice: ${practice.title}`}>
           Explore practice <ArrowUpRight aria-hidden="true" />
         </Link>
       </div>
