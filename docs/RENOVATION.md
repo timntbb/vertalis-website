@@ -374,3 +374,8 @@ Apply requested refinements on this branch and repeat only the validation affect
 - 1230abd5f990cc9c7765db6a2e49d822591c0af1 adds four owner-supplied five-star reviews between Approach and Consultation. Original wording and contributor links retained. Grant’s review expands after two sentences. Two columns stack on phones. No Google API, aggregate rating, widget or review schema.
 - [Protected preview](https://vertalis-website-2jgk6tok9-timntbbs-projects.vercel.app/#reviews) (dpl_B5jzJUwfmYrC5dBH5G9s9EMBNovE) reached READY. Verified four names, noindex, preview authentication settings and no GA loader. Production unchanged at 6b28fa131298eeb0be8ada92c1099104ffd777c1.
 - Build, lint, 76 tests, SEO checks and 163 local routes passed. Chromium checked links against supplied IDs, ratings, keyboard expansion, click collapse and horizontal fit at eight widths from 320 to 1440px. Physical devices untested. Confirm reviewer permission for named reuse before publication.
+
+## Phase 28 — Reviews heading
+
+- fc49ef4c6c3f690417f94477ec89c900babd206d replaces both introductory lines with “What others have to say about Vertalis.” and balances the heading on smaller screens. All reviews remain unchanged.
+- [Protected preview](https://vertalis-website-2idz54w98-timntbbs-projects.vercel.app/#reviews) (dpl_LxxF8nYcsiTPepHcgvqfb3kFe9rs) verified with the new heading, noindex and no GA loader. Build and component lint passed. Chromium verified heading, links, ratings, disclosure and fit at eight widths from 320 to 1440px. Physical devices remain untested.
