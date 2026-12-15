@@ -1,7 +1,6 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import PracticeArtwork from "@/components/PracticeArtwork";
-import PageHero from "@/components/PageHero";
+import ServiceIntro from "../ServiceIntro";
 import { ArrowUpRight } from "lucide-react";
 import "../services.css";
 import Link from "next/link";
@@ -91,92 +90,43 @@ export default async function PracticePage({ params }: PageProps) {
           <li aria-current="page">{practice.title}</li>
         </ol>
       </nav>
-      <PageHero eyebrow="Vertalis / How we help" title={practice.h1} description={<p>{practice.intro}</p>} className="service-detail-hero">
-        <div className="flex flex-wrap gap-4">
-          <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
-          <a href="#common-matters" className="button-secondary">Explore common matters</a>
+      <div className="service-opening">
+        <div className="page-content service-spread">
+          <ServiceIntro title={practice.h1} description={practice.intro} practice={practice} />
+          <section id="common-matters" aria-label="Common matters" className="service-matters">
+            {practice.matters.map(matter => (
+              <Link href={`/services/${slug}/${matter.slug}`} key={matter.slug}>
+                <div><h2>{matter.title}</h2><p>{matter.description}</p></div>
+                <ArrowUpRight aria-hidden="true" />
+              </Link>
+            ))}
+          </section>
         </div>
-      </PageHero>
-
-      <div className="service-section-nav">
-        <nav aria-label="On this page" className="site-container">
-          <a href="#common-matters">Common matters</a>
-          <a href="#situations">When to seek counsel</a>
-          <a href="#approach">Our approach</a>
-          <a href="#related-insights">Related Insights</a>
-        </nav>
       </div>
-
-      <section id="common-matters" className="page-content" aria-labelledby="common-matters-heading">
-        <div className="service-introduction">
-          <div>
-            <p className="section-kicker">Common matters</p>
-            <h2 id="common-matters-heading" className="services-heading">{practice.seoH2}</h2>
-            <p className="services-copy">Practical legal guidance built around the decisions, obligations, and relationships that keep your business moving.</p>
-          </div>
-          <div className="service-practice-art" aria-hidden="true"><PracticeArtwork slug={practice.slug} variant="hero" /></div>
-        </div>
-        <div className="service-matters">
-          {practice.matters.map((matter, index) => (
-            <Link href={`/services/${slug}/${matter.slug}`} key={matter.slug} className="service-matter">
-              <span className="service-matter__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-              <h3>{matter.title} <ArrowUpRight className="inline text-[#e88d47]" aria-hidden="true" /></h3>
-              <p>{matter.description}</p>
-            </Link>
-          ))}
-        </div>
+      <div className="page-content service-spread practice-context">
+        <section id="situations">
+          <h2 className="section-kicker">When to call</h2>
+          <ul>{practice.situations.map(situation => <li key={situation}>{situation}</li>)}</ul>
+        </section>
+        <section id="approach">
+          <h2 className="section-kicker">Our approach</h2>
+          <p>{practice.approach}</p>
+          <Link className="text-link" href="/consultation?view=schedule">Discuss your situation <ArrowUpRight size={17} aria-hidden="true" /></Link>
+        </section>
+      </div>
+      <section id="related-insights" className="page-content practice-reading">
+        <h2 className="section-kicker">Related Insights</h2>
+        {relatedInsights.map(insight => (
+          <Link key={insight.slug} href={`/insights/${insight.slug}`}>
+            {insight.title} <ArrowUpRight aria-hidden="true" />
+          </Link>
+        ))}
+        <Link href="/insights" className="text-link">All Insights</Link>
       </section>
-
-      <section id="situations" className="service-situations" aria-labelledby="situations-heading">
-        <div className="page-content service-split">
-          <div>
-            <p className="section-kicker">When businesses call Vertalis</p>
-            <h2 id="situations-heading" className="services-heading">Legal counsel should meet the business problem.</h2>
-          </div>
-          <ul>{practice.situations.map((situation) => <li key={situation}>{situation}</li>)}</ul>
-        </div>
-      </section>
-
-      <section id="approach" className="editorial-panel service-approach" aria-labelledby="approach-heading">
-        <div className="page-content service-split">
-          <div>
-            <p className="section-kicker">How Vertalis approaches it</p>
-            <h2 id="approach-heading" className="services-heading">Business-minded counsel for the next decision.</h2>
-          </div>
-          <div className="services-copy">
-            <p>{practice.approach}</p>
-            <p>Vertalis serves growing companies across North Texas, including Frisco, McKinney, Prosper, Plano, North Dallas, and the broader Dallas-Fort Worth area.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="related-insights" className="page-content" aria-labelledby="related-insights-heading">
-        <div className="services-section-heading">
-          <div>
-            <p className="section-kicker">Related Insights</p>
-            <h2 id="related-insights-heading">Keep exploring the issue.</h2>
-          </div>
-          <Link href="/insights" className="text-link">View all Insights</Link>
-        </div>
-        <div className={`service-insights ${relatedInsights.length === 3 ? "service-insights--three" : ""}`}>
-          {relatedInsights.map((insight) => (
-            <Link key={insight.slug} href={`/insights/${insight.slug}`} className="architectural-card service-insight">
-              <p className="service-insight__meta">{insight.category}{insight.readTime ? ` · ${insight.readTime}` : ""}</p>
-              <h3>{insight.title}</h3>
-              <p>{insight.excerpt}</p>
-              <span className="practice-directory__link">Read insight <ArrowUpRight aria-hidden="true" /></span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="services-invitation" aria-labelledby="consultation-heading">
+      <section className="services-invitation">
         <div className="page-content services-callout">
-          <div>
-            <h2 id="consultation-heading">Ready to discuss your business?</h2>
-            <p className="services-copy">Talk with Vertalis about the legal issue in front of your company and the next practical step.</p>
-          </div>
-          <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
+          <h2>Talk with a business attorney</h2>
+          <Button href="/consultation?view=schedule">Schedule a free consultation</Button>
         </div>
       </section>
       <nav className="site-container service-next" aria-label="Other practices">

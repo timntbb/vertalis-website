@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
-import PageHero from "@/components/PageHero";
+import ServiceIntro from "../../ServiceIntro";
 import { Button } from "@/components/Button";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
 import { organizationId, siteInfo, siteUrl } from "@/lib/site";
@@ -96,22 +96,18 @@ export default async function OfferingPage({ params }: Props) {
           <><Link href={href}>{title}</Link> <span aria-hidden="true"> /</span></>}
       </li>)}</ol>
     </nav>
-    <PageHero className="service-detail-hero" eyebrow={item.practice.title} title={item.title} description={<p>{item.intro}</p>}>
-      <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
-      <a className="button-secondary" href="#common-needs">Explore common needs</a>
-    </PageHero>
-    <section className="page-content offering-needs" id="common-needs" aria-labelledby="needs-title">
-      <div>
-        <p className="section-kicker">Common needs</p>
-        <h2 id="needs-title">What brings you here?</h2>
+    <div className="service-opening">
+      <div className="page-content service-spread">
+        <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />
+        <section id="common-needs" aria-labelledby="needs-title">
+          <h2 className="section-kicker" id="needs-title">What brings you here?</h2>
+          {item.needs.map(({ situation, response }) => (
+            <ServiceQuestion key={situation} prompt={situation} answer={response} />
+          ))}
+          <a className="text-link" href="#questions-title">Frequently asked questions ↓</a>
+        </section>
       </div>
-      <div>
-        {item.needs.map(({ situation, response }) => (
-          <ServiceQuestion key={situation} prompt={situation} answer={response} />
-        ))}
-      </div>
-    </section>
-
+    </div>
     <div className="page-content offering-grid" id="review">
       <article>
         <p className="section-kicker">A closer look</p>
@@ -138,10 +134,10 @@ export default async function OfferingPage({ params }: Props) {
     </section>
     <section className="services-invitation">
       <div className="page-content services-callout">
-        <div><h2>What decision is in front of you?</h2>
-          <p className="services-copy">Talk with Vertalis in Frisco about your business, your timeline and the scope of legal help you need. We serve businesses across North Texas.</p>
+        <div><h2>Ready to talk it through?</h2>
+          <p className="services-copy">Discuss your priorities, deadlines and next steps with Vertalis.</p>
         </div>
-        <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
+        <Button href="/consultation?view=schedule">Schedule a free consultation</Button>
       </div>
     </section>
   </main>;
