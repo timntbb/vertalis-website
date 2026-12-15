@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const item = findOffering(slug, service);
   if (!item) notFound();
   const title = item.seo + " | Vertalis";
-  const description = item.intro;
+  const description = item.seoDescription;
   return {
     title, description, alternates: { canonical: item.href },
     openGraph: { ...sharedOpenGraph, title, description, url: siteUrl + item.href, type: "website", siteName: "Vertalis" },
@@ -81,7 +81,9 @@ export default async function OfferingPage({ params }: Props) {
     <JsonLd data={buildOrganizationSchema()} />
     <JsonLd data={{
       "@context": "https://schema.org", "@type": "Service", "@id": url + "#service",
-      url, name: item.title, description: item.intro, serviceType: item.practice.title,
+      url, mainEntityOfPage: url, name: item.title, description: item.seoDescription,
+      serviceType: item.title, category: item.practice.title,
+      isRelatedTo: { "@id": `${siteUrl}/services/${slug}#service` },
       provider: { "@id": organizationId }, areaServed: siteInfo.areaServed,
     }} />
     <JsonLd data={{

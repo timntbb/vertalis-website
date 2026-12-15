@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
+import { siteInfo } from "@/lib/site";
 import { JsonLd, buildPersonSchema } from "@/components/StructuredData";
 import "./bio-editorial.css";
 
@@ -9,7 +10,7 @@ const description = "Texas business attorney Tim Nichols advises companies in Fr
 export const metadata: Metadata = {
   title, description,
   alternates: { canonical: "/about/tim-nichols" },
-  openGraph: { ...sharedOpenGraph, title, description },
+  openGraph: { ...sharedOpenGraph, title, description, url: siteInfo.founder.url, type: "profile" },
   twitter: { ...sharedTwitter, card: "summary_large_image", title, description },
 };
 
@@ -27,7 +28,15 @@ const editorialMarkup = String.raw`<div>
 export default function TimNicholsPage() {
   return (
     <main id="main-content" tabIndex={-1} className="min-h-screen bg-[#0a0a0c] text-neutral-100">
-      <JsonLd data={buildPersonSchema()} />
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": siteInfo.founder.url,
+        url: siteInfo.founder.url,
+        name: title,
+        description,
+        mainEntity: buildPersonSchema(),
+      }} />
 
       <div className="tim-editorial-bio" dangerouslySetInnerHTML={{ __html: editorialMarkup }} />
     </main>

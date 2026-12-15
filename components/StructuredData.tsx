@@ -25,7 +25,7 @@ export function buildOrganizationSchema() {
     logo: siteInfo.logo,
     email: siteInfo.email,
     areaServed: siteInfo.areaServed,
-    founder: { "@id": personId },
+    founder: getPersonReference(),
     sameAs: siteInfo.sameAs,
   };
 }
@@ -42,10 +42,10 @@ export function buildPersonSchema() {
     url: siteInfo.founder.url,
     sameAs: siteInfo.founder.sameAs,
     email: siteInfo.email,
+    image: `${siteInfo.founder.url}/tim-headshot.jpg`,
     jobTitle: "Business Attorney",
     honorificSuffix: "JD, MBA",
-    worksFor: { "@id": organizationId },
-    areaServed: siteInfo.areaServed,
+    worksFor: getPublisher(),
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "Attorney License",
@@ -63,7 +63,7 @@ export function buildPersonSchema() {
 }
 
 // Shared author/publisher references for article structured data.
-export function getArticleAuthor() {
+export function getPersonReference() {
   return {
     "@type": "Person",
     "@id": personId,
@@ -72,6 +72,25 @@ export function getArticleAuthor() {
   };
 }
 
-export function getArticlePublisher() {
-  return { "@id": organizationId };
+export function getPublisher() {
+  return {
+    "@type": "Organization",
+    "@id": organizationId,
+    name: siteInfo.legalName,
+    url: siteInfo.url,
+    logo: siteInfo.logo,
+  };
+}
+
+export function buildWebsiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteInfo.url}/#website`,
+    url: `${siteInfo.url}/`,
+    name: siteInfo.brandName,
+    alternateName: siteInfo.legalName,
+    publisher: { "@id": organizationId },
+    inLanguage: "en-US",
+  };
 }

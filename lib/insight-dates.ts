@@ -13,7 +13,7 @@ export function insightDateToIso(value?: string): string | undefined {
 
   const year = Number(iso ? iso[1] : english![3]);
   const month = iso ? Number(iso[2]) - 1 : monthNames.indexOf(english![1].toLowerCase());
-  // Month-only labels retain the existing first-of-month metadata convention.
+  // A placeholder day is used only for calendar validation.
   const day = Number(iso ? iso[3] : english![2] ?? 1);
   if (month < 0 || month > 11 || day < 1 || day > 31) return undefined;
 
@@ -22,5 +22,11 @@ export function insightDateToIso(value?: string): string | undefined {
   if (parsed.getUTCFullYear() !== year || parsed.getUTCMonth() !== month || parsed.getUTCDate() !== day) {
     return undefined;
   }
-  return parsed.toISOString();
+  return parsed.toISOString().slice(0, english && !english[2] ? 7 : 10);
+}
+
+// Article metadata and sitemap lastmod should never invent an exact day.
+export function insightDay(value?: string): string | undefined {
+  const iso = insightDateToIso(value);
+  return iso?.length === 10 ? iso : undefined;
 }

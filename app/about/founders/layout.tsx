@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Startup and Founder Legal Counsel in Texas | Vertalis",
   description:
-    "Legal counsel for founders architecting company structure, ownership, hiring, governance, and intellectual property as traction begins to grow.",
+    "Explore how Vertalis works with Texas founders on ownership, the first hire and protecting the intellectual property behind a growing company.",
+  openGraph: { ...sharedOpenGraph, url: "/about/founders", type: "website" },
   alternates: {
     canonical: "/about/founders",
   },

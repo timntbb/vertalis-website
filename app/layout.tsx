@@ -34,12 +34,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://vertalislegal.com"),
   title: "Frisco Business Attorney for Growing Companies | Vertalis",
   description:
-    "Vertalis Legal Counsel helps businesses across Frisco, McKinney, Prosper, Plano, and North Dallas with contracts, governance, ownership disputes, employment matters, financing, and intellectual property.",
+    "Frisco business attorney Tim Nichols advises North Texas founders and business owners on LLCs, contracts, hiring, growth and commercial disputes.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     ...sharedOpenGraph,
+    url: "/",
+    type: "website",
   },
   twitter: {
     ...sharedTwitter,

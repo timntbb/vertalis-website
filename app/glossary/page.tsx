@@ -10,7 +10,7 @@ import { glossaryTerms } from "./data";
 import GlossaryLibrary from "./GlossaryLibrary";
 
 const title = "Business Law Glossary | Vertalis Legal Counsel";
-const description = "Plain-language definitions of 84 business law terms covering Texas LLCs, contracts, ownership, intellectual property, financing, and business disputes.";
+const description = `Plain-language definitions of ${glossaryTerms.length} business law terms covering Texas LLCs, contracts, ownership, intellectual property, financing, and business disputes.`;
 export const metadata: Metadata = {
   title, description, alternates: { canonical: "/glossary" },
   openGraph: { ...sharedOpenGraph, title, description, url: `${siteUrl}/glossary`, type: "website" },

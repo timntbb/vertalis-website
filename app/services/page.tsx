@@ -1,3 +1,5 @@
+import { JsonLd, getPublisher } from "@/components/StructuredData";
+import { siteUrl } from "@/lib/site";
 import CompanySpotlight from "@/components/CompanySpotlight";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import PracticePanel from "./PracticePanel";
@@ -11,7 +13,7 @@ import { practices } from "./data";
 
 const title = "Business Attorney Services in Frisco, TX | Vertalis";
 const description =
-  "Business attorney services for growing companies in Frisco, McKinney, Prosper, Plano, North Dallas, and across DFW. Contracts, LLC ownership, and litigation.";
+  "Explore legal services for North Texas businesses. Find help with LLC ownership, contracts, hiring, investments or a business dispute.";
 
 export const metadata: Metadata = {
   title,
@@ -67,6 +69,26 @@ const tasks: Record<string, string> = {
 export default function ServicesPage() {
   return (
     <main id="main-content" tabIndex={-1} className="services-page services-index">
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        url: `${siteUrl}/services`,
+        name: title,
+        description,
+        publisher: getPublisher(),
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: practices.length,
+          itemListElement: practices.map(({ slug, title }, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: {
+              "@type": "Service", "@id": `${siteUrl}/services/${slug}#service`,
+              name: title, url: `${siteUrl}/services/${slug}`,
+            },
+          })),
+        },
+      }} />
       <div className="service-opening">
         <div className="page-content">
           <ServiceIntro

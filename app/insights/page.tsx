@@ -92,6 +92,7 @@ export default function InsightsPage() {
         description: post.excerpt,
         item: {
           "@type": "Article",
+          "@id": `${canonicalUrl}/${post.slug}#article`,
           headline: post.title,
           description: post.excerpt,
           articleSection: getDisplayCategoryLabel(post.displayCategory),

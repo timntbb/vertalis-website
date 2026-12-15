@@ -16,7 +16,7 @@ const categoryCode = compile("../app/insights/categories.ts");
 const pageCode = compile("../app/insights/[slug]/page.tsx");
 const helper = vm.createContext({ exports: {} });
 vm.runInContext(helperCode, helper);
-const { insightDateToIso } = helper.exports;
+const { insightDateToIso, insightDay } = helper.exports;
 
 // Read the actual authored fields without loading article components or third parties.
 const posts = [];
@@ -51,7 +51,7 @@ const renderScript = String.raw`
     "@/components/RelatedOfferings": { __esModule: true, default: "RelatedOfferings" },
     "@/components/RelatedGlossaryTerms": { __esModule: true, default: "RelatedGlossaryTerms" },
     "@/components/VertalisTextBox": { __esModule: true, default: "VertalisTextBox" },
-    "@/components/StructuredData": { JsonLd: "JsonLd", getArticleAuthor: () => ({}), getArticlePublisher: () => ({}) },
+    "@/components/StructuredData": { JsonLd: "JsonLd", getPersonReference: () => ({}), getPublisher: () => ({}) },
     "@/lib/social-metadata": { sharedOpenGraph: {}, sharedTwitter: {} },
     "@/lib/site": { siteUrl: "https://vertalislegal.com" },
     "@/lib/insight-dates": helper.exports,
@@ -108,21 +108,32 @@ function renderIn(timezone) {
 }
 
 const utc = renderIn("UTC");
+const expected = utc.legacy.map(({ slug, times }) => {
+  const labels = times.map(({ dateTime, label }) => ({
+    label, dateTime: dateTime.slice(0, /^[A-Za-z]+ [0-9]{4}$/.test(label) ? 7 : 10),
+  }));
+  const result = { slug, times: labels };
+  if (labels[0]?.dateTime.length === 10) result.published = labels[0].dateTime;
+  if (labels[1]?.dateTime.length === 10) result.updated = labels[1].dateTime;
+  return result;
+});
 
-test("authored month, full English, and exact ISO dates produce valid UTC calendar dates", () => {
-  assert.equal(insightDateToIso("April 2026"), "2026-04-01T00:00:00.000Z");
-  assert.equal(insightDateToIso("November 6, 2026"), "2026-11-06T00:00:00.000Z");
-  assert.equal(insightDateToIso("2026-09-04"), "2026-09-04T00:00:00.000Z");
-  assert.equal(insightDateToIso("February 29, 2024"), "2024-02-29T00:00:00.000Z");
+test("authored month, full English, and ISO dates retain only their stated precision", () => {
+  assert.equal(insightDay("April 2026"), undefined);
+  assert.equal(insightDay("April 1, 2026"), "2026-04-01");
+  assert.equal(insightDateToIso("April 2026"), "2026-04");
+  assert.equal(insightDateToIso("November 6, 2026"), "2026-11-06");
+  assert.equal(insightDateToIso("2026-09-04"), "2026-09-04");
+  assert.equal(insightDateToIso("February 29, 2024"), "2024-02-29");
   for (const date of [undefined, "", "February 29, 2026", "2026-02-30", "2026-13-01", "April 0, 2026", "04/05/2026", "2026-09-04T10:00:00"]) {
     assert.equal(insightDateToIso(date), undefined, `Should not guess a date for ${date}`);
   }
 });
 
 for (const timezone of ["UTC", "America/Chicago", "Asia/Tokyo", "Pacific/Auckland"]) {
-  test(`${timezone}: all ${posts.length} articles preserve UTC-hosted schema dates and visible date labels`, () => {
+  test(`${timezone}: all ${posts.length} articles preserve authored dates and avoid guessed days or updates`, () => {
     const result = timezone === "UTC" ? utc : renderIn(timezone);
-    assert.deepEqual(result.actual, utc.legacy);
+    assert.deepEqual(result.actual, expected);
     if (timezone !== "UTC") {
       assert.notDeepEqual(result.legacy, utc.legacy, "The actual authored corpus must expose the previous local-time parsing bug");
     }

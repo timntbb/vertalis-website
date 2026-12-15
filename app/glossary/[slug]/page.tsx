@@ -7,7 +7,7 @@ import { notFound } from "next/navigation";
 import "../glossary.css";
 import { getInsightPost } from "../../insights/data";
 import { practices } from "../../services/data";
-import { JsonLd, getArticleAuthor } from "@/components/StructuredData";
+import { JsonLd, getPersonReference } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
 import { glossaryTerms, getGlossaryTerm, getRelatedTerms, glossaryDescription, getGlossaryServiceSlug } from "../data";
 import TermSections from "../TermSections";
@@ -34,7 +34,7 @@ export default async function GlossaryTermPage({ params }: Props) {
     <main id="main-content" tabIndex={-1} className="glossary-page glossary-term-page min-h-screen overflow-x-clip pb-14 md:pb-20">
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [
         { "@type": "DefinedTerm", "@id": `${url}#term`, name: term.name, alternateName: term.aliases, description: term.definition, url, inDefinedTermSet: { "@id": `${siteUrl}/glossary#terms` } },
-        { "@type": "WebPage", "@id": url, url, name: term.name, description: glossaryDescription(term), mainEntity: { "@id": `${url}#term` }, author: getArticleAuthor(), breadcrumb: { "@id": `${url}#breadcrumb` } },
+        { "@type": "WebPage", "@id": url, url, name: term.name, description: glossaryDescription(term), mainEntity: { "@id": `${url}#term` }, author: getPersonReference(), breadcrumb: { "@id": `${url}#breadcrumb` } },
       ] }} />
       <article>
         <header className="glossary-term-header">

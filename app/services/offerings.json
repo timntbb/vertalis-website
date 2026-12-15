@@ -1,6 +1,7 @@
 {
   "operating-agreements": {
     "seo": "Texas LLC Operating Agreement Attorney",
+    "seoDescription": "Draft or update a Texas LLC operating agreement with Vertalis. Set voting rights, signing authority, profit distributions and a plan for owner exits.",
     "intro": "Who can commit the company to a five-year lease? A Texas LLC operating agreement should give the owners an answer before the landlord asks for a signature.",
     "question": "Where does day-to-day authority end?",
     "scenario": "Suppose one member runs the business and another supplied most of the cash. Both want the manager to hire staff without calling a meeting. They may feel differently about financing equipment, guaranteeing debt or taking on a second location. A single voting percentage tells them very little about those decisions.",
@@ -52,6 +53,7 @@
   },
   "entity-formation-restructuring": {
     "seo": "Texas Business Formation & Restructuring Lawyer",
+    "seoDescription": "Starting a Texas LLC or reorganizing a business? Vertalis helps founders choose a structure and document ownership, management and signing authority.",
     "intro": "A second location, a new co-owner or a lender’s request can change how you want to organize the business. Start with what each Texas entity will own and do.",
     "question": "Does the new venture need a separate company?",
     "scenario": "Consider a contractor opening an equipment rental operation. Who buys the equipment, employs the operators, signs rental agreements and carries the insurance? A second filing leaves all four questions open. Moving financed equipment could also require the lender’s consent.",
@@ -103,6 +105,7 @@
   },
   "ownership-changes": {
     "seo": "Adding or Removing a Texas LLC Member",
+    "seoDescription": "Adding a partner or buying out a Texas LLC member? Review approvals, payment terms, voting rights and the records to update when ownership changes.",
     "intro": "Transferring a share of the profits and giving someone a vote are separate decisions. We help Texas LLC owners document who is coming in, who is leaving and what changes hands.",
     "question": "What exactly is being transferred?",
     "scenario": "A manager offers to buy ten percent of an owner’s interest. Is the manager purchasing existing units from that owner, or is the company issuing new units for working capital? Follow the money. The choice changes who gets paid and whose percentage goes down.",
@@ -154,6 +157,7 @@
   },
   "founder-agreements": {
     "seo": "Founder Agreements & Partnership Counsel in Texas",
+    "seoDescription": "Put a founder agreement in place before a disagreement. Work through equity, roles, compensation and how the business will handle a deadlock.",
     "intro": "Two founders can agree on a fifty-fifty split and still have different ideas about who works full time, who gets paid first and who makes the final call.",
     "question": "What happens if one founder scales back?",
     "scenario": "One founder develops the product after hours. The other leaves a salaried job to run sales. Six months later, a customer wants daily support. Before changing ownership percentages, separate compensation for the extra work from the value each founder has already contributed.",
@@ -205,6 +209,7 @@
   },
   "buy-sell-succession": {
     "seo": "Texas Buy-Sell Agreements & Business Succession",
+    "seoDescription": "Plan a Texas business buyout for retirement, death or an unexpected exit. Review how shares are valued, who can buy and how payments will be funded.",
     "intro": "A buyout price can look fair on paper and still leave the business unable to make payroll. Plan for how ownership and cash will move after an exit.",
     "question": "Who buys the interest, and with what money?",
     "scenario": "An owner dies in a year when the company has just financed a major expansion. The family needs liquidity. The remaining owner needs time. An immediate cash purchase at last year’s valuation may serve neither side, especially if insurance covers only part of the price.",
@@ -255,6 +260,7 @@
   },
   "contract-drafting-review": {
     "seo": "Texas Business Contract Drafting & Review Lawyer",
+    "seoDescription": "Get a business contract drafted or reviewed before you sign. Vertalis helps Texas companies negotiate scope, payment, liability and termination terms.",
     "intro": "Before you sign a customer’s contract, compare it with the deal your team priced. A change in acceptance, payment or cancellation terms can quietly consume the margin.",
     "question": "When has your business earned the right to invoice?",
     "scenario": "Your proposal calls for payment on delivery. The buyer’s form starts the payment clock after written acceptance and gives no deadline for review. Your team could finish the job on Friday and spend the next month asking someone to sign off.",
@@ -306,6 +312,7 @@
   },
   "master-services-agreements": {
     "seo": "MSA, Vendor & Customer Agreement Attorney in Texas",
+    "seoDescription": "Set consistent terms for repeat work. Vertalis helps businesses draft and negotiate master services agreements, statements of work and customer orders.",
     "intro": "A master services agreement should make the next project easier to start. Give your sales and delivery teams clear rules for what belongs in each order.",
     "question": "Which terms should change from job to job?",
     "scenario": "A customer adds an integration midway through implementation. The account manager emails a revised estimate, procurement sends a purchase order with its own terms and engineering starts work. If the customer later challenges the charge, which document shows who approved it?",
@@ -358,6 +365,7 @@
   },
   "commercial-leases": {
     "seo": "Commercial Lease Review Attorney in Texas",
+    "seoDescription": "Before signing a Texas commercial lease, review when rent starts, who pays for improvements and what a personal guarantee could mean for you.",
     "intro": "The space may be right and the opening date may still be impossible. Review your commercial lease against construction, permitting and cash flow before committing to rent.",
     "question": "When does the rent clock start?",
     "scenario": "Imagine a landlord delivers a retail suite on schedule, but electrical upgrades take another eight weeks. A rent concession measured from delivery may expire before you can open. The answer depends on the work letter, how completion is defined and who assumed the risk of delay.",
@@ -408,6 +416,7 @@
   },
   "licensing-agreements": {
     "seo": "Texas IP Licensing & Commercial Agreements",
+    "seoDescription": "Licensing software, a brand or other IP? Define permitted uses, payment terms, ownership and what happens when the license ends.",
     "intro": "A customer wants to use your software across its entire network. Define who can use it, what they can change and whether they can offer it to someone else.",
     "question": "How far should a license travel?",
     "scenario": "A single-location pilot becomes a company-wide rollout. The customer now wants affiliates, outside consultants and franchisees to have access. If pricing assumed one site, even a short definition of authorized users can change the economics of the entire deal.",
@@ -459,6 +468,7 @@
   },
   "indemnity-guarantees": {
     "seo": "Texas Indemnity & Personal Guaranty Review",
+    "seoDescription": "Review indemnity clauses, liability caps and personal guarantees together. Find out who may owe a defense and which business or personal assets are at risk.",
     "intro": "A liability cap in one paragraph may do little for a defense obligation buried in another. Trace who pays, when the obligation starts and whose assets are exposed.",
     "question": "Who funds the first month of a claim?",
     "scenario": "A customer receives a third-party complaint and forwards you a legal bill before anyone has investigated fault. A promise to defend may operate differently from a promise to reimburse a loss. The timing of notice, choice of lawyer and control of settlement can matter as much as the final amount.",
@@ -511,6 +521,7 @@
   },
   "employment-agreements": {
     "seo": "Texas Employment Agreement Attorney",
+    "seoDescription": "Hiring in Texas? Vertalis helps employers document compensation, commissions, confidentiality and what happens when an employee leaves.",
     "intro": "A new sales hire asks what happens to a commission if the customer pays after the employee leaves. The best time to settle that question is before the first sale.",
     "question": "When is a commission earned?",
     "scenario": "A signed order, a completed installation and a collected invoice can fall in three different quarters. If the offer letter promises a percentage of sales while the compensation plan uses collections, a departing employee and payroll may reach very different numbers.",
@@ -561,6 +572,7 @@
   },
   "independent-contractors": {
     "seo": "Texas Independent Contractor Agreement Lawyer",
+    "seoDescription": "Engaging a contractor in Texas? Review worker classification, project scope, payment and ownership of the finished work with a business attorney.",
     "intro": "A contractor agreement works best when it describes how the relationship actually runs. Look at supervision, control and payment before choosing a form.",
     "question": "Who decides how the work gets done?",
     "scenario": "A consultant originally agreed to deliver a monthly report. Now a supervisor assigns daily tasks, sets working hours and approves time off. Even if the invoices look the same, the facts behind the arrangement have changed.",
@@ -611,6 +623,7 @@
   },
   "confidentiality-ip-assignment": {
     "seo": "Texas NDA & IP Assignment Attorney",
+    "seoDescription": "Who owns the code, designs or customer information your team uses? Review NDAs and IP assignments for founders, employees and contractors.",
     "intro": "Paying a developer and receiving the source files may still leave a gap in ownership. Trace the rights from each contributor to the company that plans to sell the product.",
     "question": "What did the company actually acquire?",
     "scenario": "An agency delivers an app built by several freelancers. The company has an NDA with the agency and administrator access to the repository. Neither answers whether the freelancers transferred their rights or whether a reusable component can be distributed to customers.",
@@ -663,6 +676,7 @@
   },
   "noncompetes-restrictive-covenants": {
     "seo": "Texas Noncompete & Nonsolicitation Lawyer",
+    "seoDescription": "Review a Texas noncompete or nonsolicitation agreement before a hire or departure. Assess the clients, activities, time periods and locations it covers.",
     "intro": "A departing employee wants to work in the same industry. Review the actual restrictions on clients, activities and information before deciding what the next role can include.",
     "question": "Which customers are covered?",
     "scenario": "A clause may reach clients the employee personally served, everyone in a region or even prospects listed in a database. A restriction on soliciting business may read differently from one that also bars accepting an unsolicited request. Start with the verbs and definitions in the signed agreement.",
@@ -713,6 +727,7 @@
   },
   "outside-general-counsel": {
     "seo": "Outside General Counsel for Texas Small Businesses",
+    "seoDescription": "Get ongoing legal support for contracts, employee questions and business policies. Set a scope for outside general counsel that fits your company.",
     "intro": "If every unusual contract, employee question and customer complaint lands on the owner’s desk, a few clear rules can give the team room to operate.",
     "question": "Which decisions need a lawyer each time?",
     "scenario": "A sales manager wants to accept a customer’s revised payment schedule. Another customer asks for unlimited liability. Sending both through the same approval process can slow routine work while leaving the larger risk buried in an inbox.",
@@ -764,6 +779,7 @@
   },
   "safes-convertible-notes": {
     "seo": "SAFE & Convertible Note Review for Texas Founders",
+    "seoDescription": "Compare SAFE and convertible note terms before raising capital. Review valuation caps, conversion triggers and potential dilution with Vertalis.",
     "intro": "A valuation cap is only one input. Before signing a SAFE or convertible note, understand what happens to founder ownership when several instruments convert together.",
     "question": "What if the next financing takes longer than expected?",
     "scenario": "A founder expects a priced round in twelve months. Sales grow more slowly, and the company needs a second bridge. A note may now be approaching maturity. A SAFE may remain outstanding without converting if the specified event never occurs. Each document needs its own timeline.",
@@ -815,6 +831,7 @@
   },
   "equity-investments": {
     "seo": "Texas Equity Investment Agreement Review",
+    "seoDescription": "What control comes with an equity investment? Review investor approval rights, dilution and voting terms before your company signs a deal.",
     "intro": "An investor asks for ten percent and the right to approve new debt. Model the ownership change, then consider how often the company will need that investor’s signature.",
     "question": "What control comes with a minority investment?",
     "scenario": "A business that draws on a seasonal credit line may need financing several times a year. A broadly drafted consent right could turn each renewal into a negotiation. A threshold or an exception for an approved budget might preserve the investor’s protection while keeping operations predictable.",
@@ -867,6 +884,7 @@
   },
   "bringing-in-investors": {
     "seo": "Texas Small Business Investor Readiness Counsel",
+    "seoDescription": "Preparing for an investor? Organize company records, check ownership and approvals, and identify when to bring in securities counsel.",
     "intro": "Before circulating an investment opportunity, get clear on what you can offer, who can approve it and how you plan to reach potential investors.",
     "question": "Is the company ready to answer a buyer’s first questions?",
     "scenario": "A founder tells an investor that the two owners hold equal shares. An early adviser has an email promising equity, a developer still owns part of the software and a lender has approval rights. Each issue can change the transaction before anyone debates valuation.",
@@ -918,6 +936,7 @@
   },
   "business-purchases": {
     "seo": "Texas Small Business Acquisition Attorney",
+    "seoDescription": "Buying or selling a Texas business? Review what transfers, which contracts need consent and what liabilities could remain after closing.",
     "intro": "Buying a local business means figuring out what will still be there on Monday morning. Start with the customers, premises, people and rights that generate revenue.",
     "question": "Can the buyer actually operate after closing?",
     "scenario": "A service company earns most of its revenue from three accounts. The sale includes trucks, inventory and a trade name, but the largest customer must approve a contract transfer. The parties need to decide whether that approval is a closing condition and who bears the risk if it never comes.",
@@ -969,6 +988,7 @@
   },
   "strategic-partnerships": {
     "seo": "Texas Strategic Partnership & Joint Venture Counsel",
+    "seoDescription": "Working with another business on a joint project? Define who can commit each company, how revenue is shared and what happens if the partnership ends.",
     "intro": "Two businesses want to pursue a customer together. Before sharing a proposal, decide who can quote a price, collect the money and make promises for both teams.",
     "question": "Who owns the customer relationship?",
     "scenario": "One company brings the lead and the other delivers the work. A year later, the customer wants a renewal and additional locations. Does the original referral fee continue? Can the delivery team negotiate directly? The answers belong in the agreement before the first introduction.",
@@ -1020,6 +1040,7 @@
   },
   "breach-of-contract": {
     "seo": "Texas Business Breach of Contract Attorney",
+    "seoDescription": "Facing an unpaid invoice or missed delivery in Texas? Review the contract, notice requirements and your options for resolving a breach.",
     "intro": "A missed payment or late delivery can put the next job at risk. Before suspending work, check what the contract requires and what the records can prove.",
     "question": "Which promise went unfulfilled?",
     "scenario": "A customer refuses the final invoice because a feature is missing. Your team considers it an upgrade. The signed proposal, later messages and acceptance records may tell different stories about whether that feature was included, what it cost and when it was due.",
@@ -1071,6 +1092,7 @@
   },
   "owner-partner-disputes": {
     "seo": "Texas Business Partner & LLC Dispute Lawyer",
+    "seoDescription": "A co-owner moved money or blocked access to records. Review your rights under the company agreement and options for a Texas business ownership dispute.",
     "intro": "A partner moves company money or shuts off access to records. The immediate question is how to protect the business while the owners work out what happened.",
     "question": "Who has authority to act for the company?",
     "scenario": "Two owners disagree over a payment to one of them. One calls it compensation, the other calls it an unauthorized distribution. The accounting entry matters, but so do the approval rules, prior practice and documentation supporting the payment.",
@@ -1123,6 +1145,7 @@
   },
   "commercial-lease-disputes": {
     "seo": "Texas Commercial Lease Dispute Attorney",
+    "seoDescription": "Received a commercial lease default notice in Texas? Review deadlines, disputed rent and your options for keeping the business operating.",
     "intro": "A default notice, disputed rent increase or threatened lockout can disrupt the business quickly. Put the lease deadlines and operational risks on the same calendar.",
     "question": "What needs attention before the cure period ends?",
     "scenario": "A tenant receives a demand for additional operating expenses and a warning that access may be restricted. The tenant disputes the calculation but needs equipment inside the space to fill tomorrow’s orders. Resolving the invoice and preserving access may require different steps.",
@@ -1173,6 +1196,7 @@
   },
   "demand-letters": {
     "seo": "Texas Business Demand Letter Attorney",
+    "seoDescription": "Need to send or respond to a demand letter? A Texas business attorney can review the evidence, response deadlines and options before a lawsuit.",
     "intro": "A useful demand tells the other side what happened, what will resolve it and when a response is needed. Start by deciding which outcome your business would accept.",
     "question": "What would a workable resolution look like?",
     "scenario": "A customer owes three invoices and disputes only the last one. An immediate demand for the entire balance may miss an opportunity to collect the first two now. A structured proposal can separate undisputed payment from a short review of the remaining work.",
@@ -1224,6 +1248,7 @@
   },
   "business-litigation": {
     "seo": "Texas Business Litigation Attorney",
+    "seoDescription": "Served with a Texas business lawsuit or considering filing one? Discuss deadlines, preserving evidence and whether litigation fits your business goals.",
     "intro": "Your business has been served, or negotiations have broken down. Identify the next deadline, the evidence at risk and what a useful result would be worth.",
     "question": "What will the dispute cost the business to pursue?",
     "scenario": "A supplier offers a partial refund. You believe the full loss is much larger, but proving it could require expert analysis and weeks of management time. Before rejecting the offer, consider the evidence, available remedies and whether the other side could pay a judgment.",

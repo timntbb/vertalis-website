@@ -1,3 +1,4 @@
+import { JsonLd, getPublisher } from "@/components/StructuredData";
 import CompanySpotlight from "@/components/CompanySpotlight";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
@@ -21,6 +22,12 @@ export const metadata: Metadata = {
 export default function ConsultationPage() {
   return (
     <main id="main-content" tabIndex={-1} className="consultation-page">
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        name: title, description, url: `${siteInfo.url}/consultation`,
+        about: { ...getPublisher(), email: siteInfo.email },
+      }} />
       <div className="contact-surface">
         <div className="contact-wrap">
           <header className="contact-intro">

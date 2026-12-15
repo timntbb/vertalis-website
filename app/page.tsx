@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Skyline from "@/components/home/skyline/Skyline";
 import PracticeExplorer, { type HomePractice } from "@/components/home/PracticeExplorer";
-import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
+import { JsonLd, buildOrganizationSchema, buildWebsiteSchema } from "@/components/StructuredData";
 import { practices } from "./services/data";
 import styles from "./home.module.css";
 
@@ -66,6 +66,7 @@ export default function Home() {
   return (
     <main id="main-content" tabIndex={-1} className={styles.home}>
       <JsonLd data={buildOrganizationSchema()} />
+      <JsonLd data={buildWebsiteSchema()} />
 
       <section id="top" aria-labelledby="home-title" className={styles.hero}>
         <div className={`${styles.wrap} ${styles.intro}`}>

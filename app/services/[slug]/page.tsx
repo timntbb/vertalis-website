@@ -70,6 +70,11 @@ export default async function PracticePage({ params }: PageProps) {
     "@id": `${pageUrl}#service`,
     url: pageUrl,
     name: practice.title,
+    mainEntityOfPage: pageUrl,
+    isRelatedTo: practice.matters.map(({ slug, title }) => ({
+      "@type": "Service", "@id": `${pageUrl}/${slug}#service`,
+      url: `${pageUrl}/${slug}`, name: title,
+    })),
     description: practice.seoDescription,
     provider: { "@id": organizationId },
     areaServed: siteInfo.areaServed,

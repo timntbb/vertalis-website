@@ -6,9 +6,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import RelatedGlossaryTerms from "@/components/RelatedGlossaryTerms";
 import VertalisTextBox from "@/components/VertalisTextBox";
-import { JsonLd, getArticleAuthor, getArticlePublisher } from "@/components/StructuredData";
+import { JsonLd, getPersonReference, getPublisher } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
-import { insightDateToIso } from "@/lib/insight-dates";
+import { insightDateToIso, insightDay } from "@/lib/insight-dates";
 import ArticleContents from "../ArticleContents";
 import "../reading.css";
 import { getInsightPost, insightPosts } from "../data";
@@ -72,7 +72,7 @@ export async function generateMetadata({
     seoTitle?: string;
     seoDescription?: string;
   };
-  const title = seoPost.seoTitle ?? `${post.title} | Vertalis Insights`;
+  const title = seoPost.seoTitle ?? post.title;
   const description = seoPost.seoDescription ?? post.excerpt;
 
   return {
@@ -118,19 +118,24 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
   };
   const articleUrl = `${siteUrl}/insights/${post.slug}`;
   const publishedIso = insightDateToIso(post.date);
-  const updatedIso = insightDateToIso(post.updatedDate) ?? publishedIso;
+  const updatedIso = insightDateToIso(post.updatedDate);
+  const displayCategory = getDisplayCategorySlug(post);
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${articleUrl}#article`,
+    url: articleUrl,
     mainEntityOfPage: articleUrl,
+    articleSection: getDisplayCategoryLabel(displayCategory),
+    isPartOf: { "@type": "CollectionPage", url: `${siteUrl}/insights`, name: "Vertalis Insights" },
+    inLanguage: "en-US",
     headline: post.title,
     description: seoPost.seoDescription ?? post.excerpt,
-    datePublished: publishedIso,
-    dateModified: updatedIso,
-    author: getArticleAuthor(),
-    publisher: getArticlePublisher(),
+    datePublished: insightDay(post.date),
+    dateModified: insightDay(post.updatedDate),
+    author: getPersonReference(),
+    publisher: getPublisher(),
   };
-  const displayCategory = getDisplayCategorySlug(post);
   const relatedServiceSlugs = displayCategory === "employees"
     ? ["people-operations"]
     : displayCategory === "business-disputes"
