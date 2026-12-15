@@ -1,3 +1,4 @@
+import CompanySpotlight from "@/components/CompanySpotlight";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
@@ -87,6 +88,7 @@ export default function Home() {
         <Skyline />
       </section>
 
+      <CompanySpotlight />
       <section id="services" aria-labelledby="home-services-title" className={`${styles.block} ${styles.services}`}>
         <div className={styles.wrap}>
           <h2 id="home-services-title" className={styles.kicker}>Legal services</h2>

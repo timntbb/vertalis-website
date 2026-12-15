@@ -1,3 +1,4 @@
+import CompanySpotlight from "@/components/CompanySpotlight";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import PracticePanel from "./PracticePanel";
 import type { Metadata } from "next";
@@ -109,6 +110,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+      <CompanySpotlight />
     </main>
   );
 }

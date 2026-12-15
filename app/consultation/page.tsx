@@ -1,3 +1,4 @@
+import CompanySpotlight from "@/components/CompanySpotlight";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import { Suspense } from "react";
@@ -20,30 +21,33 @@ export const metadata: Metadata = {
 export default function ConsultationPage() {
   return (
     <main id="main-content" tabIndex={-1} className="consultation-page">
-      <div className="contact-wrap">
-        <header className="contact-intro">
-          <div>
-            <p className="section-kicker">Contact Vertalis</p>
-            <h1>How can we <em>help?</em></h1>
-          </div>
-          <div className="contact-person">
-            <Image src="/about/tim-nichols/tim-headshot.jpg" alt="" width={64} height={64} />
+      <div className="contact-surface">
+        <div className="contact-wrap">
+          <header className="contact-intro">
             <div>
-              <p>Tim Nichols <span>Texas Business Attorney</span></p>
-              <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>
+              <p className="section-kicker">Contact Vertalis</p>
+              <h1>How can we <em>help?</em></h1>
             </div>
-          </div>
-        </header>
-        <Suspense fallback={
-          <section className="contact-fallback" aria-label="Consultation options">
-            <p role="status">Send a message or schedule a free consultation with Tim Nichols.</p>
-            <p>You can <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">open the booking calendar</a> or <a href={`mailto:${siteInfo.email}`}>email Tim</a>.</p>
-            <p>Please keep your inquiry general and omit confidential information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship.</p>
-          </section>
-        }>
-          <ConsultationClient />
-        </Suspense>
+            <div className="contact-person">
+              <Image src="/about/tim-nichols/tim-headshot.jpg" alt="" width={64} height={64} />
+              <div>
+                <p>Tim Nichols <span>Texas Business Attorney</span></p>
+                <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>
+              </div>
+            </div>
+          </header>
+          <Suspense fallback={
+            <section className="contact-fallback" aria-label="Consultation options">
+              <p role="status">Send a message or schedule a free consultation with Tim Nichols.</p>
+              <p>You can <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">open the booking calendar</a> or <a href={`mailto:${siteInfo.email}`}>email Tim</a>.</p>
+              <p>Please keep your inquiry general and omit confidential information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship.</p>
+            </section>
+          }>
+            <ConsultationClient />
+          </Suspense>
+        </div>
       </div>
+      <CompanySpotlight compact />
     </main>
   );
 }
