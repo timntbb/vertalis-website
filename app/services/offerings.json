@@ -39,6 +39,14 @@
       {
         "question": "Do we need to replace the entire agreement?",
         "answer": "A focused amendment may be enough for a single change. When several amendments conflict or the management structure has changed, a restated agreement gives everyone one document to work from."
+      },
+      {
+        "question": "Do I need an operating agreement for a single-member Texas LLC?",
+        "answer": "A written agreement can document how the LLC is managed, who may sign for it and who can step in if the owner becomes unavailable. A bank, buyer or future member may also ask to see it."
+      },
+      {
+        "question": "Is an operating agreement the same as a certificate of formation?",
+        "answer": "They serve different purposes. The certificate is the filing that creates the LLC. The operating agreement addresses internal matters such as voting, ownership, approvals and transfers."
       }
     ]
   },
@@ -82,6 +90,14 @@
       {
         "question": "When should my accountant get involved?",
         "answer": "Bring your accountant into the discussion as soon as you have a proposed ownership split and an idea of how owners will be paid. That gives the advisers time to compare the options before filing."
+      },
+      {
+        "question": "Should I form an LLC or a corporation in Texas?",
+        "answer": "Compare who will own and manage the business, how you expect to raise money and whether you plan to issue equity to employees. Ask your accountant to model tax treatment before choosing."
+      },
+      {
+        "question": "Should I put a new business line in a separate LLC?",
+        "answer": "Start by identifying which entity would hold assets, hire people, sign contracts and carry insurance. Then weigh the separate entity’s costs and administration against the risks you are trying to isolate."
       }
     ]
   },
@@ -125,6 +141,14 @@
       {
         "question": "Who should sign the transfer paperwork?",
         "answer": "Start with the parties to the transfer, then check the company agreement for consent and admission requirements. We can prepare a signing list that distinguishes the seller, buyer, company and approving members."
+      },
+      {
+        "question": "How do I add a new member to my Texas LLC?",
+        "answer": "Determine whether the new member is buying from an owner or receiving an interest directly from the LLC. Review admission and approval rules, then update the ownership records and governing documents."
+      },
+      {
+        "question": "Does selling my LLC interest release me from personal guarantees?",
+        "answer": "Review each signed guaranty and ask the lender or landlord what it requires for a written release. An agreement with the buyer can allocate the cost between you and the buyer while the guaranty remains in place."
       }
     ]
   },
@@ -168,6 +192,14 @@
       {
         "question": "What if we promised equity in messages?",
         "answer": "Save the full conversations and any drafts. We can compare the promises with what each person did in reliance on them and identify what still needs to be resolved before signing a founder agreement."
+      },
+      {
+        "question": "What should a founder agreement cover?",
+        "answer": "Start with ownership, roles, decision authority, contributions and rights to the work each founder creates. Discuss what happens if someone leaves, stops working or wants to sell."
+      },
+      {
+        "question": "Should founders use vesting if they already split the equity?",
+        "answer": "Vesting can help address what happens if someone leaves before making the contribution the parties expected. Review existing grants and get tax advice before changing what anyone already owns."
       }
     ]
   },
@@ -210,6 +242,14 @@
       {
         "question": "What if the buyer misses an installment?",
         "answer": "The agreement can spell out a grace period, notice, security and remedies. Decide up front whether the seller keeps any voting or information rights while the balance is outstanding."
+      },
+      {
+        "question": "How should a buy-sell agreement value the business?",
+        "answer": "Compare a periodically agreed price, a formula and an independent appraisal. Specify who selects the appraiser, which date controls and how the purchase will be funded."
+      },
+      {
+        "question": "Should the company or the remaining owners buy the departing owner’s interest?",
+        "answer": "Model who can fund the purchase and how each option changes ownership, cash flow and tax treatment. Check borrowing limits and insurance arrangements with your advisers."
       }
     ]
   },
@@ -253,6 +293,14 @@
       {
         "question": "Can you review something we already signed?",
         "answer": "Yes. Start with the signed version, amendments and any notice you received. We can identify upcoming deadlines, explain the options under the agreement and help propose a written change if the parties want to keep working together."
+      },
+      {
+        "question": "What should I send a lawyer for contract review?",
+        "answer": "Send the full agreement, exhibits, quote or scope, referenced online terms and the emails describing the deal. Include your signing deadline and the points you care about most."
+      },
+      {
+        "question": "Can I revise a business contract template I found online?",
+        "answer": "A template can provide a starting point. Compare its assumptions with how you quote, deliver, invoice and handle cancellations, then check whether any referenced schedules or policies are missing."
       }
     ]
   },
@@ -297,6 +345,14 @@
       {
         "question": "What belongs in a statement of work?",
         "answer": "Start with the deliverable, what the customer must supply, how both sides will recognize completion and when you can bill. Include exclusions where customers commonly assume something is part of the price."
+      },
+      {
+        "question": "What’s the difference between an MSA and a statement of work?",
+        "answer": "The MSA usually sets terms that apply across projects. A statement of work normally covers one project’s deliverables, schedule and price. A priority clause helps resolve conflicts between them."
+      },
+      {
+        "question": "Can we use the same MSA with every customer?",
+        "answer": "A common form can save time. Define which terms your team can adjust in an order and which changes need separate approval, especially for liability, data and intellectual property."
       }
     ]
   },
@@ -339,6 +395,14 @@
       {
         "question": "Should I send the work letter too?",
         "answer": "Yes. It often contains the details that determine whether the space will be ready to use. Include plans, landlord promises and contractor estimates so the construction schedule can be compared with the rent dates."
+      },
+      {
+        "question": "What should I look for before signing a commercial lease in Texas?",
+        "answer": "Start with delivery dates, when rent starts, permitted use, operating expenses, repair obligations and the guaranty. Read the exhibits alongside the lease because key buildout obligations often sit there."
+      },
+      {
+        "question": "Can I negotiate a commercial lease guaranty?",
+        "answer": "You can ask for a cap, expiration date or release after agreed conditions are met. Compare the landlord’s response with what the business and guarantor could actually afford if the location closes early."
       }
     ]
   },
@@ -382,6 +446,14 @@
       {
         "question": "Can we let a customer keep using an old version?",
         "answer": "A license can distinguish continued use of an existing version from access to updates, hosting and support. Decide which services end and what the customer needs to export before access closes."
+      },
+      {
+        "question": "What is the difference between a license and an assignment?",
+        "answer": "A license is permission to use rights on agreed terms. An assignment transfers ownership of the specified rights. Define exactly what the customer can use, modify, share or continue using after the deal ends."
+      },
+      {
+        "question": "What should I check before agreeing to an exclusive license?",
+        "answer": "Look at the covered products, territory, customers and term. Consider sales milestones and a way to end exclusivity if the partner misses them."
       }
     ]
   },
@@ -426,6 +498,14 @@
       {
         "question": "Which document should I send first?",
         "answer": "Send the main agreement and every exhibit it incorporates, including insurance requirements. If a claim already exists, include the demand and the date you received it so notice obligations can be reviewed promptly."
+      },
+      {
+        "question": "What is the difference between indemnity and a liability cap?",
+        "answer": "Indemnity addresses who bears specified claims or losses. A cap limits certain liability. Read them together with any exclusions to see whether the cap applies to indemnity and defense costs."
+      },
+      {
+        "question": "What should I review before personally guaranteeing a business lease or loan?",
+        "answer": "Determine which obligations are covered, when the guaranty ends and what happens after a renewal, default or sale. Compare that exposure with the proposed cap or release terms."
       }
     ]
   },
@@ -468,6 +548,14 @@
       {
         "question": "Do we need a separate agreement for a promotion?",
         "answer": "It depends on what changes. An updated compensation schedule may cover a pay increase. New authority, access to sensitive information or a different incentive plan may call for additional terms."
+      },
+      {
+        "question": "What should a Texas small business include in an offer letter?",
+        "answer": "Identify the position, start date, compensation, eligibility for incentives and any hiring conditions. Check that the letter matches the pay plan and any separate agreement the employee will sign."
+      },
+      {
+        "question": "How should a commission agreement handle an employee’s departure?",
+        "answer": "Define when commissions are earned, what happens to pending deals and how refunds or cancellations affect payment. Review those terms with payroll before changing an existing plan."
       }
     ]
   },
@@ -510,6 +598,14 @@
       {
         "question": "What if the contractor hires helpers?",
         "answer": "Decide whether substitutes need approval and who verifies their qualifications. We can address responsibility for payment, confidentiality, customer access and ownership of work created by those helpers."
+      },
+      {
+        "question": "Does issuing a 1099 make someone an independent contractor?",
+        "answer": "A tax form records how payments were reported. Review the day-to-day relationship, including who controls the work and how the role fits into the business, before deciding how to classify it."
+      },
+      {
+        "question": "Should a contractor agreement address who owns the work?",
+        "answer": "Yes. Identify the deliverables, when rights transfer, and any preexisting tools the contractor will retain. Include a handoff of files and credentials the business needs to use the work."
       }
     ]
   },
@@ -554,6 +650,14 @@
       {
         "question": "Can a freelancer keep using their own tools?",
         "answer": "The parties can identify preexisting tools separately and agree on the rights your business needs to run, maintain and distribute the finished product. Ask about those tools before settling the price."
+      },
+      {
+        "question": "Does an NDA give my company ownership of the work?",
+        "answer": "An NDA addresses use and disclosure of information. Ownership requires separate attention to the contributor’s rights and any assignment or license the company needs."
+      },
+      {
+        "question": "What information should we share under an NDA?",
+        "answer": "Share what the recipient needs for the specific discussion. Identify especially sensitive materials and agree on permitted users, use restrictions and how access ends."
       }
     ]
   },
@@ -596,6 +700,14 @@
       {
         "question": "Does a public announcement count as solicitation?",
         "answer": "The wording of the restriction, the audience and any direct follow-up matter. Gather the planned announcement, recipient list and messages so counsel can assess the communication in context."
+      },
+      {
+        "question": "Can I take a job with a competitor if I signed a Texas noncompete?",
+        "answer": "Compare the signed restriction with the proposed duties, location and customers. Bring the full agreement, any amendments and a job description so counsel can identify overlaps and discuss possible written exceptions."
+      },
+      {
+        "question": "What is the difference between a noncompete and a nonsolicitation agreement?",
+        "answer": "A noncompete can restrict certain competitive work. A nonsolicitation clause usually focuses on particular customers, employees or other relationships. The definitions and activities named in the signed agreement matter."
       }
     ]
   },
@@ -639,6 +751,14 @@
       {
         "question": "Can we start with a single project?",
         "answer": "Yes. A review of one contract or one recurring problem can show where ongoing support would help. We can use that work to define future priorities, who may request advice and how fees will be handled."
+      },
+      {
+        "question": "What does an outside general counsel handle for a small business?",
+        "answer": "An engagement can cover recurring contract reviews, ownership approvals, personnel questions and early dispute assessment. Agree on who can request help, how urgent matters are handled and what work gets scoped separately."
+      },
+      {
+        "question": "How is ongoing outside counsel priced?",
+        "answer": "Ask which work the engagement covers, how fees are calculated and when a separate estimate is needed. Bring a few typical requests so the scope reflects the work your team actually sends."
       }
     ]
   },
@@ -682,6 +802,14 @@
       {
         "question": "What should I ask about a side letter?",
         "answer": "Ask whether the investor receives information, participation rights or the benefit of future terms. Compare the answer with earlier commitments before giving another investor a similar promise."
+      },
+      {
+        "question": "What is the difference between a SAFE and a convertible note?",
+        "answer": "A SAFE generally specifies events that can trigger conversion or another outcome. A convertible note is debt and typically has interest and a maturity date. Review the signed terms and model what happens if financing takes longer than expected."
+      },
+      {
+        "question": "Is a SAFE valuation cap the valuation of my company?",
+        "answer": "A cap helps determine the conversion price under the instrument. Use the actual capitalization definition and compare it against other SAFEs, notes and option commitments to understand the ownership impact."
       }
     ]
   },
@@ -726,6 +854,14 @@
       {
         "question": "Should we agree on board rights now?",
         "answer": "Discuss who appoints and removes a director, who can attend meetings and what happens if the investor sells down. Those decisions can affect control long after the initial investment."
+      },
+      {
+        "question": "What rights should I review before giving an investor equity?",
+        "answer": "Look beyond the percentage to voting, information access, transfer restrictions and rights in future issuances or a sale. Compare the proposal with rights you have already granted other owners."
+      },
+      {
+        "question": "Is an investor term sheet binding?",
+        "answer": "Read each clause. A term sheet can leave the investment subject to final documents while making specific provisions, such as confidentiality or exclusivity, binding."
       }
     ]
   },
@@ -769,6 +905,14 @@
       {
         "question": "What if an investor asks for exclusivity?",
         "answer": "Check the duration, the conversations it would restrict and what the investor commits to doing during that time. An exclusivity period can affect other funding options while diligence is underway."
+      },
+      {
+        "question": "What documents should I prepare before talking to investors?",
+        "answer": "Organize formation and governance documents, the cap table, prior financing commitments, major contracts and records showing who owns key assets. Review the planned outreach with securities counsel."
+      },
+      {
+        "question": "Can I take money from friends and family for my Texas business?",
+        "answer": "Describe the proposed investment, who would participate and what they would receive. Ask securities counsel to review the offering path, required disclosures and filings before accepting funds."
       }
     ]
   },
@@ -812,6 +956,14 @@
       {
         "question": "When should I involve the landlord?",
         "answer": "Check the lease early for consent requirements and timing. If the location is central to the deal, consider making a satisfactory assignment or new lease a condition of closing."
+      },
+      {
+        "question": "What is the difference between an asset purchase and buying the company?",
+        "answer": "An asset purchase identifies what transfers and which obligations the buyer agrees to assume. An ownership purchase changes who owns the company. Compare liability, approvals, taxes and whether each structure lets the business keep operating."
+      },
+      {
+        "question": "What should I review before buying a small business in Texas?",
+        "answer": "Verify key customer relationships, lease rights, equipment ownership, employees, permits and debt. Identify which missing approvals or records could change the price or prevent closing."
       }
     ]
   },
@@ -855,6 +1007,14 @@
       {
         "question": "Do we need a separate company for the project?",
         "answer": "Start with who will hold assets, hire staff and contract with customers. We can compare a project agreement with a jointly owned entity and identify where liability, governance and tax considerations affect the choice."
+      },
+      {
+        "question": "What should a joint venture agreement cover?",
+        "answer": "Set out contributions, authority to sign, how revenue and costs are shared, ownership of work and what happens if the project stops. Walk through a real customer invoice and a refund."
+      },
+      {
+        "question": "How do I document a referral fee between two businesses?",
+        "answer": "Define a qualifying referral, when the fee is earned and how renewals and refunds affect it. Check whether the industry restricts referral payments before setting terms."
       }
     ]
   },
@@ -898,6 +1058,14 @@
       {
         "question": "How do I show what the breach cost us?",
         "answer": "Start with a dated list of additional expenses, credits, replacement purchases and amounts saved. Keep invoices and correspondence behind each figure so counsel can assess which losses are supported."
+      },
+      {
+        "question": "What should I do if a customer breaches a business contract?",
+        "answer": "Preserve the contract, amendments, delivery records and notices. Check response and cure deadlines before changing performance, then identify what resolution would protect your operations and cash flow."
+      },
+      {
+        "question": "Can I recover attorney’s fees for breach of contract in Texas?",
+        "answer": "Review the contract, the parties, the type of claim and any applicable statutory requirements. Include the likely cost of pursuing the dispute and collectability when comparing options."
       }
     ]
   },
@@ -942,6 +1110,14 @@
       {
         "question": "Can the company’s lawyer handle the split for both of us?",
         "answer": "First establish whom the lawyer represents. The company and individual owners may have competing interests over price, releases or repayment. We check conflicts and clarify representation before discussing a separation in detail."
+      },
+      {
+        "question": "What if my business partner refuses to show me the books?",
+        "answer": "Identify the records you need and why. Review the company agreement and applicable inspection procedures before sending a written request or changing access to company systems."
+      },
+      {
+        "question": "Can a 50/50 LLC owner force a buyout?",
+        "answer": "Start with the company agreement and any buy-sell terms. Review what triggers a purchase and how deadlocks are handled. Counsel can assess a negotiated exit and any remedies supported by the facts."
       }
     ]
   },
@@ -984,6 +1160,14 @@
       {
         "question": "What if repairs are interrupting business?",
         "answer": "Document the condition, dates, reports to management and resulting disruption. Review maintenance obligations and notice procedures before deciding whether to arrange repairs or change rent payments."
+      },
+      {
+        "question": "Can a landlord lock me out of my Texas commercial space?",
+        "answer": "The lease, reason for the lockout and applicable law matter. Save notices and document access problems promptly so counsel can assess the situation and any urgent remedies."
+      },
+      {
+        "question": "Can I get out of a commercial lease early?",
+        "answer": "Review termination, assignment and subletting terms. If the landlord agrees to a surrender, put the move-out date, remaining rent, deposit and guarantor releases in writing."
       }
     ]
   },
@@ -1027,6 +1211,14 @@
       {
         "question": "What happens if they ignore the letter?",
         "answer": "Review delivery evidence, the dispute procedure and the amount realistically recoverable. We can compare a follow-up, mediation and filing a claim, including what each would require in time and expense."
+      },
+      {
+        "question": "What should a business demand letter include?",
+        "answer": "Identify the agreement or obligation, explain the facts, state the requested resolution and give a clear response date. Check required recipients and delivery methods before sending."
+      },
+      {
+        "question": "Should I send a demand letter before filing a business lawsuit?",
+        "answer": "Check whether the contract or claim requires notice or presentment. Consider whether a letter could resolve the problem and track filing deadlines independently of settlement discussions."
       }
     ]
   },
@@ -1071,6 +1263,14 @@
       {
         "question": "How can I budget for a lawsuit?",
         "answer": "Ask for a phase-by-phase estimate. Initial filings, document review, depositions and trial preparation have different cost drivers. A useful budget identifies the decisions that could expand the work and when to revisit the estimate."
+      },
+      {
+        "question": "How long does a business lawsuit take in Texas?",
+        "answer": "Timing depends on the forum, scope of discovery, court scheduling and whether the parties resolve the dispute early. Ask for milestones and cost estimates for the next phase."
+      },
+      {
+        "question": "Can a business dispute settle after a lawsuit is filed?",
+        "answer": "Parties can negotiate directly through counsel or use mediation while the case proceeds. Compare any proposed settlement with the cost of continuing, the likelihood of collection and what the release would cover."
       }
     ]
   }

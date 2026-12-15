@@ -39,8 +39,8 @@ function ServiceQuestion({ prompt, answer }: { prompt: string; answer: string })
         <h3>{prompt}</h3>
       </summary>
       <p>{answer}</p>
-      <Link href="/consultation?view=schedule" className="offering-consult">
-        Schedule a free consultation <ArrowUpRight size={18} aria-hidden="true" />
+      <Link href="/consultation?view=message" className="offering-consult">
+        Contact us <ArrowUpRight size={18} aria-hidden="true" />
       </Link>
     </details>
   );
