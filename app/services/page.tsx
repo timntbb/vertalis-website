@@ -1,4 +1,5 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
+import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import PracticeArtwork from "@/components/PracticeArtwork";
 import ServiceIntro from "./ServiceIntro";
@@ -36,35 +37,49 @@ const examples: Record<string, string> = {
 
 export default function ServicesPage() {
   return (
-    <main id="main-content" tabIndex={-1} className="services-page">
+    <main id="main-content" tabIndex={-1} className="services-page services-index">
       <div className="service-opening">
-        <div className="page-content service-spread">
+        <div className="page-content">
           <ServiceIntro
             title="Business legal services"
-            description="Explore legal services for North Texas businesses. Choose an area to see how we can help, or book a call to talk through your next decision."
+            description="Choose a practice area to explore services, or schedule a call to discuss your business."
           />
-          <section id="practice-heading" aria-label="Practice areas" className="practice-directory">
-            {practices.map(practice => (
-              <details key={practice.slug}>
-                <summary>
-                  <PracticeArtwork slug={practice.slug} />
-                  <h2>{practice.title}<span>{examples[practice.slug]}</span></h2>
-                </summary>
-                <div className="directory-links">
-                  <Link className="directory-overview" href={`/services/${practice.slug}`}>
-                    Explore {practice.title} <ArrowUpRight aria-hidden="true" />
-                  </Link>
-                  {practice.matters.map(matter => (
-                    <Link key={matter.slug} href={`/services/${practice.slug}/${matter.slug}`}>
-                      {matter.title} <ArrowUpRight aria-hidden="true" />
-                    </Link>
-                  ))}
-                </div>
-              </details>
-            ))}
-          </section>
         </div>
       </div>
+      <section id="practice-heading" aria-labelledby="directory-title" className="practice-directory">
+        <div className="page-content">
+          <h2 id="directory-title">Five practice areas</h2>
+          <div className="practice-grid">
+            {practices.map((practice, index) => (
+              <details key={practice.slug} name="practices" style={{ "--column": index } as CSSProperties}>
+                <summary>
+                  <span className="directory-symbol" aria-hidden="true">
+                    <PracticeArtwork slug={practice.slug} />
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <strong className="directory-name">{practice.title}</strong>{" "}
+                  <span className="directory-example">{examples[practice.slug]}</span>
+                  <span aria-hidden="true" className="directory-trigger"><span>View services</span><span>Hide services</span></span>
+                </summary>
+                <ul className="directory-links">
+                  <li>
+                    <Link className="directory-overview" href={`/services/${practice.slug}`}>
+                      Explore {practice.title} <ArrowUpRight aria-hidden="true" />
+                    </Link>
+                  </li>
+                  {practice.matters.map(matter => (
+                    <li key={matter.slug}>
+                      <Link href={`/services/${practice.slug}/${matter.slug}`}>
+                        {matter.title} <ArrowUpRight aria-hidden="true" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
