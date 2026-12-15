@@ -287,3 +287,10 @@ Apply requested refinements on this branch and repeat only the validation affect
 - 90b16b75ccdd1ada8cb3160908129b58b96a3ecf adds two service-specific FAQs to each of the 25 service pages, for four FAQs and three client situations per page. Prompts reflect common reader questions and are available in server-rendered HTML and Markdown.
 - Each disclosure now ends with a Contact us link to the message view, matching the main Contact navigation. Verified navigation without submitting an inquiry.
 - Build, lint, 76 tests, 163-route audit and all 25 Markdown copies passed. Checked all 175 disclosures at 375 and 1280 CSS pixels and page overflow at 320, 375 and 1280. [Application preview](https://vertalis-website-qmid6ld4v-timntbbs-projects.vercel.app/services/contracts-transactions/commercial-leases#questions-title).
+
+## Phase 14 — Cinematic Skyline homepage
+
+- Integrated the opening from Lovable's Cinematic Skyline project at 6790c33652e582ec97abe165da1fed083e2febf5 into the existing Next.js homepage. The Dallas footage and matching still are served as local site assets. The path uses the source project's rooftop tracking and frame timing. The centered composition uses the existing Vertalis headline and calls to action.
+- The homepage retains the site navigation, practice explorer, consultation routes, and firm metadata. Reduced-motion visitors receive the still composition. Playback pauses when the scene leaves view or the tab is hidden, and visitors can pause or replay it.
+- Build, lint, 76 tests, SEO checks and the 163-route local audit passed. Chromium checks covered 320, 390 and 1440 CSS pixels, playback, seeking, pause, replay, offscreen pause and reduced motion. Captured desktop and mobile-width screenshots. Physical devices remain untested.
+- Application commit faf7ce7d259f262396bc55106c7c97d32b0e948b reached READY on [protected preview](https://vertalis-website-govv34404-timntbbs-projects.vercel.app/) (dpl_CtwTiZSMm9icu5n3YMqFzKuahTwK). Preview protection was enabled and noindex verified. Production remained on 6b28fa131298eeb0be8ada92c1099104ffd777c1.
