@@ -72,7 +72,7 @@ export default function Home() {
         <div className={`${styles.wrap} ${styles.intro}`}>
           <p className={styles.kicker}>Frisco · North Texas</p>
           <h1 id="home-title" className={styles.title}>
-            Modern Counsel
+            Modern Legal
             <br />
             <em>for</em> Growing Companies<span>.</span>
           </h1>
