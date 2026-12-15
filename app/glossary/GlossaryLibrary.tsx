@@ -87,7 +87,7 @@ export default function GlossaryLibrary({ terms, insights }: { terms: GlossaryTe
       </div>
 
       <div className="mt-7 grid gap-8 lg:grid-cols-[220px_minmax(0,1fr)]">
-        <aside className="glossary-topic-rail hidden self-start border-r border-white/10 pr-6 lg:sticky lg:top-28 lg:block" aria-label="Glossary topics">
+        <aside data-markdown="omit" className="glossary-topic-rail hidden self-start border-r border-white/10 pr-6 lg:sticky lg:top-28 lg:block" aria-label="Glossary topics">
           <p className="mb-3 text-sm font-semibold text-white">Browse by topic</p>
           <div className="space-y-1">{["", ...glossaryCategories].map(item => <button type="button" key={item} aria-pressed={category === item} aria-controls="glossary-results"
             onClick={() => { setCategory(item); setLetter(""); setOpenSlug(null); }}
@@ -106,7 +106,7 @@ export default function GlossaryLibrary({ terms, insights }: { terms: GlossaryTe
               {group.terms.map(term => <details key={term.slug} id={term.slug} hidden={!visible.has(term.slug)} open={openSlug === term.slug}
                 onToggle={event => { if (event.currentTarget.open) setOpenSlug(term.slug); else setOpenSlug(current => current === term.slug ? null : current); }}
                 className="glossary-term-disclosure group scroll-mt-28">
-                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-base font-medium text-neutral-100 [&::-webkit-details-marker]:hidden">
+                <summary data-markdown="heading" className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-base font-medium text-neutral-100 [&::-webkit-details-marker]:hidden">
                   {term.name}<Plus aria-hidden="true" className="h-4 w-4 shrink-0 text-neutral-400 group-open:hidden" /><Minus aria-hidden="true" className="hidden h-4 w-4 shrink-0 text-[#e88d47] group-open:block" />
                 </summary>
                 <div className="glossary-term-body">

@@ -8,7 +8,7 @@ import argparse
 import concurrent.futures
 import json
 import re
-from collections import Counter
+from collections import Counter, deque
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError
@@ -44,11 +44,17 @@ class Document(HTMLParser):
             self.capture = None
 
 
+def response_info(route, expected, response):
+    return {"path": route, "status": response.status, "expected": expected,
+            "link": ", ".join(response.headers.get_all("Link", [])),
+            "content_type": response.headers.get_content_type(),
+            "x_robots_tag": response.headers.get("X-Robots-Tag", "")}
+
+
 def http_check(base, route, expected):
     try:
         with urlopen(base.rstrip("/") + route, timeout=30) as response:
-            return {"path": route, "status": response.status, "expected": expected,
-                    "x_robots_tag": response.headers.get("X-Robots-Tag", "")}
+            return response_info(route, expected, response)
     except HTTPError as error:
         return {"path": route, "status": error.code, "expected": expected,
                 "x_robots_tag": error.headers.get("X-Robots-Tag", "")}
@@ -117,6 +123,7 @@ def main():
                         "robots": robots, "schema_count": len(schemas), **checks})
 
     # Resolve links against actual rendered routes/public files, including fragments on other pages.
+    graph = {route: set() for route, public in routes if public}
     for route, doc in parsed.items():
         for tag, attrs in doc.tags:
             if tag != "a" or not attrs.get("href"):
@@ -126,11 +133,26 @@ def main():
             if target.netloc not in ("vertalislegal.com", "www.vertalislegal.com"):
                 continue
             path = unquote(target.path).rstrip("/") or "/"
+            if path in graph and route in graph and "nofollow" not in (attrs.get("rel") or "").split():
+                graph[route].add(path)
             if path in parsed:
                 if target.fragment and unquote(target.fragment) not in {a.get("id") for _, a in parsed[path].tags}:
                     issues.append({"path": route, "check": "missing_link_fragment", "href": href})
             elif not (ROOT / "public" / path.lstrip("/")).is_file():
                 issues.append({"path": route, "check": "unknown_internal_target", "href": href})
+    # Start at the home page and follow real anchors, without JS or sitemap shortcuts.
+    distance = {"/": 0}
+    queue = deque(["/"])
+    while queue:
+        current = queue.popleft()
+        for linked in graph[current]:
+            if linked not in distance:
+                distance[linked] = distance[current] + 1
+                queue.append(linked)
+    for path in sorted(graph.keys() - distance.keys()):
+        issues.append({"path": path, "check": "unreachable_from_home"})
+    for page in results:
+        page["link_depth"] = distance.get(page["path"])
     for key in ("title", "description"):
         values = []
         for route, in_sitemap in routes:
@@ -146,13 +168,26 @@ def main():
     http_results = []
     if args.base_url:
         checks = [(r, 200) for r, _ in routes if r != "/_not-found"] + [("/renovation-qa-missing-page", 404)]
+        alternates = {path: ("/index.md" if path == "/" else path + ".md") for path in graph}
+        sources = {value: path for path, value in alternates.items()}
+        checks.extend((path, 200) for path in [*sources, "/llms.txt", "/llms-full.txt", "/indexnow-manifest.json",
+                                               "/robots.txt", "/sitemap.xml"])
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
             http_results = list(executor.map(lambda item: http_check(args.base_url, *item), checks))
         for result in http_results:
+            path = result["path"]
+            if path in sources:
+                target = f'<{ORIGIN}{sources[path]}>; rel="canonical"'
+                if target not in result.get("link", "") or result.get("content_type") != "text/markdown":
+                    issues.append({"path": path, "check": "markdown_source_or_type", "expected": target})
+            if path in alternates:
+                target = f'<{alternates[path]}>; rel="alternate"; type="text/markdown"'
+                if target not in result.get("link", ""):
+                    issues.append({"path": path, "check": "alternate_missing", "expected": target})
             if result["status"] != result["expected"]:
                 issues.append({"path": result["path"], "check": "http_status", "actual": result["status"], "expected": result["expected"]})
 
-    report = {"summary": {"sitemap_pages": len(urls), "rendered_pages_checked": len(results),
+    report = {"summary": {"sitemap_pages": len(urls), "max_link_depth": max(distance.values()), "rendered_pages_checked": len(results),
                            "http_routes_checked": len(http_results), "issue_count": len(issues)},
               "scope": "Built HTML, internal page/file links, fragment targets, metadata uniqueness, landmarks, basic text alternatives and optional local-server GET status. This is not a full browser accessibility or mobile-device audit.",
               "pages": results, "http": http_results, "issues": issues}

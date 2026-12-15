@@ -180,7 +180,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
       ) : (
         <section className="insight-reader-section" aria-label="Article and reading navigation">
           <div className="site-container insight-reader-grid grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
-            <aside className="insight-reading-rail lg:sticky lg:top-28 lg:col-start-2 lg:row-start-1 lg:self-start">
+            <aside data-markdown="omit" className="insight-reading-rail lg:sticky lg:top-28 lg:col-start-2 lg:row-start-1 lg:self-start">
               <div>
                 <ArticleContents key={post.slug} />
                 <div className="mt-8 hidden border-t border-white/15 pt-6 lg:block">

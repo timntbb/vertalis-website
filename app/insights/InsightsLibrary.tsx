@@ -102,7 +102,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
                 aria-controls="insight-results" aria-describedby="insights-search-help" placeholder="Search articles" />
               {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search"><X aria-hidden="true" /></button>}
             </div>
-            <p id="insights-search-help">Try {["Operating agreement", "Contract", "Lease"].map(term => (
+            <p data-markdown="omit" id="insights-search-help">Try {["Operating agreement", "Contract", "Lease"].map(term => (
               <button key={term} type="button" onClick={() => {
                 setSelectedCategory("all");
                 setQuery(term);
@@ -117,7 +117,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
 
         <div className="insights-layout">
           <aside className="insights-topic-rail" aria-label="Filter insights by topic">
-            <h2 className="section-kicker">Browse by topic</h2>
+            <h2 data-markdown="omit" className="section-kicker">Browse by topic</h2>
             <div role="group" aria-label="Filter by legal topic" className="insights-topic-buttons">
               {insightCategories.map(category => <button key={category.slug} type="button" onClick={() => setSelectedCategory(category.slug)} aria-pressed={selectedCategory === category.slug} aria-controls="insight-results">
                 <span>{category.label}</span><span aria-hidden="true">{category.slug === "all" ? posts.length : posts.filter(post => post.displayCategory === category.slug).length}</span>

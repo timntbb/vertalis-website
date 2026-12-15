@@ -99,7 +99,7 @@ export default function PracticeExplorer({ practices }: { practices: HomePractic
 
   return (
     <div data-reveal className={styles.practiceExplorer} data-enhanced={enhanced}>
-      <div ref={desktopExplorer} className={styles.desktopExplorer}>
+      <div data-markdown="omit" ref={desktopExplorer} className={styles.desktopExplorer}>
         <div className={styles.tabList} role="tablist" aria-label="Practice areas" aria-orientation="vertical">
           {practices.map((practice, index) => (
             <button
@@ -142,7 +142,7 @@ export default function PracticeExplorer({ practices }: { practices: HomePractic
           const expanded = selectedSlug !== "" && selectedIndex === index;
           return (
             <details key={practice.slug} className={styles.disclosure} open={expanded}>
-              <summary
+              <summary data-markdown="omit"
                 ref={(element) => { summaries.current[index] = element; }}
                 className={styles.practiceSummary}
                 onClick={(event) => {

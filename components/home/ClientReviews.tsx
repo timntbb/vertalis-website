@@ -48,7 +48,7 @@ export default function ClientReviews() {
                 {text}
                 {continuation && (
                   <details>
-                    <summary><span>Read full review</span><span>Show less</span></summary>
+                    <summary data-markdown="omit"><span>Read full review</span><span>Show less</span></summary>
                     {continuation}
                   </details>
                 )}

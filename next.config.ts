@@ -4,6 +4,29 @@ import type { NextConfig } from "next";
 // The HTTP directive also covers static Markdown, AI resources, and error pages.
 const isProduction = process.env.VERCEL_ENV === "production";
 
+// Keep alternate and canonical headers paired in both directions. Only match
+// public page shapes so a Markdown request cannot advertise another .md copy.
+const pageRoutes = [
+  "/", "/services", "/insights", "/glossary", "/consultation", "/terms-of-use",
+  "/services/:slug", "/insights/:slug", "/glossary/:slug", "/about/:slug",
+  "/services/:practice/:service",
+];
+
+function pageHeaders(path: string) {
+  const markdown = path === "/" ? "/index.md" : `${path}.md`;
+  const match = (route: string) => route.replace(/:\w+/g, "$&([a-z0-9-]+)");
+  return [
+    {
+      source: match(path),
+      headers: [{ key: "Link", value: `<${markdown}>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }],
+    },
+    {
+      source: match(markdown),
+      headers: [{ key: "Link", value: `<https://vertalislegal.com${path}>; rel="canonical"` }],
+    },
+  ];
+}
+
 const nextConfig: NextConfig = {
   async headers() {
     return [
@@ -11,10 +34,7 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
       }] : []),
-      { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
-      ...["services", "insights", "glossary", "consultation", "terms-of-use"].map((path) => ({ source: `/${path}`, headers: [{ key: "Link", value: `</${path}.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
-      { source: "/services/:practice([a-z0-9-]+)/:service([a-z0-9-]+)", headers: [{ key: "Link", value: "</services/:practice/:service.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"" }] },
-      ...["services", "insights", "glossary", "about"].map((section) => ({ source: `/${section}/:slug([a-z0-9-]+)`, headers: [{ key: "Link", value: `</${section}/:slug.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
+      ...pageRoutes.flatMap(pageHeaders),
       {
         source: "/:path*.md",
         headers: [

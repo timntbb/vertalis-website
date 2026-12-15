@@ -65,6 +65,39 @@ def generate(root):
         GEN.generate()
 
 
+class PublishedCopyTest(unittest.TestCase):
+    def export(self, fragment):
+        page = html("/").replace("</main>", fragment + "</main>")
+        return GEN.parse_page(page, GEN.SITE + "/")[1]
+
+    def test_visible_answers_survive_control_and_duplicate_removal(self):
+        copy = self.export(
+            '<div data-markdown="omit">Repeated presentation</div>'
+            '<details><summary data-markdown="heading">Who can sign?</summary>'
+            '<p>Read the agreement.</p><a data-markdown="omit" href="/consultation">Contact us</a></details>'
+            '<blockquote>Opening.<details><summary data-markdown="omit">Show less</summary>Closing.</details></blockquote>')
+        self.assertIn("### Who can sign?\n\nRead the agreement.", copy)
+        self.assertIn("> Opening.", copy)
+        self.assertIn("> Closing.", copy)
+        self.assertNotRegex(copy, "Show less|Repeated presentation|Contact us")
+
+    def test_article_card_keeps_title_and_separates_dates(self):
+        copy = self.export(
+            '<a href="/insights/example"><h3>An article</h3><p>Summary.</p>'
+            '<time>June 2026</time><span aria-hidden="true">·</span><span>6 min read</span></a>')
+        self.assertIn(f"[An article]({GEN.SITE}/insights/example)", copy)
+        self.assertIn("June 2026 · 6 min read", copy)
+        self.assertNotIn("20266", copy)
+
+    def test_public_links_and_private_controls(self):
+        copy = self.export(
+            '<p><a href="/glossary">Glossary</a><a href="/insights">Insights</a></p>'
+            '<form><label>Secret</label><input value="Secret"></form>'
+            '<a href="javascript:void(0)">Unsafe destination</a>')
+        self.assertIn(f"[Glossary]({GEN.SITE}/glossary)\n\n[Insights]({GEN.SITE}/insights)", copy)
+        self.assertNotRegex(copy, "Secret|javascript:")
+
+
 class GeneratorLayoutsTest(unittest.TestCase):
     def test_local_and_adapter_outputs_and_fingerprints_are_identical(self):
         with tempfile.TemporaryDirectory() as directory:
