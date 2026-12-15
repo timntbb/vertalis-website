@@ -43,7 +43,7 @@ export default function MemberDiesArticle() {
         Texas law distinguishes between owning the economic rights associated with a <Link href="/glossary/membership-interest">membership interest</Link> and becoming a member with voting and management authority.
       </p>
       <p className="mt-4 leading-8">
-        Under Texas Business Organizations Code § 101.1115, the surviving spouse, heir, devisee, personal representative, or other successor of a deceased member is generally treated as an assignee to the extent that person succeeds to the membership interest.
+        Under Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.1115.">§ 101.1115</a>, the surviving spouse, heir, devisee, personal representative, or other successor of a deceased member is generally treated as an assignee to the extent that person succeeds to the membership interest.
       </p>
       <p className="mt-4 leading-8">
         An assignee may be entitled to the economic benefits associated with the interest, including applicable distributions. But assignment alone generally does not authorize the assignee to participate in management, vote on company matters, or exercise the full rights of a member.
@@ -141,7 +141,7 @@ export default function MemberDiesArticle() {
         A single-member LLC may suddenly have no person authorized to exercise membership rights or direct the company. Employees may still be working, customers may still need service, and bills may still be due, but access to bank accounts and authority to sign contracts can become uncertain.
       </p>
       <p className="mt-4 leading-8">
-        Under Texas Business Organizations Code § 11.056, termination of the continued membership of the last remaining member is an event requiring winding up unless the statutory continuation requirements are satisfied.
+        Under Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.056.">§ 11.056</a>, termination of the continued membership of the last remaining member is an event requiring winding up unless the statutory continuation requirements are satisfied.
       </p>
       <p className="mt-4 leading-8">
         Current Texas law generally permits the legal representative or successor of the last member to agree to continue the company and become a member—or designate another person to become a member—within one year after termination of the last membership, or within the period provided by the operating agreement. The agreement can also specifically provide a method for admitting a successor member.

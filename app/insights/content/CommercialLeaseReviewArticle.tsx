@@ -112,7 +112,7 @@ export default function CommercialLeaseReviewArticle() {
         The tenant should also determine whether the lease contains any <Link href="/insights/can-a-business-get-out-of-a-commercial-lease-in-texas">early-termination right</Link>. Many do not.
       </p>
       <p className="mt-4 leading-8">
-        Texas law generally requires a landlord to mitigate damages if a tenant abandons leased premises in violation of the lease, and that duty cannot be waived. But mitigation does not automatically release the tenant from liability. The tenant may still owe rent and other damages while the landlord attempts to relet the space. See Texas Property Code § 91.006.
+        Texas law generally requires a landlord to mitigate damages if a tenant abandons leased premises in violation of the lease, and that duty cannot be waived. But mitigation does not automatically release the tenant from liability. The tenant may still owe rent and other damages while the landlord attempts to relet the space. See Texas Property Code <a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.91.htm#:~:text=Sec.%2091.006.">§ 91.006</a>.
       </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Allocate Repairs and Maintenance Carefully
@@ -187,7 +187,7 @@ export default function CommercialLeaseReviewArticle() {
         <li>Indemnification obligations</li>
       </ul>
       <p className="mt-4 leading-8">
-        Texas has statutes addressing certain commercial-tenancy remedies, including security deposits, lockouts, and interruption of utilities. See Chapter 93 of the Texas Property Code. But the written lease remains central to the parties’ rights, obligations, and available remedies.
+        Texas has statutes addressing certain commercial-tenancy remedies, including security deposits, lockouts, and interruption of utilities. See <a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.93.htm">Chapter 93 of the Texas Property Code</a>. But the written lease remains central to the parties’ rights, obligations, and available remedies.
       </p>
       <p className="mt-4 leading-8">
         A tenant should receive notice and a reasonable opportunity to cure defaults that can be corrected. The tenant should also understand whether one default can trigger remedies under related agreements or leases.

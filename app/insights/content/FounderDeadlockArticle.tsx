@@ -81,7 +81,7 @@ export default function FounderDeadlockArticle() {
         Texas Default Rules Do Not Resolve Every Tie
       </h2>
       <p className="mt-6 leading-8">
-        Texas LLC law contains default rules for meetings and voting. Section 101.355 of the Texas Business Organizations Code generally provides that company action can be approved by a majority vote at a meeting where a quorum is present.
+        Texas LLC law contains default rules for meetings and voting. <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.355.">Section 101.355</a> of the Texas Business Organizations Code generally provides that company action can be approved by a majority vote at a meeting where a quorum is present.
       </p>
       <p className="mt-4 leading-8">
         Other actions carry different statutory approval requirements. The operating agreement can also modify many default rules by changing voting power, approval thresholds, and management authority.
@@ -216,7 +216,7 @@ export default function FounderDeadlockArticle() {
         A court can interpret and enforce the operating agreement. Depending on the facts, it may also address unauthorized transactions, misuse of company property, or other legally recognized claims.
       </p>
       <p className="mt-4 leading-8">
-        In severe cases, an owner may seek judicial winding up under Section 11.314 of the Texas Business Organizations Code.
+        In severe cases, an owner may seek judicial winding up under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.314.">Section 11.314</a> of the Texas Business Organizations Code.
       </p>
       <p className="mt-4 leading-8">
         A court may order the winding up and termination of an LLC if its economic purpose is likely to be unreasonably frustrated, another owner’s conduct makes it impracticable to continue the business with that person, or the company cannot reasonably operate in conformity with its governing documents.

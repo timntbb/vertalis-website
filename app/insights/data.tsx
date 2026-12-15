@@ -733,7 +733,7 @@ export const insightPosts: InsightPost[] = [
         </h2>
         <p className="mt-4">
           There is no single form or contract that determines classification. At the
-          federal level, under Internal Revenue Code § 3121(d), the analysis reduces
+          federal level, under <a href="https://www.govinfo.gov/link/uscode/26/3121">Internal Revenue Code § 3121(d)</a>, the analysis reduces
           to control, who directs the work, who carries financial risk, and whether
           the relationship reflects a business or a job.
         </p>

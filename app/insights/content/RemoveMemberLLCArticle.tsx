@@ -43,7 +43,7 @@ export default function RemoveMemberLLCArticle() {
         The default rule is unusually direct.
       </p>
       <p className="mt-4 leading-8">
-        Section 101.107 of the Texas Business Organizations Code provides that a member of a Texas LLC may not withdraw or be expelled from the company.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.107.">Section 101.107</a> of the Texas Business Organizations Code provides that a member of a Texas LLC may not withdraw or be expelled from the company.
       </p>
       <p className="mt-4 leading-8">
         But that is a default rule—not necessarily the final rule.
@@ -163,7 +163,7 @@ export default function RemoveMemberLLCArticle() {
         In severe cases, an owner may ask a court to order the winding up and termination of the LLC.
       </p>
       <p className="mt-4 leading-8">
-        Section 11.314 of the Texas Business Organizations Code permits that remedy under limited circumstances, including when another owner’s conduct makes it not reasonably practicable to continue the business with that owner or when the company cannot reasonably operate in conformity with its governing documents.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.314.">Section 11.314</a> of the Texas Business Organizations Code permits that remedy under limited circumstances, including when another owner’s conduct makes it not reasonably practicable to continue the business with that owner or when the company cannot reasonably operate in conformity with its governing documents.
       </p>
       <p className="mt-4 leading-8">
         But <Link href="/glossary/judicial-winding-up">judicial winding up</Link> is not a routine method for expelling one member.

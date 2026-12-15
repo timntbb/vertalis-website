@@ -133,7 +133,7 @@ export default function ClientWontPayArticle() {
         The demand can also affect attorney’s fees.
       </p>
       <p className="mt-4 leading-8">
-        Texas law may permit recovery of reasonable attorney’s fees on a successful contract claim. Under Section 38.002 of the Texas Civil Practice and Remedies Code, the claimant must present the claim, be represented by counsel, and allow 30 days to pass without the just amount being tendered.
+        Texas law may permit recovery of reasonable attorney’s fees on a successful contract claim. Under <a href="https://tcss.legis.texas.gov/resources/CP/htm/CP.38.htm#:~:text=Sec.%2038.002.">Section 38.002</a> of the Texas Civil Practice and Remedies Code, the claimant must present the claim, be represented by counsel, and allow 30 days to pass without the just amount being tendered.
       </p>
       <p className="mt-4 leading-8">
         Attorney’s fees are not automatic. The contract, claim, defendant, procedure, and result all matter.
@@ -222,7 +222,7 @@ export default function ClientWontPayArticle() {
         Do Not Wait Indefinitely
       </h2>
       <p className="mt-6 leading-8">
-        Texas generally applies a four-year limitations period to many debt and contract claims. Section 16.004 of the Texas Civil Practice and Remedies Code expressly applies a four-year period to actions for debt.
+        Texas generally applies a four-year limitations period to many debt and contract claims. <a href="https://tcss.legis.texas.gov/resources/CP/htm/CP.16.htm#:~:text=Sec.%2016.004.">Section 16.004</a> of the Texas Civil Practice and Remedies Code expressly applies a four-year period to actions for debt.
       </p>
       <p className="mt-4 leading-8">
         The precise accrual date and limitations rule depend on the claim and transaction. A contract for the sale of goods, for example, may be governed by separate Uniform Commercial Code provisions.

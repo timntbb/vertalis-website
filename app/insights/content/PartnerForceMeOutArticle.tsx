@@ -68,7 +68,7 @@ export default function PartnerForceMeOutArticle() {
         Texas Does Not Automatically Permit Expulsion
       </h2>
       <p className="mt-6 leading-8">
-        Section 101.107 of the Texas Business Organizations Code provides that a member may not withdraw or be expelled from a Texas LLC.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.107.">Section 101.107</a> of the Texas Business Organizations Code provides that a member may not withdraw or be expelled from a Texas LLC.
       </p>
       <p className="mt-4 leading-8">
         An operating agreement can modify that default rule, as explained in our article about <Link href="/insights/how-to-remove-a-member-from-a-texas-llc">removing a member from a Texas LLC</Link>.
@@ -184,7 +184,7 @@ export default function PartnerForceMeOutArticle() {
         One owner controls the accounting system, tax records, contracts, and bank statements. The excluded owner is then asked to accept a buyout without enough information to determine what the company is worth.
       </p>
       <p className="mt-4 leading-8">
-        Under Section 101.502 of the Texas Business Organizations Code, a member may make a written demand stating a proper purpose to examine certain records reasonably related to that purpose. A member may also request copies of the certificate of formation, written operating agreement and amendments, and certain tax returns.
+        Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.502.">Section 101.502</a> of the Texas Business Organizations Code, a member may make a written demand stating a proper purpose to examine certain records reasonably related to that purpose. A member may also request copies of the certificate of formation, written operating agreement and amendments, and certain tax returns.
       </p>
       <p className="mt-4 leading-8">
         The request should be focused.
@@ -220,7 +220,7 @@ export default function PartnerForceMeOutArticle() {
         Depending on the facts, an excluded member may seek enforcement of the operating agreement, access to records, a declaration concerning ownership, damages, or an injunction.
       </p>
       <p className="mt-4 leading-8">
-        In severe cases, a member may pursue judicial winding up under Section 11.314 of the Texas Business Organizations Code.
+        In severe cases, a member may pursue judicial winding up under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.314.">Section 11.314</a> of the Texas Business Organizations Code.
       </p>
       <p className="mt-4 leading-8">
         But winding up threatens the company itself. It is not an automatic buyout right or a guaranteed exit.

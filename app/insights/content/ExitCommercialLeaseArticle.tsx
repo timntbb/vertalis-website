@@ -118,7 +118,7 @@ export default function ExitCommercialLeaseArticle() {
         An assignment generally transfers the tenant’s leasehold interest to another party. A sublease allows another business to occupy some or all of the space while the original tenant remains in the lease relationship.
       </p>
       <p className="mt-4 leading-8">
-        Texas law generally requires landlord consent unless the lease provides otherwise. Section 91.005 of the Texas Property Code prohibits a tenant from renting leased premises during the lease term without the landlord’s prior consent.
+        Texas law generally requires landlord consent unless the lease provides otherwise. <a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.91.htm#:~:text=Sec.%2091.005.">Section 91.005</a> of the Texas Property Code prohibits a tenant from renting leased premises during the lease term without the landlord’s prior consent.
       </p>
       <p className="mt-4 leading-8">
         The lease may also give the landlord broad discretion to reject a proposed replacement or require financial information, a transfer fee, updated insurance, or a formal assumption agreement.
@@ -171,7 +171,7 @@ export default function ExitCommercialLeaseArticle() {
         The landlord may seek unpaid rent, accelerated rent if authorized, repair expenses, reletting costs, attorney’s fees, and other amounts allowed by the lease and applicable law.
       </p>
       <p className="mt-4 leading-8">
-        Texas does impose a duty on the landlord to mitigate damages. Under Section 91.006 of the Texas Property Code, a landlord must take reasonable steps to reduce damages when a tenant abandons the premises in violation of the lease. The tenant cannot waive that duty.
+        Texas does impose a duty on the landlord to mitigate damages. Under <a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.91.htm#:~:text=Sec.%2091.006.">Section 91.006</a> of the Texas Property Code, a landlord must take reasonable steps to reduce damages when a tenant abandons the premises in violation of the lease. The tenant cannot waive that duty.
       </p>
       <p className="mt-4 leading-8">
         Mitigation does not mean the tenant owes nothing.
