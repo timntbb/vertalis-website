@@ -1,26 +1,156 @@
-.consultation-page .contact-options {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+.consultation-page {
+  color-scheme: light;
+  --accent-light: #934013;
+  --rule: #ddd6cc;
+  --ink: #232220;
+  --note: #57534e;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 80% 0%, #f9ede1, transparent 52%), #f6f4ef;
+  padding: clamp(1.5rem, 2.75vw, 3rem) var(--site-gutter) clamp(3rem, 6vw, 6rem);
+}
+.consultation-page ::selection { background: #f4d3ba; color: #25190f; }
+.contact-wrap { max-width: 61rem; margin-inline: auto; }
+.contact-intro, .contact-person, .contact-submit, .schedule-intro {
+  display: flex;
   align-items: center;
-  gap: 2rem;
-  padding-block: 1.5rem;
-  background: #f5f2ef;
-  box-shadow: 0 0 0 100vmax #f5f2ef;
-  clip-path: inset(0 -100vmax);
+  justify-content: space-between;
+  gap: 1.25rem;
 }
-.contact-options button { padding: .75rem; font-size: .94rem; gap: .55rem; }
+.contact-intro { margin-bottom: 1.6rem; }
+.contact-intro h1 { margin-top: .45rem; font-size: clamp(2.35rem, 4.4vw, 4rem); font-weight: 500; line-height: 1.08; letter-spacing: -.055em; }
+.contact-intro em { font-family: var(--font-display), Georgia, serif; color: var(--accent-light); font-weight: 400; letter-spacing: -.015em; }
+.contact-person { gap: .9rem; font-size: 1rem; font-weight: 550; }
+.contact-person img { border-radius: 50%; width: 64px; height: 64px; }
+.contact-person span { display: block; font-weight: 400; color: var(--note); font-size: .83rem; }
+.contact-person a, .contact-desk p button, .contact-desk a, .contact-fallback a {
+  color: var(--accent-light);
+  text-decoration: underline;
+  text-decoration-color: #c89a7c;
+  text-underline-offset: .22em;
+  font-weight: 500;
+}
+.contact-person a { font-size: .91rem; }
+.consultation-page a:hover, .contact-desk p button:hover { text-decoration-color: currentColor; color: #63260a; }
+.contact-desk, .contact-fallback {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: .55rem;
+  box-shadow: 0 14px 44px #50321e0a;
+}
+.contact-fallback { padding: 1.5rem; }
+.contact-options { display: grid; grid-template-columns: 1fr 1fr; }
+.contact-options button {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 4.35rem;
+  padding: .8rem;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  font-weight: 550;
+  background: #f2efe9;
+  color: #49413a;
+  border-bottom: 1px solid var(--rule);
+}
+.contact-options button:first-child { border-top-left-radius: .55rem; border-right: 1px solid var(--rule); }
+.contact-options button:last-child { border-top-right-radius: .55rem; }
+.contact-options button:hover { background: #f8e9dc; }
+.contact-options button[aria-pressed=true] {
+  color: var(--accent-light);
+  background: white;
+  box-shadow: inset 0 3px currentColor;
+  border-color: transparent;
+}
 .contact-options button svg { flex: none; }
-.contact-options .button-secondary { color: #282320; border-color: #958677; }
-.contact-options .button-secondary:hover { background: #fff; border-color: #914013; }
-.contact-options :focus-visible { outline: 2px solid #914013; outline-offset: 3px; }
-.contact-options #consultation-notice { margin: 0; color: #504b46; line-height: 1.55; }
-.contact-options #consultation-notice a { color: #914013; }
-@media (max-width: 1150px) {
-  .consultation-page .contact-options { grid-template-columns: 1fr; gap: 1rem; padding-block: 1.2rem; }
+.contact-message, .contact-schedule { padding: clamp(1.4rem, 2.5vw, 2rem); }
+.contact-message fieldset, .contact-label { min-width: 0; }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem 1.35rem; }
+.contact-wide { grid-column: 1 / -1; }
+.contact-label { font-size: .93rem; font-weight: 550; }
+.contact-label :is(input, textarea, select) {
+  display: block;
+  margin-top: .35rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  font-weight: 400;
+  min-height: 3rem;
+  padding: .7rem .85rem;
+  width: 100%;
+  border: 1px solid #a29b92;
+  border-radius: .3rem;
+  background: #fff;
 }
-@media (max-width: 639px) {
-  .contact-options [role=group] { grid-template-columns: 1.2fr 1fr; gap: .5rem; }
-  .contact-options button { font-size: .875rem; padding: .5rem; line-height: 1.35; }
+.contact-label select option { background: white; color: var(--ink); }
+.contact-label textarea { resize: vertical; min-height: 7rem; }
+.contact-label ::placeholder { color: #746e68; }
+.contact-label :is(input, textarea, select):focus { outline: 2px solid var(--accent-light); outline-offset: 1px; }
+.extra-trigger {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  gap: .4rem;
+  margin-top: .3rem;
+  list-style: none;
+  cursor: pointer;
+  font-size: .9rem;
+  font-weight: 500;
+  color: var(--accent-light);
+}
+.extra-trigger::-webkit-details-marker { display: none; }
+.extra-trigger svg { flex: none; }
+.contact-extra[open] svg { transform: rotate(180deg); }
+.contact-extra[open] .contact-fields { margin: .45rem 0 1rem; }
+.contact-hint, .contact-submit p, .calendar-help, .schedule-intro p, .calendar-status { color: var(--note); font-weight: 400; }
+#consultation-notice { color: var(--note); border-top: 1px solid var(--rule); padding-top: .95rem; font-size: .845rem; line-height: 1.55; }
+.contact-submit { margin-top: 1.25rem; font-size: .92rem; }
+.contact-submit .button-primary { min-width: 12.5rem; background: #a34710; color: white; }
+.contact-submit .button-primary:hover { background: #803208; }
+.contact-desk p button { min-height: 44px; }
+.contact-success, .contact-error, .calendar-status { margin-top: 1rem; padding: 1rem; border-left: 3px solid; }
+.contact-success { color: #21543c; background: #eef7ef; }
+.contact-error { color: #872421; background: #fcf1ef; }
+.schedule-intro { font-size: .94rem; line-height: 1.55; }
+.schedule-intro h2 { font-size: 1.55rem; line-height: 1.2; letter-spacing: -.03em; font-weight: 550; }
+.schedule-intro p { margin-top: .45rem; max-width: 60ch; }
+.schedule-intro a { flex: none; display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; }
+.contact-schedule #consultation-notice { margin-block: 1rem; }
+@media (max-width: 760px) {
+  .consultation-page { padding: 1.2rem 1rem 2rem; }
+  .contact-intro, .schedule-intro { flex-direction: column; align-items: start; gap: .8rem; }
+  .contact-intro { margin: 0 .25rem 1rem; }
+  .contact-intro h1 { margin-top: 0; }
+  .contact-intro .section-kicker { display: none; }
+  .contact-person { gap: .7rem; font-size: .92rem; line-height: 1.4; }
+  .contact-person img { width: 46px; height: 46px; }
+  .contact-person span { display: inline; font-size: .8rem; }
+  .contact-person span::before { content: "· "; }
+  .contact-options { grid-template-columns: .87fr 1.13fr; }
+  .contact-options button { font-size: .95rem; gap: .45rem; min-height: 3.9rem; padding: .65rem; }
+  .contact-message, .contact-schedule { padding: 1.1rem; }
+  .schedule-intro { gap: 0; }
+  .contact-schedule #consultation-notice { margin-top: 0; }
+}
+@media (max-width: 560px) {
+  .contact-fields { grid-template-columns: minmax(0,1fr); gap: .65rem; }
+  .contact-label :is(input, textarea, select) { margin-top: .2rem; min-height: 2.8rem; padding: .6rem .7rem; }
+  .contact-label textarea { min-height: 5.8rem; }
+  .contact-options button { font-size: .9rem; text-wrap: balance; padding: .5rem; }
   .contact-options button svg { display: none; }
-  .consultation-page .page-hero__description { line-height: 1.5; }
+  .contact-message, .contact-schedule { padding: .9rem; }
+  .contact-submit { flex-direction: column; gap: .25rem; margin-top: .9rem; }
+  .contact-submit .button-primary { width: 100%; }
+  .extra-trigger { font-size: .82rem; gap: .3rem; }
+  #consultation-notice { font-size: .81rem; padding-top: .7rem; }
+  .contact-schedule > div:not(.schedule-intro) { margin-inline: -.8rem; }
 }
+
+.calendar-status + .calendar-frame[data-loading=true] { max-height: 9rem; }
+.contact-schedule:has(.calendar-status) .schedule-intro a {
+  background: #934013;
+  color: #fff;
+  padding-inline: .8rem;
+  border-radius: .25rem;
+  text-decoration: none;
+}
+.contact-schedule:has(.calendar-status) .schedule-intro a:hover { background: #70310d; }

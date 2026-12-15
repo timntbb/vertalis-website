@@ -12,7 +12,7 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
   useEffect(() => {
     let cancelled = false;
     let unsubscribe: (() => void) | undefined;
-    const timer = window.setTimeout(() => { if (!cancelled) setSlow(true); }, 12000);
+    const timer = window.setTimeout(() => { if (!cancelled) setSlow(true); }, 7000);
     void (async () => {
       try {
         const cal = await getCalApi({ namespace: "legal-consultation" });
@@ -37,8 +37,8 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
           cal("off", { action: "bookingSuccessfulV2", callback: onBooking });
         };
         cal("ui", {
-          theme: "dark",
-          cssVarsPerTheme: { light: { "cal-brand": "#B65E2E" }, dark: { "cal-brand": "#B65E2E" } },
+          theme: "light",
+          cssVarsPerTheme: { light: { "cal-brand": "#9C4313" }, dark: { "cal-brand": "#B65E2E" } },
           hideEventTypeDetails: true,
           layout: "month_view",
         });
@@ -55,17 +55,17 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
   }, []);
 
   if (unavailable) {
-    return <div role="status" className="rounded-md border border-white/15 bg-[#111216] p-6 text-base leading-8 text-neutral-300">The embedded calendar is unavailable. Please use the direct calendar link above, email Tim, or switch to “Send a message.”</div>;
+    return <div role="status" className="calendar-status">The embedded calendar is unavailable. Please use the direct calendar link above, email Tim, or switch to “Send a message.”</div>;
   }
 
   return (
     <div>
-      {slow && !ready && <p role="status" className="mb-4 rounded-md border border-[#c06020]/35 bg-[#c06020]/10 px-4 py-3 text-sm leading-6 text-neutral-200">The calendar is taking longer to load. You can use the direct calendar link above or send a message instead.</p>}
-      <div className="relative min-h-[760px] overflow-hidden rounded-md border border-white/[0.12] bg-[#0b0b0d]" aria-label="Consultation booking calendar">
-        {!ready && <p role="status" className="pointer-events-none absolute inset-x-4 top-10 text-center text-base text-neutral-300">Loading available times…</p>}
+      {slow && !ready && <p role="status" className="calendar-status">The calendar is taking longer to load. Try opening it in a new tab above or send a message instead.</p>}
+      <div className="calendar-frame relative overflow-hidden bg-white" data-loading={!ready} aria-label="Consultation booking calendar">
+        {!ready && !slow && <p role="status" className="pointer-events-none absolute inset-x-4 top-10 text-center text-base text-neutral-700">Loading available times…</p>}
         <Cal namespace="legal-consultation" calLink="vertalislc/legal-consultation"
           style={{ width: "100%", height: "760px", overflow: "auto" }}
-          config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme: "dark", ...(name ? { name } : {}), ...(email ? { email } : {}) }} />
+          config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme: "light", ...(name ? { name } : {}), ...(email ? { email } : {}) }} />
       </div>
     </div>
   );

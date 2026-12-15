@@ -4,14 +4,14 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "react";
-import { CalendarDays, ChevronDown, MessageSquare } from "lucide-react";
+import { ArrowUpRight, CalendarDays, ChevronDown, MessageSquare } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { siteInfo } from "@/lib/site";
 
 const bookingLink = "https://cal.com/vertalislc/legal-consultation";
 const BookingCalendar = dynamic(() => import("./BookingCalendar"), {
   ssr: false,
-  loading: () => <div className="flex min-h-80 items-center justify-center rounded-md border border-white/10 bg-[#101115]"><p role="status" className="text-base text-neutral-300">Loading available times…</p></div>,
+  loading: () => <p role="status" className="calendar-status">Loading available times…</p>,
 });
 
 type ConsultationView = "message" | "schedule";
@@ -22,9 +22,6 @@ type FormState = {
 const initialForm: FormState = {
   name: "", email: "", phone: "", company: "", companyWebsite: "", matterType: "", details: "", website: "",
 };
-
-const inputClass = "mt-2 w-full rounded-md border border-white/20 bg-[#0c0d11] px-4 py-3.5 text-base text-white outline-none transition-colors placeholder:text-neutral-500 focus:border-[#e88d47] focus:ring-1 focus:ring-[#e88d47] disabled:opacity-60";
-const labelClass = "block text-sm font-medium leading-6 text-neutral-200";
 
 export default function ConsultationClient() {
   const router = useRouter();
@@ -87,112 +84,99 @@ export default function ConsultationClient() {
       setSubmitted(true);
       if (!form.website) trackEvent("generate_lead", { source: "consultation", method: "contact_form" });
     } catch {
-      setError("We couldn’t confirm delivery. Your entries are still here. Please try again, email Tim, or open the booking calendar below.");
+      setError("We couldn’t confirm delivery. Your entries are still here. Please try again or use the email or calendar link below.");
     } finally {
       sending.current = false;
       setSubmitting(false);
     }
   };
 
+  const notice = (
+    <p id="consultation-notice">
+      Please omit confidential or sensitive details. A message or booking does not create an attorney-client relationship.{" "}
+      <Link href="/terms-of-use">Privacy &amp; terms</Link>
+    </p>
+  );
+
   return (
-    <section className="consultation-body pb-10" aria-label="Contact Vertalis">
-      <div className="site-container">
-        <div className="contact-options">
-          <div role="group" aria-label="Choose how to connect" className="grid max-w-3xl gap-3 sm:grid-cols-2">
-            <button ref={element => { modeButtons.current.schedule = element; }} type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}
-              className={`${view === "schedule" ? "button-primary" : "button-secondary"} min-h-14`}>
-              <CalendarDays aria-hidden="true" className="h-5 w-5 shrink-0" /> Schedule a free consultation
-            </button>
-            <button ref={element => { modeButtons.current.message = element; }} type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}
-              className={`${view === "message" ? "button-primary" : "button-secondary"} min-h-14`}>
-              <MessageSquare aria-hidden="true" className="h-5 w-5 shrink-0" /> Send a message
-            </button>
-          </div>
-
-          <p id="consultation-notice" className="max-w-4xl border-l-2 border-[#c06020]/60 pl-4 text-sm leading-6 text-neutral-300">
-            Please keep your inquiry general and do not include confidential or sensitive information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship. <Link href="/terms-of-use" className="text-[#e88d47] underline underline-offset-4">Privacy & terms</Link>.
-          </p>
-        </div>
-        <div id="consultation-panel" className="mt-6" aria-describedby="consultation-notice">
-          {view === "message" ? (
-            <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-12">
-              <form onSubmit={send} aria-labelledby="message-heading" aria-busy={submitting}
-                className="architectural-card p-5 md:p-7">
-                <h2 id="message-heading" className="text-2xl font-semibold tracking-tight text-white">Send a short message</h2>
-                <p className="mt-2 text-base leading-7 text-neutral-300">A few details are enough to start. The three fields below are required.</p>
-                <fieldset disabled={submitting} className="mt-7">
-                  <legend className="sr-only">Your contact information and message</legend>
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <label className={labelClass}>Full name <span className="font-normal text-neutral-400">(required)</span>
-                      <input className={inputClass} name="name" value={form.name} onChange={update} autoComplete="name" maxLength={120} required />
-                    </label>
-                    <label className={labelClass}>Email <span className="font-normal text-neutral-400">(required)</span>
-                      <input className={inputClass} name="email" type="email" value={form.email} onChange={update} autoComplete="email" maxLength={254} required />
-                    </label>
-                    <label className={`${labelClass} sm:col-span-2`}>What would you like to discuss? <span className="font-normal text-neutral-400">(required)</span>
-                      <textarea className={`${inputClass} min-h-40 resize-y`} name="details" value={form.details} onChange={update} maxLength={4000} placeholder="A brief, general description of the issue or decision." required />
-                    </label>
-                  </div>
-
-                  <details className="group mt-6 rounded-md border border-white/[0.12]">
-                    <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-4 py-3 text-sm font-medium text-neutral-200 [&::-webkit-details-marker]:hidden">
-                      Add company details <span className="ml-auto font-normal text-neutral-400">Optional</span>
-                      <ChevronDown aria-hidden="true" className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
-                    </summary>
-                    <div className="grid gap-5 border-t border-white/10 p-4 sm:grid-cols-2">
-                      <label className={labelClass}>Company name <span className="font-normal text-neutral-400">(optional)</span>
-                        <input className={inputClass} name="company" value={form.company} onChange={update} autoComplete="organization" maxLength={160} />
-                      </label>
-                      <label className={labelClass}>Phone <span className="font-normal text-neutral-400">(optional)</span>
-                        <input className={inputClass} name="phone" type="tel" value={form.phone} onChange={update} autoComplete="tel" maxLength={40} />
-                      </label>
-                      <label className={`${labelClass} sm:col-span-2`}>Company website <span className="font-normal text-neutral-400">(optional)</span>
-                        <input className={inputClass} name="companyWebsite" type="url" value={form.companyWebsite} onChange={update} autoComplete="url" maxLength={500} placeholder="https://yourcompany.com" />
-                      </label>
-                      <label className={`${labelClass} sm:col-span-2`}>General matter type <span className="font-normal text-neutral-400">(optional)</span>
-                        <select className={inputClass} name="matterType" value={form.matterType} onChange={update}>
-                          <option value="">Select a matter type</option>
-                          {["Company & Ownership", "Contracts & Transactions", "People & Operations", "Growth & Capital", "Business Disputes", "Ongoing / Outside General Counsel", "Other"].map(option => <option key={option}>{option}</option>)}
-                        </select>
-                      </label>
-                    </div>
-                  </details>
-                  <div hidden aria-hidden="true"><label>Website<input name="website" value={form.website} onChange={update} tabIndex={-1} autoComplete="off" /></label></div>
-                </fieldset>
-
-                {error && <p role="alert" className="mt-5 rounded-md border border-red-300/25 bg-red-300/[0.06] px-4 py-3 text-sm leading-6 text-red-200">{error}</p>}
-                {submitted && <p role="status" className="mt-5 rounded-md border border-[#c06020]/40 bg-[#c06020]/10 px-4 py-3 text-base leading-7 text-[#e88d47]">Your message has been sent to Vertalis. Thank you for getting in touch.</p>}
-                <div className="mt-7 flex flex-wrap items-center gap-4">
-                  <button type="submit" disabled={submitting || submitted} className="button-primary">
-                    {submitting ? "Sending…" : submitted ? "Message sent" : "Send message"}
-                  </button>
-                  {submitting && <span role="status" className="text-sm text-neutral-300">Please wait while your message is sent.</span>}
-                </div>
-                <p className="mt-5 text-sm leading-6 text-neutral-400">Prefer email? <a href={`mailto:${siteInfo.email}`} className="text-[#e88d47] underline underline-offset-4">{siteInfo.email}</a> · <a href={bookingLink} target="_blank" rel="noopener noreferrer" className="text-[#e88d47] underline underline-offset-4">Open the booking calendar</a></p>
-              </form>
-
-              <aside className="self-start border-t border-white/15 pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-2" aria-label="Other ways to connect">
-                <p className="eyebrow">A conversation first</p>
-                <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white">Prefer to talk it through?</h2>
-                <p className="mt-4 text-base leading-8 text-neutral-300">Use the calendar to choose an available time for a free consultation. You do not need to send this form first.</p>
-                <button type="button" onClick={() => chooseView("schedule", true)} className="button-secondary mt-6">View available times</button>
-                <p className="mt-6 text-sm leading-7 text-neutral-400">For business contracts, ownership, people, growth, and commercial disputes across Frisco and North Texas.</p>
-              </aside>
-            </div>
-          ) : (
-            <div aria-labelledby="schedule-heading">
-              <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
-                <div>
-                  <h2 id="schedule-heading" className="text-2xl font-semibold tracking-tight text-white">Choose a time with Tim Nichols</h2>
-                </div>
-                <a href={bookingLink} target="_blank" rel="noopener noreferrer" className="text-link inline-flex min-h-11 shrink-0 items-center"
-                  onClick={() => trackEvent("consultation_click", { source: "consultation" })}>Open calendar in a new tab</a>
+    <section className="contact-desk" aria-label="Contact Vertalis">
+      <div className="contact-options" role="group" aria-label="Choose how to connect">
+        <button ref={element => { modeButtons.current.message = element; }} type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}>
+          <MessageSquare aria-hidden="true" size={20} /> Send a message
+        </button>
+        <button ref={element => { modeButtons.current.schedule = element; }} type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}>
+          <CalendarDays aria-hidden="true" size={20} /> Schedule a free consultation
+        </button>
+      </div>
+      <div id="consultation-panel">
+        {view === "message" ? (
+          <form onSubmit={send} aria-labelledby="message-heading" aria-busy={submitting} className="contact-message">
+            <h2 id="message-heading" className="sr-only">Send a message to Tim Nichols</h2>
+            <fieldset disabled={submitting}>
+              <legend className="sr-only">Your contact information and message</legend>
+              <div className="contact-fields">
+                <label className="contact-label">Full name
+                  <input name="name" value={form.name} onChange={update} autoComplete="name" maxLength={120} required />
+                </label>
+                <label className="contact-label">Email
+                  <input name="email" type="email" value={form.email} onChange={update} autoComplete="email" maxLength={254} required />
+                </label>
+                <label className="contact-label contact-wide">Your message
+                  <textarea rows={3} aria-describedby="consultation-notice" name="details" value={form.details} onChange={update} maxLength={4000} placeholder="What’s happening, and is there a deadline?" required />
+                </label>
               </div>
-              <BookingCalendar name={form.name.trim()} email={form.email.trim()} />
-              <p className="mt-5 text-base leading-7 text-neutral-300">Having trouble finding a time? <a href={`mailto:${siteInfo.email}`} className="text-link">Email Tim</a> or <button type="button" onClick={() => chooseView("message", true)} className="inline-flex min-h-11 items-center text-[#e88d47] underline underline-offset-4">send a message</button>.</p>
+
+              <details className="contact-extra">
+                <summary className="extra-trigger">
+                  Phone &amp; company details <span className="contact-hint">(optional)</span>
+                  <ChevronDown aria-hidden="true" size={17} />
+                </summary>
+                <div className="contact-fields">
+                  <label className="contact-label">Company name <span className="contact-hint">(optional)</span>
+                    <input name="company" value={form.company} onChange={update} autoComplete="organization" maxLength={160} />
+                  </label>
+                  <label className="contact-label">Phone <span className="contact-hint">(optional)</span>
+                    <input name="phone" type="tel" value={form.phone} onChange={update} autoComplete="tel" maxLength={40} />
+                  </label>
+                  <label className="contact-label contact-wide">Company website <span className="contact-hint">(optional)</span>
+                    <input name="companyWebsite" type="url" onInvalid={event => { const extra = event.currentTarget.closest("details"); if (extra) extra.open = true; }} value={form.companyWebsite} onChange={update} autoComplete="url" maxLength={500} placeholder="https://yourcompany.com" />
+                  </label>
+                  <label className="contact-label contact-wide">General matter type <span className="contact-hint">(optional)</span>
+                    <select name="matterType" value={form.matterType} onChange={update}>
+                      <option value="">Select a matter type</option>
+                      {["Company & Ownership", "Contracts & Transactions", "People & Operations", "Growth & Capital", "Business Disputes", "Ongoing / Outside General Counsel", "Other"].map(option => <option key={option}>{option}</option>)}
+                    </select>
+                  </label>
+                </div>
+              </details>
+              <div hidden aria-hidden="true"><label>Website<input name="website" value={form.website} onChange={update} tabIndex={-1} autoComplete="off" /></label></div>
+            </fieldset>
+            {notice}
+            {error && <p role="alert" className="contact-error">{error} <a href={`mailto:${siteInfo.email}`}>Email Tim</a> · <a href={bookingLink} target="_blank" rel="noopener noreferrer">Open the booking calendar</a></p>}
+            {submitted && <p role="status" className="contact-success">Your message has been sent to Vertalis. Thank you for getting in touch.</p>}
+            <div className="contact-submit">
+              <button type="submit" disabled={submitting || submitted} className="button-primary">
+                {submitting ? "Sending…" : submitted ? "Message sent" : "Send message"}
+              </button>
+              {submitting && <span role="status">Please wait while your message is sent.</span>}
+              {!submitting && !submitted && <p>Prefer a call? <button type="button" onClick={() => chooseView("schedule", true)}>View available times</button></p>}
             </div>
-          )}
-        </div>
+          </form>
+        ) : (
+          <section className="contact-schedule" aria-labelledby="schedule-heading">
+            <div className="schedule-intro">
+              <div>
+                <h2 id="schedule-heading">Choose a time with Tim</h2>
+                <p>Book directly to discuss your goals and deadlines. If Vertalis can help, you’ll discuss scope and fees before work begins.</p>
+              </div>
+              <a href={bookingLink} target="_blank" rel="noopener noreferrer"
+                onClick={() => trackEvent("consultation_click", { source: "consultation" })}>Open calendar in a new tab <ArrowUpRight aria-hidden="true" size={17} /></a>
+            </div>
+            {notice}
+            <BookingCalendar name={form.name.trim()} email={form.email.trim()} />
+            <p className="calendar-help">If you can’t find a time, <button type="button" onClick={() => chooseView("message", true)}>send a message</button>.</p>
+          </section>
+        )}
       </div>
     </section>
   );
