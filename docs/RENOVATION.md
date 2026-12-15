@@ -281,3 +281,9 @@ Apply requested refinements on this branch and repeat only the validation affect
 - 26f5bbdb02f18e3f81cefda280d063ab047c4ab2 makes all three common needs and both FAQs on each service page independently expandable. Native details and summary controls reveal the existing answer and a link to the consultation scheduler. The content remains server rendered.
 - [Protected application preview](https://vertalis-website-fhovxnn9x-timntbbs-projects.vercel.app/services/contracts-transactions/contract-drafting-review#common-needs) reached READY (dpl_GmEqi8cNBmGU21reXfiQiERHu5u7). The sample HTML contained five disclosures and five nested scheduling links. HTML, Markdown and manifest returned 200 with noindex. All 161 fingerprints matched.
 - Local build, lint, 76 tests, reciprocal link checks and 163-route audit passed. Tested all 125 disclosures at 375 and 1280 CSS pixels, checked overflow at 320, 375 and 1280, and verified keyboard operation on the contract page. Physical device testing and production approval remain open.
+
+## Phase 13 — Contact links and more service FAQs
+
+- 90b16b75ccdd1ada8cb3160908129b58b96a3ecf adds two service-specific FAQs to each of the 25 service pages, for four FAQs and three client situations per page. Prompts reflect common reader questions and are available in server-rendered HTML and Markdown.
+- Each disclosure now ends with a Contact us link to the message view, matching the main Contact navigation. Verified navigation without submitting an inquiry.
+- Build, lint, 76 tests, 163-route audit and all 25 Markdown copies passed. Checked all 175 disclosures at 375 and 1280 CSS pixels and page overflow at 320, 375 and 1280. [Application preview](https://vertalis-website-qmid6ld4v-timntbbs-projects.vercel.app/services/contracts-transactions/commercial-leases#questions-title).
