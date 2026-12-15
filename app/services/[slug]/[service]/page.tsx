@@ -32,6 +32,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+function ServiceQuestion({ prompt, answer }: { prompt: string; answer: string }) {
+  return (
+    <details className="offering-question">
+      <summary>
+        <h3>{prompt}</h3>
+      </summary>
+      <p>{answer}</p>
+      <Link href="/consultation?view=schedule" className="offering-consult">
+        Schedule a free consultation <ArrowUpRight size={18} aria-hidden="true" />
+      </Link>
+    </details>
+  );
+}
+
 function ReadingList({ heading, links }: { heading: string; links: { href: string; title: string }[] }) {
   if (!links.length) return null;
   return <section>
@@ -93,10 +107,7 @@ export default async function OfferingPage({ params }: Props) {
       </div>
       <div>
         {item.needs.map(({ situation, response }) => (
-          <section className="offering-need" key={situation}>
-            <h3>{situation}</h3>
-            <p>{response}</p>
-          </section>
+          <ServiceQuestion key={situation} prompt={situation} answer={response} />
         ))}
       </div>
     </section>
@@ -120,10 +131,7 @@ export default async function OfferingPage({ params }: Props) {
         <h2 className="section-kicker" id="questions-title">Questions about {item.title}</h2>
         <div className="offering-answers">
           {item.questions.map(({ question, answer }) => (
-            <section className="offering-note" key={question}>
-              <h3>{question}</h3>
-              <p className="services-copy">{answer}</p>
-            </section>
+            <ServiceQuestion key={question} prompt={question} answer={answer} />
           ))}
         </div>
       </div>
