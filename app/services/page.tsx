@@ -1,5 +1,5 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
-import type { CSSProperties } from "react";
+import PracticePanel from "./PracticePanel";
 import type { Metadata } from "next";
 import PracticeArtwork from "@/components/PracticeArtwork";
 import ServiceIntro from "./ServiceIntro";
@@ -28,11 +28,39 @@ export const metadata: Metadata = {
 };
 
 const examples: Record<string, string> = {
-  "company-ownership": "LLCs, operating agreements, buyouts",
-  "contracts-transactions": "Contract review, leases, licensing",
-  "people-operations": "Hiring, contractors, outside counsel",
-  "growth-capital": "Investors, acquisitions, partnerships",
-  "disputes-litigation": "Demand letters, breaches, owner disputes",
+  "company-ownership": "Start an LLC or change owners",
+  "contracts-transactions": "Review a deal or sign a lease",
+  "people-operations": "Hire staff or contractors",
+  "growth-capital": "Raise funds or buy a business",
+  "disputes-litigation": "Resolve a conflict or recover payment",
+};
+
+const tasks: Record<string, string> = {
+  "operating-agreements": "Set voting rules and divide profits",
+  "entity-formation-restructuring": "Start an LLC or restructure a company",
+  "ownership-changes": "Bring in a partner or arrange a buyout",
+  "founder-agreements": "Clarify who makes decisions",
+  "buy-sell-succession": "Plan for an owner’s retirement or death",
+  "contract-drafting-review": "Get a contract drafted or reviewed",
+  "master-services-agreements": "Set terms for repeat customer or vendor work",
+  "commercial-leases": "Negotiate a lease before signing",
+  "licensing-agreements": "Let another business use your product or brand",
+  "indemnity-guarantees": "Check a personal guarantee or liability clause",
+  "employment-agreements": "Put a new hire’s terms in writing",
+  "independent-contractors": "Set the scope and pay for a contractor",
+  "confidentiality-ip-assignment": "Protect confidential information and work product",
+  "noncompetes-restrictive-covenants": "Review limits on competition or solicitation",
+  "outside-general-counsel": "Get ongoing help with day-to-day decisions",
+  "safes-convertible-notes": "Understand when funding turns into ownership",
+  "equity-investments": "Negotiate the rights an investor receives",
+  "bringing-in-investors": "Prepare for your first outside investor",
+  "business-purchases": "Buy or sell a business",
+  "strategic-partnerships": "Share revenue or work with another company",
+  "breach-of-contract": "Respond to unpaid invoices or missed obligations",
+  "owner-partner-disputes": "Address a dispute with a co-owner",
+  "commercial-lease-disputes": "Resolve a conflict with a commercial landlord",
+  "demand-letters": "Send or respond to a demand letter",
+  "business-litigation": "Evaluate a lawsuit or respond to one",
 };
 
 export default function ServicesPage() {
@@ -42,7 +70,7 @@ export default function ServicesPage() {
         <div className="page-content">
           <ServiceIntro
             title="Business legal services"
-            description="Choose a practice area to explore services, or schedule a call to discuss your business."
+            description="Start with the decision in front of you. If more than one area fits, we can talk it through."
           />
         </div>
       </div>
@@ -51,7 +79,7 @@ export default function ServicesPage() {
           <h2 id="directory-title">Five practice areas</h2>
           <div className="practice-grid">
             {practices.map((practice, index) => (
-              <details key={practice.slug} name="practices" style={{ "--column": index } as CSSProperties}>
+              <PracticePanel key={practice.slug} index={index}>
                 <summary>
                   <span className="directory-symbol" aria-hidden="true">
                     <PracticeArtwork slug={practice.slug} />
@@ -64,18 +92,19 @@ export default function ServicesPage() {
                 <ul className="directory-links">
                   <li>
                     <Link className="directory-overview" href={`/services/${practice.slug}`}>
-                      Explore {practice.title} <ArrowUpRight aria-hidden="true" />
+                      <span><strong>{practice.title}</strong>{" "}<span>Practice overview</span></span> <ArrowUpRight aria-hidden="true" />
                     </Link>
                   </li>
                   {practice.matters.map(matter => (
                     <li key={matter.slug}>
                       <Link href={`/services/${practice.slug}/${matter.slug}`}>
-                        {matter.title} <ArrowUpRight aria-hidden="true" />
+                        <span><strong>{tasks[matter.slug] ?? matter.title}</strong>{" "}{tasks[matter.slug] && <span>{matter.title}</span>}</span>
+                        <ArrowUpRight aria-hidden="true" />
                       </Link>
                     </li>
                   ))}
                 </ul>
-              </details>
+              </PracticePanel>
             ))}
           </div>
         </div>
