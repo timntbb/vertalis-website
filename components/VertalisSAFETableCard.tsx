@@ -616,6 +616,7 @@ export default function VertalisCapTableCard() {
               <button
                 className="primary-btn"
                 type="button"
+                aria-expanded={showSettings}
                 onClick={() => setShowSettings((v) => !v)}
               >
                 {showSettings ? "Hide SAFE settings" : "Open SAFE settings"}
@@ -640,10 +641,11 @@ export default function VertalisCapTableCard() {
                   </div>
                 </div>
 
-                <div className="mode-toggle" role="tablist" aria-label="SAFE input mode">
+                <div className="mode-toggle" role="group" aria-label="SAFE input mode">
                   <button
                     type="button"
                     className={`mode-btn ${inputMode === "percentage" ? "active" : ""}`}
+                    aria-pressed={inputMode === "percentage"}
                     onClick={() => setInputMode("percentage")}
                   >
                     Company %
@@ -651,6 +653,7 @@ export default function VertalisCapTableCard() {
                   <button
                     type="button"
                     className={`mode-btn ${inputMode === "shares" ? "active" : ""}`}
+                    aria-pressed={inputMode === "shares"}
                     onClick={() => setInputMode("shares")}
                   >
                     Shares
@@ -832,10 +835,11 @@ export default function VertalisCapTableCard() {
                 </div>
               </div>
 
-              <div className="phase-tabs">
+              <div className="phase-tabs" role="group" aria-label="SAFE result stage">
                 <button
                   type="button"
                   className={`phase-tab ${view === "before" ? "active" : ""}`}
+                  aria-pressed={view === "before"}
                   onClick={() => {
                     setView("before");
                     animateTo(0);
@@ -846,6 +850,7 @@ export default function VertalisCapTableCard() {
                 <button
                   type="button"
                   className={`phase-tab ${view === "after" ? "active" : ""}`}
+                  aria-pressed={view === "after"}
                   onClick={() => {
                     setView("after");
                     animateTo(1);

@@ -1,0 +1,16 @@
+.legal-page { background: var(--background, #0a0a0c); color: var(--foreground, #f5f2ef); }
+.legal-page .page-hero__title { max-width: 19ch; }
+.legal-page .legal-reading { max-width: 74ch; color: #c7c2bc; font-size: 1.0625rem; line-height: 1.9; }
+.legal-page .legal-reading > p:first-child { color: #e5dfd7; font-size: 1.125rem; }
+.legal-page .legal-reading p { margin-top: 1.25rem; line-height: 1.9; }
+.legal-page .legal-reading h2 { margin-block: 3rem 1.25rem; padding-top: 2rem; border-top: 1px solid #ffffff26; color: #f5f2ef; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 500; line-height: 1.2; letter-spacing: -.04em; }
+.legal-page .legal-reading h3 { color: #f5f2ef; font-weight: 500; letter-spacing: -.015em; }
+.legal-page .legal-reading a { color: var(--accent-light, #e88d47); text-decoration: underline; text-underline-offset: .25em; }
+.legal-page .legal-reading nav { gap: .5rem 1.75rem; border-block: 1px solid #ffffff26; padding-block: .75rem; }
+.legal-page .legal-reading nav a { min-height: 2.75rem; display: inline-flex; align-items: center; padding: .5rem 0; border: 0; border-radius: 0; background: transparent; }
+.legal-page .legal-reading li { margin-top: .65rem; }
+.legal-page .legal-reading li::marker { color: var(--accent-light, #e88d47); }
+.legal-page .legal-arcade { margin-top: clamp(3rem, 6vw, 5rem); overflow: hidden; }
+@media (max-width: 640px) {
+  .legal-page .legal-reading { font-size: 1rem; }
+}

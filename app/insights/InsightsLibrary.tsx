@@ -1,16 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Search, X } from "lucide-react";
-import HeroNetworkCanvas from "@/components/HeroNetworkCanvas";
+import { useSearchParams } from "next/navigation";
+import { ArrowUpRight, Search, X } from "lucide-react";
+import PageHero from "@/components/PageHero";
 import VertalisTextBox from "@/components/VertalisTextBox";
-import {
-  getDisplayCategoryLabel,
-  insightCategories,
-  type InsightCategorySlug,
-  type DisplayInsightCategorySlug,
-} from "./categories";
+import { getDisplayCategoryLabel, insightCategories, type InsightCategorySlug, type DisplayInsightCategorySlug } from "./categories";
 
 export type InsightListItem = {
   slug: string;
@@ -22,384 +18,169 @@ export type InsightListItem = {
   readTime?: string;
 };
 
-type InsightsLibraryProps = {
-  posts: InsightListItem[];
-  glossaryTermCount: number;
-};
-
-const validCategorySlugs = new Set<string>(
-  insightCategories.map((category) => category.slug),
-);
+type InsightsLibraryProps = { posts: InsightListItem[]; glossaryTermCount: number };
+const validCategorySlugs = new Set<string>(insightCategories.map(category => category.slug));
+function normalize(value: string) {
+  return value.normalize("NFKD").toLocaleLowerCase().replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+}
 
 function ArticleMeta({ post }: { post: InsightListItem }) {
   if (!post.date && !post.readTime) return null;
-
   return (
-    <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.82rem] text-neutral-500">
-      {post.date ? <time>{post.date}</time> : null}
-      {post.date && post.readTime ? (
-        <span aria-hidden="true" className="h-1 w-1 rounded-full bg-neutral-600" />
-      ) : null}
-      {post.readTime ? <span>{post.readTime}</span> : null}
+    <p className="insight-meta">
+      {post.date && <time>{post.date}</time>}
+      {post.date && post.readTime && <span aria-hidden="true">·</span>}
+      {post.readTime && <span>{post.readTime}</span>}
     </p>
   );
 }
 
+// Keep the listing server-rendered while observing App Router query changes.
+function FilterUrlSync({ restore }: { restore: (query: string, category: string) => void }) {
+  const params = useSearchParams();
+  useEffect(() => {
+    restore(params.get("q") ?? "", params.get("category") ?? "all");
+  }, [params, restore]);
+  return null;
+}
+
 export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLibraryProps) {
   const [query, setQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] =
-    useState<InsightCategorySlug>("all");
+  const [selectedCategory, setSelectedCategory] = useState<InsightCategorySlug>("all");
   const [urlStateReady, setUrlStateReady] = useState(false);
 
-  useEffect(() => {
-    const restoreUrlState = () => {
-      const params = new URLSearchParams(window.location.search);
-      const category = params.get("category") ?? "all";
-
-      setQuery(params.get("q") ?? "");
-      setSelectedCategory(
-        validCategorySlugs.has(category)
-          ? (category as InsightCategorySlug)
-          : "all",
-      );
-      setUrlStateReady(true);
-    };
-
-    restoreUrlState();
-    window.addEventListener("popstate", restoreUrlState);
-    return () => window.removeEventListener("popstate", restoreUrlState);
+  const restoreUrlState = useCallback((nextQuery: string, category: string) => {
+    // Preserve a trailing space being typed when our own URL update normalizes it.
+    setQuery(current => current.trim() === nextQuery ? current : nextQuery);
+    setSelectedCategory(validCategorySlugs.has(category) ? category as InsightCategorySlug : "all");
+    setUrlStateReady(true);
   }, []);
 
   useEffect(() => {
     if (!urlStateReady) return;
-
     const url = new URL(window.location.href);
-    const normalizedQuery = query.trim();
-
-    if (selectedCategory === "all") {
-      url.searchParams.delete("category");
-    } else {
-      url.searchParams.set("category", selectedCategory);
-    }
-
-    if (normalizedQuery) {
-      url.searchParams.set("q", normalizedQuery);
-    } else {
-      url.searchParams.delete("q");
-    }
-
-    window.history.replaceState(
-      window.history.state,
-      "",
-      `${url.pathname}${url.search}${url.hash}`,
-    );
+    if (selectedCategory === "all") url.searchParams.delete("category");
+    else url.searchParams.set("category", selectedCategory);
+    if (query.trim()) url.searchParams.set("q", query.trim());
+    else url.searchParams.delete("q");
+    // Let Next synchronize useSearchParams; its internal history marker skips that update.
+    window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
   }, [query, selectedCategory, urlStateReady]);
 
   const filteredPosts = useMemo(() => {
-    const normalizedQuery = query.trim().toLocaleLowerCase();
-
-    return posts.filter((post) => {
-      const categoryMatches =
-        selectedCategory === "all" ||
-        post.displayCategory === selectedCategory;
-
-      if (!categoryMatches) return false;
-      if (!normalizedQuery) return true;
-
-      const searchableText = [
-        post.title,
-        post.excerpt,
-        getDisplayCategoryLabel(post.displayCategory),
-        post.sourceCategory,
-        post.date,
-        post.readTime,
-        post.slug.replaceAll("-", " "),
-      ]
-        .filter(Boolean)
-        .join(" ")
-        .toLocaleLowerCase();
-
-      return searchableText.includes(normalizedQuery);
+    const words = normalize(query).split(" ").filter(Boolean);
+    return posts.filter(post => {
+      if (selectedCategory !== "all" && post.displayCategory !== selectedCategory) return false;
+      const searchable = normalize([post.title, post.excerpt, getDisplayCategoryLabel(post.displayCategory), post.sourceCategory, post.slug].join(" "));
+      return words.every(word => searchable.includes(word));
     });
   }, [posts, query, selectedCategory]);
-
-  const featuredPost = filteredPosts[0];
-  const latestPosts = filteredPosts.slice(1);
   const filtersAreActive = Boolean(query.trim()) || selectedCategory !== "all";
-
-  const clearFilters = () => {
-    setQuery("");
-    setSelectedCategory("all");
-  };
+  const featuredPost = filtersAreActive ? undefined : filteredPosts[0];
+  const listedPosts = featuredPost ? filteredPosts.slice(1) : filteredPosts;
+  const clearFilters = () => { setQuery(""); setSelectedCategory("all"); };
 
   return (
     <>
-      <section
-        aria-labelledby="insights-heading"
-        className="relative isolate overflow-hidden border-b border-white/10 bg-[#08090b]"
-      >
-        <HeroNetworkCanvas className="pointer-events-none absolute inset-0 h-full w-full opacity-35 [mask-image:linear-gradient(to_right,transparent,black_24%,black_82%,transparent)]" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_18%_20%,rgba(192,96,32,0.14),transparent_30%),linear-gradient(90deg,rgba(8,9,11,0.3),rgba(8,9,11,0.82)_58%,rgba(8,9,11,0.48))]" />
+      <Suspense fallback={null}><FilterUrlSync restore={restoreUrlState} /></Suspense>
+      <PageHero eyebrow="Vertalis Insights" art={false} className="insights-masthead compact-hero"
+        title={<>Practical legal insight.<br /><span className="display-accent">For growing companies.</span></>}
+        description="Clear guidance on contracts, ownership, employees, risk, and the decisions that shape a business as it grows.">
+        <nav aria-label="Business law resources" className="insights-resource-nav">
+          <Link href="/insights" aria-current="page">Articles &amp; guides <span>{posts.length}</span></Link>
+          <Link href="/glossary">Business law glossary <span>{glossaryTermCount} terms</span><ArrowUpRight aria-hidden="true" /></Link>
+        </nav>
+      </PageHero>
 
-        <div className="relative mx-auto w-full max-w-6xl px-6 py-12 md:py-16 lg:py-[4.5rem]">
-          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#d77938]">
-            Vertalis Insights
-          </p>
-          <h1
-            id="insights-heading"
-            className="mt-5 max-w-4xl text-[clamp(2.5rem,6vw,4.9rem)] font-semibold leading-[0.94] tracking-[-0.055em] text-white"
-          >
-            Practical legal insight for growing companies.
-          </h1>
-          <p className="mt-6 max-w-3xl text-base leading-8 text-neutral-300 md:text-lg">
-            Clear guidance on contracts, ownership, employees, risk, and the
-            decisions that shape a business as it grows.
-          </p>
-
-          <nav aria-label="Insights resources" className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3 border-b border-white/10 pb-4">
-            <a href="/insights" aria-current="page" className="border-b-2 border-[#d77938] pb-2 text-sm font-medium text-white">
-              Articles
-            </a>
-            <Link href="/glossary" className="group inline-flex items-center gap-3 pb-2 text-sm text-neutral-400 transition-colors hover:text-[#e38a4e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d77938]">
-              Business Law Glossary
-              <span className="text-xs text-neutral-500">{glossaryTermCount} terms</span>
-              <ArrowRight aria-hidden="true" className="h-4 w-4 text-[#d77938] transition-transform group-hover:translate-x-0.5" />
-            </Link>
-          </nav>
-
-          <div className="relative mt-6 max-w-3xl">
-            <label htmlFor="insights-search" className="sr-only">
-              Search Vertalis insights
-            </label>
-            <Search
-              aria-hidden="true"
-              className="pointer-events-none absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-neutral-500"
-            />
-            <input
-              id="insights-search"
-              type="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search insights, questions, or legal topics…"
-              autoComplete="off"
-              className="h-14 w-full rounded-sm border border-white/15 bg-[#101114]/95 py-3 pl-14 pr-14 text-base text-white outline-none transition-colors placeholder:text-neutral-500 hover:border-white/25 focus:border-[#d77938] focus:ring-2 focus:ring-[#c06020]/30 md:h-16"
-            />
-            {query ? (
-              <button
-                type="button"
-                onClick={() => setQuery("")}
-                aria-label="Clear search"
-                className="absolute right-2.5 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-sm text-neutral-400 transition-colors hover:bg-white/5 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]"
-              >
-                <X aria-hidden="true" className="h-5 w-5" />
-              </button>
-            ) : null}
+      <div className="site-container insights-workspace">
+        <section className="insights-search-section" aria-label="Search the Insights library">
+          <div>
+            <label htmlFor="insights-search" className="section-kicker">What would you like to understand?</label>
+            <div className="insights-search-field">
+              <Search aria-hidden="true" />
+              <input id="insights-search" type="search" value={query} onChange={event => setQuery(event.target.value)} autoComplete="off"
+                aria-controls="insight-results" aria-describedby="insights-search-help" placeholder="Search articles" />
+              {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search"><X aria-hidden="true" /></button>}
+            </div>
+            <p data-markdown="omit" id="insights-search-help">Try {["Operating agreement", "Contract", "Lease"].map(term => (
+              <button key={term} type="button" onClick={() => {
+                setSelectedCategory("all");
+                setQuery(term);
+                const results = document.getElementById("insight-results");
+                results?.focus({ preventScroll: true });
+                results?.scrollIntoView({ block: "start" });
+              }}>{term}</button>
+            ))}</p>
           </div>
-        </div>
-      </section>
+          <p className="insights-library-note"><span>Need help with a decision?</span><Link href="/services">Explore legal services <ArrowUpRight aria-hidden="true" size={16} /></Link></p>
+        </section>
 
-      <section aria-label="Filter insights" className="border-b border-white/10 bg-[#0c0c0f]">
-        <div className="mx-auto w-full max-w-6xl px-6 py-5">
-          <div
-            className="hidden flex-wrap gap-2 md:flex"
-            role="group"
-            aria-label="Filter by legal topic"
-          >
-            {insightCategories.map((category) => {
-              const active = selectedCategory === category.slug;
+        <div className="insights-layout">
+          <aside className="insights-topic-rail" aria-label="Filter insights by topic">
+            <h2 data-markdown="omit" className="section-kicker">Browse by topic</h2>
+            <div role="group" aria-label="Filter by legal topic" className="insights-topic-buttons">
+              {insightCategories.map(category => <button key={category.slug} type="button" onClick={() => setSelectedCategory(category.slug)} aria-pressed={selectedCategory === category.slug} aria-controls="insight-results">
+                <span>{category.label}</span><span aria-hidden="true">{category.slug === "all" ? posts.length : posts.filter(post => post.displayCategory === category.slug).length}</span>
+              </button>)}
+            </div>
+            <div className="insights-topic-select">
+              <label htmlFor="insights-category">Filter by topic</label>
+              <select id="insights-category" value={selectedCategory} onChange={event => setSelectedCategory(event.target.value as InsightCategorySlug)} aria-controls="insight-results">
+                {insightCategories.map(category => <option key={category.slug} value={category.slug}>{category.label}</option>)}
+              </select>
+            </div>
+            <Link href="/glossary" className="insights-rail-link">Looking for a definition?<span>Explore the glossary <ArrowUpRight aria-hidden="true" /></span></Link>
+          </aside>
 
-              return (
-                <button
-                  key={category.slug}
-                  type="button"
-                  onClick={() => setSelectedCategory(category.slug)}
-                  aria-pressed={active}
-                  className={
-                    active
-                      ? "min-h-11 rounded-full border border-[#d77938] bg-[#c06020]/14 px-4 py-2 text-sm font-medium text-[#f0a36d] outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#d77938] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c0c0f]"
-                      : "min-h-11 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-medium text-neutral-300 outline-none transition-colors hover:border-white/30 hover:bg-white/[0.035] hover:text-white focus-visible:ring-2 focus-visible:ring-[#d77938] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c0c0f]"
-                  }
-                >
-                  {category.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="md:hidden">
-            <label
-              htmlFor="insights-category"
-              className="mb-2 block text-sm font-medium text-neutral-300"
-            >
-              Filter by topic
-            </label>
-            <select
-              id="insights-category"
-              value={selectedCategory}
-              onChange={(event) =>
-                setSelectedCategory(event.target.value as InsightCategorySlug)
-              }
-              className="h-12 w-full rounded-sm border border-white/15 bg-[#111216] px-4 text-base text-white outline-none focus:border-[#d77938] focus:ring-2 focus:ring-[#c06020]/30"
-            >
-              {insightCategories.map((category) => (
-                <option key={category.slug} value={category.slug}>
-                  {category.label}
-                </option>
-              ))}
-            </select>
-          </div>
-        </div>
-      </section>
-
-      <div id="insight-results" className="mx-auto w-full max-w-6xl px-6 py-12 md:py-16">
-        {featuredPost ? (
-          <section aria-labelledby="featured-insight-heading">
-            <div className="mb-5 flex items-end justify-between gap-6">
-              <h2
-                id="featured-insight-heading"
-                className="text-sm font-semibold uppercase tracking-[0.22em] text-neutral-400"
-              >
-                Featured Insight
-              </h2>
-              {filtersAreActive ? (
-                <button
-                  type="button"
-                  onClick={clearFilters}
-                  className="min-h-11 text-sm font-medium text-neutral-400 underline decoration-white/20 underline-offset-4 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]"
-                >
-                  Clear filters
-                </button>
-              ) : null}
+          <div id="insight-results" tabIndex={-1} role="region" aria-label="Article results" className="insights-results">
+            <div className="insights-result-count">
+              <p role="status" aria-live="polite" aria-atomic="true">{filteredPosts.length} {filteredPosts.length === 1 ? "insight" : "insights"}{filtersAreActive ? ` matching your ${query.trim() ? "search" : "topic"}` : " to explore"}</p>
+              {filtersAreActive && <button type="button" onClick={clearFilters}>Clear filters</button>}
             </div>
 
-            <Link
-              href={`/insights/${featuredPost.slug}`}
-              className="group grid min-w-0 overflow-hidden rounded-sm border border-white/12 bg-[#101114] outline-none transition-[border-color,background-color,transform] duration-200 hover:-translate-y-0.5 hover:border-white/25 hover:bg-[#121318] focus-visible:ring-2 focus-visible:ring-[#d77938] motion-reduce:transform-none motion-reduce:transition-none lg:grid-cols-[minmax(130px,0.24fr)_minmax(0,1.76fr)]"
-            >
-              <div className="relative min-h-48 overflow-hidden border-b border-white/10 bg-[radial-gradient(circle_at_25%_30%,rgba(192,96,32,0.2),transparent_34%),linear-gradient(145deg,#15161a,#090a0c)] lg:min-h-[390px] lg:border-b-0 lg:border-r">
-                <HeroNetworkCanvas className="absolute inset-0 h-full w-full opacity-70" />
-                <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,transparent_30%,rgba(8,9,11,0.74))]" />
-                <div className="pointer-events-none absolute bottom-6 left-6 h-px w-24 bg-[#c06020]" />
-                <div className="pointer-events-none absolute bottom-6 left-6 h-24 w-px bg-[#c06020]" />
-              </div>
-
-              <div className="flex min-w-0 flex-col justify-center p-6 md:p-9 lg:p-12 xl:px-14">
-                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#d77938]">
-                  {getDisplayCategoryLabel(featuredPost.displayCategory)}
-                </p>
-                <h3 className="mt-4 max-w-4xl text-[clamp(2rem,4.2vw,3.75rem)] font-semibold leading-[0.98] tracking-[-0.05em] text-white">
-                  {featuredPost.title}
-                </h3>
-                <p className="mt-6 max-w-3xl text-base leading-7 text-neutral-300 md:text-lg md:leading-8">
-                  {featuredPost.excerpt}
-                </p>
-                <div className="mt-7">
+            {featuredPost && <section aria-labelledby="featured-insight-heading" className="insights-featured">
+              <h2 id="featured-insight-heading" className="section-kicker">Featured insight</h2>
+              <Link href={`/insights/${featuredPost.slug}`} className="insights-featured-link">
+                <div className="insights-featured-copy">
+                  <p className="insight-topic">{getDisplayCategoryLabel(featuredPost.displayCategory)}</p>
+                  <h3>{featuredPost.title}</h3>
+                  <p className="insight-excerpt">{featuredPost.excerpt}</p>
                   <ArticleMeta post={featuredPost} />
+                  <span className="insight-read-link">Read insight <ArrowUpRight aria-hidden="true" /></span>
                 </div>
-                <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors group-hover:text-[#ee9557]">
-                  Read insight
-                  <ArrowRight
-                    aria-hidden="true"
-                    className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
-                  />
-                </span>
+                <div aria-hidden="true" className="insights-featured-art" />
+              </Link>
+            </section>}
+
+            {listedPosts.length > 0 && <section aria-labelledby="insights-list-heading" className="insights-archive">
+              <h2 id="insights-list-heading" className="section-kicker">{filtersAreActive ? "Matching insights" : "More insights"}</h2>
+              <div className="insights-entries">
+                {listedPosts.map(post => <article key={post.slug} className="insight-entry">
+                  <Link href={`/insights/${post.slug}`}>
+                    <p className="insight-topic">{getDisplayCategoryLabel(post.displayCategory)}</p>
+                    <h3>{post.title}</h3>
+                    <p className="insight-excerpt">{post.excerpt}</p>
+                    <div className="insight-entry-bottom"><ArticleMeta post={post} /><ArrowUpRight aria-hidden="true" /></div>
+                    <span className="sr-only">Read insight</span>
+                  </Link>
+                </article>)}
               </div>
-            </Link>
-          </section>
-        ) : null}
+            </section>}
 
-        <section
-          aria-labelledby="latest-insights-heading"
-          className={featuredPost ? "mt-14 md:mt-20" : ""}
-        >
-          <div className="flex items-end justify-between gap-6 border-b border-white/12 pb-5">
-            <h2
-              id="latest-insights-heading"
-              className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl"
-            >
-              Latest Insights
-            </h2>
-            <p
-              aria-live="polite"
-              aria-atomic="true"
-              className="shrink-0 text-sm text-neutral-400"
-            >
-              {filteredPosts.length} {filteredPosts.length === 1 ? "insight" : "insights"}
-            </p>
+            {filteredPosts.length === 0 && <section className="insights-empty architectural-card" aria-labelledby="empty-insights-heading">
+              <h2 id="empty-insights-heading">No matching insights yet.</h2>
+              <p>Try a shorter phrase, choose another topic, or browse the glossary for a specific legal term.</p>
+              <div><button type="button" onClick={clearFilters} className="button-secondary">Show all insights</button><Link href="/glossary" className="button-ghost">Browse the glossary</Link><Link href="/consultation?view=message" className="text-link">Contact us</Link></div>
+            </section>}
           </div>
-
-          {latestPosts.length > 0 ? (
-            <div className="grid grid-cols-1 border-l border-white/12 md:grid-cols-2">
-              {latestPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/insights/${post.slug}`}
-                  className="group flex min-w-0 flex-col border-b border-r border-white/12 bg-[#0d0e11] p-6 outline-none transition-[background-color,border-color] duration-200 hover:bg-[#121318] focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#d77938] motion-reduce:transition-none md:min-h-[340px] md:p-8"
-                >
-                  <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#d77938]">
-                    {getDisplayCategoryLabel(post.displayCategory)}
-                  </p>
-                  <h3 className="mt-4 text-2xl font-semibold leading-[1.08] tracking-[-0.035em] text-white md:text-[1.75rem]">
-                    {post.title}
-                  </h3>
-                  <p className="mt-4 line-clamp-3 text-base leading-7 text-neutral-400">
-                    {post.excerpt}
-                  </p>
-                  <div className="mt-7">
-                    <ArticleMeta post={post} />
-                  </div>
-                  <span className="mt-auto inline-flex items-center gap-2 pt-8 text-sm font-semibold text-white transition-colors group-hover:text-[#ee9557]">
-                    Read insight
-                    <ArrowRight
-                      aria-hidden="true"
-                      className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
-                    />
-                  </span>
-                </Link>
-              ))}
-            </div>
-          ) : featuredPost ? null : (
-            <div className="border-b border-x border-white/12 bg-[#0d0e11] px-6 py-14 text-center md:py-20">
-              <h3 className="text-2xl font-semibold tracking-[-0.03em] text-white">
-                No insights found.
-              </h3>
-              <p className="mt-3 text-base text-neutral-400">
-                Try another topic or clear your filters.
-              </p>
-              <button
-                type="button"
-                onClick={clearFilters}
-                className="mt-7 min-h-11 rounded-sm border border-white/20 px-5 py-2 text-sm font-semibold text-white transition-colors hover:border-[#d77938] hover:bg-[#c06020]/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]"
-              >
-                Clear filters
-              </button>
-            </div>
-          )}
-        </section>
-
-        <section aria-label="Contact Vertalis" className="mt-16 md:mt-20">
-          <VertalisTextBox />
-        </section>
-      </div>
-
-      <footer className="border-t border-white/10 bg-black/25">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-6 py-6 text-sm md:flex-row md:items-center md:justify-between">
-          <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-5 gap-y-2 text-white/65">
-            <Link href="/" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Home
-            </Link>
-            <Link href="/insights" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Insights
-            </Link>
-            <Link href="/terms-of-use" className="transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d77938]">
-              Privacy / Terms of Use
-            </Link>
-          </nav>
-          <p className="text-xs tracking-[0.08em] text-white/50 md:text-sm">
-            © 2026, Vertalis Legal Counsel, PLLC
-          </p>
         </div>
-      </footer>
+
+        <section className="insights-glossary-callout editorial-panel" aria-labelledby="insights-glossary-heading">
+          <div><p className="section-kicker">The business law glossary</p><h2 id="insights-glossary-heading">Business law.<br /><span className="display-accent">In plain English.</span></h2></div>
+          <div><p>{glossaryTermCount} definitions connected to the issues covered in Vertalis Insights.</p><Link href="/glossary" className="text-link">Explore the glossary <ArrowUpRight aria-hidden="true" /></Link></div>
+        </section>
+        <section aria-label="Contact Vertalis" className="insights-contact"><VertalisTextBox /></section>
+      </div>
     </>
   );
 }

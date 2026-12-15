@@ -85,7 +85,7 @@ export default function OralWrittenContractsArticle() {
         The Texas statute of frauds requires certain promises to be memorialized in writing and signed by the person against whom enforcement is sought.
       </p>
       <p className="mt-4 leading-8">
-        Under Section 26.01 of the Texas Business and Commerce Code, covered agreements include:
+        Under <a href="https://tcss.legis.texas.gov/resources/BC/htm/BC.26.htm#:~:text=Sec.%2026.01.">Section 26.01</a> of the Texas Business and Commerce Code, covered agreements include:
       </p>
       <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
         <li>A promise to answer for another person’s debt</li>
@@ -114,7 +114,7 @@ export default function OralWrittenContractsArticle() {
         Yes.
       </p>
       <p className="mt-4 leading-8">
-        Texas’s Uniform Electronic Transactions Act recognizes electronic records, signatures, and contracts. Section 322.007 of the Texas Business and Commerce Code provides that a contract or signature cannot be denied legal effect solely because it is electronic.
+        Texas’s Uniform Electronic Transactions Act recognizes electronic records, signatures, and contracts. <a href="https://tcss.legis.texas.gov/resources/BC/htm/BC.322.htm#:~:text=Sec.%20322.007.">Section 322.007</a> of the Texas Business and Commerce Code provides that a contract or signature cannot be denied legal effect solely because it is electronic.
       </p>
       <p className="mt-4 leading-8">
         An email can therefore serve several purposes:

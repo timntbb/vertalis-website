@@ -25,7 +25,7 @@ export default function DeveloperOwnershipArticle() {
         Under federal <Link href="/glossary/copyright">copyright</Link> law, ownership generally begins with the author of the work. For qualifying work created by an employee within the scope of employment, the employer is generally considered the author. Independent contractors are treated differently.
       </p>
       <p className="mt-4 leading-8">
-        A transfer of copyright ownership generally must be documented in a writing signed by the copyright owner. That requirement appears in 17 U.S.C. § 204.
+        A transfer of copyright ownership generally must be documented in a writing signed by the copyright owner. That requirement appears in <a href="https://www.copyright.gov/title17/92chap2.html#204">17 U.S.C. § 204</a>.
       </p>
       <p className="mt-4 leading-8">
         Without that written transfer, the company may have paid for a functioning product while failing to acquire the underlying ownership rights.
@@ -37,7 +37,7 @@ export default function DeveloperOwnershipArticle() {
         Employees and Independent Developers Are Not the Same
       </h2>
       <p className="mt-6 leading-8">
-        Software created by an <Link href="/insights/intellectual-property-employees-ownership-problem">employee within the scope of employment</Link> can qualify as a “<Link href="/glossary/work-made-for-hire">work made for hire</Link>.” In that situation, the employer is generally treated as the original copyright owner under 17 U.S.C. § 201.
+        Software created by an <Link href="/insights/intellectual-property-employees-ownership-problem">employee within the scope of employment</Link> can qualify as a “<Link href="/glossary/work-made-for-hire">work made for hire</Link>.” In that situation, the employer is generally treated as the original copyright owner under <a href="https://www.copyright.gov/title17/92chap2.html#201">17 U.S.C. § 201</a>.
       </p>
       <p className="mt-4 leading-8">
         That rule does not automatically apply to freelancers, development agencies, or other independent contractors.
@@ -76,7 +76,7 @@ export default function DeveloperOwnershipArticle() {
         The assignment should use language that actually transfers the rights. A promise that the developer “will assign” ownership later may create another step that must be completed. Language providing that the developer “hereby assigns” the identified rights is generally intended to make the transfer effective through the agreement itself.
       </p>
       <p className="mt-4 leading-8">
-        Patentable inventions require separate attention as well. Federal law provides that patent applications, patents, and interests in them may be assigned through a written instrument. See 35 U.S.C. § 261.
+        Patentable inventions require separate attention as well. Federal law provides that patent applications, patents, and interests in them may be assigned through a written instrument. See <a href="https://www.uspto.gov/web/offices/pac/mpep/s301.html">35 U.S.C. § 261</a>.
       </p>
       <p className="mt-4 leading-8">
         The drafting must match what the developer is actually being hired to create.

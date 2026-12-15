@@ -88,7 +88,7 @@ export default function PartnerTakingMoneyArticle() {
         A partner controlling the company’s finances may refuse to provide records or claim that another member has no right to see them.
       </p>
       <p className="mt-4 leading-8">
-        Texas law generally requires an LLC to maintain specified books and records. Under Texas Business Organizations Code § 101.502, a member or an assignee of a membership interest may submit a written request stating with reasonable particularity the purpose and records requested.
+        Texas law generally requires an LLC to maintain specified books and records. Under Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.502.">§ 101.502</a>, a member or an assignee of a membership interest may submit a written request stating with reasonable particularity the purpose and records requested.
       </p>
       <p className="mt-4 leading-8">
         The inspection demand should be specific.
@@ -136,7 +136,7 @@ export default function PartnerTakingMoneyArticle() {
         That matters because a member cannot always recover personally for an injury belonging to the entity. The claim may need to be brought derivatively—that is, by a member acting on behalf of the LLC.
       </p>
       <p className="mt-4 leading-8">
-        Texas provides procedures for derivative proceedings involving LLCs in Sections 101.451 through 101.463 of the Business Organizations Code. Those provisions address matters including standing, demands, control of the litigation, and closely held LLCs.
+        Texas provides procedures for derivative proceedings involving LLCs in <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.451.">Sections 101.451 through 101.463</a> of the Business Organizations Code. Those provisions address matters including standing, demands, control of the litigation, and closely held LLCs.
       </p>
       <p className="mt-4 leading-8">
         A direct claim may exist when the partner violated a duty owed specifically to the individual member, such as breaching a contractual payment obligation or making a fraudulent statement directly to that member.
@@ -181,7 +181,7 @@ export default function PartnerTakingMoneyArticle() {
         More severe remedies may also be considered when the company can no longer function.
       </p>
       <p className="mt-4 leading-8">
-        Under Texas Business Organizations Code § 11.314, a district court may order winding up of an LLC under limited circumstances, including when another owner’s conduct makes it not reasonably practicable to continue the business with that owner or when the company cannot reasonably operate in conformity with its governing documents.
+        Under Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.314.">§ 11.314</a>, a district court may order winding up of an LLC under limited circumstances, including when another owner’s conduct makes it not reasonably practicable to continue the business with that owner or when the company cannot reasonably operate in conformity with its governing documents.
       </p>
       <p className="mt-4 leading-8">
         Judicial winding up is not a routine remedy for every financial disagreement.

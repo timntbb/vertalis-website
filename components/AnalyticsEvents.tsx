@@ -11,7 +11,7 @@ export default function AnalyticsEvents() {
       if (!link) return;
       const url = new URL(link.getAttribute("href")!, window.location.origin);
       if (url.origin !== window.location.origin || url.pathname !== "/consultation") return;
-      trackEvent("consultation_click", { source: link.closest("header, nav") ? "navigation" : "content" });
+      trackEvent("consultation_click", { source: link.closest("header, nav") ? "navigation" : link.closest("main.offering") ? "service_detail" : "content" });
     };
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);

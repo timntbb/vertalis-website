@@ -40,7 +40,9 @@ export default function HeroNetworkCanvas({ className }: { className?: string })
     if (!ctx) return;
     const ctxEl = ctx;
 
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let reduced = motionPreference.matches;
+    let inViewport = !("IntersectionObserver" in window);
     const ORANGE: [number, number, number] = [214, 111, 36];
     const GREY: [number, number, number] = [92, 94, 100];
 
@@ -49,7 +51,8 @@ export default function HeroNetworkCanvas({ className }: { className?: string })
     let dpr = 1;
     let nodes: NetworkNode[] = [];
     let edges: NetworkEdge[] = [];
-    let start = performance.now();
+    let animationTime = 0;
+    let lastFrameTime: number | undefined;
     let rafId = 0;
     let resizeTimer = 0;
 
@@ -162,7 +165,8 @@ export default function HeroNetworkCanvas({ className }: { className?: string })
 
       ctxEl.setTransform(dpr, 0, 0, dpr, 0, 0);
       build();
-      start = performance.now();
+      animationTime = 0;
+      lastFrameTime = undefined;
     }
 
     function drawAmbient() {
@@ -291,44 +295,80 @@ export default function HeroNetworkCanvas({ className }: { className?: string })
       ctxEl.fill();
     }
 
-    function frame(now: number) {
-      const elapsed = now - start;
+    function draw(elapsed: number) {
       ctxEl.clearRect(0, 0, w, h);
       drawAmbient();
       edges.forEach((e) => drawEdge(e, elapsed));
       nodes.forEach((n) => drawNode(n, elapsed));
+    }
 
-      if (!reduced) {
+    function frame(now: number) {
+      rafId = 0;
+      if (reduced || !inViewport || document.hidden) return;
+      if (lastFrameTime !== undefined) animationTime += now - lastFrameTime;
+      lastFrameTime = now;
+      draw(animationTime);
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    function stopAnimation() {
+      if (rafId) window.cancelAnimationFrame(rafId);
+      rafId = 0;
+      lastFrameTime = undefined;
+    }
+
+    function syncAnimation() {
+      if (!inViewport || document.hidden || w <= 0 || h <= 0) {
+        stopAnimation();
+        return;
+      }
+      if (reduced) {
+        stopAnimation();
+        // Keep the completed illustration without continuous decorative motion.
+        animationTime = Math.max(animationTime, 6000);
+        draw(animationTime);
+      } else if (!rafId) {
         rafId = window.requestAnimationFrame(frame);
       }
+    }
+
+    function onMotionChange(event: MediaQueryListEvent) {
+      reduced = event.matches;
+      syncAnimation();
     }
 
     function onResize() {
       if (resizeTimer) window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(() => {
-        if (rafId) window.cancelAnimationFrame(rafId);
+        resizeTimer = 0;
+        stopAnimation();
         resize();
-        if (!reduced) {
-          rafId = window.requestAnimationFrame(frame);
-        } else {
-          frame(performance.now() + 6000);
-        }
+        syncAnimation();
       }, 120);
     }
 
     window.addEventListener("resize", onResize);
+    document.addEventListener("visibilitychange", syncAnimation);
+    motionPreference.addEventListener("change", onMotionChange);
+
+    const observer = "IntersectionObserver" in window
+      ? new IntersectionObserver(([entry]) => {
+          inViewport = entry.isIntersecting;
+          syncAnimation();
+        })
+      : null;
 
     resize();
-    if (!reduced) {
-      rafId = window.requestAnimationFrame(frame);
-    } else {
-      frame(performance.now() + 6000);
-    }
+    observer?.observe(canvasEl);
+    syncAnimation();
 
     return () => {
-      if (rafId) window.cancelAnimationFrame(rafId);
+      stopAnimation();
       if (resizeTimer) window.clearTimeout(resizeTimer);
       window.removeEventListener("resize", onResize);
+      document.removeEventListener("visibilitychange", syncAnimation);
+      motionPreference.removeEventListener("change", onMotionChange);
+      observer?.disconnect();
     };
   }, []);
 

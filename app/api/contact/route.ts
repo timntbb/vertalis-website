@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+import { readEmailField, readJsonObject, readStringField, RequestValidationError } from "@/lib/request-validation";
 
 const DEFAULT_FROM_EMAIL = "Vertalis <onboarding@resend.dev>";
 const DEFAULT_TO_EMAIL = "tim@vertalislegal.com";
@@ -20,47 +21,37 @@ function getEmailConfig() {
   };
 }
 
-type ContactPayload = {
-  name?: string;
-  email?: string;
-  company?: string;
-  message?: string;
-  website?: string;
-};
+function deliveryFailure() {
+  // Keep provider diagnostics and inquiry contents out of logs and responses.
+  console.error("Contact email delivery was not confirmed.");
+  return NextResponse.json(
+    { error: "Unable to confirm delivery. Please try again later." },
+    { status: 503 },
+  );
+}
 
 export async function POST(req: Request) {
   try {
-    const body = (await req.json()) as ContactPayload;
-
-    const name = body.name?.trim() || "";
-    const email = body.email?.trim() || "";
-    const company = body.company?.trim() || "";
-    const message = body.message?.trim() || "";
-    const website = body.website?.trim() || "";
+    const body = await readJsonObject(req);
+    const website = readStringField(body, "website", { maxLength: 500 });
 
     // Honeypot check (bots will fill this)
     if (website) {
       return NextResponse.json({ success: true });
     }
 
-    // Basic validation
-    if (!name || !email || !message) {
-      return NextResponse.json(
-        { error: "Name, email, and message are required." },
-        { status: 400 }
-      );
-    }
+    const name = readStringField(body, "name", { maxLength: 120, required: true, singleLine: true });
+    const email = readEmailField(body);
+    const company = readStringField(body, "company", { maxLength: 160, singleLine: true });
+    const message = readStringField(body, "message", { maxLength: 5000, required: true });
 
     const emailConfig = getEmailConfig();
 
     if (!emailConfig) {
-      return NextResponse.json(
-        { error: "Email service is not configured." },
-        { status: 500 }
-      );
+      return deliveryFailure();
     }
 
-    const { error } = await emailConfig.resend.emails.send({
+    const { data, error } = await emailConfig.resend.emails.send({
       from: emailConfig.from,
       to: [emailConfig.to],
       replyTo: email,
@@ -75,27 +66,15 @@ Message:
 ${message}`,
     });
 
-    if (error) {
-      const errorMessage =
-        typeof error.message === "string" && error.message.trim()
-          ? error.message
-          : "Email failed to send.";
-
-      console.error("Resend email send failed", {
-        error: errorMessage,
-      });
-
-      return NextResponse.json(
-        { error: errorMessage },
-        { status: 500 }
-      );
+    if (error || typeof data?.id !== "string" || !data.id.trim()) {
+      return deliveryFailure();
     }
 
     return NextResponse.json({ success: true });
-  } catch {
-    return NextResponse.json(
-      { error: "Invalid request." },
-      { status: 400 }
-    );
+  } catch (error) {
+    if (error instanceof RequestValidationError) {
+      return NextResponse.json({ error: error.message }, { status: error.status });
+    }
+    return deliveryFailure();
   }
 }

@@ -145,7 +145,7 @@ export default function VeteranOwnedBusinessTexasArticle() {
         What About VOSB and SDVOSB Certification?
       </h2>
       <p className="mt-6 leading-8">
-        Veteran-owned companies interested in federal contracting should understand the SBA Veteran Small Business Certification program, commonly called VetCert.
+        Veteran-owned companies interested in federal contracting should understand the <a href="https://www.sba.gov/federal-contracting/contracting-assistance-programs/veteran-contracting-assistance-programs">SBA Veteran Small Business Certification program</a>, commonly called VetCert.
       </p>
       <p className="mt-4 leading-8">
         SBA certification allows qualifying SDVOSBs to compete for federal sole-source and set-aside opportunities, while certified VOSBs may pursue certain opportunities with the Department of Veterans Affairs.

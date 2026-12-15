@@ -1,0 +1,178 @@
+.stage {
+  position: absolute;
+  inset: 0;
+}
+.stage {
+  opacity: 0;
+}
+
+.stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* The filmed skyline is softened and darkened; the copper line above it is not. */
+.film {
+  position: absolute;
+  max-width: none;
+  object-fit: cover;
+  filter: blur(4.05px) saturate(0.82);
+  pointer-events: none;
+}
+.stage[data-film="band"] .film {
+  mask-image: linear-gradient(transparent, #000 24%, #000 76%, transparent);
+}
+.stage[data-film="low"] .film {
+  mask-image: linear-gradient(transparent, #000 16%);
+}
+.veil {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in oklab, var(--home-background) 58%, transparent);
+}
+.callout {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+  z-index: 2;
+}
+.callout svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 18px;
+  height: 60px;
+  overflow: visible;
+}
+.callout path {
+  fill: none;
+  stroke: var(--home-accent);
+  stroke-width: 0.9;
+  opacity: 1;
+  filter: drop-shadow(0 0 3px color-mix(in oklab, var(--home-accent) 70%, transparent));
+}
+.callout span {
+  position: absolute;
+  left: 18px;
+  bottom: 60px;
+  display: flex;
+  gap: 9px;
+  padding: 0 12px 6px 0;
+  border-bottom: 1px solid var(--home-accent);
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  line-height: 1;
+  color: var(--home-foreground);
+  text-shadow:
+    0 0 12px var(--home-background),
+    0 0 3px var(--home-background);
+}
+.callout i {
+  font-style: normal;
+  color: color-mix(in oklab, var(--home-accent) 82%, white);
+  text-shadow:
+    0 0 10px color-mix(in oklab, var(--home-accent) 70%, transparent),
+    0 0 3px var(--home-background);
+}
+.callout.summit span {
+  font-size: 12.5px;
+  letter-spacing: 0.3em;
+  color: var(--home-accent);
+  border-bottom-color: var(--home-accent);
+}
+/* The words at the foot of the line sit just beneath its first point. */
+.callout.origin span,
+.stage[data-layout="compact"] .callout.origin span {
+  left: auto;
+  right: -30px;
+  top: 14px;
+  bottom: auto;
+  padding: 0;
+  border: 0;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: color-mix(in oklab, var(--home-accent) 78%, var(--home-foreground));
+}
+.stage[data-layout="compact"] .callout.origin span {
+  left: -4px;
+  right: auto;
+  top: 9px;
+  font-size: 7.5px;
+  letter-spacing: 0.2em;
+}
+.stage[data-layout="compact"] .callout svg {
+  width: 10px;
+  height: 30px;
+}
+.stage[data-layout="compact"] .callout span {
+  left: 10px;
+  bottom: 30px;
+  font-size: 8px;
+  gap: 5px;
+  padding: 0 6px 4px 0;
+  letter-spacing: 0.14em;
+}
+/* Callouts near the right edge read towards the left instead. */
+.callout[data-side="left"] svg {
+  left: auto;
+  right: 0;
+  transform: scaleX(-1);
+}
+.callout[data-side="left"] span {
+  left: auto;
+  right: 18px;
+  padding: 0 0 6px 12px;
+}
+.stage[data-layout="compact"] .callout[data-side="left"] span {
+  left: auto;
+  right: 10px;
+  padding: 0 0 4px 6px;
+}
+
+.artwork {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent, var(--home-background)),
+    linear-gradient(#0a0a0c99, #0a0a0c99),
+    url("/design/skyline/dallas-dusk-still.webp") center / cover;
+}
+.artwork::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 52% 57% at 50% 50%, #0a0a0c70, transparent),
+    linear-gradient(0deg, var(--home-background), transparent 18%);
+}
+.controls {
+  position: absolute;
+  bottom: 1rem;
+  right: var(--site-gutter);
+  display: flex;
+  gap: .6rem;
+}
+.controls button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--home-line);
+  background: var(--home-background);
+  cursor: pointer;
+}
+.controls button:hover { border-color: var(--home-accent); }
+@media (prefers-reduced-motion: reduce) {
+  .controls { display: none; }
+}

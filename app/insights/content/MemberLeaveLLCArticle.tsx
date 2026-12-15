@@ -46,7 +46,7 @@ export default function MemberLeaveLLCArticle() {
         Texas Does Not Provide an Automatic Right to Withdraw
       </h2>
       <p className="mt-6 leading-8">
-        Section 101.107 of the Texas Business Organizations Code provides that a member may not withdraw from a Texas LLC.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.107.">Section 101.107</a> of the Texas Business Organizations Code provides that a member may not withdraw from a Texas LLC.
       </p>
       <p className="mt-4 leading-8">
         That is the default rule.
@@ -80,7 +80,7 @@ export default function MemberLeaveLLCArticle() {
         If the operating agreement grants a withdrawal right and the member validly exercises it, Texas law may provide a right to payment.
       </p>
       <p className="mt-4 leading-8">
-        Under Section 101.205 of the Texas Business Organizations Code, a member who validly exercises a withdrawal right granted by the operating agreement is entitled to receive the fair value of the <Link href="/glossary/membership-interest">membership interest</Link> within a reasonable time after withdrawal.
+        Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.205.">Section 101.205</a> of the Texas Business Organizations Code, a member who validly exercises a withdrawal right granted by the operating agreement is entitled to receive the fair value of the <Link href="/glossary/membership-interest">membership interest</Link> within a reasonable time after withdrawal.
       </p>
       <p className="mt-4 leading-8">
         But the starting point is still a withdrawal right created by the agreement.
@@ -231,7 +231,7 @@ export default function MemberLeaveLLCArticle() {
         If the dispute involves misuse of company assets, denial of information, or violations of the operating agreement, the member may have legal claims or grounds for protective relief.
       </p>
       <p className="mt-4 leading-8">
-        In extreme circumstances, judicial winding up may be available under Section 11.314 of the Texas Business Organizations Code.
+        In extreme circumstances, judicial winding up may be available under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.314.">Section 11.314</a> of the Texas Business Organizations Code.
       </p>
       <p className="mt-4 leading-8">
         But winding up threatens the company itself. It is not an automatic buyout mechanism or a guaranteed way to make the other owners purchase the interest.

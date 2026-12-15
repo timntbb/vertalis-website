@@ -36,7 +36,7 @@ export default function PersonalGuaranteeArticle() {
         The owner signed around it.
       </p>
       <p className="mt-4 leading-8">
-        Under the Texas statute of frauds, a promise to answer for another person’s debt generally must be written and signed by the person against whom enforcement is sought. The requirement appears in Section 26.01 of the Texas Business and Commerce Code.
+        Under the Texas statute of frauds, a promise to answer for another person’s debt generally must be written and signed by the person against whom enforcement is sought. The requirement appears in <a href="https://tcss.legis.texas.gov/resources/BC/htm/BC.26.htm#:~:text=Sec.%2026.01.">Section 26.01</a> of the Texas Business and Commerce Code.
       </p>
       <p className="mt-4 leading-8">
         For most business owners, the signed guarantee is the document that creates the personal exposure.
@@ -102,7 +102,7 @@ export default function PersonalGuaranteeArticle() {
         That collateral gives the lender another source of repayment. It does not necessarily replace the personal guarantee.
       </p>
       <p className="mt-4 leading-8">
-        If the company defaults, the lender may repossess and sell the collateral. Under Section 9.610 of the Texas Business and Commerce Code, the disposition of collateral must be commercially reasonable.
+        If the company defaults, the lender may repossess and sell the collateral. Under <a href="https://tcss.legis.texas.gov/resources/BC/htm/BC.9.htm#:~:text=Sec.%209.610.">Section 9.610</a> of the Texas Business and Commerce Code, the disposition of collateral must be commercially reasonable.
       </p>
       <p className="mt-4 leading-8">
         The sale proceeds are applied to the debt and permitted expenses. If the sale does not cover the full amount, the remaining balance is a deficiency.

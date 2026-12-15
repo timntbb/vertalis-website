@@ -112,6 +112,7 @@ export const insightPosts: InsightPost[] = [
     title: "Post-Money SAFEs: Ownership, Dilution, and the Structure Founders Get Wrong",
     excerpt:
       "A clear, founder-focused breakdown of how post-money SAFEs actually work, how dilution really happens, and how to structure a SAFE round intentionally.",
+    seoTitle: "How Post-Money SAFEs Affect Founder Ownership and Dilution",
     date: "April 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -123,7 +124,7 @@ export const insightPosts: InsightPost[] = [
           <VertalisSAFETableCard />
         </div>
 
-        <article className="mx-auto max-w-4xl text-neutral-300">
+        <article className="insight-reading mx-auto max-w-[70ch] text-neutral-300">
           <h2 className="text-4xl font-semibold tracking-[-0.035em] text-white md:text-5xl">
             Post-Money SAFEs: Ownership, Dilution, and the Structure Founders Get Wrong
           </h2>
@@ -323,6 +324,8 @@ export const insightPosts: InsightPost[] = [
     title: "Intellectual Property Risks in Startups: Five Ways IP Quietly Breaks a Company",
     excerpt:
       "Most founders assume their company owns what it builds. In reality, intellectual property issues quietly derail startups through ownership gaps, founder misalignment, and weak agreements.",
+    seoTitle: "5 Intellectual Property Risks for Startups | Vertalis",
+    seoDescription: "Check how your startup documents rights to its code, brand and other intellectual property before a dispute, investment or sale.",
     date: "April 2026",
     readTime: "8 min read",
     subtitle: "",
@@ -666,9 +669,9 @@ export const insightPosts: InsightPost[] = [
     title: "LLC vs C-Corp",
     excerpt:
       "Choosing between an LLC and a C-Corporation is one of the earliest structural decisions a founder makes. The right choice affects ownership, capital, governance, and how the company scales.",
-    seoTitle: "LLC vs C-Corp | How to Choose the Right Business Entity for Your Startup",
     seoDescription:
       "Learn how founders should decide between an LLC and a C-Corporation based on ownership, capital strategy, governance, and long-term scalability.",
+    seoTitle: "LLC vs. C Corporation: Which Fits Your Startup? | Vertalis",
     date: "April 2026",
     readTime: "6 min read",
     subtitle: "How to Choose the Right Business Entity for Your Startup",
@@ -693,10 +696,10 @@ export const insightPosts: InsightPost[] = [
         </h2>
         <p className="mt-4">
           Founders move fast. Early hires come through networks, introductions, and
-          "we'll figure it out later" conversations. A developer on a short-term
+          &quot;we&#39;ll figure it out later&quot; conversations. A developer on a short-term
           build, a marketer from Upwork, a friend helping with operations, it all
           starts informally. But worker classification is one of those areas where
-          informality doesn't scale. What begins as a handshake can quickly turn
+          informality doesn&#39;t scale. What begins as a handshake can quickly turn
           into tax exposure, liability, and regulatory friction that hits at
           exactly the wrong time.
         </p>
@@ -730,7 +733,7 @@ export const insightPosts: InsightPost[] = [
         </h2>
         <p className="mt-4">
           There is no single form or contract that determines classification. At the
-          federal level, under Internal Revenue Code § 3121(d), the analysis reduces
+          federal level, under <a href="https://www.govinfo.gov/link/uscode/26/3121">Internal Revenue Code § 3121(d)</a>, the analysis reduces
           to control, who directs the work, who carries financial risk, and whether
           the relationship reflects a business or a job.
         </p>
@@ -738,11 +741,11 @@ export const insightPosts: InsightPost[] = [
           Texas follows the same logic. Under the Texas Unemployment Compensation
           Act, a worker is presumed to be an employee when three elements exist:
           service, wages, and the right of direction and control. The key word is
-          "right." You do not need to actively control the work. If you have the
+          &quot;right.&quot; You do not need to actively control the work. If you have the
           ability to, that is enough.
         </p>
         <p className="mt-4">
-          What is often described as a "20-factor test" is better understood as a
+          What is often described as a &quot;20-factor test&quot; is better understood as a
           control analysis across three categories:
         </p>
         <ul className="mt-4 ml-6 list-disc space-y-2">
@@ -776,7 +779,7 @@ export const insightPosts: InsightPost[] = [
         </p>
         <p className="mt-4">
           Early-stage companies rely on speed. Roles are loosely defined.
-          Expectations evolve in real time. A contractor becomes "part of the team."
+          Expectations evolve in real time. A contractor becomes &quot;part of the team.&quot;
           They join Slack, attend meetings, take direction, and suddenly, without
           anyone realizing it, they are no longer operating independently.
         </p>
@@ -822,7 +825,7 @@ export const insightPosts: InsightPost[] = [
           The Vertalis View
         </h2>
         <p className="mt-4">
-          Classification is not a compliance box. It is part of your company's legal
+          Classification is not a compliance box. It is part of your company&#39;s legal
           architecture.
         </p>
         <p className="mt-4">
@@ -860,6 +863,8 @@ export const insightPosts: InsightPost[] = [
     title: "Contract Chaos",
     excerpt:
       "Contract chaos occurs when contracts are created in isolation instead of functioning as part of a unified business structure. As companies grow, disconnected agreements across employment, sales, governance, intellectual property, and operations can create hidden legal risk, compliance failures, and structural instability.",
+    seoTitle: "How to Keep Business Contracts Consistent | Vertalis",
+    seoDescription: "When customer and vendor contracts conflict, your business can get caught in the middle. Learn how to spot gaps in obligations across agreements.",
     date: "May 2026",
     readTime: "9 min read",
     subtitle:
@@ -873,6 +878,7 @@ export const insightPosts: InsightPost[] = [
     title: "Intellectual Property, Employees, and the Ownership Problem That Can Kill a Startup",
     excerpt:
       "How employment agreements, invention assignment clauses, and contractor missteps can create IP ownership risk that derails investor due diligence.",
+    seoTitle: "Who Owns the IP Your Employees Create? | Vertalis",
     date: "May 2026",
     readTime: "9 min read",
     subtitle: "",
@@ -885,6 +891,7 @@ export const insightPosts: InsightPost[] = [
     title: "What Is Vesting and Why Founders Should Implement It Early",
     excerpt:
       "Why founder vesting prevents dead equity, aligns ownership with contribution, and protects startups as they grow.",
+    seoTitle: "What Is Founder Vesting and When Should It Start? | Vertalis",
     date: "June 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -897,6 +904,7 @@ export const insightPosts: InsightPost[] = [
     title: "50/50 LLC Deadlock in Texas: What Happens When Neither Owner Can Decide?",
     excerpt:
       "A 50/50 LLC deadlock occurs when two owners with equal voting power cannot agree on a decision requiring approval from both of them.",
+    seoTitle: "50/50 Texas LLC Deadlock: What Can Owners Do? | Vertalis",
     date: "June 2026",
     updatedDate: "2026-09-04",
     readTime: "7 min read",
@@ -922,6 +930,8 @@ export const insightPosts: InsightPost[] = [
     title: "What Can I Do If My Business Partner Is Taking Money From the Company in Texas?",
     excerpt:
       "If your business partner is taking money from the company without authorization, you may be able to demand records, restrict future transactions, pursue repayment, seek emergency court relief, or bring claims on behalf of the company.",
+    seoTitle: "Is Your Business Partner Taking Company Money in Texas?",
+    seoDescription: "Learn which records to gather, what your company agreement says about withdrawals and how Texas business owners can respond to unauthorized transfers.",
     date: "September 2026",
     readTime: "6 min read",
     subtitle: "",
@@ -946,6 +956,7 @@ export const insightPosts: InsightPost[] = [
     title: "What Texas Business Owners Should Review Before Signing a Commercial Lease",
     excerpt:
       "Before signing a commercial lease in Texas, a business owner should understand more than the monthly rent.",
+    seoTitle: "What to Check Before Signing a Texas Commercial Lease",
     date: "September 2026",
     readTime: "6 min read",
     subtitle: "",
@@ -958,6 +969,7 @@ export const insightPosts: InsightPost[] = [
     title: "You Paid a Developer to Build Your App—but Does Your Company Own It?",
     excerpt:
       "Paying a developer to build an application does not necessarily mean your company owns the resulting code.",
+    seoTitle: "You Paid a Developer. Does Your Company Own the App?",
     date: "September 2026",
     readTime: "6 min read",
     subtitle: "",
@@ -970,6 +982,7 @@ export const insightPosts: InsightPost[] = [
     title: "What Happens When You Sign a Personal Guarantee for a Business Loan?",
     excerpt:
       "A personal guarantee makes you individually responsible for a debt owed by your company.",
+    seoTitle: "Signing a Personal Guarantee for a Business Loan | Vertalis",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -1018,6 +1031,7 @@ export const insightPosts: InsightPost[] = [
     title: "A Client Won't Pay Your Invoice in Texas—What Can Your Business Do?",
     excerpt:
       "An unpaid invoice does not automatically mean your business should file a lawsuit.",
+    seoTitle: "Client Won’t Pay an Invoice in Texas? Options for Businesses",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -1042,6 +1056,7 @@ export const insightPosts: InsightPost[] = [
     title: "How Can a Member Leave a Texas LLC—and Can They Force a Buyout?",
     excerpt:
       "A member of a Texas LLC cannot always resign, surrender their ownership, and require the company to pay them for it.",
+    seoTitle: "Leaving a Texas LLC: Can a Member Force a Buyout?",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -1066,6 +1081,7 @@ export const insightPosts: InsightPost[] = [
     title: "How to Remove a Member From a Texas LLC—Even If They Refuse to Leave",
     excerpt:
       "A Texas LLC cannot ordinarily remove a member simply because the other owners want them gone.",
+    seoTitle: "How to Remove a Texas LLC Member Who Refuses to Leave",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -1079,8 +1095,7 @@ export const insightPosts: InsightPost[] = [
     excerpt:
       "A Texas Series LLC can separate assets, properties, or business operations into distinct liability compartments within one LLC, but the structure only works when the series are properly created and maintained.",
     seoTitle: "Texas Series LLC: How It Works, Benefits, and When to Use One",
-    seoDescription:
-      "Learn how a Texas Series LLC works, when it makes sense, how protected and registered series differ, and what owners should know about liability, EINs, banking, and recordkeeping.",
+    seoDescription: "How does a Texas series LLC work? Compare protected and registered series, liability separation, banking and recordkeeping.",
     date: "October 2026",
     readTime: "9 min read",
     subtitle:
@@ -1095,8 +1110,7 @@ export const insightPosts: InsightPost[] = [
     excerpt:
       "A practical comparison of a Texas Series LLC and multiple standalone LLCs for rental properties and similar assets, including liability separation, financing, ownership structure, and multi-state use.",
     seoTitle: "Series LLC vs. Separate LLCs in Texas | Vertalis Legal Counsel",
-    seoDescription:
-      "Compare a Texas Series LLC with multiple standalone LLCs for rental properties and similar assets, including liability separation, financing, administration, ownership, and multi-state considerations.",
+    seoDescription: "Compare a Texas series LLC with separate LLCs for rental properties. Consider liability, financing, administration and ownership across state lines.",
     date: "October 2026",
     readTime: "6 min read",
     subtitle:
@@ -1110,9 +1124,8 @@ export const insightPosts: InsightPost[] = [
     title: "Veteran-Owned Businesses in Texas: Building the Legal Foundation Behind the Business",
     excerpt:
       "A practical legal guide for veteran entrepreneurs on Texas business formation, ownership, operating agreements, VetCert, contracts, and building a company for long-term growth.",
-    seoTitle: "Veteran-Owned Business Lawyer Texas | Legal Guide for Veteran Entrepreneurs",
-    seoDescription:
-      "Texas veteran business owners have unique legal considerations. Learn about LLC formation, ownership, operating agreements, VetCert, contracts, and protecting a veteran-owned business.",
+    seoTitle: "Starting a Veteran-Owned Business in Texas | Vertalis",
+    seoDescription: "A practical guide to Texas business formation, ownership, operating agreements, VetCert and customer contracts for veteran entrepreneurs.",
     date: "October 2026",
     readTime: "8 min read",
     subtitle:

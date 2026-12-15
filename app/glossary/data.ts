@@ -34,7 +34,14 @@ export function getTermsForInsight(insightSlug: string) {
   ];
 }
 export function glossaryDescription(term: GlossaryTerm) {
-  return term.definition.length <= 160 ? term.definition : `${term.definition.slice(0, 157).replace(/\s+\S*$/, "")}…`;
+  // Keep the definition intact when a cutoff would change its meaning.
+  const sentences = term.definition.split(/(?<=[.!?])\s+(?=[A-Z])/);
+  let description = sentences[0];
+  for (const sentence of sentences.slice(1)) {
+    if (description.length + sentence.length + 1 > 160) break;
+    description += " " + sentence;
+  }
+  return description;
 }
 
 /**

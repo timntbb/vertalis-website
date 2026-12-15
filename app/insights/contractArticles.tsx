@@ -30,7 +30,7 @@ function body(sections: Section[]) {
       {section.paragraphs?.map((p, i) => <p key={i}>{linked(p)}</p>)}
       {section.bullets ? <ul>{section.bullets.map((b, i) => <li key={i}>{linked(b)}</li>)}</ul> : null}
     </section>)}
-    <p>Vertalis Legal Counsel, PLLC assists businesses with drafting, reviewing, and updating commercial agreements. <Link href="/consultation">Contact Vertalis</Link> to discuss your company's contracting needs.</p>
+    <p>Vertalis Legal Counsel, PLLC assists businesses with drafting, reviewing, and updating commercial agreements. <Link href="/consultation">Contact Vertalis</Link> to discuss your company&#39;s contracting needs.</p>
   </article>;
 }
 

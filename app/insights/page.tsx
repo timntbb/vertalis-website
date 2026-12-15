@@ -1,6 +1,8 @@
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Header } from "../page";
+import "./library.css";
+import { JsonLd } from "@/components/StructuredData";
+import { siteUrl } from "@/lib/site";
 import { insightPosts } from "./data";
 import { glossaryTerms } from "../glossary/data";
 import InsightsLibrary, { type InsightListItem } from "./InsightsLibrary";
@@ -12,7 +14,7 @@ import {
 const title = "Vertalis Insights | Practical Legal Guidance for Growing Companies";
 const description =
   "Practical legal guidance for growing companies on contracts, ownership, governance, employees, intellectual property, capital, risk, and business disputes.";
-const canonicalUrl = "https://vertalislegal.com/insights";
+const canonicalUrl = `${siteUrl}/insights`;
 
 export const metadata: Metadata = {
   title,
@@ -90,6 +92,7 @@ export default function InsightsPage() {
         description: post.excerpt,
         item: {
           "@type": "Article",
+          "@id": `${canonicalUrl}/${post.slug}#article`,
           headline: post.title,
           description: post.excerpt,
           articleSection: getDisplayCategoryLabel(post.displayCategory),
@@ -100,12 +103,9 @@ export default function InsightsPage() {
   };
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#0a0a0c] text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
-      <Header />
+    <main id="main-content" tabIndex={-1} className="insights-hub min-h-screen overflow-x-clip">
+      <JsonLd data={collectionSchema} />
+
       <InsightsLibrary posts={indexedPosts} glossaryTermCount={glossaryTerms.length} />
     </main>
   );

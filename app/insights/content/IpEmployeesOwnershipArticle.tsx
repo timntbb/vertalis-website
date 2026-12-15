@@ -17,7 +17,7 @@ export default function IpEmployeesOwnershipArticle() {
       </p>
 
       <p className="mt-6 text-lg font-semibold text-white">
-        "Who actually owns the product?"
+        &quot;Who actually owns the product?&quot;
       </p>
 
       <p className="mt-6 leading-8">
@@ -68,7 +68,7 @@ export default function IpEmployeesOwnershipArticle() {
         <li>Where was the software developed?</li>
         <li>Was company equipment used?</li>
         <li>Was development done during work hours?</li>
-        <li>Does the startup overlap with the employer's business?</li>
+        <li>Does the startup overlap with the employer&#39;s business?</li>
         <li>What does the employment agreement actually say?</li>
         <li>
           What state law governs enforcement of the non-compete or invention
@@ -79,7 +79,7 @@ export default function IpEmployeesOwnershipArticle() {
       <p className="mt-6 leading-8">All of those questions matter.</p>
 
       <p className="mt-4 leading-8">
-        From an investor's perspective, uncertainty itself is the problem.
+        From an investor&#39;s perspective, uncertainty itself is the problem.
         Investors do not want to deploy capital into a startup company that may
         not own its own intellectual property. Even if the founder ultimately
         wins the legal argument, the mere existence of a credible ownership
@@ -186,7 +186,7 @@ export default function IpEmployeesOwnershipArticle() {
           </h3>
 
           <p className="mt-4 leading-8">
-            The more closely a startup resembles the employer's business, the
+            The more closely a startup resembles the employer&#39;s business, the
             greater the likelihood of conflict. A software engineer working for a
             medical records company who builds a fishing analytics application on
             weekends is in a much safer position than a developer building a

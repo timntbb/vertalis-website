@@ -12,7 +12,7 @@ export type Practice = {
   relatedInsights: string[];
   image: string;
   imageAlt: string;
-  matters: Array<{ title: string; description: string }>;
+  matters: Array<{ slug: string; title: string; description: string }>;
 };
 
 export const practices: Practice[] = [
@@ -20,7 +20,7 @@ export const practices: Practice[] = [
     slug: "company-ownership",
     title: "Company & Ownership",
     seoTitle: "Business Formation & Ownership Attorney Frisco, TX | Vertalis",
-    seoDescription: "Texas LLC formation and operating agreement attorney for Frisco and North Texas businesses. Ownership changes, governance, buy-sell agreements, and succession planning.",
+    seoDescription: "Starting a company or changing ownership? Get help with Texas LLC formation, operating agreements, buyouts and succession planning in Frisco and across DFW.",
     h1: "Business Formation, Ownership & Governance Counsel",
     seoH2: "Texas LLC Formation & Operating Agreement Attorney",
     shortDescription: "Clear structures for control, change, and succession.",
@@ -33,26 +33,31 @@ export const practices: Practice[] = [
     imageAlt: "Three business owners gathered around a company",
     matters: [
       {
+        slug: "operating-agreements",
         title: "Operating Agreements",
         description:
           "Set the rules for ownership, voting, distributions, management, transfers, and the difficult situations owners rarely address early enough.",
       },
       {
+        slug: "entity-formation-restructuring",
         title: "Entity Formation & Restructuring",
         description:
           "Choose and implement a structure that fits the business today while leaving room for growth, tax planning, and future transactions.",
       },
       {
+        slug: "ownership-changes",
         title: "Adding or Removing Owners",
         description:
           "Document ownership changes carefully so economics, control, obligations, and releases are clear on both sides.",
       },
       {
+        slug: "founder-agreements",
         title: "Founder & Partner Issues",
         description:
           "Address unclear roles, deadlock, fiduciary obligations, performance problems, and disagreements before they destabilize the company.",
       },
       {
+        slug: "buy-sell-succession",
         title: "Buy-Sell & Succession Planning",
         description:
           "Create a practical path for death, disability, retirement, termination, or voluntary departure without putting the business at risk.",
@@ -63,7 +68,7 @@ export const practices: Practice[] = [
     slug: "contracts-transactions",
     title: "Contracts & Transactions",
     seoTitle: "Business Contract Attorney Frisco, TX | Vertalis",
-    seoDescription: "Business contract lawyer and commercial contract attorney serving Frisco and North Texas companies. Contract review, MSAs, commercial leases, and licensing.",
+    seoDescription: "Work with a Frisco business attorney to draft, review or negotiate commercial contracts, vendor agreements, leases and licenses across North Texas.",
     h1: "Business Contracts & Commercial Transactions",
     seoH2: "Business Contract Lawyer for Texas Companies",
     shortDescription: "Practical agreements that protect the deal and the relationship.",
@@ -76,26 +81,31 @@ export const practices: Practice[] = [
     imageAlt: "Contract papers with a pen and transaction arrows",
     matters: [
       {
+        slug: "contract-drafting-review",
         title: "Contract Drafting & Review",
         description:
           "Draft, revise, and negotiate agreements around the actual economics, operational realities, and risk of the transaction.",
       },
       {
+        slug: "master-services-agreements",
         title: "MSAs, Vendor & Customer Agreements",
         description:
           "Build repeatable contracting systems for customers, suppliers, and service providers without losing sight of deal-specific risk.",
       },
       {
+        slug: "commercial-leases",
         title: "Commercial Leases",
         description:
           "Evaluate use restrictions, operating costs, guarantees, maintenance duties, default remedies, and exit rights before the space becomes a liability.",
       },
       {
+        slug: "licensing-agreements",
         title: "Licensing & Strategic Agreements",
         description:
           "Define how intellectual property, data, branding, channels, and joint efforts may be used—and where the relationship stops.",
       },
       {
+        slug: "indemnity-guarantees",
         title: "Indemnity, Guarantees & Risk Allocation",
         description:
           "Identify who bears which loss, how liability is limited, what insurance must respond, and when an owner may be personally exposed.",
@@ -105,8 +115,8 @@ export const practices: Practice[] = [
   {
     slug: "people-operations",
     title: "People & Operations",
-    seoTitle: "Employment & Business Operations Attorney | Vertalis",
-    seoDescription: "Employment agreement attorney for North Texas businesses handling contractor agreements, confidentiality, IP assignments, restrictive covenants, and workplace policies.",
+    seoTitle: "Employment & Business Operations Counsel in Frisco, TX | Vertalis",
+    seoDescription: "Get legal help for your North Texas team with hiring, contractor agreements, employee policies, confidential information and restrictive covenants.",
     h1: "Employment, Contractors & Business Operations Counsel",
     seoH2: "Employment & Contractor Agreement Attorney",
     shortDescription: "Sound agreements for the people who move the business.",
@@ -119,26 +129,31 @@ export const practices: Practice[] = [
     imageAlt: "Employees in front of a personnel clipboard",
     matters: [
       {
+        slug: "employment-agreements",
         title: "Employment Agreements",
         description:
           "Clarify compensation, duties, confidentiality, ownership of work product, termination rights, and other expectations for key employees.",
       },
       {
+        slug: "independent-contractors",
         title: "Independent Contractors",
         description:
           "Structure contractor relationships around the real working arrangement while protecting intellectual property and reducing classification risk.",
       },
       {
+        slug: "confidentiality-ip-assignment",
         title: "Confidentiality & IP Assignment",
         description:
           "Keep business information protected and make sure work created for the company is actually owned by the company.",
       },
       {
+        slug: "noncompetes-restrictive-covenants",
         title: "Noncompetes & Restrictive Covenants",
         description:
           "Draft and assess tailored restrictions involving competition, solicitation, confidential information, and employee mobility.",
       },
       {
+        slug: "outside-general-counsel",
         title: "Policies & Ongoing Business Counsel",
         description:
           "Develop practical policies and obtain responsive guidance as hiring, operations, and day-to-day legal questions evolve.",
@@ -148,8 +163,8 @@ export const practices: Practice[] = [
   {
     slug: "growth-capital",
     title: "Growth & Capital",
-    seoTitle: "Startup Financing & M&A Attorney Frisco, TX | Vertalis",
-    seoDescription: "Texas startup lawyer advising Frisco and North Texas businesses on SAFEs, equity financing, cap tables, acquisitions, and strategic transactions.",
+    seoTitle: "Startup Financing & Business Purchases in Frisco, TX | Vertalis",
+    seoDescription: "Explore legal support for a Texas business purchase, investor negotiations or a strategic partnership, including when to involve specialist counsel.",
     h1: "Startup Financing, Investment & Strategic Transactions",
     seoH2: "Texas Startup Lawyer for Growth & Capital",
     shortDescription: "Structure for investment, expansion, and strategic growth.",
@@ -162,26 +177,31 @@ export const practices: Practice[] = [
     imageAlt: "Business buildings with an upward growth chart",
     matters: [
       {
+        slug: "safes-convertible-notes",
         title: "SAFEs & Convertible Instruments",
         description:
           "Document early financing while making the conversion mechanics, valuation terms, and downstream ownership effects understandable.",
       },
       {
+        slug: "equity-investments",
         title: "Equity Investments",
         description:
           "Negotiate ownership, governance, information, economic, and protective rights when new capital enters the company.",
       },
       {
+        slug: "bringing-in-investors",
         title: "Bringing in Investors",
         description:
           "Prepare the company, decision process, and core documents for an investment without creating avoidable governance or cap-table problems.",
       },
       {
+        slug: "business-purchases",
         title: "Acquisitions & Business Purchases",
         description:
           "Evaluate and document the purchase or sale of a business, including diligence, structure, representations, closing conditions, and post-closing risk.",
       },
       {
+        slug: "strategic-partnerships",
         title: "Strategic Partnerships",
         description:
           "Define contributions, ownership, exclusivity, revenue, responsibility, and exit rights before two businesses begin operating as one initiative.",
@@ -192,7 +212,7 @@ export const practices: Practice[] = [
     slug: "disputes-litigation",
     title: "Disputes & Litigation",
     seoTitle: "Business Litigation Attorney Frisco, TX | Vertalis",
-    seoDescription: "Business litigation attorney serving Frisco and North Texas companies with breach of contract, business partner disputes, commercial claims, and pre-suit strategy.",
+    seoDescription: "Talk to a Frisco business litigation attorney about a contract breach, co-owner conflict or lease dispute. Assess your options before and after a lawsuit.",
     h1: "Business Disputes & Commercial Litigation",
     seoH2: "Business Litigation Attorney in North Texas",
     shortDescription: "Focused strategy for resolving costly business conflict.",
@@ -205,26 +225,31 @@ export const practices: Practice[] = [
     imageAlt: "Two businesses separated by a bold dispute crack",
     matters: [
       {
+        slug: "breach-of-contract",
         title: "Breach of Contract",
         description:
           "Evaluate the agreement, performance history, available remedies, defenses, evidence, and practical path to recovery or resolution.",
       },
       {
+        slug: "owner-partner-disputes",
         title: "Owner & Partner Disputes",
         description:
           "Address control, access to information, distributions, fiduciary duties, deadlock, separation, and claims between business owners.",
       },
       {
+        slug: "commercial-lease-disputes",
         title: "Commercial Lease Disputes",
         description:
           "Navigate defaults, repairs, operating expenses, use restrictions, possession, guarantees, and other landlord-tenant conflicts.",
       },
       {
+        slug: "demand-letters",
         title: "Demand Letters & Pre-Suit Strategy",
         description:
           "Build the factual record, frame the legal position, and pursue leverage before litigation becomes the only remaining option.",
       },
       {
+        slug: "business-litigation",
         title: "Business Litigation",
         description:
           "Handle commercial claims with a focused strategy tied to the value at stake, operational impact, and realistic outcomes.",

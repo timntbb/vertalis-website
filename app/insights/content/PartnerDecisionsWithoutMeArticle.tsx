@@ -51,7 +51,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
         The first issue is how the LLC is governed.
       </p>
       <p className="mt-4 leading-8">
-        Under Section 101.251 of the Texas Business Organizations Code, the governing authority of a Texas LLC may consist of its members or one or more managers.
+        Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.251.">Section 101.251</a> of the Texas Business Organizations Code, the governing authority of a Texas LLC may consist of its members or one or more managers.
       </p>
       <p className="mt-4 leading-8">
         In a member-managed LLC, the members collectively direct the business. That does not necessarily mean every member must approve every action. The operating agreement may establish voting thresholds or delegate defined responsibilities to particular people.
@@ -144,7 +144,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
         <li>Winding up the business</li>
       </ul>
       <p className="mt-4 leading-8">
-        Section 101.356 of the Texas Business Organizations Code establishes default approval requirements for certain company actions. The operating agreement may also identify <Link href="/glossary/reserved-matters">reserved matters</Link> requiring a majority, supermajority, or unanimous vote.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.356.">Section 101.356</a> of the Texas Business Organizations Code establishes default approval requirements for certain company actions. The operating agreement may also identify <Link href="/glossary/reserved-matters">reserved matters</Link> requiring a majority, supermajority, or unanimous vote.
       </p>
       <p className="mt-4 leading-8">
         The substance of the transaction matters.
@@ -159,7 +159,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
         Possibly.
       </p>
       <p className="mt-4 leading-8">
-        A governing person or officer with actual or apparent authority may act as an agent of the LLC. Under Section 101.254 of the Texas Business Organizations Code, an authorized person’s actions in the apparent ordinary course of business can bind the company unless that person lacked actual authority and the third party knew about the limitation.
+        A governing person or officer with actual or apparent authority may act as an agent of the LLC. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.254.">Section 101.254</a> of the Texas Business Organizations Code, an authorized person’s actions in the apparent ordinary course of business can bind the company unless that person lacked actual authority and the third party knew about the limitation.
       </p>
       <p className="mt-4 leading-8">
         That creates two different questions:
@@ -187,7 +187,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
         In some circumstances, yes.
       </p>
       <p className="mt-4 leading-8">
-        Texas law permits certain LLC actions through written consent without a traditional meeting. Under Section 101.358, an action may be approved when written consents are signed by the number of authorized voters required to take it.
+        Texas law permits certain LLC actions through written consent without a traditional meeting. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.358.">Section 101.358</a>, an action may be approved when written consents are signed by the number of authorized voters required to take it.
       </p>
       <p className="mt-4 leading-8">
         The operating agreement may establish different or additional procedures.

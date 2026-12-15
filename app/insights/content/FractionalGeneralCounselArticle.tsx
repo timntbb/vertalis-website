@@ -9,7 +9,7 @@ export default function FractionalGeneralCounselArticle() {
         </h2>
 
         <p className="mt-6 leading-8">
-          Traditionally, General Counsel refers to a company's in-house attorney,
+          Traditionally, General Counsel refers to a company&#39;s in-house attorney,
           the lawyer responsible for managing the legal side of the business. That
           role often includes contract review, deal structuring, employment and
           compliance issues, governance, litigation oversight, risk analysis, and
@@ -67,7 +67,7 @@ export default function FractionalGeneralCounselArticle() {
 
         <p className="mt-4 leading-8">
           A fractional GC is integrated closely enough to understand how the
-          business actually functions day to day. They understand the company's
+          business actually functions day to day. They understand the company&#39;s
           contracts, ownership structure, fundraising goals, vendor relationships,
           employment model, operational risks, and decision-making dynamics. Because
           of that integration, legal guidance becomes faster, more strategic, and
@@ -144,7 +144,7 @@ export default function FractionalGeneralCounselArticle() {
 
         <p className="mt-4 leading-8">
           Because the attorney already understands the business, legal guidance
-          becomes operationally aligned with the company's long-term growth.
+          becomes operationally aligned with the company&#39;s long-term growth.
           Decisions can be evaluated not only for immediate legal risk, but also for
           their impact on governance, fundraising, scalability, ownership control,
           employment exposure, and future litigation risk.
@@ -216,7 +216,7 @@ export default function FractionalGeneralCounselArticle() {
         </h2>
 
         <p className="mt-6 leading-8">
-          Fractional General Counsel is not simply "part-time legal work." At its
+          Fractional General Counsel is not simply &quot;part-time legal work.&quot; At its
           best, it is embedded legal and operational guidance designed to help
           companies scale more intelligently.
         </p>

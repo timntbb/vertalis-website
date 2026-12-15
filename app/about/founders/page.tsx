@@ -1,122 +1,13 @@
-"use client";
-
-import React from "react";
-import Image from "next/image";
-import { Header, Button } from "@/app/page";
+import { Card, Container, SectionHeading, StatPill, TopicHero, TopicResources } from "../components/TopicPageParts";
+import { Button } from "@/components/Button";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import VertalisNeuralNetworkAbout from "@/components/VertalisNeuralNetworkAbout";
-import VertalisWord from "@/components/VertalisWord";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Compass,
-  Building2,
-  ShieldCheck,
-  Layers3,
-  Sparkles,
-  Check,
-} from "lucide-react";
-import { motion, useReducedMotion } from "framer-motion";
+import { Compass, Building2, ShieldCheck, Layers3, Check } from "lucide-react";
 
 const tokens = {
   bg: "#0a0a0c",
   accent: "#c06020",
 };
-
-function cx(...classes: Array<string | false | null | undefined>) {
-  return classes.filter(Boolean).join(" ");
-}
-
-function Container({ children }: { children: React.ReactNode }) {
-  return <div className="mx-auto w-full max-w-[1320px] px-6">{children}</div>;
-}
-
-function FadeIn({
-  children,
-  delay = 0,
-}: {
-  children: React.ReactNode;
-  delay?: number;
-}) {
-  const reduce = useReducedMotion();
-
-  return (
-    <motion.div
-      initial={reduce ? { opacity: 1 } : { opacity: 0, y: 14 }}
-      whileInView={reduce ? { opacity: 1 } : { opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.55, ease: "easeOut", delay }}
-    >
-      {children}
-    </motion.div>
-  );
-}
-
-function Card({
-  children,
-  className,
-}: {
-  children: React.ReactNode;
-  className?: string;
-}) {
-  return (
-    <div
-      className={cx(
-        "relative overflow-hidden rounded-[1.9rem] border border-white/10 bg-[linear-gradient(145deg,rgba(255,255,255,0.04),rgba(255,255,255,0.015))] shadow-[0_24px_70px_-42px_rgba(0,0,0,0.82)]",
-        className
-      )}
-    >
-      <div className="pointer-events-none absolute inset-0 rounded-[1.9rem] ring-1 ring-inset ring-white/6" />
-      <div className="relative z-10">{children}</div>
-    </div>
-  );
-}
-
-function StatPill({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
-      {children}
-    </div>
-  );
-}
-
-function SectionHeading({
-  eyebrow,
-  title,
-  desc,
-}: {
-  eyebrow?: string;
-  title: string;
-  desc?: string;
-}) {
-  return (
-    <div className="max-w-[1100px]">
-      {eyebrow ? (
-        <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
-          <span
-            className="h-2 w-2 rounded-full"
-            style={{ backgroundColor: tokens.accent }}
-          />
-          {eyebrow}
-        </div>
-      ) : null}
-
-      <h2 className="mt-4 max-w-4xl text-3xl font-semibold leading-[1.05] tracking-[-0.03em] text-white md:text-[2.35rem]">
-        {title}
-      </h2>
-
-      {desc ? (
-        <p className="mt-4 max-w-4xl text-[1.02rem] leading-8 text-neutral-300">
-          {desc}
-        </p>
-      ) : null}
-    </div>
-  );
-}
 
 const founderLens = [
   {
@@ -165,214 +56,59 @@ const processSteps = [
 ];
 
 export default function FoundersPage() {
-  const reduce = useReducedMotion();
-
   return (
-    <main
-      className="min-h-screen overflow-x-hidden text-neutral-100"
-      style={{ backgroundColor: tokens.bg }}
-    >
-      <Header />
+    <main id="main-content" tabIndex={-1} className="about-topic-page min-h-screen" style={{ backgroundColor: tokens.bg }}>
+      <TopicHero
+        title="Founders"
+        current="/about/founders"
+        description={<p>
+          Architecting the structure behind companies that are starting
+          to gain traction.
+        </p>}
+        actions={<><Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
 
-      <section className="relative isolate overflow-hidden pt-2 md:pt-4">
-        <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-          <div className="absolute inset-0 bg-[#0a0a0c]" />
-
-          <div
-            className="absolute left-[-8%] top-[8%] h-[460px] w-[460px] rounded-full blur-3xl"
-            style={{ background: "rgba(192,96,32,0.16)" }}
-          />
-
-          <div
-            className="absolute right-[-5%] top-[18%] h-[420px] w-[420px] rounded-full blur-3xl"
-            style={{ background: "rgba(72,90,120,0.10)" }}
-          />
-
-          <motion.div
-            className="absolute inset-0 flex items-center justify-center"
-            style={{ opacity: 0.055 }}
-            animate={
-              reduce
-                ? undefined
-                : {
-                    rotate: [0, 0.55, -0.55, 0],
-                    y: [0, -4, 0, 4, 0],
-                  }
-            }
-            transition={
-              reduce
-                ? undefined
-                : {
-                    duration: 24,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  }
-            }
-          >
-            <img
-              src="/logo-final.png"
-              alt=""
-              className="object-contain blur-[0.2px]"
-              style={{ width: 700, height: 700 }}
-            />
-          </motion.div>
-
-          <div
-            className="absolute inset-0 opacity-[0.035]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)",
-              backgroundSize: "72px 72px",
-              maskImage: "radial-gradient(circle at center, black 35%, transparent 100%)",
-              WebkitMaskImage:
-                "radial-gradient(circle at center, black 35%, transparent 100%)",
-            }}
-          />
-
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0b0b0d]/10 via-transparent to-[#0b0b0d]/80" />
+          <Button href="/services/company-ownership" variant="secondary">Company &amp; Ownership services</Button></>}
+        links={[{ href: "#framework", label: "Explore the framework" }, { href: "#overview", label: "Founder priorities" }, { href: "#focus", label: "Our approach" }, { href: "#process", label: "The process" }, { href: "#resources", label: "Related reading" }]}
+      >
+        <div className="topic-introduction__prose">
+          <p>
+            When a product begins to work and customers start
+            appearing, the company enters a different phase.
+            Decisions about ownership, authority, hiring,
+            governance, and intellectual property suddenly begin to
+            matter.
+          </p>
+          <p>
+            What worked during the early building stage may not
+            support the company as it grows.
+          </p>
+          <p>
+            Vertalis works alongside founders during that
+            transition, helping turn early momentum into a company
+            that can scale smoothly.
+          </p>
         </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <StatPill>Traction changes the questions</StatPill>
+          <StatPill>Structure determines the ceiling</StatPill>
+          <StatPill>Growth needs clean architecture</StatPill>
+        </div>
+      </TopicHero>
+      <Container>
+        <div className="topic-body">
+          <section id="framework" aria-label="Interactive founder-side legal framework" className="topic-section topic-framework">
 
-        <Container>
-          <div className="relative z-10 py-8 md:py-12">
-            <Card className="px-6 py-8 md:px-10 md:py-10">
-              <div className="grid gap-10 lg:grid-cols-[280px_minmax(0,1fr)]">
-                <FadeIn>
-                  <aside className="rounded-[1.7rem] border border-white/8 bg-[linear-gradient(160deg,rgba(255,255,255,0.04),rgba(255,255,255,0.015))] p-6 shadow-[0_22px_60px_-38px_rgba(0,0,0,0.75)]">
-                    <div className="relative">
-                      <div
-                        className="absolute -left-8 -top-10 h-24 w-24 rounded-full blur-2xl"
-                        style={{ background: "rgba(192,96,32,0.18)" }}
-                      />
-                      <div className="relative z-10">
-                        <Image
-                          src="/logo.png"
-                          alt="Vertalis shield"
-                          width={56}
-                          height={56}
-                          className="h-auto w-[52px] opacity-90"
-                        />
 
-                        <div className="mt-4">
-                          <VertalisWord
-                            className="font-semibold tracking-tight"
-                            style={{
-                              fontSize: "34pt",
-                              filter:
-                                "drop-shadow(0 10px 26px rgba(192,96,32,0.18))",
-                            }}
-                          >
-                            Vertalis
-                          </VertalisWord>
-
-                          <div className="mt-1 text-[0.76rem] uppercase tracking-[0.22em] text-neutral-500">
-                            Legal Counsel
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="mt-8 text-[0.8rem] font-semibold uppercase tracking-[0.18em] text-neutral-400">
-                      Navigate
-                    </div>
-
-                    <nav className="mt-4 flex flex-col gap-3 text-[1rem]">
-                      {[
-                        ["Founders", "/about/founders"],
-                        ["Governance", "/about/governance"],
-                        ["Capital Strategy", "/about/investors"],
-                        ["Employees", "/about/employees"],
-                        ["Intellectual Property", "/about/ip"],
-                      ].map(([label, href], i) => (
-                        <a
-                          key={href}
-                          href={href}
-                          className={cx(
-                            "inline-flex items-center justify-between rounded-xl px-3 py-2.5 transition-all duration-200",
-                            i === 0
-                              ? "bg-white/[0.06] text-white"
-                              : "text-neutral-400 hover:bg-white/[0.04] hover:text-white"
-                          )}
-                        >
-                          <span>{label}</span>
-                          <ArrowRight className="h-4 w-4 opacity-70" />
-                        </a>
-                      ))}
-                    </nav>
-
-                    <div className="mt-8">
-                      <Button href="#contact" className="w-full rounded-full">
-                        Contact
-                      </Button>
-                    </div>
-                  </aside>
-                </FadeIn>
-
-                <div className="min-w-0">
-                  <FadeIn delay={0.04}>
-                    <div className="max-w-4xl">
-                      <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-neutral-300">
-                        <Sparkles
-                          className="h-4 w-4"
-                          style={{ color: tokens.accent }}
-                        />
-                        Founders
-                      </div>
-
-                      <h1 className="mt-5 text-5xl font-semibold tracking-[-0.04em] text-white md:text-[4.35rem] md:leading-[0.98]">
-                        Founders
-                      </h1>
-
-                      <p className="mt-5 max-w-3xl text-[1.28rem] leading-9 text-neutral-200">
-                        Architecting the structure behind companies that are starting
-                        to gain traction.
-                      </p>
-
-                      <div className="mt-6 max-w-[58rem] space-y-5 text-[1.05rem] leading-8 text-neutral-300">
-                        <p>
-                          When a product begins to work and customers start
-                          appearing, the company enters a different phase.
-                          Decisions about ownership, authority, hiring,
-                          governance, and intellectual property suddenly begin to
-                          matter.
-                        </p>
-                        <p>
-                          What worked during the early building stage may not
-                          support the company as it grows.
-                        </p>
-                        <p>
-                          Vertalis works alongside founders during that
-                          transition, helping turn early momentum into a company
-                          that can scale smoothly.
-                        </p>
-                      </div>
-
-                      <div className="mt-8 flex flex-wrap gap-3">
-                        <StatPill>Traction changes the questions</StatPill>
-                        <StatPill>Structure determines the ceiling</StatPill>
-                        <StatPill>Growth needs clean architecture</StatPill>
-                      </div>
-                    </div>
-                  </FadeIn>
-                </div>
-              </div>
-            </Card>
-          </div>
-        </Container>
-      </section>
-
-      <section aria-label="Interactive founder-side legal framework" className="py-5 md:py-8">
-        <Container>
-          <FadeIn>
             <VertalisNeuralNetworkAbout />
-          </FadeIn>
-        </Container>
-      </section>
 
-      <section className="py-8 md:py-10">
-        <Container>
-          <div className="grid gap-6 lg:grid-cols-[1.08fr_0.92fr]">
-            <FadeIn>
-              <Card className="p-7 md:p-8">
+
+          </section>
+
+          <section id="overview" className="topic-section">
+
+            <div className="grid gap-6 lg:grid-cols-[1.08fr_0.92fr]">
+
+              <Card>
                 <SectionHeading
                   eyebrow="The traction moment"
                   title="The company starts working, and the structure starts mattering."
@@ -392,7 +128,7 @@ export default function FoundersPage() {
                     ].map((item) => (
                       <div
                         key={item}
-                        className="rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-neutral-200"
+                        className="rounded-[5px] border border-white/10 bg-white/[0.03] px-4 py-3 text-neutral-200"
                       >
                         {item}
                       </div>
@@ -406,10 +142,8 @@ export default function FoundersPage() {
                   </p>
                 </div>
               </Card>
-            </FadeIn>
 
-            <FadeIn delay={0.06}>
-              <Card className="p-7 md:p-8">
+              <Card>
                 <SectionHeading
                   eyebrow="What founders gain"
                   title="Less structural friction. More room to build."
@@ -424,7 +158,7 @@ export default function FoundersPage() {
                     "Investors see a company built for growth rather than improvisation.",
                     "Founders get back to building instead of constantly resolving avoidable uncertainty.",
                   ].map((item) => (
-                    <div key={item} className="flex gap-3 rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-4 text-neutral-300">
+                    <div key={item} className="flex gap-3 rounded-[5px] border border-white/10 bg-white/[0.03] px-4 py-4 text-neutral-300">
                       <Check
                         className="mt-0.5 h-5 w-5 shrink-0"
                         style={{ color: tokens.accent }}
@@ -438,15 +172,15 @@ export default function FoundersPage() {
                   Vertalis handles the architecture so builders can keep building.
                 </p>
               </Card>
-            </FadeIn>
-          </div>
-        </Container>
-      </section>
 
-      <section className="py-8 md:py-10">
-        <Container>
-          <FadeIn>
-            <Card className="p-7 md:p-9">
+            </div>
+
+          </section>
+
+          <section id="considerations" className="topic-section">
+
+
+            <Card>
               <SectionHeading
                 eyebrow="Where founders run into trouble"
                 title="Most companies do not break because the product fails first. They break because the structure never caught up."
@@ -457,7 +191,7 @@ export default function FoundersPage() {
                 {troublePoints.map((point) => (
                   <div
                     key={point}
-                    className="rounded-[1.5rem] border border-white/10 bg-[linear-gradient(145deg,rgba(255,255,255,0.045),rgba(255,255,255,0.02))] p-5 text-[0.98rem] leading-7 text-neutral-300"
+                    className="rounded-[5px] border border-white/10 bg-[#111216] p-5 text-base leading-7 text-neutral-300"
                   >
                     {point}
                   </div>
@@ -472,14 +206,14 @@ export default function FoundersPage() {
                 about control, ownership, contracts, and execution.
               </p>
             </Card>
-          </FadeIn>
-        </Container>
-      </section>
 
-      <section className="py-8 md:py-10">
-        <Container>
-          <FadeIn>
-            <Card className="p-7 md:p-9">
+
+          </section>
+
+          <section id="focus" className="topic-section">
+
+
+            <Card>
               <SectionHeading
                 eyebrow="The Vertalis founder architecture lens"
                 title="Vertalis does not start with documents. Vertalis starts with structure."
@@ -490,32 +224,32 @@ export default function FoundersPage() {
                 {founderLens.map((item) => (
                   <div
                     key={item.title}
-                    className="rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-5"
+                    className="rounded-[5px] border border-white/10 bg-white/[0.03] p-5"
                   >
-                    <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.05] text-white">
+                    <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-[5px] border border-white/10 bg-white/[0.05] text-white">
                       <span style={{ color: tokens.accent }}>{item.icon}</span>
                     </div>
 
-                    <div className="text-[1.05rem] font-semibold text-white">
+                    <h3 className="topic-card-title">
                       {item.title}
-                    </div>
+                    </h3>
 
-                    <p className="mt-3 text-sm leading-7 text-neutral-300">
+                    <p className="mt-3 text-base leading-7 text-neutral-300">
                       {item.desc}
                     </p>
                   </div>
                 ))}
               </div>
             </Card>
-          </FadeIn>
-        </Container>
-      </section>
 
-      <section className="py-8 md:py-10">
-        <Container>
-          <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
-            <FadeIn>
-              <Card className="h-full p-7 md:p-8">
+
+          </section>
+
+          <section id="process" className="topic-section">
+
+            <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+
+              <Card className="h-full">
                 <SectionHeading
                   eyebrow="What this looks like in practice"
                   title="Founders bring momentum. Vertalis helps translate that momentum into durable structure."
@@ -544,10 +278,8 @@ export default function FoundersPage() {
                   </p>
                 </div>
               </Card>
-            </FadeIn>
 
-            <FadeIn delay={0.06}>
-              <Card className="h-full p-7 md:p-8">
+              <Card className="h-full">
                 <SectionHeading
                   eyebrow="The Vertalis process"
                   title="A practical architecture process for founders with real traction."
@@ -558,21 +290,21 @@ export default function FoundersPage() {
                   {processSteps.map((step, index) => (
                     <div
                       key={step.title}
-                      className="rounded-[1.55rem] border border-white/10 bg-white/[0.03] p-5"
+                      className="rounded-[5px] border border-white/10 bg-white/[0.03] p-5"
                     >
                       <div className="flex items-start gap-4">
                         <div
-                          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.05] text-sm font-semibold text-white"
+                          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[5px] border border-white/10 bg-white/[0.05] text-sm font-semibold text-white"
                           style={{ boxShadow: "0 0 0 1px rgba(255,255,255,0.04) inset" }}
                         >
                           {index + 1}
                         </div>
 
                         <div>
-                          <div className="text-[1.05rem] font-semibold text-white">
+                          <h3 className="topic-card-title">
                             {step.title}
-                          </div>
-                          <p className="mt-2 text-sm leading-7 text-neutral-300">
+                          </h3>
+                          <p className="mt-2 text-base leading-7 text-neutral-300">
                             {step.desc}
                           </p>
                         </div>
@@ -587,18 +319,20 @@ export default function FoundersPage() {
                   capital, and operate smoothly under pressure.
                 </p>
               </Card>
-            </FadeIn>
-          </div>
-        </Container>
-      </section>
 
-      <section id="contact" className="py-10 md:py-14">
-        <Container>
-          <FadeIn>
+            </div>
+
+          </section>
+          <TopicResources service="company-ownership" insightSlugs={["llc-vs-c-corp", "what-is-vesting-and-why-founders-should-implement-it-early"]} />
+          <section id="contact" className="topic-contact">
+
+
             <VertalisTextBox />
-          </FadeIn>
-        </Container>
-      </section>
+
+
+          </section>
+        </div>
+      </Container>
     </main>
   );
 }

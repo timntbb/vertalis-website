@@ -296,7 +296,7 @@ export default function LegalContent() {
       <section id="privacy-policy" className="scroll-mt-32">
         <h2>Privacy Policy</h2>
         <Sections sections={privacy} />
-        <p>For more information about Google's practices, visit <a href="https://policies.google.com/privacy" className="text-[#e8a16c] underline underline-offset-4">Google's Privacy Policy</a>. Google also provides a <a href="https://tools.google.com/dlpage/gaoptout" className="text-[#e8a16c] underline underline-offset-4">Google Analytics opt-out browser add-on</a>.</p>
+        <p>For more information about Google&#39;s practices, visit <a href="https://policies.google.com/privacy" className="text-[#e8a16c] underline underline-offset-4">Google&#39;s Privacy Policy</a>. Google also provides a <a href="https://tools.google.com/dlpage/gaoptout" className="text-[#e8a16c] underline underline-offset-4">Google Analytics opt-out browser add-on</a>.</p>
       </section>
     </>
   );

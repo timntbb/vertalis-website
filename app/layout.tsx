@@ -1,12 +1,24 @@
+import ScrollReveals from "@/components/ScrollReveals";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, Instrument_Serif, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
+import { Header } from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
 
-const geistSans = Geist({
+const isProduction = process.env.VERCEL_ENV === "production";
+
+const geistSans = DM_Sans({
   variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const displaySerif = Instrument_Serif({
+  variable: "--font-display",
+  weight: "400",
+  style: "italic",
   subsets: ["latin"],
 });
 
@@ -16,18 +28,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  ...(process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production"
+  ...(!isProduction
     ? { robots: { index: false, follow: false } }
     : {}),
   metadataBase: new URL("https://vertalislegal.com"),
   title: "Frisco Business Attorney for Growing Companies | Vertalis",
   description:
-    "Vertalis Legal Counsel helps businesses across Frisco, McKinney, Prosper, Plano, and North Dallas with contracts, governance, ownership disputes, employment matters, financing, and intellectual property.",
+    "Frisco business attorney Tim Nichols advises North Texas founders and business owners on LLCs, contracts, hiring, growth and commercial disputes.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     ...sharedOpenGraph,
+    url: "/",
+    type: "website",
   },
   twitter: {
     ...sharedTwitter,
@@ -48,6 +62,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {isProduction && <>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-FJRW82VFMM"
           strategy="afterInteractive"
@@ -60,12 +75,17 @@ export default function RootLayout({
             gtag('config', 'G-FJRW82VFMM');
           `}
         </Script>
+        </>}
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${displaySerif.variable} pt-[76px] antialiased lg:pt-[84px]`}
       >
-        <AnalyticsEvents />
+        {isProduction && <AnalyticsEvents />}
+        <a href="#main-content" className="skip-link">Skip to main content</a>
+        <Header />
         {children}
+        <SiteFooter />
+        <ScrollReveals />
       </body>
     </html>
   );

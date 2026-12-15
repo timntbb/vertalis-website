@@ -22,7 +22,7 @@ export default function LLCOwnerPersonalLiabilityArticle() {
         What Does the Texas LLC Liability Shield Cover?
       </h2>
       <p className="mt-6 leading-8">
-        Section 101.114 of the Texas Business Organizations Code provides that, unless the operating agreement specifically provides otherwise, a member or manager is not liable for an LLC’s debt, obligation, or liability.
+        <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.114.">Section 101.114</a> of the Texas Business Organizations Code provides that, unless the operating agreement specifically provides otherwise, a member or manager is not liable for an LLC’s debt, obligation, or liability.
       </p>
       <p className="mt-4 leading-8">
         That includes obligations established by a court judgment.
@@ -121,7 +121,7 @@ export default function LLCOwnerPersonalLiabilityArticle() {
         Texas provides owners with strong protection against veil-piercing claims involving contractual obligations.
       </p>
       <p className="mt-4 leading-8">
-        Through Sections 101.002 and 21.223 of the Texas Business Organizations Code, an owner generally cannot be held liable for a contractual obligation merely because the LLC was inadequately capitalized, failed to follow organizational formalities, or operated as the owner’s alter ego.
+        Through <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.002.">Sections 101.002</a> and <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.21.htm#:~:text=Sec.%2021.223.">21.223</a> of the Texas Business Organizations Code, an owner generally cannot be held liable for a contractual obligation merely because the LLC was inadequately capitalized, failed to follow organizational formalities, or operated as the owner’s alter ego.
       </p>
       <p className="mt-4 leading-8">
         For many contract-based claims, the creditor must show that the owner used the entity to perpetrate actual fraud primarily for the owner’s direct personal benefit.

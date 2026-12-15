@@ -1,5 +1,5 @@
 type AnalyticsEvent = "consultation_click" | "generate_lead" | "booking_confirmed" | "booking_requested";
-type EventParameters = { source: "navigation" | "content" | "consultation" | "contact_box"; method?: "contact_form" | "cal_embed" };
+type EventParameters = { source: "navigation" | "service_detail" | "content" | "consultation" | "contact_box"; method?: "contact_form" | "cal_embed" };
 
 declare global {
   interface Window {
