@@ -72,9 +72,9 @@
 .directory-links svg, .service-matters svg, .practice-reading svg { width: 18px; height: 18px; flex: none; color: var(--accent-light); }
 .service-matters a { padding-block: .95rem; }
 .service-matters a:last-child { border-bottom: 1px solid var(--border); }
-.service-matters h2 { font-size: clamp(1.1rem,1.36vw,1.35rem); line-height: 1.25; font-weight: 550; letter-spacing: -.02em; }
+.service-matters h3 { font-size: clamp(1.1rem,1.36vw,1.35rem); line-height: 1.25; font-weight: 550; letter-spacing: -.02em; }
 .service-matters p { margin-top: .32rem; color: var(--muted); font-size: .96rem; line-height: 1.5; }
-.service-matters a:is(:hover,:focus-visible) h2,
+.service-matters a:is(:hover,:focus-visible) h3,
 .directory-links a:hover, .practice-reading a:hover { color: var(--accent-light); }
 .services-page .service-breadcrumb { padding-block: .7rem; color: var(--muted); font-size: .875rem; line-height: 1.5; }
 .service-breadcrumb ol, .service-next { display: flex; flex-wrap: wrap; gap: .25rem .65rem; }
@@ -87,11 +87,9 @@
 .practice-context li + li { margin-top: .5rem; }
 .practice-context a, .practice-reading .text-link, #common-needs > a { margin-top: .75rem; }
 
-.services-invitation { border-block: 1px solid var(--border); background: linear-gradient(105deg,#c0602017,transparent), var(--surface); }
-.services-callout { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
-.services-callout h2, .services-heading { font-size: clamp(1.55rem,2.3vw,2.25rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
+.services-heading { font-size: clamp(1.55rem,2.3vw,2.25rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
 .services-heading { margin-block: .9rem; }
-.services-callout p { margin-top: .55rem; }
+
 @media (max-width: 860px) {
   .service-spread { grid-template-columns: minmax(0,1fr); --spread-gap: 1.65rem; }
   .services-page .service-opening .page-content { padding-block: 1.65rem; }
@@ -104,7 +102,7 @@
 }
 @media (max-width: 480px) {
   .service-actions .text-link { display: none; }
-  .service-actions .button-primary, .services-callout .button-primary { width: 100%; }
+  .service-actions .button-primary { width: 100%; }
 }
 
 /* The opening keeps its existing grid and gutters. The paper extends to the
@@ -288,4 +286,13 @@ details[open] .directory-trigger span:first-child, details:not([open]) .director
   .practice-grid details:last-child .directory-symbol { grid-column: 1 / -1; }
   .practice-grid details:last-child .directory-example { grid-column: 1 / -1; }
   .practice-grid details:last-child .directory-trigger { grid-column: 2; grid-row: 2; padding: 0; margin: 0; border: none; gap: .4rem; }
+}
+.service-matters .section-kicker { margin-bottom: 1rem; }
+.service-closing { padding-block: clamp(1.5rem, 3vw, 3rem); }
+.offering-jumps { display: flex; flex-wrap: wrap; column-gap: 1.5rem; margin-top: .6rem; }
+.offering-jumps .text-link { text-decoration: underline; text-underline-offset: .3rem; text-decoration-color: #cba794; }
+.offering #questions-title { scroll-margin-top: calc(var(--site-header-height) + 1rem); }
+@media (prefers-reduced-motion: no-preference) {
+  .services-page :is(.directory-links, .service-matters, .practice-reading) a svg { transition: transform .18s; }
+  .services-page :is(.directory-links, .service-matters, .practice-reading) a:is(:hover,:focus-visible) svg { transform: translate(2px,-2px); }
 }

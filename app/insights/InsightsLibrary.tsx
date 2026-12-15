@@ -83,7 +83,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
   return (
     <>
       <Suspense fallback={null}><FilterUrlSync restore={restoreUrlState} /></Suspense>
-      <PageHero eyebrow="Vertalis Insights" art={false} className="insights-masthead"
+      <PageHero eyebrow="Vertalis Insights" art={false} className="insights-masthead compact-hero"
         title={<>Practical legal insight.<br /><span className="display-accent">For growing companies.</span></>}
         description="Clear guidance on contracts, ownership, employees, risk, and the decisions that shape a business as it grows.">
         <nav aria-label="Business law resources" className="insights-resource-nav">
@@ -99,12 +99,20 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
             <div className="insights-search-field">
               <Search aria-hidden="true" />
               <input id="insights-search" type="search" value={query} onChange={event => setQuery(event.target.value)} autoComplete="off"
-                aria-controls="insight-results" aria-describedby="insights-search-help" placeholder="Search a question, legal term, or business issue" />
+                aria-controls="insight-results" aria-describedby="insights-search-help" placeholder="Search articles" />
               {query && <button type="button" onClick={() => setQuery("")} aria-label="Clear search"><X aria-hidden="true" /></button>}
             </div>
-            <p id="insights-search-help">Try “operating agreement,” “unpaid invoice,” or “commercial lease.”</p>
+            <p id="insights-search-help">Try {["Operating agreement", "Contract", "Lease"].map(term => (
+              <button key={term} type="button" onClick={() => {
+                setSelectedCategory("all");
+                setQuery(term);
+                const results = document.getElementById("insight-results");
+                results?.focus({ preventScroll: true });
+                results?.scrollIntoView({ block: "start" });
+              }}>{term}</button>
+            ))}</p>
           </div>
-          <p className="insights-library-note"><span>Articles &amp; guides</span>Find a practical starting point for the question in front of your business.</p>
+          <p className="insights-library-note"><span>Need help with a decision?</span><Link href="/services">Explore legal services <ArrowUpRight aria-hidden="true" size={16} /></Link></p>
         </section>
 
         <div className="insights-layout">
@@ -124,7 +132,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
             <Link href="/glossary" className="insights-rail-link">Looking for a definition?<span>Explore the glossary <ArrowUpRight aria-hidden="true" /></span></Link>
           </aside>
 
-          <div id="insight-results" className="insights-results">
+          <div id="insight-results" tabIndex={-1} role="region" aria-label="Article results" className="insights-results">
             <div className="insights-result-count">
               <p role="status" aria-live="polite" aria-atomic="true">{filteredPosts.length} {filteredPosts.length === 1 ? "insight" : "insights"}{filtersAreActive ? ` matching your ${query.trim() ? "search" : "topic"}` : " to explore"}</p>
               {filtersAreActive && <button type="button" onClick={clearFilters}>Clear filters</button>}
@@ -162,7 +170,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
             {filteredPosts.length === 0 && <section className="insights-empty architectural-card" aria-labelledby="empty-insights-heading">
               <h2 id="empty-insights-heading">No matching insights yet.</h2>
               <p>Try a shorter phrase, choose another topic, or browse the glossary for a specific legal term.</p>
-              <div><button type="button" onClick={clearFilters} className="button-secondary">Show all insights</button><Link href="/glossary" className="button-ghost">Browse the glossary</Link></div>
+              <div><button type="button" onClick={clearFilters} className="button-secondary">Show all insights</button><Link href="/glossary" className="button-ghost">Browse the glossary</Link><Link href="/consultation?view=message" className="text-link">Contact us</Link></div>
             </section>}
           </div>
         </div>

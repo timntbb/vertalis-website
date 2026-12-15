@@ -1,12 +1,12 @@
 /* Article surfaces and typography stay scoped; authored bodies and tools retain their content. */
 .insight-article-page { background: var(--background, #0a0a0c); color: var(--foreground, #f5f2ef); }
 .insight-article-page .insight-article-header { border-bottom: 1px solid #ffffff26; background: linear-gradient(115deg, #19191d, #0d0e11 75%); }
-.insight-article-page .insight-article-heading { padding-block: clamp(2rem, 5vw, 5rem); }
-.insight-article-page .insight-article-heading > nav { margin-bottom: 2.5rem; }
-.insight-article-page .insight-article-title { max-width: 28ch; margin-top: 1.4rem; color: #f5f2ef; font-size: clamp(2.2rem, 4.5vw, 4.5rem); font-weight: 500; line-height: 1.13; letter-spacing: -.045em; }
+.insight-article-page .insight-article-heading { padding-block: clamp(1.5rem, 3vw, 3rem); }
+.insight-article-page .insight-article-heading > nav { margin-bottom: 1.25rem; }
+.insight-article-page .insight-article-title { max-width: 28ch; margin-top: 1.4rem; color: #f5f2ef; font-size: clamp(2rem, 3.7vw, 3.75rem); font-weight: 500; line-height: 1.13; letter-spacing: -.045em; }
 .insight-article-page .insight-article-deck { max-width: 67ch; margin-top: 1.5rem; color: #c7c2bc; font-size: clamp(1.0625rem, 1.3vw, 1.25rem); line-height: 1.85; }
 .insight-article-page .insight-byline { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .8rem; margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid #ffffff20; color: #bab4ad; font-size: .875rem; line-height: 1.7; }
-.insight-article-page .insight-reader-section { padding-block: clamp(2rem, 4.5vw, 4.5rem); }
+.insight-article-page .insight-reader-section { padding-block: clamp(1.5rem, 3vw, 3rem); }
 .insight-article-page .insight-reading-rail { border-top: 2px solid var(--accent, #c06020); padding-top: 1.25rem; }
 .insight-article-page .insight-toc-link { display: block; padding: .7rem .5rem; border-bottom: 1px solid #ffffff0d; color: #c7c2bc; font-size: .875rem; line-height: 1.75; transition: color .18s, background .18s; }
 .insight-article-page .insight-toc-link:hover { color: var(--accent-light, #e88d47); background: #ffffff05; }

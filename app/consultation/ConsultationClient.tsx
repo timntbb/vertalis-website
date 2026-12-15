@@ -95,28 +95,29 @@ export default function ConsultationClient() {
   };
 
   return (
-    <section className="consultation-body py-10 md:py-16" aria-label="Contact Vertalis">
+    <section className="consultation-body pb-10" aria-label="Contact Vertalis">
       <div className="site-container">
-        <div role="group" aria-label="Choose how to connect" className="grid max-w-3xl gap-3 sm:grid-cols-2">
-          <button ref={element => { modeButtons.current.schedule = element; }} type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}
-            className={`${view === "schedule" ? "button-primary" : "button-secondary"} min-h-14`}>
-            <CalendarDays aria-hidden="true" className="h-5 w-5 shrink-0" /> Schedule a free consultation
-          </button>
-          <button ref={element => { modeButtons.current.message = element; }} type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}
-            className={`${view === "message" ? "button-primary" : "button-secondary"} min-h-14`}>
-            <MessageSquare aria-hidden="true" className="h-5 w-5 shrink-0" /> Send a message
-          </button>
+        <div className="contact-options">
+          <div role="group" aria-label="Choose how to connect" className="grid max-w-3xl gap-3 sm:grid-cols-2">
+            <button ref={element => { modeButtons.current.schedule = element; }} type="button" aria-pressed={view === "schedule"} aria-controls="consultation-panel" onClick={() => chooseView("schedule")}
+              className={`${view === "schedule" ? "button-primary" : "button-secondary"} min-h-14`}>
+              <CalendarDays aria-hidden="true" className="h-5 w-5 shrink-0" /> Schedule a free consultation
+            </button>
+            <button ref={element => { modeButtons.current.message = element; }} type="button" aria-pressed={view === "message"} aria-controls="consultation-panel" onClick={() => chooseView("message")}
+              className={`${view === "message" ? "button-primary" : "button-secondary"} min-h-14`}>
+              <MessageSquare aria-hidden="true" className="h-5 w-5 shrink-0" /> Send a message
+            </button>
+          </div>
+
+          <p id="consultation-notice" className="max-w-4xl border-l-2 border-[#c06020]/60 pl-4 text-sm leading-6 text-neutral-300">
+            Please keep your inquiry general and do not include confidential or sensitive information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship. <Link href="/terms-of-use" className="text-[#e88d47] underline underline-offset-4">Privacy & terms</Link>.
+          </p>
         </div>
-
-        <p id="consultation-notice" className="mt-6 max-w-4xl border-l-2 border-[#c06020]/60 pl-4 text-sm leading-6 text-neutral-300">
-          Please keep your inquiry general and do not include confidential or sensitive information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship. <Link href="/terms-of-use" className="text-[#e88d47] underline underline-offset-4">Privacy & terms</Link>.
-        </p>
-
-        <div id="consultation-panel" className="mt-8" aria-describedby="consultation-notice">
+        <div id="consultation-panel" className="mt-6" aria-describedby="consultation-notice">
           {view === "message" ? (
             <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-12">
               <form onSubmit={send} aria-labelledby="message-heading" aria-busy={submitting}
-                className="architectural-card p-6 md:p-10">
+                className="architectural-card p-5 md:p-7">
                 <h2 id="message-heading" className="text-2xl font-semibold tracking-tight text-white">Send a short message</h2>
                 <p className="mt-2 text-base leading-7 text-neutral-300">A few details are enough to start. The three fields below are required.</p>
                 <fieldset disabled={submitting} className="mt-7">
@@ -180,10 +181,9 @@ export default function ConsultationClient() {
             </div>
           ) : (
             <div aria-labelledby="schedule-heading">
-              <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
                 <div>
-                  <h2 id="schedule-heading" className="text-2xl font-semibold tracking-tight text-white">Choose a time that works for you.</h2>
-                  <p className="mt-2 text-base leading-7 text-neutral-300">Select an available date and time in the calendar below.</p>
+                  <h2 id="schedule-heading" className="text-2xl font-semibold tracking-tight text-white">Choose a time with Tim Nichols</h2>
                 </div>
                 <a href={bookingLink} target="_blank" rel="noopener noreferrer" className="text-link inline-flex min-h-11 shrink-0 items-center"
                   onClick={() => trackEvent("consultation_click", { source: "consultation" })}>Open calendar in a new tab</a>

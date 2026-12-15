@@ -1,0 +1,26 @@
+.consultation-page .contact-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  padding-block: 1.5rem;
+  background: #f5f2ef;
+  box-shadow: 0 0 0 100vmax #f5f2ef;
+  clip-path: inset(0 -100vmax);
+}
+.contact-options button { padding: .75rem; font-size: .94rem; gap: .55rem; }
+.contact-options button svg { flex: none; }
+.contact-options .button-secondary { color: #282320; border-color: #958677; }
+.contact-options .button-secondary:hover { background: #fff; border-color: #914013; }
+.contact-options :focus-visible { outline: 2px solid #914013; outline-offset: 3px; }
+.contact-options #consultation-notice { margin: 0; color: #504b46; line-height: 1.55; }
+.contact-options #consultation-notice a { color: #914013; }
+@media (max-width: 1150px) {
+  .consultation-page .contact-options { grid-template-columns: 1fr; gap: 1rem; padding-block: 1.2rem; }
+}
+@media (max-width: 639px) {
+  .contact-options [role=group] { grid-template-columns: 1.2fr 1fr; gap: .5rem; }
+  .contact-options button { font-size: .875rem; padding: .5rem; line-height: 1.35; }
+  .contact-options button svg { display: none; }
+  .consultation-page .page-hero__description { line-height: 1.5; }
+}

@@ -32,16 +32,16 @@ export function TopicHero({ title, current, description, actions, links, childre
   const heading = space > 0 ? <>{title.slice(0, space)} <em className="display-accent">{title.slice(space + 1)}</em></> : title;
   return (
     <>
-      <PageHero eyebrow={title} title={heading} description={description} className="topic-hero">
+      <PageHero eyebrow="Our approach" title={heading} description={description} className="topic-hero compact-hero">
         <div className="topic-actions">{actions}</div>
       </PageHero>
       <section className="editorial-panel topic-introduction" aria-label={`${title} introduction`}>
         <div className="page-content">
+          <TopicSectionLinks links={links} />
           <div className="topic-introduction__grid">
             <div className="topic-introduction__copy">{children}</div>
             <TopicNavigation current={current} />
           </div>
-          <TopicSectionLinks links={links} />
         </div>
       </section>
     </>

@@ -4,7 +4,7 @@ import ServiceIntro from "../ServiceIntro";
 import { ArrowUpRight } from "lucide-react";
 import "../services.css";
 import Link from "next/link";
-import { Button } from "@/components/Button";
+import VertalisTextBox from "@/components/VertalisTextBox";
 import { notFound } from "next/navigation";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
 import { getPractice, practices } from "../data";
@@ -93,10 +93,11 @@ export default async function PracticePage({ params }: PageProps) {
       <div className="service-opening">
         <div className="page-content service-spread">
           <ServiceIntro title={practice.h1} description={practice.intro} practice={practice} />
-          <section id="common-matters" aria-label="Common matters" className="service-matters">
+          <section id="common-matters" aria-labelledby="matters-heading" className="service-matters">
+            <h2 id="matters-heading" className="section-kicker">Choose a service</h2>
             {practice.matters.map(matter => (
               <Link href={`/services/${slug}/${matter.slug}`} key={matter.slug}>
-                <div><h2>{matter.title}</h2><p>{matter.description}</p></div>
+                <div><h3>{matter.title}</h3><p>{matter.description}</p></div>
                 <ArrowUpRight aria-hidden="true" />
               </Link>
             ))}
@@ -123,12 +124,7 @@ export default async function PracticePage({ params }: PageProps) {
         ))}
         <Link href="/insights" className="text-link">All Insights</Link>
       </section>
-      <section className="services-invitation">
-        <div className="page-content services-callout">
-          <h2>Talk with a business attorney</h2>
-          <Button href="/consultation?view=schedule">Schedule a free consultation</Button>
-        </div>
-      </section>
+      <div className="site-container service-closing"><VertalisTextBox /></div>
       <nav className="site-container service-next" aria-label="Other practices">
         <Link href={`/services/${previous.slug}`} className="text-link">{previous.title}</Link>
         <Link href={`/services/${next.slug}`} className="text-link">{next.title}</Link>

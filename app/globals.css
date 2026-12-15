@@ -163,3 +163,20 @@
   .page-hero__title { max-width:20ch; font-size:clamp(2.6rem,10vw,3.5rem); }
   .page-hero__description { font-size:1rem; }
 }
+
+/* Opt-in compact introductions for task-oriented interior pages. */
+.compact-hero .page-hero__inner { padding-block: clamp(1.5rem, 3vw, 3rem); }
+.compact-hero .page-hero__title {
+  max-width: 30ch;
+  margin-top: .8rem;
+  font-size: clamp(2rem, 3.6vw, 3.75rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.compact-hero .page-hero__description { margin-top: .9rem; line-height: 1.6; max-width: 66ch; }
+.compact-hero .page-hero__actions { margin-top: 1.25rem; }
+@media (prefers-reduced-motion: no-preference) {
+  :is(.services-page, .insights-hub, .about-topic-page, .consultation-page) :is(.text-link, summary, .directory-links a, .service-matters a) {
+    transition: color .16s, background-color .16s, border-color .16s;
+  }
+}

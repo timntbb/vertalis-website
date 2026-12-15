@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import ServiceIntro from "../../ServiceIntro";
-import { Button } from "@/components/Button";
+import VertalisTextBox from "@/components/VertalisTextBox";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
 import { organizationId, siteInfo, siteUrl } from "@/lib/site";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
@@ -104,7 +104,10 @@ export default async function OfferingPage({ params }: Props) {
           {item.needs.map(({ situation, response }) => (
             <ServiceQuestion key={situation} prompt={situation} answer={response} />
           ))}
-          <a className="text-link" href="#questions-title">Frequently asked questions ↓</a>
+          <nav className="offering-jumps" aria-label="On this page">
+            <a className="text-link" href="#review">How we help ↓</a>
+            <a className="text-link" href="#questions-title">Common questions ↓</a>
+          </nav>
         </section>
       </div>
     </div>
@@ -132,13 +135,6 @@ export default async function OfferingPage({ params }: Props) {
         </div>
       </div>
     </section>
-    <section className="services-invitation">
-      <div className="page-content services-callout">
-        <div><h2>Ready to talk it through?</h2>
-          <p className="services-copy">Discuss your priorities, deadlines and next steps with Vertalis.</p>
-        </div>
-        <Button href="/consultation?view=schedule">Schedule a free consultation</Button>
-      </div>
-    </section>
+    <div className="site-container service-closing"><VertalisTextBox /></div>
   </main>;
 }
