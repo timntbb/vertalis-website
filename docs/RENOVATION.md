@@ -362,3 +362,9 @@ Apply requested refinements on this branch and repeat only the validation affect
 - 2b815ac2573d8d53ad177c0a58b2267ccf0c6128 changes the easing, duration to 1,100 ms, stagger to 120 ms, and vertical movement to 10px. Offscreen editorial content begins fading after 80 ms. Practice summaries start at 35% opacity and keep their hit areas stationary.
 - [Protected preview](https://vertalis-website-iq1300z47-timntbbs-projects.vercel.app/) (dpl_4SkefeCZr6w8heCqUKYYZaQQRRrg) reached READY. Home, Services and Insights returned 200 with noindex and no GA loader. Vercel protection enabled. Production unchanged at 6b28fa131298eeb0be8ada92c1099104ffd777c1.
 - Chromium scrolling at 450 CSS px/s at widths 390 and 1440 measured 64% opacity at ~567 ms on the homepage approach heading. Verified one-time playback, navigation, reduced motion, focus, no-JS visibility and contact paths. Build, lint, 76 tests, SEO checks and 163 local routes passed. Physical devices remain untested.
+
+## Phase 26 — Homepage practice buttons
+
+- a52d52c9b92fe70d27eeb2c2af8980a604efd54d gives all five Explore practice links a copper button, separated arrow and visible keyboard focus. Buttons span the panel’s inner width on phones up to 600px. Existing destinations and artwork preserved.
+- [Protected preview](https://vertalis-website-mkqexxlcg-timntbbs-projects.vercel.app/#services) (dpl_A2KAiv6hGSK5t7d61DygWHJR9fXU) reached READY. Verified protection, noindex and no GA loader on homepage and Company & Ownership. Production unchanged at 6b28fa131298eeb0be8ada92c1099104ffd777c1.
+- Build, lint, 76 tests, SEO checks and 163 local routes passed. Local Chromium verified each destination and nine points per button at 320, 360, 390, 768, 801, 1001, 1024 and 1440px. Corner clicks opened Disputes & Litigation at each width. Physical devices untested.
