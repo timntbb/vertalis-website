@@ -153,8 +153,6 @@
   .page-hero__title { margin-top:1.5rem; max-width:18ch; color:var(--foreground); font-size:clamp(2.8rem,6.5vw,6.25rem); font-weight:500; line-height:1.04; letter-spacing:-.055em; }
   .page-hero__description { max-width:43rem; margin-top:1.75rem; color:#c5c0bb; font-size:clamp(1rem,1.3vw,1.125rem); line-height:1.85; }
   .page-hero__actions { margin-top:2rem; max-width:48rem; }
-  .site-header .header-booking { background:transparent; border-color:var(--accent); color:var(--foreground); min-height:45px; }
-  .site-header .header-booking:hover { background:var(--action); }
   .site-footer { position:relative; }
   .site-footer::before { content:""; position:absolute; top:0; left:6.25%; width:4rem; height:1px; background:var(--accent); }
 }
