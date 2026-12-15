@@ -1,3 +1,4 @@
+import ClientReviews from "@/components/home/ClientReviews";
 import CompanySpotlight from "@/components/CompanySpotlight";
 import Image from "next/image";
 import Link from "next/link";
@@ -128,6 +129,8 @@ export default function Home() {
           </ol>
         </div>
       </section>
+
+      <ClientReviews />
 
       <section id="contact" aria-labelledby="home-contact-title" className={`${styles.block} ${styles.invite}`}>
         <Image
