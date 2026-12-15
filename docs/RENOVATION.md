@@ -379,3 +379,7 @@ Apply requested refinements on this branch and repeat only the validation affect
 
 - fc49ef4c6c3f690417f94477ec89c900babd206d replaces both introductory lines with “What others have to say about Vertalis.” and balances the heading on smaller screens. All reviews remain unchanged.
 - [Protected preview](https://vertalis-website-2idz54w98-timntbbs-projects.vercel.app/#reviews) (dpl_LxxF8nYcsiTPepHcgvqfb3kFe9rs) verified with the new heading, noindex and no GA loader. Build and component lint passed. Chromium verified heading, links, ratings, disclosure and fit at eight widths from 320 to 1440px. Physical devices remain untested.
+
+## Phase 29 — Centered reviews heading
+
+- 084d2e4cbc2db12c026545bf8239ddd6d4f5cf5c centers only the reviews heading. Build passed. Chromium confirmed alignment and review behavior at eight widths from 320 to 1440px. [Protected preview](https://vertalis-website-cwfya3lnn-timntbbs-projects.vercel.app/#reviews) (dpl_7tfAsqfqs7xve4KMqHzG7RSRzLVC) returned 200 with noindex and no GA loader.
