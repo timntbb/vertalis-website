@@ -56,3 +56,30 @@ assert.match(connect, /<meta name="robots" content="noindex, nofollow"/);
 assert.match(connect, /<link rel="canonical" href="https:\/\/vertalislegal.com\/connect"/);
 assert.ok(!urls.some(url => url.endsWith("/connect")), "QR page must stay outside sitemap");
 console.log(`SEO checks passed (${isProduction ? "production" : "preview"}): ${urls.length} pages, ${breadcrumbs} article/glossary breadcrumbs, ${services} service entities; crawler policy, analytics isolation, QR exclusion and test-route removal verified.`);
+
+// Check the rendered graph independently of the template's data lookup.
+const offerings = JSON.parse(readFileSync(new URL("../app/services/offerings.json", import.meta.url), "utf8"));
+const paths = urls.map(url => new URL(url).pathname).filter(path => /^\/services\/[^/]+\/[^/]+$/.test(path));
+const publicFile = file => readFileSync(new URL("../public/" + file, import.meta.url), "utf8");
+const fingerprints = JSON.parse(publicFile("indexnow-manifest.json")).pages;
+const directory = publicFile("llms.txt");
+const full = publicFile("llms-full.txt");
+const hasLink = (from, to) => assert.ok(read("server/app" + from + ".html").includes('href="' + to + '"'), from + " → " + to);
+assert.deepEqual(paths.map(path => path.split("/").pop()).sort(), Object.keys(offerings).sort());
+for (const path of paths) {
+  const item = offerings[path.split("/").pop()];
+  const parent = path.slice(0, path.lastIndexOf("/"));
+  const canonical = "https://vertalislegal.com" + path;
+  assert.ok(fingerprints[canonical] && directory.includes(canonical + ".md") && full.includes(canonical), path);
+  assert.ok(publicFile(path.slice(1) + ".md").includes(item.question), path);
+  const links = [
+    parent, ...item.insights.map(id => "/insights/" + id), ...item.terms.map(id => "/glossary/" + id),
+    ...item.related.map(id => paths.find(url => url.endsWith("/" + id))),
+  ];
+  for (const link of links) {
+    assert.ok(link && link !== path, path);
+    hasLink(path, link);
+    hasLink(link, path);
+  }
+}
+console.log("Verified reciprocal links and exports for " + paths.length + " offerings.");

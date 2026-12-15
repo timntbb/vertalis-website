@@ -12,7 +12,7 @@ export type Practice = {
   relatedInsights: string[];
   image: string;
   imageAlt: string;
-  matters: Array<{ title: string; description: string }>;
+  matters: Array<{ slug: string; title: string; description: string }>;
 };
 
 export const practices: Practice[] = [
@@ -33,26 +33,31 @@ export const practices: Practice[] = [
     imageAlt: "Three business owners gathered around a company",
     matters: [
       {
+        slug: "operating-agreements",
         title: "Operating Agreements",
         description:
           "Set the rules for ownership, voting, distributions, management, transfers, and the difficult situations owners rarely address early enough.",
       },
       {
+        slug: "entity-formation-restructuring",
         title: "Entity Formation & Restructuring",
         description:
           "Choose and implement a structure that fits the business today while leaving room for growth, tax planning, and future transactions.",
       },
       {
+        slug: "ownership-changes",
         title: "Adding or Removing Owners",
         description:
           "Document ownership changes carefully so economics, control, obligations, and releases are clear on both sides.",
       },
       {
+        slug: "founder-agreements",
         title: "Founder & Partner Issues",
         description:
           "Address unclear roles, deadlock, fiduciary obligations, performance problems, and disagreements before they destabilize the company.",
       },
       {
+        slug: "buy-sell-succession",
         title: "Buy-Sell & Succession Planning",
         description:
           "Create a practical path for death, disability, retirement, termination, or voluntary departure without putting the business at risk.",
@@ -76,26 +81,31 @@ export const practices: Practice[] = [
     imageAlt: "Contract papers with a pen and transaction arrows",
     matters: [
       {
+        slug: "contract-drafting-review",
         title: "Contract Drafting & Review",
         description:
           "Draft, revise, and negotiate agreements around the actual economics, operational realities, and risk of the transaction.",
       },
       {
+        slug: "master-services-agreements",
         title: "MSAs, Vendor & Customer Agreements",
         description:
           "Build repeatable contracting systems for customers, suppliers, and service providers without losing sight of deal-specific risk.",
       },
       {
+        slug: "commercial-leases",
         title: "Commercial Leases",
         description:
           "Evaluate use restrictions, operating costs, guarantees, maintenance duties, default remedies, and exit rights before the space becomes a liability.",
       },
       {
+        slug: "licensing-agreements",
         title: "Licensing & Strategic Agreements",
         description:
           "Define how intellectual property, data, branding, channels, and joint efforts may be used—and where the relationship stops.",
       },
       {
+        slug: "indemnity-guarantees",
         title: "Indemnity, Guarantees & Risk Allocation",
         description:
           "Identify who bears which loss, how liability is limited, what insurance must respond, and when an owner may be personally exposed.",
@@ -119,26 +129,31 @@ export const practices: Practice[] = [
     imageAlt: "Employees in front of a personnel clipboard",
     matters: [
       {
+        slug: "employment-agreements",
         title: "Employment Agreements",
         description:
           "Clarify compensation, duties, confidentiality, ownership of work product, termination rights, and other expectations for key employees.",
       },
       {
+        slug: "independent-contractors",
         title: "Independent Contractors",
         description:
           "Structure contractor relationships around the real working arrangement while protecting intellectual property and reducing classification risk.",
       },
       {
+        slug: "confidentiality-ip-assignment",
         title: "Confidentiality & IP Assignment",
         description:
           "Keep business information protected and make sure work created for the company is actually owned by the company.",
       },
       {
+        slug: "noncompetes-restrictive-covenants",
         title: "Noncompetes & Restrictive Covenants",
         description:
           "Draft and assess tailored restrictions involving competition, solicitation, confidential information, and employee mobility.",
       },
       {
+        slug: "outside-general-counsel",
         title: "Policies & Ongoing Business Counsel",
         description:
           "Develop practical policies and obtain responsive guidance as hiring, operations, and day-to-day legal questions evolve.",
@@ -162,26 +177,31 @@ export const practices: Practice[] = [
     imageAlt: "Business buildings with an upward growth chart",
     matters: [
       {
+        slug: "safes-convertible-notes",
         title: "SAFEs & Convertible Instruments",
         description:
           "Document early financing while making the conversion mechanics, valuation terms, and downstream ownership effects understandable.",
       },
       {
+        slug: "equity-investments",
         title: "Equity Investments",
         description:
           "Negotiate ownership, governance, information, economic, and protective rights when new capital enters the company.",
       },
       {
+        slug: "bringing-in-investors",
         title: "Bringing in Investors",
         description:
           "Prepare the company, decision process, and core documents for an investment without creating avoidable governance or cap-table problems.",
       },
       {
+        slug: "business-purchases",
         title: "Acquisitions & Business Purchases",
         description:
           "Evaluate and document the purchase or sale of a business, including diligence, structure, representations, closing conditions, and post-closing risk.",
       },
       {
+        slug: "strategic-partnerships",
         title: "Strategic Partnerships",
         description:
           "Define contributions, ownership, exclusivity, revenue, responsibility, and exit rights before two businesses begin operating as one initiative.",
@@ -205,26 +225,31 @@ export const practices: Practice[] = [
     imageAlt: "Two businesses separated by a bold dispute crack",
     matters: [
       {
+        slug: "breach-of-contract",
         title: "Breach of Contract",
         description:
           "Evaluate the agreement, performance history, available remedies, defenses, evidence, and practical path to recovery or resolution.",
       },
       {
+        slug: "owner-partner-disputes",
         title: "Owner & Partner Disputes",
         description:
           "Address control, access to information, distributions, fiduciary duties, deadlock, separation, and claims between business owners.",
       },
       {
+        slug: "commercial-lease-disputes",
         title: "Commercial Lease Disputes",
         description:
           "Navigate defaults, repairs, operating expenses, use restrictions, possession, guarantees, and other landlord-tenant conflicts.",
       },
       {
+        slug: "demand-letters",
         title: "Demand Letters & Pre-Suit Strategy",
         description:
           "Build the factual record, frame the legal position, and pursue leverage before litigation becomes the only remaining option.",
       },
       {
+        slug: "business-litigation",
         title: "Business Litigation",
         description:
           "Handle commercial claims with a focused strategy tied to the value at stake, operational impact, and realistic outcomes.",

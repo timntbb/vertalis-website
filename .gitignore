@@ -51,6 +51,7 @@ next-env.d.ts
 /public/terms-of-use.md
 /public/about/*.md
 /public/services/*.md
+/public/services/*/*.md
 /public/insights/*.md
 /public/glossary/*.md
 /public/llms.txt

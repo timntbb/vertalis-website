@@ -1,3 +1,4 @@
+import RelatedOfferings from "@/components/RelatedOfferings";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
@@ -221,7 +222,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         <div className="site-container">
           <p className="section-kicker">Related legal services</p>
           <h2 id="related-services-heading" className="mt-3 text-2xl font-semibold tracking-tight text-white">Practical counsel for the next step.</h2>
-          <div className="mt-5 flex flex-wrap gap-3">{relatedServices.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="button-secondary">{service.title}</Link>)}</div>
+          <div className="mt-5 flex flex-wrap gap-3"><RelatedOfferings kind="insights" slug={post.slug} />{relatedServices.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="button-secondary">{service.title}</Link>)}</div>
         </div>
       </section>
       <section id="contact" className="py-10 md:py-14"><div className="site-container"><VertalisTextBox /></div></section>

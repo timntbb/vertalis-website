@@ -48,6 +48,7 @@ const renderScript = String.raw`
     "next/link": { __esModule: true, default: "Link" },
     "next/navigation": { notFound() { throw new Error("Unexpected missing article"); } },
     "@/components/Breadcrumbs": { __esModule: true, default: "Breadcrumbs" },
+    "@/components/RelatedOfferings": { __esModule: true, default: "RelatedOfferings" },
     "@/components/RelatedGlossaryTerms": { __esModule: true, default: "RelatedGlossaryTerms" },
     "@/components/VertalisTextBox": { __esModule: true, default: "VertalisTextBox" },
     "@/components/StructuredData": { JsonLd: "JsonLd", getArticleAuthor: () => ({}), getArticlePublisher: () => ({}) },

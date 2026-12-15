@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
       }] : []),
       { source: "/", headers: [{ key: "Link", value: '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"' }] },
       ...["services", "insights", "glossary", "consultation", "terms-of-use"].map((path) => ({ source: `/${path}`, headers: [{ key: "Link", value: `</${path}.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
+      { source: "/services/:practice([a-z0-9-]+)/:service([a-z0-9-]+)", headers: [{ key: "Link", value: "</services/:practice/:service.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"" }] },
       ...["services", "insights", "glossary", "about"].map((section) => ({ source: `/${section}/:slug([a-z0-9-]+)`, headers: [{ key: "Link", value: `</${section}/:slug.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"` }] })),
       {
         source: "/:path*.md",

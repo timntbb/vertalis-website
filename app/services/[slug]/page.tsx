@@ -118,11 +118,11 @@ export default async function PracticePage({ params }: PageProps) {
         </div>
         <div className="service-matters">
           {practice.matters.map((matter, index) => (
-            <article key={matter.title} className="service-matter">
+            <Link href={`/services/${slug}/${matter.slug}`} key={matter.slug} className="service-matter">
               <span className="service-matter__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-              <h3>{matter.title}</h3>
+              <h3>{matter.title} <ArrowUpRight className="inline text-[#e88d47]" aria-hidden="true" /></h3>
               <p>{matter.description}</p>
-            </article>
+            </Link>
           ))}
         </div>
       </section>

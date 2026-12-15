@@ -1,3 +1,4 @@
+import RelatedOfferings from "@/components/RelatedOfferings";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
@@ -74,6 +75,7 @@ export default async function GlossaryTermPage({ params }: Props) {
             {relatedService && <section aria-labelledby="related-glossary-service-heading" className="mt-8 border-t border-white/15 pt-7">
               <h2 id="related-glossary-service-heading" className="text-xl font-semibold text-white">Related legal services</h2>
               <Link href={`/services/${relatedService.slug}`} className="button-secondary mt-4">{relatedService.title}</Link>
+              <div className="mt-4 flex flex-wrap gap-3"><RelatedOfferings kind="terms" slug={term.slug} /></div>
             </section>}
             <Link href={`/glossary#${term.slug}`} className="text-link mt-7 inline-flex min-h-11 items-center">Back to the glossary</Link>
           </div>

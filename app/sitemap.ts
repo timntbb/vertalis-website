@@ -1,3 +1,4 @@
+import { offerings } from "./services/offerings";
 import type { MetadataRoute } from "next";
 import { insightPosts } from "./insights/data";
 import { glossaryTerms } from "./glossary/data";
@@ -28,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "growth-capital",
       "disputes-litigation",
     ].map((slug) => ({ url: `${siteUrl}/services/${slug}` })),
+    ...offerings.map(({ href }) => ({ url: siteUrl + href })),
     { url: `${siteUrl}/insights` },
     { url: `${siteUrl}/glossary` },
     { url: `${siteUrl}/terms-of-use` },
