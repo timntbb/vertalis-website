@@ -45,14 +45,18 @@ export default function ScrollReveals() {
         groups.set(group, index + 1);
         const photo = node.matches(".story-image, .stripe-image");
         // Keep the clickable area stationary as each practice comes into view.
-        const from = panel ? "0 0" : photo ? "-16px 0" : "0 18px";
+        const from = panel ? "0 0" : photo ? "-12px 0" : "0 10px";
+        // Hold the first frame briefly at the viewport edge. Fade through the
+        // middle of the scroll instead of front-loading most of the opacity.
+        const leadIn = panel ? 0 : 80;
+        const stagger = Math.min(index, panel ? 4 : 2) * 120;
         const animation = node.animate(
-          [{ opacity: panel ? .65 : .08, translate: from }, { offset: 1 }],
+          [{ opacity: panel ? .35 : .03, translate: from }, { offset: 1 }],
           {
             id: "vertalis-reveal",
-            duration: 560,
-            delay: Math.min(index, panel ? 4 : 2) * 80,
-            easing: "cubic-bezier(.2,.7,.2,1)",
+            duration: 1100,
+            delay: leadIn + stagger,
+            easing: "cubic-bezier(.36,.04,.32,1)",
             fill: "backwards",
           },
         );
@@ -65,7 +69,7 @@ export default function ScrollReveals() {
       const main = document.querySelector("main#main-content");
       if (!main) return;
       for (const node of main.querySelectorAll(targets)) {
-        // The five directory choices also get a light stagger on first load.
+        // The five directory choices also get a stagger on first load.
         // Skip first-screen copy, restored scroll positions and hidden results.
         const rect = node.getBoundingClientRect();
         if (!rect.height || rect.bottom <= 0) continue;
