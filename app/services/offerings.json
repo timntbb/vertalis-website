@@ -5,8 +5,6 @@
     "question": "Where does day-to-day authority end?",
     "scenario": "Suppose one member runs the business and another supplied most of the cash. Both want the manager to hire staff without calling a meeting. They may feel differently about financing equipment, guaranteeing debt or taking on a second location. A single voting percentage tells them very little about those decisions.",
     "work": "Vertalis works through the decisions your company makes in a typical month and the few that could change its direction. We can draft or revise the company agreement, distinguish manager authority from member approvals and document how votes are taken when an owner has a personal stake in the deal.",
-    "faq": "What if the owners disagree about taking money out?",
-    "answer": "Walk through a profitable quarter when cash is tied up in receivables. Decide who sets reserves, what discretion applies to distributions and how tax payments will be addressed with your CPA. Bring the formation filing, ownership breakdown and any promises made when members contributed capital.",
     "insights": [
       "texas-llc-operating-agreement-checklist",
       "operating-agreement-backbone-of-your-company"
@@ -18,6 +16,30 @@
     "related": [
       "ownership-changes",
       "founder-agreements"
+    ],
+    "needs": [
+      {
+        "situation": "We formed the LLC online.",
+        "response": "We can compare the filing and starter agreement with the deal the owners actually made. A revised company agreement can record contributions, voting rights and who runs the business."
+      },
+      {
+        "situation": "We split ownership evenly.",
+        "response": "Walk through a hiring freeze, a loan renewal and an offer to buy the company. We can draft a tie-breaking process that fits the stakes of each decision."
+      },
+      {
+        "situation": "One of us may leave.",
+        "response": "We can put the buyout terms on paper while everyone still agrees on the objective, including who can buy, how to set the price and when payment is due."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What if the owners disagree about taking money out?",
+        "answer": "Walk through a profitable quarter when cash is tied up in receivables. Decide who sets reserves, what discretion applies to distributions and how tax payments will be addressed with your CPA. Bring the formation filing, ownership breakdown and any promises made when members contributed capital."
+      },
+      {
+        "question": "Do we need to replace the entire agreement?",
+        "answer": "A focused amendment may be enough for a single change. When several amendments conflict or the management structure has changed, a restated agreement gives everyone one document to work from."
+      }
     ]
   },
   "entity-formation-restructuring": {
@@ -26,8 +48,6 @@
     "question": "Does the new venture need a separate company?",
     "scenario": "Consider a contractor opening an equipment rental operation. Who buys the equipment, employs the operators, signs rental agreements and carries the insurance? A second filing leaves all four questions open. Moving financed equipment could also require the lender’s consent.",
     "work": "Vertalis can map the proposed structure, prepare formation and governance documents and identify the approvals and contract changes needed to put it into use. For an existing business, we compare a new entity with a conversion or other reorganization and coordinate tax consequences with your CPA before implementation.",
-    "faq": "Can we keep using our existing contracts?",
-    "answer": "Check the named party and any restrictions on assignment or changes in control. A new logo on an invoice does little to explain who owes the work. Bring current filings, major customer agreements and loan documents so we can sequence notices and approvals around the transition.",
     "insights": [
       "llc-vs-c-corp",
       "series-llc-vs-separate-llcs-in-texas"
@@ -39,6 +59,30 @@
     "related": [
       "operating-agreements",
       "business-purchases"
+    ],
+    "needs": [
+      {
+        "situation": "I’m about to sign my first customer.",
+        "response": "We can work backward from the signing date to identify the entity, formation documents, initial approvals and person who will sign on its behalf."
+      },
+      {
+        "situation": "We’re adding a second line of business.",
+        "response": "We can map contracts, staff and equipment to each proposed company and identify the agreements needed if they share space or people."
+      },
+      {
+        "situation": "An investor wants a different structure.",
+        "response": "Before you commit to a conversion, we can compare the requested structure with your current ownership rights and prepare a list of approvals and tax questions."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can we keep using our existing contracts?",
+        "answer": "Check the named party and any restrictions on assignment or changes in control. A new logo on an invoice does little to explain who owes the work. Bring current filings, major customer agreements and loan documents so we can sequence notices and approvals around the transition."
+      },
+      {
+        "question": "When should my accountant get involved?",
+        "answer": "Bring your accountant into the discussion as soon as you have a proposed ownership split and an idea of how owners will be paid. That gives the advisers time to compare the options before filing."
+      }
     ]
   },
   "ownership-changes": {
@@ -47,8 +91,6 @@
     "question": "What exactly is being transferred?",
     "scenario": "A manager offers to buy ten percent of an owner’s interest. Is the manager purchasing existing units from that owner, or is the company issuing new units for working capital? Follow the money. The choice changes who gets paid and whose percentage goes down.",
     "work": "Under Texas LLC rules, an assignment alone generally does not give the buyer management rights. Vertalis reviews admission requirements, transfer restrictions and approval thresholds, then prepares the appropriate consents, transfer or issuance documents and updated ownership schedules. Tax and securities questions may require additional counsel.",
-    "faq": "Can the other members vote someone out?",
-    "answer": "Look first for an expulsion provision, its grounds and any notice or cure rights. Removing someone as manager can leave their ownership intact. Before changing access or redirecting payments, gather the signed company agreement, amendments, contribution records and correspondence about the proposed exit.",
     "insights": [
       "how-can-a-member-leave-a-texas-llc",
       "how-to-remove-a-member-from-a-texas-llc"
@@ -60,6 +102,30 @@
     "related": [
       "operating-agreements",
       "owner-partner-disputes"
+    ],
+    "needs": [
+      {
+        "situation": "A key employee wants equity.",
+        "response": "We can outline the difference between buying units and earning them over time, then document voting rights and what happens if employment ends."
+      },
+      {
+        "situation": "My partner wants me to buy them out.",
+        "response": "A proposed exit agreement can address installments, outstanding loans, customer handoffs and which obligations need a separate release from a third party."
+      },
+      {
+        "situation": "Our records show different percentages.",
+        "response": "We can trace signed transfers, contributions and approvals against the ownership schedule and flag the gaps that need agreement before another transaction."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can the other members vote someone out?",
+        "answer": "Look first for an expulsion provision, its grounds and any notice or cure rights. Removing someone as manager can leave their ownership intact. Before changing access or redirecting payments, gather the signed company agreement, amendments, contribution records and correspondence about the proposed exit."
+      },
+      {
+        "question": "Who should sign the transfer paperwork?",
+        "answer": "Start with the parties to the transfer, then check the company agreement for consent and admission requirements. We can prepare a signing list that distinguishes the seller, buyer, company and approving members."
+      }
     ]
   },
   "founder-agreements": {
@@ -68,8 +134,6 @@
     "question": "What happens if one founder scales back?",
     "scenario": "One founder develops the product after hours. The other leaves a salaried job to run sales. Six months later, a customer wants daily support. Before changing ownership percentages, separate compensation for the extra work from the value each founder has already contributed.",
     "work": "Vertalis helps founders put roles, time commitments, spending authority and decision rights in writing. We can evaluate vesting or repurchase terms for future contributions, reconcile those terms with the governing documents and flag equity tax questions for a tax adviser.",
-    "faq": "How do we resolve a tie without putting the company up for sale?",
-    "answer": "Identify which decisions truly need both signatures. Routine pricing might belong to the sales lead while borrowing requires unanimous consent. For unresolved major decisions, consider a second meeting, mediation and a defined exit process. Bring early emails about equity and a list of decisions that keep getting postponed.",
     "insights": [
       "what-is-vesting-and-why-founders-should-implement-it-early",
       "50-50-founder-equity-splits-hidden-risk-startup-deadlocks"
@@ -81,6 +145,30 @@
     "related": [
       "operating-agreements",
       "buy-sell-succession"
+    ],
+    "needs": [
+      {
+        "situation": "We started working before we formed a company.",
+        "response": "We can inventory early expenses, customer commitments, code and branding, then document what each founder is contributing to the business."
+      },
+      {
+        "situation": "One of us is doing most of the work.",
+        "response": "We can put the current workload, pay and equity promises side by side and draft revised responsibilities with a date to revisit the arrangement."
+      },
+      {
+        "situation": "We disagree about bringing in money.",
+        "response": "We can identify who can approach investors, which terms need both founders’ approval and how to resolve an impasse before anyone makes a commitment."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How do we resolve a tie without putting the company up for sale?",
+        "answer": "Identify which decisions truly need both signatures. Routine pricing might belong to the sales lead while borrowing requires unanimous consent. For unresolved major decisions, consider a second meeting, mediation and a defined exit process. Bring early emails about equity and a list of decisions that keep getting postponed."
+      },
+      {
+        "question": "What if we promised equity in messages?",
+        "answer": "Save the full conversations and any drafts. We can compare the promises with what each person did in reliance on them and identify what still needs to be resolved before signing a founder agreement."
+      }
     ]
   },
   "buy-sell-succession": {
@@ -89,8 +177,6 @@
     "question": "Who buys the interest, and with what money?",
     "scenario": "An owner dies in a year when the company has just financed a major expansion. The family needs liquidity. The remaining owner needs time. An immediate cash purchase at last year’s valuation may serve neither side, especially if insurance covers only part of the price.",
     "work": "Vertalis reviews the events that trigger a purchase, who has an option or an obligation, the valuation date and how competing appraisals are resolved. We can draft payment terms and interim management provisions and coordinate with estate, insurance and tax advisers on the funding plan.",
-    "faq": "Will the same terms work for retirement and disability?",
-    "answer": "A planned retirement allows a gradual handoff. A sudden incapacity raises immediate questions about signing checks and supervising staff. Bring existing buy-sell provisions, policy ownership details, lender restrictions and a realistic estimate of cash available for installments.",
     "insights": [
       "what-happens-to-a-texas-llc-when-a-member-dies"
     ],
@@ -101,6 +187,30 @@
     "related": [
       "ownership-changes",
       "founder-agreements"
+    ],
+    "needs": [
+      {
+        "situation": "I want to retire in stages.",
+        "response": "We can draw up a timetable for transferring votes, economic rights and management duties so the incoming owner knows when each responsibility moves."
+      },
+      {
+        "situation": "We agreed on a price years ago.",
+        "response": "We can revisit the valuation method, decide how often to update it and draft a fallback if the owners miss an annual review."
+      },
+      {
+        "situation": "Our families depend on the business.",
+        "response": "We can compare the buyout obligation with insurance arrangements and identify who can access funds, manage operations and communicate with the family during a transition."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Will the same terms work for retirement and disability?",
+        "answer": "A planned retirement allows a gradual handoff. A sudden incapacity raises immediate questions about signing checks and supervising staff. Bring existing buy-sell provisions, policy ownership details, lender restrictions and a realistic estimate of cash available for installments."
+      },
+      {
+        "question": "What if the buyer misses an installment?",
+        "answer": "The agreement can spell out a grace period, notice, security and remedies. Decide up front whether the seller keeps any voting or information rights while the balance is outstanding."
+      }
     ]
   },
   "contract-drafting-review": {
@@ -109,8 +219,6 @@
     "question": "When has your business earned the right to invoice?",
     "scenario": "Your proposal calls for payment on delivery. The buyer’s form starts the payment clock after written acceptance and gives no deadline for review. Your team could finish the job on Friday and spend the next month asking someone to sign off.",
     "work": "Vertalis drafts and reviews commercial contracts against the actual sales and delivery process. We can mark up the other side’s form, identify the provisions worth negotiating and suggest fallback language. For this deal, that might mean objective acceptance tests, a review window and a process for correcting specific defects.",
-    "faq": "What if the other side says its form is standard?",
-    "answer": "Ask which terms can be changed in an order or rider and which document controls a conflict. Bring the quote, the complete contract package and any promises made by email. Tell us which concessions you could price into the deal and which would make you walk away.",
     "insights": [
       "contract-red-flags-texas-business-owners",
       "are-oral-email-and-text-agreements-enforceable-in-texas"
@@ -122,6 +230,30 @@
     "related": [
       "master-services-agreements",
       "indemnity-guarantees"
+    ],
+    "needs": [
+      {
+        "situation": "A customer sent us their contract.",
+        "response": "We can return a redline and a short decision list. You’ll see which changes affect the price or delivery date, where to push back and what you could offer in return."
+      },
+      {
+        "situation": "We’re about to take our first deposit.",
+        "response": "We can turn the quote into a customer agreement covering what the deposit buys, when work starts and how cancellations or changes affect the balance."
+      },
+      {
+        "situation": "We keep conceding the same points.",
+        "response": "We can review recent deals, revise your standard terms and give the sales team fallback language for recurring requests, with clear limits on what they can approve."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What if the other side says its form is standard?",
+        "answer": "Ask which terms can be changed in an order or rider and which document controls a conflict. Bring the quote, the complete contract package and any promises made by email. Tell us which concessions you could price into the deal and which would make you walk away."
+      },
+      {
+        "question": "Can you review something we already signed?",
+        "answer": "Yes. Start with the signed version, amendments and any notice you received. We can identify upcoming deadlines, explain the options under the agreement and help propose a written change if the parties want to keep working together."
+      }
     ]
   },
   "master-services-agreements": {
@@ -130,8 +262,6 @@
     "question": "Which terms should change from job to job?",
     "scenario": "A customer adds an integration midway through implementation. The account manager emails a revised estimate, procurement sends a purchase order with its own terms and engineering starts work. If the customer later challenges the charge, which document shows who approved it?",
     "work": "Vertalis can build a master agreement, statement of work and order form that work together. We address document priority, acceptance, change requests, invoicing and termination. On the vendor side, we also compare upstream commitments with what subcontractors actually promise to deliver.",
-    "faq": "Should every order override the master agreement?",
-    "answer": "A project lead may need authority to move a milestone without having permission to change the liability cap. Specify what an order can vary and how an exception must be approved. Bring a recently completed project and one that went over budget so we can test the forms against both.",
     "insights": [
       "master-services-agreement-drafting",
       "statement-of-work-drafting",
@@ -144,6 +274,30 @@
     "related": [
       "contract-drafting-review",
       "licensing-agreements"
+    ],
+    "needs": [
+      {
+        "situation": "Each new project starts with a blank page.",
+        "response": "We can separate the terms that stay fixed from the scope, fees and milestones that change, then prepare an MSA and a reusable statement of work."
+      },
+      {
+        "situation": "Procurement keeps sending conflicting terms.",
+        "response": "We can compare the purchase order, online terms and signed agreement and draft a priority clause that explains which document controls each issue."
+      },
+      {
+        "situation": "Our team keeps doing unpaid extras.",
+        "response": "A short change order can capture the request, additional fee, schedule impact and authorized signature before the next round of work begins."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Should every order override the master agreement?",
+        "answer": "A project lead may need authority to move a milestone without having permission to change the liability cap. Specify what an order can vary and how an exception must be approved. Bring a recently completed project and one that went over budget so we can test the forms against both."
+      },
+      {
+        "question": "What belongs in a statement of work?",
+        "answer": "Start with the deliverable, what the customer must supply, how both sides will recognize completion and when you can bill. Include exclusions where customers commonly assume something is part of the price."
+      }
     ]
   },
   "commercial-leases": {
@@ -152,8 +306,6 @@
     "question": "When does the rent clock start?",
     "scenario": "Imagine a landlord delivers a retail suite on schedule, but electrical upgrades take another eight weeks. A rent concession measured from delivery may expire before you can open. The answer depends on the work letter, how completion is defined and who assumed the risk of delay.",
     "work": "Vertalis reviews letters of intent, lease drafts and exhibits together. We can negotiate delivery conditions, permitted use, repair duties, operating expense exclusions and renewal options. We also check personal exposure under a guaranty and what happens if you sell the business during the term.",
-    "faq": "How do I compare two spaces with similar base rents?",
-    "answer": "Ask for historical expense reconciliations and estimates of taxes, insurance and maintenance. Identify large items like HVAC replacement and any limits on pass-through costs. Bring the proposed buildout budget, target opening date and landlord’s draft, including all referenced exhibits.",
     "insights": [
       "what-to-review-before-signing-a-commercial-lease-in-texas"
     ],
@@ -164,6 +316,30 @@
     "related": [
       "indemnity-guarantees",
       "commercial-lease-disputes"
+    ],
+    "needs": [
+      {
+        "situation": "We have a letter of intent for a space.",
+        "response": "We can flag the business terms worth settling before the landlord prepares the lease, including buildout contributions, rent commencement and renewal rights."
+      },
+      {
+        "situation": "The landlord wants a personal guaranty.",
+        "response": "We can estimate the exposure under the proposed language and negotiate a dollar limit, expiration date or release after a period of timely payments."
+      },
+      {
+        "situation": "We might outgrow the space.",
+        "response": "We can review expansion options, assignment and subletting terms, then propose language for moving locations or selling the business during the lease."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How do I compare two spaces with similar base rents?",
+        "answer": "Ask for historical expense reconciliations and estimates of taxes, insurance and maintenance. Identify large items like HVAC replacement and any limits on pass-through costs. Bring the proposed buildout budget, target opening date and landlord’s draft, including all referenced exhibits."
+      },
+      {
+        "question": "Should I send the work letter too?",
+        "answer": "Yes. It often contains the details that determine whether the space will be ready to use. Include plans, landlord promises and contractor estimates so the construction schedule can be compared with the rent dates."
+      }
     ]
   },
   "licensing-agreements": {
@@ -172,8 +348,6 @@
     "question": "How far should a license travel?",
     "scenario": "A single-location pilot becomes a company-wide rollout. The customer now wants affiliates, outside consultants and franchisees to have access. If pricing assumed one site, even a short definition of authorized users can change the economics of the entire deal.",
     "work": "Vertalis reviews commercial rights to software, content and other business assets. We can define permitted uses, exclusivity, sublicensing, fees, reporting and termination. We also check whether third-party terms limit what you can grant and involve specialist counsel for patent, complex privacy or industry-specific issues.",
-    "faq": "Who owns an improvement requested by the customer?",
-    "answer": "Separate your existing tools from custom deliverables and decide what each party can reuse after the relationship ends. Bring contributor agreements, third-party licenses and a short description of the intended rollout. A diagram showing who receives the product can be more useful than a feature list.",
     "insights": [
       "intellectual-property-risks-startups",
       "you-paid-a-developer-to-build-your-app"
@@ -185,6 +359,30 @@
     "related": [
       "master-services-agreements",
       "strategic-partnerships"
+    ],
+    "needs": [
+      {
+        "situation": "A customer wants exclusive rights.",
+        "response": "We can narrow exclusivity by industry, territory or time and tie continued protection to minimum sales or a launch deadline."
+      },
+      {
+        "situation": "A reseller wants to bundle our product.",
+        "response": "We can document who can grant access, set pricing, collect fees and support end users, including what happens to those users after termination."
+      },
+      {
+        "situation": "We’re using a vendor’s data in our product.",
+        "response": "We can compare the planned use with the source license and identify permissions to request for storage, customer access, analysis and redistribution."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Who owns an improvement requested by the customer?",
+        "answer": "Separate your existing tools from custom deliverables and decide what each party can reuse after the relationship ends. Bring contributor agreements, third-party licenses and a short description of the intended rollout. A diagram showing who receives the product can be more useful than a feature list."
+      },
+      {
+        "question": "Can we let a customer keep using an old version?",
+        "answer": "A license can distinguish continued use of an existing version from access to updates, hosting and support. Decide which services end and what the customer needs to export before access closes."
+      }
     ]
   },
   "indemnity-guarantees": {
@@ -193,8 +391,6 @@
     "question": "Who funds the first month of a claim?",
     "scenario": "A customer receives a third-party complaint and forwards you a legal bill before anyone has investigated fault. A promise to defend may operate differently from a promise to reimburse a loss. The timing of notice, choice of lawyer and control of settlement can matter as much as the final amount.",
     "work": "Vertalis reads the indemnity, exclusions, insurance requirements and liability limits together. We can propose narrower triggers and clearer procedures, flag industry-specific restrictions and identify questions for your insurance professional about actual coverage.",
-    "faq": "Does selling the company end a personal guaranty?",
-    "answer": "Check the continuing obligation, renewals and release conditions before agreeing to the sale. An agreement between buyer and seller may leave the lender’s rights untouched. Bring the signed guaranty, underlying debt or lease, later amendments and proposed payoff or release language.",
     "insights": [
       "personal-guarantee-for-a-business-loan",
       "when-can-a-texas-llc-owner-be-held-personally-liable"
@@ -207,6 +403,30 @@
     "related": [
       "contract-drafting-review",
       "commercial-leases"
+    ],
+    "needs": [
+      {
+        "situation": "A customer wants us to cover every claim.",
+        "response": "We can mark up the proposed indemnity to address whose conduct triggers it, which claims count and whether defense costs sit inside the liability limit."
+      },
+      {
+        "situation": "The bank sent a separate guaranty.",
+        "response": "We can trace the debts it covers, identify later advances or renewals that could extend exposure and propose a cap or a defined release event."
+      },
+      {
+        "situation": "Our broker says the contract goes too far.",
+        "response": "We can give the broker a list of specific obligations to compare with the policy, then negotiate changes where the company would otherwise carry the cost itself."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Does selling the company end a personal guaranty?",
+        "answer": "Check the continuing obligation, renewals and release conditions before agreeing to the sale. An agreement between buyer and seller may leave the lender’s rights untouched. Bring the signed guaranty, underlying debt or lease, later amendments and proposed payoff or release language."
+      },
+      {
+        "question": "Which document should I send first?",
+        "answer": "Send the main agreement and every exhibit it incorporates, including insurance requirements. If a claim already exists, include the demand and the date you received it so notice obligations can be reviewed promptly."
+      }
     ]
   },
   "employment-agreements": {
@@ -215,8 +435,6 @@
     "question": "When is a commission earned?",
     "scenario": "A signed order, a completed installation and a collected invoice can fall in three different quarters. If the offer letter promises a percentage of sales while the compensation plan uses collections, a departing employee and payroll may reach very different numbers.",
     "work": "Vertalis helps employers align offer letters, employment agreements and compensation schedules. We can address duties, reporting lines, incentive eligibility, notice expectations and the return of company property. We also review how termination provisions fit with the intended employment relationship and Texas wage obligations.",
-    "faq": "Can we change the plan for next quarter?",
-    "answer": "Separate work already performed from future opportunities. Identify the effective date, how open deals will be handled and how employees will receive the change. Bring the existing plan, a sample calculation and any recruiting messages that describe the pay arrangement.",
     "insights": [
       "first-employee-texas-legal-checklist"
     ],
@@ -227,6 +445,30 @@
     "related": [
       "independent-contractors",
       "noncompetes-restrictive-covenants"
+    ],
+    "needs": [
+      {
+        "situation": "We’re making our first hire.",
+        "response": "We can prepare an offer letter and identify which duties, pay terms, confidentiality obligations and company policies need to be documented before the start date."
+      },
+      {
+        "situation": "Our sales team shares accounts.",
+        "response": "We can draft commission rules for split credit, renewals, refunds and reassigned accounts, then test the plan against a sample payroll calculation."
+      },
+      {
+        "situation": "A candidate wants guaranteed severance.",
+        "response": "We can compare the proposed triggers, payment timing and exceptions with the rest of the employment terms and prepare a counterproposal."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can we change the plan for next quarter?",
+        "answer": "Separate work already performed from future opportunities. Identify the effective date, how open deals will be handled and how employees will receive the change. Bring the existing plan, a sample calculation and any recruiting messages that describe the pay arrangement."
+      },
+      {
+        "question": "Do we need a separate agreement for a promotion?",
+        "answer": "It depends on what changes. An updated compensation schedule may cover a pay increase. New authority, access to sensitive information or a different incentive plan may call for additional terms."
+      }
     ]
   },
   "independent-contractors": {
@@ -235,8 +477,6 @@
     "question": "Who decides how the work gets done?",
     "scenario": "A consultant originally agreed to deliver a monthly report. Now a supervisor assigns daily tasks, sets working hours and approves time off. Even if the invoices look the same, the facts behind the arrangement have changed.",
     "work": "The IRS considers the right to control how services are performed for federal employment tax purposes. Other laws can apply different tests. Vertalis reviews the working arrangement alongside the contract, flags classification concerns and helps document deliverables, expenses, access, intellectual property and termination. Significant payroll exposure warrants coordination with tax or employment specialists.",
-    "faq": "What if we use the same agreement for every contractor?",
-    "answer": "Compare a project-based designer with a technician embedded in your operations. They may need different supervision, insurance and data access provisions. Bring actual work instructions, payment records and a description of what the company supplies for each role.",
     "insights": [
       "employee-vs-contractor-structure"
     ],
@@ -247,6 +487,30 @@
     "related": [
       "employment-agreements",
       "confidentiality-ip-assignment"
+    ],
+    "needs": [
+      {
+        "situation": "We’re hiring a freelancer for one project.",
+        "response": "We can draft a project agreement with a defined result, revision limits, payment milestones and a clear handoff of work files and rights."
+      },
+      {
+        "situation": "A longtime contractor now works like staff.",
+        "response": "We can compare the original arrangement with current supervision and scheduling, identify classification questions and coordinate a transition plan if the role needs to change."
+      },
+      {
+        "situation": "A subcontractor will work at a customer site.",
+        "response": "We can compare your customer commitments with the subcontract and address access, safety responsibilities, insurance, incident reporting and responsibility for rework."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What if we use the same agreement for every contractor?",
+        "answer": "Compare a project-based designer with a technician embedded in your operations. They may need different supervision, insurance and data access provisions. Bring actual work instructions, payment records and a description of what the company supplies for each role."
+      },
+      {
+        "question": "What if the contractor hires helpers?",
+        "answer": "Decide whether substitutes need approval and who verifies their qualifications. We can address responsibility for payment, confidentiality, customer access and ownership of work created by those helpers."
+      }
     ]
   },
   "confidentiality-ip-assignment": {
@@ -255,8 +519,6 @@
     "question": "What did the company actually acquire?",
     "scenario": "An agency delivers an app built by several freelancers. The company has an NDA with the agency and administrator access to the repository. Neither answers whether the freelancers transferred their rights or whether a reusable component can be distributed to customers.",
     "work": "Vertalis reviews confidentiality obligations, work-made-for-hire language and assignments. Federal copyright law generally requires a signed writing for a voluntary transfer of copyright ownership. We can identify missing signatures, distinguish existing tools from new work and address legally protected disclosures in confidentiality terms.",
-    "faq": "Can we address missing paperwork after delivery?",
-    "answer": "Start with a contributor list, versions of the work and every signed agreement. A confirmatory assignment may help if the contributor still holds the rights and cooperates. Disputed authorship, patents or significant third-party licensing issues may call for specialist review before launch.",
     "insights": [
       "intellectual-property-employees-ownership-problem",
       "you-paid-a-developer-to-build-your-app"
@@ -269,6 +531,30 @@
     "related": [
       "licensing-agreements",
       "independent-contractors"
+    ],
+    "needs": [
+      {
+        "situation": "We’re sharing a prototype with a potential partner.",
+        "response": "We can draft an NDA that limits how the recipient may use the information, who may see it and what must be returned when discussions end."
+      },
+      {
+        "situation": "A contractor built our first product.",
+        "response": "We can trace who created the core work and prepare assignments or licenses for missing rights, including a schedule of tools the developer keeps."
+      },
+      {
+        "situation": "An employee is leaving with access to sensitive files.",
+        "response": "We can review existing commitments and prepare a departure checklist covering devices, credentials, records and written confirmation of return."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can we address missing paperwork after delivery?",
+        "answer": "Start with a contributor list, versions of the work and every signed agreement. A confirmatory assignment may help if the contributor still holds the rights and cooperates. Disputed authorship, patents or significant third-party licensing issues may call for specialist review before launch."
+      },
+      {
+        "question": "Can a freelancer keep using their own tools?",
+        "answer": "The parties can identify preexisting tools separately and agree on the rights your business needs to run, maintain and distribute the finished product. Ask about those tools before settling the price."
+      }
     ]
   },
   "noncompetes-restrictive-covenants": {
@@ -277,8 +563,6 @@
     "question": "Which customers are covered?",
     "scenario": "A clause may reach clients the employee personally served, everyone in a region or even prospects listed in a database. A restriction on soliciting business may read differently from one that also bars accepting an unsolicited request. Start with the verbs and definitions in the signed agreement.",
     "work": "Texas law generally examines the connection to an otherwise enforceable agreement and the reasonableness of limits on time, geography and activities. Profession-specific rules can change the analysis. Vertalis evaluates the proposed work, reviews potential overlap and can negotiate written exceptions or revise employer forms.",
-    "faq": "What should happen before the last day?",
-    "answer": "Identify devices, shared accounts and records that need to be returned or preserved. Leave customer files with the business. Bring the signed restrictions, amendments, job descriptions and any pending demand so we can address deadlines and practical options.",
     "insights": [
       "first-employee-texas-legal-checklist"
     ],
@@ -289,6 +573,30 @@
     "related": [
       "employment-agreements",
       "confidentiality-ip-assignment"
+    ],
+    "needs": [
+      {
+        "situation": "I have a job offer and a restriction.",
+        "response": "We can compare the proposed duties, customer base and territory with the signed agreement and identify changes or written permission to request before accepting."
+      },
+      {
+        "situation": "We want to hire from a competitor.",
+        "response": "We can help define account assignments and onboarding instructions that limit overlap and keep a former employer’s confidential material out of your systems."
+      },
+      {
+        "situation": "We received a cease-and-desist letter.",
+        "response": "We can compare the allegations with the actual communications, flag response dates and prepare a reply or a proposal for resolving specific concerns."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What should happen before the last day?",
+        "answer": "Identify devices, shared accounts and records that need to be returned or preserved. Leave customer files with the business. Bring the signed restrictions, amendments, job descriptions and any pending demand so we can address deadlines and practical options."
+      },
+      {
+        "question": "Does a public announcement count as solicitation?",
+        "answer": "The wording of the restriction, the audience and any direct follow-up matter. Gather the planned announcement, recipient list and messages so counsel can assess the communication in context."
+      }
     ]
   },
   "outside-general-counsel": {
@@ -297,8 +605,6 @@
     "question": "Which decisions need a lawyer each time?",
     "scenario": "A sales manager wants to accept a customer’s revised payment schedule. Another customer asks for unlimited liability. Sending both through the same approval process can slow routine work while leaving the larger risk buried in an inbox.",
     "work": "Vertalis works with growing businesses to identify recurring questions, review policies and standard forms, and establish who can approve exceptions. Ongoing counsel can include contract negotiations, governance records, personnel questions and early dispute assessment. We define the scope, billing arrangement and escalation process with you.",
-    "faq": "Where should we start if nothing is organized?",
-    "answer": "Bring the last three issues that interrupted your week. We can use those examples to prioritize a contract checklist, a policy revision or a short approval guide. Litigation and specialized tax, benefits or regulatory matters can be scoped separately or coordinated with appropriate counsel.",
     "insights": [
       "fractional-general-counsel",
       "contract-chaos"
@@ -310,6 +616,30 @@
     "related": [
       "master-services-agreements",
       "employment-agreements"
+    ],
+    "needs": [
+      {
+        "situation": "Every contract comes back to me.",
+        "response": "We can turn your most common redlines into an approval guide that tells the team what it can accept, who can authorize exceptions and when to call counsel."
+      },
+      {
+        "situation": "We’re hiring faster than our policies can keep up.",
+        "response": "We can review the documents managers actually use, prioritize inconsistent instructions and prepare updated forms for the next hire or departure."
+      },
+      {
+        "situation": "We only call a lawyer when something breaks.",
+        "response": "We can set a review schedule around renewals, ownership decisions and open disputes, with a short list of actions and a person responsible for each."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Where should we start if nothing is organized?",
+        "answer": "Bring the last three issues that interrupted your week. We can use those examples to prioritize a contract checklist, a policy revision or a short approval guide. Litigation and specialized tax, benefits or regulatory matters can be scoped separately or coordinated with appropriate counsel."
+      },
+      {
+        "question": "Can we start with a single project?",
+        "answer": "Yes. A review of one contract or one recurring problem can show where ongoing support would help. We can use that work to define future priorities, who may request advice and how fees will be handled."
+      }
     ]
   },
   "safes-convertible-notes": {
@@ -318,8 +648,6 @@
     "question": "What if the next financing takes longer than expected?",
     "scenario": "A founder expects a priced round in twelve months. Sales grow more slowly, and the company needs a second bridge. A note may now be approaching maturity. A SAFE may remain outstanding without converting if the specified event never occurs. Each document needs its own timeline.",
     "work": "Vertalis can review conversion definitions, discounts, caps, maturity provisions and side letters with founders. We compare the proposed terms with earlier commitments and identify assumptions to test with your financial adviser. Offering compliance and complex financing terms may require securities counsel before any solicitation.",
-    "faq": "Can I estimate dilution from one document?",
-    "answer": "Start with the full capitalization table. Include options, promised grants and prior instruments, then compare scenarios using the actual definitions of capitalization. Bring every signed version and amendment, including any separate rights to participate in the next round.",
     "insights": [
       "post-money-safe-ownership-dilution"
     ],
@@ -331,6 +659,30 @@
     "related": [
       "equity-investments",
       "bringing-in-investors"
+    ],
+    "needs": [
+      {
+        "situation": "Our first investor sent a SAFE.",
+        "response": "We can summarize what triggers conversion, how the cap applies and what the investor receives if the company sells before a priced round."
+      },
+      {
+        "situation": "We’ve signed several different instruments.",
+        "response": "We can organize caps, discounts and side letters in one schedule and flag the provisions your financial adviser should model together."
+      },
+      {
+        "situation": "Our convertible note is coming due.",
+        "response": "We can identify repayment terms, extension requirements and consent thresholds, then help prepare options for a discussion with the holder and financing counsel."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can I estimate dilution from one document?",
+        "answer": "Start with the full capitalization table. Include options, promised grants and prior instruments, then compare scenarios using the actual definitions of capitalization. Bring every signed version and amendment, including any separate rights to participate in the next round."
+      },
+      {
+        "question": "What should I ask about a side letter?",
+        "answer": "Ask whether the investor receives information, participation rights or the benefit of future terms. Compare the answer with earlier commitments before giving another investor a similar promise."
+      }
     ]
   },
   "equity-investments": {
@@ -339,8 +691,6 @@
     "question": "What control comes with a minority investment?",
     "scenario": "A business that draws on a seasonal credit line may need financing several times a year. A broadly drafted consent right could turn each renewal into a negotiation. A threshold or an exception for an approved budget might preserve the investor’s protection while keeping operations predictable.",
     "work": "Vertalis helps owners evaluate term sheets, voting rights, information access, transfer limits and future participation rights. We compare those promises with existing governance documents and flag amendments, approvals and securities issues for coordinated review. Complex preferences and institutional rounds may need specialist counsel.",
-    "faq": "What happens if the company sells early?",
-    "answer": "Compare the proposed distribution terms at a low sale price and a higher one. A preference can change how much each owner receives even when percentages remain fixed. Bring the capitalization table, term sheet and any earlier investor agreements.",
     "insights": [
       "post-money-safe-ownership-dilution",
       "what-is-vesting-and-why-founders-should-implement-it-early"
@@ -353,6 +703,30 @@
     "related": [
       "safes-convertible-notes",
       "bringing-in-investors"
+    ],
+    "needs": [
+      {
+        "situation": "A minority investor wants a veto.",
+        "response": "We can list the decisions that require consent and propose thresholds for hiring, borrowing and spending that reflect your operating budget."
+      },
+      {
+        "situation": "The term sheet includes a liquidation preference.",
+        "response": "We can work through sample sale proceeds with your financial adviser and identify which definitions and payment priorities deserve a closer look."
+      },
+      {
+        "situation": "An existing owner wants to maintain their percentage.",
+        "response": "We can review participation rights and prepare a schedule of notices, response windows and approvals for the proposed issuance."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What happens if the company sells early?",
+        "answer": "Compare the proposed distribution terms at a low sale price and a higher one. A preference can change how much each owner receives even when percentages remain fixed. Bring the capitalization table, term sheet and any earlier investor agreements."
+      },
+      {
+        "question": "Should we agree on board rights now?",
+        "answer": "Discuss who appoints and removes a director, who can attend meetings and what happens if the investor sells down. Those decisions can affect control long after the initial investment."
+      }
     ]
   },
   "bringing-in-investors": {
@@ -361,8 +735,6 @@
     "question": "Is the company ready to answer a buyer’s first questions?",
     "scenario": "A founder tells an investor that the two owners hold equal shares. An early adviser has an email promising equity, a developer still owns part of the software and a lender has approval rights. Each issue can change the transaction before anyone debates valuation.",
     "work": "Vertalis helps organize company records, reconcile ownership commitments and identify approvals, missing assignments and disclosure questions. We can prepare a prioritized diligence list and coordinate an offering review with securities counsel. We do not find investors or promise financing.",
-    "faq": "Can I post the opportunity publicly?",
-    "answer": "Pause before posting or forwarding a pitch. Securities offers generally need registration or an available exemption, and some exemptions restrict general solicitation. Bring the proposed audience, outreach plan, draft materials and a record of any communications already made so counsel can evaluate the path before further distribution.",
     "insights": [
       "llc-vs-c-corp",
       "post-money-safe-ownership-dilution"
@@ -374,6 +746,30 @@
     "related": [
       "safes-convertible-notes",
       "equity-investments"
+    ],
+    "needs": [
+      {
+        "situation": "A friend wants to invest in the business.",
+        "response": "We can organize the proposed terms and outreach history for review with securities counsel before you circulate paperwork or accept money."
+      },
+      {
+        "situation": "An investor asked for a data room.",
+        "response": "We can prepare a document index, flag missing approvals and identify customer or employee information that needs to be restricted before access is granted."
+      },
+      {
+        "situation": "Our pitch deck and ownership records disagree.",
+        "response": "We can reconcile issued interests, outstanding promises and conversion rights, then identify figures to confirm with your accountant before the next meeting."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can I post the opportunity publicly?",
+        "answer": "Pause before posting or forwarding a pitch. Securities offers generally need registration or an available exemption, and some exemptions restrict general solicitation. Bring the proposed audience, outreach plan, draft materials and a record of any communications already made so counsel can evaluate the path before further distribution."
+      },
+      {
+        "question": "What if an investor asks for exclusivity?",
+        "answer": "Check the duration, the conversations it would restrict and what the investor commits to doing during that time. An exclusivity period can affect other funding options while diligence is underway."
+      }
     ]
   },
   "business-purchases": {
@@ -382,8 +778,6 @@
     "question": "Can the buyer actually operate after closing?",
     "scenario": "A service company earns most of its revenue from three accounts. The sale includes trucks, inventory and a trade name, but the largest customer must approve a contract transfer. The parties need to decide whether that approval is a closing condition and who bears the risk if it never comes.",
     "work": "Vertalis can review letters of intent, compare asset and ownership purchases, prioritize diligence and negotiate purchase terms for closely held businesses. We address assumed obligations, seller representations and transition support, coordinating tax, financing, regulatory or complex M&A issues with appropriate advisers.",
-    "faq": "What should I review before signing a letter of intent?",
-    "answer": "Look closely at exclusivity, confidentiality, deposits and expense provisions. Even a largely preliminary proposal can include binding promises. Bring the proposed price structure, financing assumptions and a list of contracts, licenses and employees the purchase depends on.",
     "insights": [
       "what-to-review-before-signing-a-commercial-lease-in-texas",
       "personal-guarantee-for-a-business-loan"
@@ -395,6 +789,30 @@
     "related": [
       "entity-formation-restructuring",
       "indemnity-guarantees"
+    ],
+    "needs": [
+      {
+        "situation": "I’m ready to make an offer.",
+        "response": "We can review a letter of intent for price assumptions, deposits, exclusivity and the conditions you want satisfied before committing to close."
+      },
+      {
+        "situation": "The seller wants me to take over the company.",
+        "response": "We can compare an ownership purchase with buying selected assets and prepare a diligence list covering contracts, debt, equipment and outstanding claims."
+      },
+      {
+        "situation": "The owner is the face of the business.",
+        "response": "We can negotiate introductions, training and a transition schedule, including what the seller will do if a key customer needs support after closing."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What should I review before signing a letter of intent?",
+        "answer": "Look closely at exclusivity, confidentiality, deposits and expense provisions. Even a largely preliminary proposal can include binding promises. Bring the proposed price structure, financing assumptions and a list of contracts, licenses and employees the purchase depends on."
+      },
+      {
+        "question": "When should I involve the landlord?",
+        "answer": "Check the lease early for consent requirements and timing. If the location is central to the deal, consider making a satisfactory assignment or new lease a condition of closing."
+      }
     ]
   },
   "strategic-partnerships": {
@@ -403,8 +821,6 @@
     "question": "Who owns the customer relationship?",
     "scenario": "One company brings the lead and the other delivers the work. A year later, the customer wants a renewal and additional locations. Does the original referral fee continue? Can the delivery team negotiate directly? The answers belong in the agreement before the first introduction.",
     "work": "Vertalis helps compare a referral arrangement, reseller agreement, joint project and separately owned venture. Texas partnership analysis can take account of conduct such as sharing profits and control. We review actual responsibilities, signing authority, reporting and exit rights, coordinating specialized tax, competition or regulated referral issues where needed.",
-    "faq": "What happens to work in progress after a split?",
-    "answer": "Identify who supports existing customers, pays outstanding costs and stops using shared branding. Bring a sample proposal and an example of how one customer payment would be divided, including refunds and the cost of fixing mistakes.",
     "insights": [
       "can-my-business-partner-make-decisions-without-me",
       "50-50-founder-equity-splits-hidden-risk-startup-deadlocks"
@@ -416,6 +832,30 @@
     "related": [
       "licensing-agreements",
       "founder-agreements"
+    ],
+    "needs": [
+      {
+        "situation": "We’re sending customers to each other.",
+        "response": "We can document what counts as an introduction, when a fee is earned and how repeat sales are treated. Regulated referrals need a separate review before launch."
+      },
+      {
+        "situation": "We’re bidding together for one project.",
+        "response": "We can allocate proposal costs, identify who signs with the customer and document how the parties divide payment and correct mistakes."
+      },
+      {
+        "situation": "We want to build a product together.",
+        "response": "We can outline contributions, ownership of new work, licensing rights and what each company may continue selling if development stops."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What happens to work in progress after a split?",
+        "answer": "Identify who supports existing customers, pays outstanding costs and stops using shared branding. Bring a sample proposal and an example of how one customer payment would be divided, including refunds and the cost of fixing mistakes."
+      },
+      {
+        "question": "Do we need a separate company for the project?",
+        "answer": "Start with who will hold assets, hire staff and contract with customers. We can compare a project agreement with a jointly owned entity and identify where liability, governance and tax considerations affect the choice."
+      }
     ]
   },
   "breach-of-contract": {
@@ -424,8 +864,6 @@
     "question": "Which promise went unfulfilled?",
     "scenario": "A customer refuses the final invoice because a feature is missing. Your team considers it an upgrade. The signed proposal, later messages and acceptance records may tell different stories about whether that feature was included, what it cost and when it was due.",
     "work": "Vertalis builds a timeline around the disputed obligation, each party’s performance and the resulting loss. We assess possible defenses, notice and cure provisions, limits on damages and the practical value of recovery. The next step might be a corrected delivery, a negotiated credit or a formal claim.",
-    "faq": "Can we stop work while the bill is unpaid?",
-    "answer": "Review suspension rights and any required notice before pulling staff from the project. A premature shutdown can create a second dispute. Bring the complete agreement, change orders, invoices, delivery records and a calculation showing how the shortfall affects the business.",
     "insights": [
       "client-wont-pay-invoice-texas",
       "can-a-business-cancel-a-contract-after-signing-it-in-texas"
@@ -437,6 +875,30 @@
     "related": [
       "demand-letters",
       "business-litigation"
+    ],
+    "needs": [
+      {
+        "situation": "A customer refuses to pay.",
+        "response": "We can match invoices to delivery records, identify the amount actually disputed and prepare a demand supported by the documents behind each charge."
+      },
+      {
+        "situation": "A supplier missed a critical delivery.",
+        "response": "We can assess notice and cure terms, organize replacement costs and help document a request for substitute performance or reimbursement."
+      },
+      {
+        "situation": "Someone says we breached first.",
+        "response": "We can reconstruct the sequence of approvals and delays, review your response obligations and identify evidence that supports a defense or a negotiated correction."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can we stop work while the bill is unpaid?",
+        "answer": "Review suspension rights and any required notice before pulling staff from the project. A premature shutdown can create a second dispute. Bring the complete agreement, change orders, invoices, delivery records and a calculation showing how the shortfall affects the business."
+      },
+      {
+        "question": "How do I show what the breach cost us?",
+        "answer": "Start with a dated list of additional expenses, credits, replacement purchases and amounts saved. Keep invoices and correspondence behind each figure so counsel can assess which losses are supported."
+      }
     ]
   },
   "owner-partner-disputes": {
@@ -445,8 +907,6 @@
     "question": "Who has authority to act for the company?",
     "scenario": "Two owners disagree over a payment to one of them. One calls it compensation, the other calls it an unauthorized distribution. The accounting entry matters, but so do the approval rules, prior practice and documentation supporting the payment.",
     "work": "Vertalis starts by identifying the client, checking conflicts and separating potential company claims from individual owner concerns. We review governing documents, trace disputed decisions and assess options for records requests, interim controls, negotiated separation or litigation. Urgent threats to assets require prompt assessment.",
-    "faq": "Should I freeze the account?",
-    "answer": "A blanket freeze may interrupt payroll or trigger a default. Review authority and consider narrower controls, such as documented approvals for unusual transfers. Preserve records you can lawfully access, including statements, meeting notes and messages. Identify upcoming payment dates and tell us what needs to keep running.",
     "insights": [
       "business-partnership-falling-apart-texas",
       "business-partner-taking-money-from-company-texas",
@@ -459,6 +919,30 @@
     "related": [
       "ownership-changes",
       "business-litigation"
+    ],
+    "needs": [
+      {
+        "situation": "I’ve been cut off from the books.",
+        "response": "We can identify which records will answer the immediate question, assess inspection rights and prepare a focused request for statements, ledgers or approvals."
+      },
+      {
+        "situation": "My partner is paying themselves extra.",
+        "response": "We can compare transfers with compensation arrangements and distribution approvals, then propose an accounting or temporary spending controls while the owners reconcile the figures."
+      },
+      {
+        "situation": "We’ve agreed to split up.",
+        "response": "We can help structure a separation covering valuation, debt, guarantees, ongoing projects and the date each owner takes responsibility for specific obligations."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Should I freeze the account?",
+        "answer": "A blanket freeze may interrupt payroll or trigger a default. Review authority and consider narrower controls, such as documented approvals for unusual transfers. Preserve records you can lawfully access, including statements, meeting notes and messages. Identify upcoming payment dates and tell us what needs to keep running."
+      },
+      {
+        "question": "Can the company’s lawyer handle the split for both of us?",
+        "answer": "First establish whom the lawyer represents. The company and individual owners may have competing interests over price, releases or repayment. We check conflicts and clarify representation before discussing a separation in detail."
+      }
     ]
   },
   "commercial-lease-disputes": {
@@ -467,8 +951,6 @@
     "question": "What needs attention before the cure period ends?",
     "scenario": "A tenant receives a demand for additional operating expenses and a warning that access may be restricted. The tenant disputes the calculation but needs equipment inside the space to fill tomorrow’s orders. Resolving the invoice and preserving access may require different steps.",
     "work": "Vertalis reviews the lease, amendments, notices and payment history against applicable Texas commercial tenancy rules. We can evaluate a response, request support for disputed charges and negotiate a cure, assignment or surrender. Flag any actual or threatened lockout immediately so time-sensitive remedies can be assessed.",
-    "faq": "Does returning the keys end the obligation?",
-    "answer": "Document what the landlord accepts, when rent stops, how repairs and deposits will be handled and whether guarantors are released. Bring written communications about moving out, delivery evidence for any notices and photographs of the premises.",
     "insights": [
       "can-a-business-get-out-of-a-commercial-lease-in-texas"
     ],
@@ -479,6 +961,30 @@
     "related": [
       "commercial-leases",
       "demand-letters"
+    ],
+    "needs": [
+      {
+        "situation": "The landlord sent a default notice.",
+        "response": "We can calculate the response window from the lease and delivery record, identify what the landlord demands and prepare a response or cure proposal."
+      },
+      {
+        "situation": "Our year-end expense bill jumped.",
+        "response": "We can compare the reconciliation with permitted charges, exclusions and audit procedures and draft a request for the supporting records."
+      },
+      {
+        "situation": "We need to leave before the term ends.",
+        "response": "We can evaluate assignment, subletting and a negotiated surrender and draft terms addressing unpaid rent, repairs, deposits and guarantor releases."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Does returning the keys end the obligation?",
+        "answer": "Document what the landlord accepts, when rent stops, how repairs and deposits will be handled and whether guarantors are released. Bring written communications about moving out, delivery evidence for any notices and photographs of the premises."
+      },
+      {
+        "question": "What if repairs are interrupting business?",
+        "answer": "Document the condition, dates, reports to management and resulting disruption. Review maintenance obligations and notice procedures before deciding whether to arrange repairs or change rent payments."
+      }
     ]
   },
   "demand-letters": {
@@ -487,8 +993,6 @@
     "question": "What would a workable resolution look like?",
     "scenario": "A customer owes three invoices and disputes only the last one. An immediate demand for the entire balance may miss an opportunity to collect the first two now. A structured proposal can separate undisputed payment from a short review of the remaining work.",
     "work": "Vertalis reviews the record, checks contract notice requirements and prepares a demand or response tied to the evidence. We consider statutory presentment where relevant to attorney’s fees and identify what should be covered in a written settlement, including payment dates, releases and consequences of default.",
-    "faq": "How long should I give the other side?",
-    "answer": "Account for mandatory cure periods, delivery methods and time-sensitive claims. Never assume a letter pauses a filing deadline. Bring any demand already received, proof of delivery, the agreement and a short explanation of how you calculated the amount at issue.",
     "insights": [
       "client-wont-pay-invoice-texas",
       "are-oral-email-and-text-agreements-enforceable-in-texas"
@@ -500,6 +1004,30 @@
     "related": [
       "breach-of-contract",
       "commercial-lease-disputes"
+    ],
+    "needs": [
+      {
+        "situation": "A customer keeps promising payment.",
+        "response": "We can prepare a documented demand that separates principal, disputed items and any additional amounts supported by the agreement."
+      },
+      {
+        "situation": "We received a demand we disagree with.",
+        "response": "We can identify the response deadline, compare the allegations with the records and draft a reply addressing disputed facts and any proposal worth considering."
+      },
+      {
+        "situation": "We have a handshake settlement.",
+        "response": "We can put the terms into a written agreement covering payment dates, releases, remaining obligations and what happens if a payment is missed."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How long should I give the other side?",
+        "answer": "Account for mandatory cure periods, delivery methods and time-sensitive claims. Never assume a letter pauses a filing deadline. Bring any demand already received, proof of delivery, the agreement and a short explanation of how you calculated the amount at issue."
+      },
+      {
+        "question": "What happens if they ignore the letter?",
+        "answer": "Review delivery evidence, the dispute procedure and the amount realistically recoverable. We can compare a follow-up, mediation and filing a claim, including what each would require in time and expense."
+      }
     ]
   },
   "business-litigation": {
@@ -508,8 +1036,6 @@
     "question": "What will the dispute cost the business to pursue?",
     "scenario": "A supplier offers a partial refund. You believe the full loss is much larger, but proving it could require expert analysis and weeks of management time. Before rejecting the offer, consider the evidence, available remedies and whether the other side could pay a judgment.",
     "work": "Vertalis evaluates claims and defenses, forum provisions, arbitration requirements and opportunities for early resolution. For matters we accept, we define the stages of representation and revisit strategy as documents, testimony and settlement options develop. Specialized disputes and proceedings outside our admissions may require additional counsel.",
-    "faq": "What should I do if I received court papers?",
-    "answer": "Record when and how the papers arrived and seek counsel promptly. Preserve relevant emails, texts and business records, including material subject to automatic deletion. Check insurance notice requirements. A consultation request alone does not establish representation or put a lawyer in charge of a deadline.",
     "insights": [
       "business-partnership-falling-apart-texas",
       "client-wont-pay-invoice-texas"
@@ -522,6 +1048,30 @@
     "related": [
       "breach-of-contract",
       "owner-partner-disputes"
+    ],
+    "needs": [
+      {
+        "situation": "A process server delivered papers.",
+        "response": "We can review the papers and service history, identify immediate deadlines and assess the first response and any applicable insurance notice."
+      },
+      {
+        "situation": "The contract mentions arbitration.",
+        "response": "We can review the clause, forum rules and required preliminary steps and help estimate the filing costs and evidence needed to proceed."
+      },
+      {
+        "situation": "The other side offered to settle.",
+        "response": "We can compare the proposed payment and release with the cost of continuing, including collection risk and any obligations that would survive the settlement."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What should I do if I received court papers?",
+        "answer": "Record when and how the papers arrived and seek counsel promptly. Preserve relevant emails, texts and business records, including material subject to automatic deletion. Check insurance notice requirements. A consultation request alone does not establish representation or put a lawyer in charge of a deadline."
+      },
+      {
+        "question": "How can I budget for a lawsuit?",
+        "answer": "Ask for a phase-by-phase estimate. Initial filings, document review, depositions and trial preparation have different cost drivers. A useful budget identifies the decisions that could expand the work and when to revisit the estimate."
+      }
     ]
   }
 }

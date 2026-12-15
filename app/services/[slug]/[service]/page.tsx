@@ -84,19 +84,30 @@ export default async function OfferingPage({ params }: Props) {
     </nav>
     <PageHero className="service-detail-hero" eyebrow={item.practice.title} title={item.title} description={<p>{item.intro}</p>}>
       <Button href="/consultation?view=schedule">Schedule a Free Consultation</Button>
-      <a className="button-secondary" href="#review">What to consider</a>
+      <a className="button-secondary" href="#common-needs">Explore common needs</a>
     </PageHero>
+    <section className="page-content offering-needs" id="common-needs" aria-labelledby="needs-title">
+      <div>
+        <p className="section-kicker">Common needs</p>
+        <h2 id="needs-title">What brings you here?</h2>
+      </div>
+      <div>
+        {item.needs.map(({ situation, response }) => (
+          <section className="offering-need" key={situation}>
+            <h3>{situation}</h3>
+            <p>{response}</p>
+          </section>
+        ))}
+      </div>
+    </section>
+
     <div className="page-content offering-grid" id="review">
       <article>
-        <p className="section-kicker">01 / The business decision</p>
+        <p className="section-kicker">A closer look</p>
         <h2 className="services-heading">{item.question}</h2>
         <p className="services-copy">{item.scenario}</p>
-        <h2 className="section-kicker">02 / How Vertalis helps</h2>
+        <h2 className="section-kicker">How Vertalis helps</h2>
         <p className="services-copy">{item.work}</p>
-        <section className="offering-note">
-          <h2>{item.faq}</h2>
-          <p className="services-copy">{item.answer}</p>
-        </section>
       </article>
       <aside aria-label="Related resources">
         <ReadingList heading="Related Insights" links={articles} />
@@ -104,6 +115,19 @@ export default async function OfferingPage({ params }: Props) {
         <ReadingList heading="Connected services" links={related} />
       </aside>
     </div>
+    <section className="offering-questions" aria-labelledby="questions-title">
+      <div className="page-content">
+        <h2 className="section-kicker" id="questions-title">Questions about {item.title}</h2>
+        <div className="offering-answers">
+          {item.questions.map(({ question, answer }) => (
+            <section className="offering-note" key={question}>
+              <h3>{question}</h3>
+              <p className="services-copy">{answer}</p>
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
     <section className="services-invitation">
       <div className="page-content services-callout">
         <div><h2>What decision is in front of you?</h2>

@@ -7,11 +7,11 @@
 }
 .offering-grid article > h2.section-kicker { margin-top: 3rem; }
 .offering-note {
-  margin-top: 3rem;
+  margin-top: 2rem;
   border-left: 2px solid var(--accent);
   padding: .4rem 0 .4rem clamp(1rem, 3vw, 2rem);
 }
-.offering-note h2 {
+.offering-note h3 {
   font-family: var(--font-display), serif;
   font-size: clamp(2rem, 3vw, 3rem);
   line-height: 1.12;
@@ -33,3 +33,66 @@
   .offering-grid { grid-template-columns: minmax(0, 1fr); }
 }
 .offering .page-hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+.offering-needs {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(2rem, 6vw, 7rem);
+  scroll-margin-top: 5rem;
+  border-bottom: 1px solid var(--border);
+}
+.offering-needs h2 {
+  margin-top: 1.25rem;
+  max-width: 12ch;
+  font-family: var(--font-display), serif;
+  font-size: clamp(3.25rem, 5.8vw, 6rem);
+  line-height: 1;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.offering-need {
+  position: relative;
+  padding-left: 1.6rem;
+}
+.offering-need::before {
+  content: "";
+  position: absolute;
+  top: .65rem;
+  left: 0;
+  width: .5rem;
+  height: .5rem;
+  background: var(--accent-light);
+  transform: rotate(45deg);
+}
+.offering-need + .offering-need {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+.offering-need + .offering-need::before { top: 2.65rem; }
+.offering-need h3 {
+  font-size: clamp(1.35rem, 1.85vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+}
+.offering-need p {
+  margin-top: .75rem;
+  color: var(--muted);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.offering-questions {
+  border-top: 1px solid var(--border);
+  background: linear-gradient(115deg, #c060200d, transparent 60%);
+}
+.offering-answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(2rem, 5vw, 6rem);
+}
+@media (max-width: 820px) {
+  .offering-needs, .offering-answers { grid-template-columns: minmax(0, 1fr); }
+  .offering-needs h2 { max-width: none; }
+  .offering-need { padding-left: 1.2rem; }
+}
