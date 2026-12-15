@@ -1,3 +1,4 @@
+import ScrollReveals from "@/components/ScrollReveals";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import { DM_Sans, Instrument_Serif, Geist_Mono } from "next/font/google";
@@ -82,6 +83,7 @@ export default function RootLayout({
         <Header />
         {children}
         <SiteFooter />
+        <ScrollReveals />
       </body>
     </html>
   );

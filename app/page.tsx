@@ -91,7 +91,7 @@ export default function Home() {
       <CompanySpotlight />
       <section id="services" aria-labelledby="home-services-title" className={`${styles.block} ${styles.services}`}>
         <div className={styles.wrap}>
-          <h2 id="home-services-title" className={styles.kicker}>Legal services</h2>
+          <h2 data-reveal id="home-services-title" className={styles.kicker}>Legal services</h2>
           <PracticeExplorer practices={homepagePractices} />
         </div>
       </section>
@@ -100,12 +100,12 @@ export default function Home() {
         <div className={styles.wrap}>
           <p className={styles.kicker}>The Vertalis approach</p>
           <div className={styles.editorial}>
-            <h2 id="home-approach-title" className={styles.sectionTitle}>
+            <h2 data-reveal id="home-approach-title" className={styles.sectionTitle}>
               Legal judgment.
               <br />
               <em>Business perspective.</em>
             </h2>
-            <div className={styles.editorialCopy}>
+            <div data-reveal className={styles.editorialCopy}>
               <p>
                 A new investor can change who makes decisions. A customer contract can change how
                 you staff a project. Vertalis looks at the legal question in the context of the
@@ -119,7 +119,7 @@ export default function Home() {
 
           <ol className={styles.process} aria-label="Working with Vertalis">
             {engagementSteps.map((step, index) => (
-              <li key={step.title}>
+              <li data-reveal key={step.title}>
                 <span className={styles.stepNumber} aria-hidden="true">0{index + 1}</span>
                 <h3>{step.title}</h3>
                 <p>{step.description}</p>
@@ -140,7 +140,7 @@ export default function Home() {
         />
         <div className={styles.wrap}>
           <p className={styles.kicker}>Consultation</p>
-          <h2 id="home-contact-title" className={styles.sectionTitle}>
+          <h2 data-reveal id="home-contact-title" className={styles.sectionTitle}>
             What’s next for
             <br />
             your business<span>?</span>

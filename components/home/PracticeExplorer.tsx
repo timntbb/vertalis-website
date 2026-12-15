@@ -98,7 +98,7 @@ export default function PracticeExplorer({ practices }: { practices: HomePractic
   }
 
   return (
-    <div className={styles.practiceExplorer} data-enhanced={enhanced}>
+    <div data-reveal className={styles.practiceExplorer} data-enhanced={enhanced}>
       <div ref={desktopExplorer} className={styles.desktopExplorer}>
         <div className={styles.tabList} role="tablist" aria-label="Practice areas" aria-orientation="vertical">
           {practices.map((practice, index) => (

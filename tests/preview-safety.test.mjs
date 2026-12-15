@@ -28,6 +28,7 @@ function loadModule(path, environment) {
     "@/components/AnalyticsEvents": { __esModule: true, default: "AnalyticsEvents" },
     "@/components/SiteHeader": { Header: "SiteHeader" },
     "@/components/SiteFooter": { __esModule: true, default: "SiteFooter" },
+    "@/components/ScrollReveals": { __esModule: true, default: "ScrollReveals" },
     "@/lib/social-metadata": { sharedOpenGraph: {}, sharedTwitter: {} },
     "./globals.css": {},
   };
