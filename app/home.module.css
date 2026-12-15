@@ -564,7 +564,7 @@
   border-top: 1px solid #ded6cc;
   padding-block: clamp(44px, 4vw, 76px);
 }
-.reviews .sectionTitle { margin: 18px 0 32px; font-size: clamp(40px, 4vw, 70px); }
+.reviews .sectionTitle { margin: 0 0 32px; text-wrap: balance; font-size: clamp(40px, 4vw, 70px); }
 .reviews em { color: var(--home-accent); }
 .reviewGrid { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 6%; }
 .reviewGrid figure { margin: 0; border-top: 1px solid #cfc5b9; padding-block: 18px 24px; }

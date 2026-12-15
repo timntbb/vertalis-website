@@ -29,10 +29,9 @@ export default function ClientReviews() {
   return (
     <section id="reviews" aria-labelledby="reviews-title" className={`${styles.approach} ${styles.reviews}`}>
       <div className={styles.wrap}>
-        <div data-reveal>
-          <p className={styles.kicker}>Selected Google reviews</p>
-          <h2 id="reviews-title" className={styles.sectionTitle}>In their <em>own words.</em></h2>
-        </div>
+        <h2 data-reveal id="reviews-title" className={styles.sectionTitle}>
+          What others have to say about <em>Vertalis.</em>
+        </h2>
         <div className={styles.reviewGrid}>
           {reviews.map(({ name, profile, text, continuation }) => (
             <figure key={profile} data-reveal>
