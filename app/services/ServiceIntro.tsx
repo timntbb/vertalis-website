@@ -5,7 +5,7 @@ import PracticeArtwork from "@/components/PracticeArtwork";
 
 type IntroProps = {
   title: string;
-  description: string;
+  description: React.ReactNode;
   practice?: { slug: string; title: string };
 };
 

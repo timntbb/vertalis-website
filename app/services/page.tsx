@@ -70,7 +70,7 @@ export default function ServicesPage() {
         <div className="page-content">
           <ServiceIntro
             title="Business legal services"
-            description="Start with the decision in front of you. If more than one area fits, we can talk it through."
+            description={<>At Vertalis, we go beyond traditional legal counsel, working alongside founders and business owners to <em className="display-accent">build, protect, and grow</em> their companies.</>}
           />
         </div>
       </div>
