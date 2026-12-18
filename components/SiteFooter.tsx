@@ -12,6 +12,7 @@ const serviceLinks = [
 ] as const;
 
 const resourceLinks = [
+  { label: "Small Business FAQ", href: "/faq" },
   { label: "Business Insights", href: "/insights" },
   { label: "Business Law Glossary", href: "/glossary" },
 ] as const;
