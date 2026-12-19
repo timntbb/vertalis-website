@@ -45,6 +45,9 @@ export default function CanBusinessCancelContractArticle() {
         A termination-for-convenience clause permits a party to end the contract without proving that the other side breached. That right may require advance written notice, payment of an early-termination fee, completion of existing work, or reimbursement of specified costs.
       </p>
       <p className="mt-4 leading-8">
+        If you purchased a software subscription or recurring service, check the <Link href="/insights/customer-order-form-drafting">customer order form</Link> as well. You may have agreed to a minimum commitment or a separate cancellation fee when you selected the service package.
+      </p>
+      <p className="mt-4 leading-8">
         A termination-for-cause provision applies when the other party fails to perform an important obligation.
       </p>
       <p className="mt-4 leading-8">

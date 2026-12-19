@@ -33,7 +33,7 @@ export default function ExitCommercialLeaseArticle() {
         <li>Base rent and additional rent</li>
         <li>Early-termination provisions</li>
         <li>Default and cure periods</li>
-        <li>Assignment and <Link href="/glossary/sublease">sublease</Link> rights</li>
+        <li>Assignment and sublease rights</li>
         <li>Continuous-operation requirements</li>
         <li>Personal guarantees</li>
         <li>Casualty and condemnation provisions</li>
@@ -83,7 +83,7 @@ export default function ExitCommercialLeaseArticle() {
         Negotiate a Lease Surrender
       </h2>
       <p className="mt-6 leading-8">
-        When the lease contains no unilateral termination right, a negotiated surrender is often the cleanest exit.
+        When the lease contains no unilateral termination right, a negotiated <Link href="/glossary/lease-surrender">lease surrender</Link> is often the cleanest exit.
       </p>
       <p className="mt-4 leading-8">
         The landlord may agree to release the tenant in exchange for:
@@ -120,7 +120,7 @@ export default function ExitCommercialLeaseArticle() {
         A replacement occupant may reduce or eliminate the tenant’s ongoing cost.
       </p>
       <p className="mt-4 leading-8">
-        An assignment generally transfers the tenant’s leasehold interest to another party. A sublease allows another business to occupy some or all of the space while the original tenant remains in the lease relationship.
+        A <Link href="/glossary/lease-assignment">lease assignment</Link> generally transfers the tenant’s leasehold interest to another party. A <Link href="/glossary/sublease">sublease</Link> allows another business to occupy some or all of the space while the original tenant remains in the lease relationship.
       </p>
       <p className="mt-4 leading-8">
         Texas law generally requires landlord consent unless the lease provides otherwise. <a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.91.htm#:~:text=Sec.%2091.005.">Section 91.005</a> of the Texas Property Code prohibits a tenant from renting leased premises during the lease term without the landlord’s prior consent.
@@ -135,7 +135,7 @@ export default function ExitCommercialLeaseArticle() {
         If the replacement tenant stops paying, the landlord may still pursue the original tenant unless the landlord expressly releases that tenant from future obligations.
       </p>
       <p className="mt-4 leading-8">
-        Consent to an assignment is not necessarily a release.
+        Consent to an assignment is not necessarily a <Link href="/glossary/release">release</Link>.
       </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         What If the Landlord Breached the Lease?
@@ -224,6 +224,7 @@ export default function ExitCommercialLeaseArticle() {
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What can you offer the landlord?</h2>
       <p className="mt-4 leading-8">If the tenant next door wants to expand into your space, a firm move-out date may be worth more to the landlord than another month of rent. Find out when the space is needed and what condition it has to be in.</p>
       <p className="mt-4 leading-8">Bring the signed lease, amendments, guaranty, latest rent statement, notices and any proposed transfer or surrender documents to the discussion.</p>
+      <p className="mt-4 leading-8">If you are closing this location and moving into another one, take what you learned from the current lease into the next negotiation. When <Link href="/insights/what-to-review-before-signing-a-commercial-lease-in-texas">reviewing a new commercial lease</Link>, I would pay particular attention to whether you can assign the lease if you sell the business and whether your personal guarantee continues after the sale.</p>
     </article>
   );
 }

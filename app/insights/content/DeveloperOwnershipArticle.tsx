@@ -128,10 +128,10 @@ export default function DeveloperOwnershipArticle() {
         Developers often rely on preexisting libraries, reusable tools, licensed software, and open-source components. The agreement should distinguish between newly created deliverables and the developer’s preexisting technology.
       </p>
       <p className="mt-4 leading-8">
-        The developer may reasonably retain ownership of tools developed before the engagement. But the company may need a broad, permanent license to any retained technology embedded in the product so it can operate, modify, commercialize, and transfer the application without returning for additional permission.
+        Your developer may have spent years building a proprietary tool that it uses on every project. I would not necessarily expect the developer to sell you that tool for the price of building your application. I would want to make sure your company has the <Link href="/services/contracts-transactions/licensing-agreements">license rights</Link> it needs to continue operating, modifying and maintaining the application after the relationship ends.
       </p>
       <p className="mt-4 leading-8">
-        Open-source software creates another layer of risk. Different licenses impose different requirements, and some can affect how modified or combined software must be distributed. The company should require disclosure of third-party components and maintain an accurate software inventory.
+        There is nothing inherently wrong with a developer using open-source software. I would, however, want to know which components were used and what each <Link href="/glossary/open-source-license">open-source license</Link> allows your company to do with them. That becomes particularly important if you intend to distribute the software to customers or license it to another business.
       </p>
       <p className="mt-4 leading-8">
         Subcontractors must also be addressed.
@@ -173,7 +173,7 @@ export default function DeveloperOwnershipArticle() {
           ["Identify who controls hosting, backups, the domain and billing integrations.", "Whether the company can administer and recover its accounts through authorized personnel."],
           ["Match each material component to an assignment or license.", "Whether the company has the rights it needs to operate, modify and transfer the product."],
         ]} />
-      <p className="mt-4 leading-8">If you are still negotiating the development agreement, make the handoff part of the last milestone. For custom software, I would negotiate a test deployment by someone other than the original developer. Have that person build and run the application in an authorized test environment using the materials delivered to your company. If the final invoice is already due, read the payment and cure provisions before you decide to hold it. You may have agreed that the assignment takes effect only after payment in full.</p>
+      <p className="mt-4 leading-8">If you are still negotiating the development agreement, make the handoff part of the last milestone. I would spell out in the <Link href="/insights/statement-of-work-drafting">statement of work</Link> what the developer is required to deliver and how your company will verify that it received everything it paid for. For custom software, I would negotiate a test deployment by someone other than the original developer. Have that person build and run the application in an authorized test environment using the materials delivered to your company. If the final invoice is already due, read the payment and cure provisions before you decide to hold it. You may have agreed that the assignment takes effect only after payment in full.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Ownership Problems Surface During Due Diligence
       </h2>
@@ -181,7 +181,7 @@ export default function DeveloperOwnershipArticle() {
         A company can operate for years without anyone closely examining its chain of title.
       </p>
       <p className="mt-4 leading-8">
-        Then an investor or buyer asks for every developer agreement.
+        If you eventually <Link href="/services/growth-capital/business-purchases">sell your business</Link>, the buyer’s attorney may ask you to produce an assignment from a developer you hired five years ago. Finding that developer and negotiating an assignment becomes considerably more difficult when everyone involved knows you have a closing date approaching.
       </p>
       <p className="mt-4 leading-8">
         If the company cannot demonstrate how ownership moved from each creator to the business, the issue can delay financing, reduce valuation, require special indemnities, or stop a transaction entirely.
