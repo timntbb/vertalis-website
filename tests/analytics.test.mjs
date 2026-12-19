@@ -243,3 +243,20 @@ test("Article calendar and fallback keep V068 attribution", () => {
     assert.equal(params.cta_location, "attorney_card");
   }
 });
+
+test("FAQ events use approved identifiers only and respect preview suppression", () => {
+  const preview = client("/faq", { preview: true });
+  preview.api.trackFaq("faq_copy", "Q191");
+  assert.equal(preview.events.length, 0);
+  const c = client("/faq?term=private#private");
+  c.api.trackFaq("faq_search", "private");
+  c.api.trackFaq("private", "Q191");
+  c.api.trackFaq("faq_select", "Q191");
+  assert.equal(c.events.length, 2);
+  assert.equal(c.events[1][2].question_id, "Q191");
+  assert.equal(c.events[1][2].content_id, "V161");
+  assert.ok(!JSON.stringify(c.events).includes("private"));
+  const pay = client("/faq/final-pay");
+  pay.api.trackAttorneyCard();
+  assert.equal(pay.events[0][2].origin_id, "V164");
+});

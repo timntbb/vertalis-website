@@ -1,0 +1,62 @@
+import { readFileSync } from "node:fs";
+import vm from "node:vm";
+import test from "node:test";
+import assert from "node:assert/strict";
+import ts from "typescript";
+
+const read = (path) => readFileSync(new URL("../" + path, import.meta.url), "utf8");
+const questions = JSON.parse(read("app/faq/questions.json"));
+const ids = JSON.parse(read("lib/content-ids.json"));
+function load(file, env) {
+  const source = ts.transpileModule(read("app/faq/" + file + ".ts"), {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+      esModuleInterop: true,
+    },
+  }).outputText;
+  const ctx = {
+    process: { env: { VERCEL_ENV: env } },
+    exports: {},
+    require: (key) => {
+      if (key === "./questions.json") return questions;
+      assert.equal(key, "@/lib/content-ids.json");
+      return ids;
+    },
+  };
+  vm.runInNewContext(source, ctx);
+  return ctx.exports;
+}
+test("3A keeps the pilot out of public routes, recommendations and sitemap", () => {
+  for (const env of ["production", undefined, "preview"]) {
+    const { pages, published, directory } = load("registry", env);
+    assert.equal(published.length, 0);
+    assert.equal(pages.length, env === "preview" ? 3 : 0);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 9 : 0);
+    for (const page of pages) {
+      for (const [, href] of page.related) assert.ok(href in ids);
+      for (const q of page.items) {
+        assert.equal(q.status, "preview");
+        assert.ok(q.sources.every(([, url]) => url.startsWith("https://")));
+      }
+    }
+  }
+});
+test("owners can search in everyday wording or use a full question", () => {
+  const { rank } = load("search");
+  const visible = questions.filter((q) => q.status === "preview");
+  const results = (term) =>
+    visible.filter((q) => rank(term, q) > 0).sort((a, b) => rank(term, b) - rank(term, a));
+  for (const [term, id] of Object.entries({
+    "let someone go": "Q201",
+    "last paycheck": "Q201",
+    "free LLC": "Q190",
+    "registered agent": "Q191",
+    "P.O. BOX": "Q192",
+    "DBA expiration": "Q196",
+    "business nickname": "Q194",
+  }))
+    assert.equal(results(term)[0]?.id, id, term);
+  for (const q of visible) assert.equal(results(q.title)[0].id, q.id);
+  assert.equal(results("unrelatedxyz").length, 0);
+});

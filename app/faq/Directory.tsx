@@ -66,7 +66,7 @@ export default function Directory({ pages }: { pages: DirectoryData }) {
                 type="search"
                 id="faq-query"
                 value={term}
-                placeholder="Search small business questions"
+                placeholder="Search questions"
                 onChange={(e) => change(e.target.value, topic)}
               />
             </div>

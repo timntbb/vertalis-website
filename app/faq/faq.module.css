@@ -5,7 +5,7 @@
   background: #0b0b0e;
   min-height: 85vh;
 }
-.root :focus-visible {
+.root :focus-visible:not(.answer) {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
