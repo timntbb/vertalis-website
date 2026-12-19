@@ -42,6 +42,11 @@ export default function MemberLeaveLLCArticle() {
       <p className="mt-4 leading-8">
         A clean exit must address every role the departing owner holds.
       </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What happens if I send a resignation email?</h2>
+      <p className="mt-4 leading-8">You send your business partner an email on Friday afternoon informing them that you are resigning effective immediately and expect to receive payment for your 40% interest within thirty days.</p>
+      <p className="mt-4 leading-8">What exactly did you resign from?</p>
+      <p className="mt-4 leading-8">You may have resigned as an employee, officer or manager. Whether you also withdrew as a member, triggered a mandatory sale or established a right to payment requires a separate analysis of the company agreement.</p>
+      <p className="mt-4 leading-8">I would want to answer those questions before sending the email. Some agreements establish different purchase prices depending on whether a member leaves voluntarily, is terminated for cause or departs following a disability.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Texas Does Not Provide an Automatic Right to Withdraw
       </h2>
@@ -80,7 +85,7 @@ export default function MemberLeaveLLCArticle() {
         If the operating agreement grants a withdrawal right and the member validly exercises it, Texas law may provide a right to payment.
       </p>
       <p className="mt-4 leading-8">
-        Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.205.">Section 101.205</a> of the Texas Business Organizations Code, a member who validly exercises a withdrawal right granted by the operating agreement is entitled to receive the fair value of the <Link href="/glossary/membership-interest">membership interest</Link> within a reasonable time after withdrawal.
+        Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.205.">Section 101.205</a> of the Texas Business Organizations Code, a member who validly exercises a withdrawal right granted by the operating agreement is entitled to receive the fair value of the <Link href="/glossary/membership-interest">membership interest</Link> within a reasonable time after withdrawal. The statutory valuation date is the date of withdrawal. Check whether the company agreement changes that default.
       </p>
       <p className="mt-4 leading-8">
         But the starting point is still a withdrawal right created by the agreement.
@@ -151,6 +156,10 @@ export default function MemberLeaveLLCArticle() {
       <p className="mt-6 leading-8">
         Valuation is often where an agreed departure becomes a dispute.
       </p>
+      <p className="mt-4 leading-8">Assume the parties agree that the operating business is worth $1 million. The company owes $400,000 in outstanding debt, and you own 40%.</p>
+      <p className="mt-4 leading-8">If the $1 million represents enterprise value, there is no excess cash and no other adjustments apply, the resulting equity value would be $600,000. Your proportionate share would be $240,000.</p>
+      <p className="mt-4 leading-8">If the parties intended the $1 million figure to represent equity value, your proportionate share would be $400,000.</p>
+      <p className="mt-4 leading-8">That is a $160,000 disagreement over what everyone initially thought was an agreed valuation.</p>
       <p className="mt-4 leading-8">
         The departing member may value the company based on future growth. The remaining owners may focus on current earnings, company debt, customer concentration, or the cost of replacing that member.
       </p>
@@ -216,7 +225,7 @@ export default function MemberLeaveLLCArticle() {
         A transfer between the owners does not automatically <Link href="/glossary/release">release</Link> the departing member from obligations owed to a landlord, bank, or other creditor.
       </p>
       <p className="mt-4 leading-8">
-        If the member guaranteed the company’s lease, the landlord must ordinarily agree to release the guarantee. An indemnity from the company may provide protection between the parties, but it does not prevent the creditor from pursuing the guarantor.
+        If the member guaranteed the company’s lease, a <Link href="/insights/can-a-business-get-out-of-a-commercial-lease-in-texas">release from a commercial lease guarantee</Link> ordinarily requires the landlord’s agreement. An indemnity from the company may provide protection between the parties, but it does not prevent the creditor from pursuing the guarantor.
       </p>
       <p className="mt-4 leading-8">
         The owner should not surrender the asset while unknowingly keeping the liability.

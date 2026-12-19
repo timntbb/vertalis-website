@@ -14,7 +14,7 @@ const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
 });
 
 type Props = {
-  topic: "lease" | "llc" | "software" | "sow";
+  topic: "lease" | "llc" | "software" | "sow" | "partnership" | "withdrawal" | "lockout" | "removal";
   heading: string;
   description: string;
 };

@@ -68,6 +68,7 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "texas-llc-operating-agreement-checklist",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "12 Things Every Texas LLC Operating Agreement Should Address",
     excerpt: "A practical checklist of twelve Texas LLC operating agreement provisions covering ownership, management, voting, capital calls, buyouts, deadlocks, and succession.",
@@ -94,10 +95,11 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "business-partnership-falling-apart-texas",
+    updatedDate: "December 19, 2026",
     category: "Disputes",
     title: "8 Steps to Take When a Business Partnership Starts Falling Apart in Texas",
+    seoTitle: "Business Partner Problems in Texas? 8 Steps to Take",
     excerpt: "Eight steps for a Texas business owner facing a partnership breakdown, including governing documents, records, management authority, buyout options, and dispute resolution.",
-    seoTitle: "Business Partnership Falling Apart in Texas? 8 Steps",
     seoDescription: "What should you do when a business partnership falls apart in Texas? Review eight steps on documents, ownership, records, buyouts, and litigation options.",
     date: "November 6, 2026",
     readTime: "6 min read",
@@ -242,81 +244,43 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "operating-agreement-backbone-of-your-company",
+    updatedDate: "December 19, 2026",
     category: "Governance",
-    title: "The Operating Agreement: The Backbone of Your Company",
-    excerpt:
-      "Why operating agreements matter, what they should actually do, and how founders should think about governance before pressure exposes the gaps.",
-    subtitle:
-      "Structure isn’t optional. It’s what keeps companies from breaking under pressure.",
-    sections: [
-      {
-        paragraphs: [
-          "Starting a company is exciting. It’s momentum, vision, and a little bit of risk all rolled into one. Most founders are focused on building the product, finding customers, and creating traction, not thinking about deadlock provisions or indemnity clauses.",
-          "That is exactly where problems begin.",
-        ],
-        emphasis: "Legal structure isn’t a formality. It’s infrastructure.",
-        bullets: undefined,
-      },
-      {
-        paragraphs: [
-          "Most founder disputes do not come from bad people. They come from unclear agreements, and the most expensive operating agreement is often the one you did not have when things went wrong.",
-        ],
-      },
-      {
-        heading: "What Is an Operating Agreement?",
-        paragraphs: [
-          <>An <Link href="/glossary/operating-agreement">operating agreement</Link> is your company’s constitution. It defines who makes decisions, how those decisions get made, what happens when members disagree, and how the business actually operates day to day.</>,
-          "Without it, your company falls back on default state rules, rules that were not written for your business, your capital strategy, or your founder dynamics.",
-        ],
-        emphasis:
-          "Without an operating agreement, you are not fully running your company. The state is.",
-      },
-      {
-        heading: "What It Should Actually Do",
-        paragraphs: [
-          "A strong operating agreement creates clarity around how the company actually functions. At a minimum, it should define:",
-        ],
-        bullets: [
-          "who has authority to act",
-          "how ownership is structured",
-          "how profits and losses are allocated",
-          "what decisions require consent",
-          <>
-            what happens when a founder leaves, including <Link href="/insights/what-is-vesting-and-why-founders-should-implement-it-early">vesting</Link>
-          </>,
-          <>when a member may be <Link href="/insights/how-to-remove-a-member-from-a-texas-llc">removed from a Texas LLC</Link></>,
-          <>how disputes get resolved, including <Link href="/insights/50-50-founder-equity-splits-hidden-risk-startup-deadlocks">50/50 LLC deadlocks</Link></>,
-          "what happens if the company winds down",
-        ],
-      },
-      {
-        paragraphs: [
-          "This is not just paperwork. It is the governance layer that keeps momentum from turning into conflict.",
-        ],
-      },
-      {
-        heading: "How Founders Usually Handle This",
-        paragraphs: [
-          "Most founders take one of three paths.",
-          "Templates are cheap and fast, but usually too generic to hold up when pressure hits.",
-          "Automated platforms are a better starting point, but still fall short when structure actually matters.",
-          <>
-            Attorney-built governance is where structure becomes strategy, where the document is built not just to exist, but to perform, often with the kind of embedded support described in <Link href="/insights/fractional-general-counsel">What Exactly Is Fractional General Counsel?</Link>
-          </>,
-        ],
-        emphasis:
-          "Most operating agreements are written to exist. The right ones are built to perform under pressure.",
-      },
-      {
-        heading: "Build It Right the First Time",
-        paragraphs: [
-          "Great companies are not built on ideas alone. They are built on structure.",
-          "At Vertalis, we help founders build governance that matches the company they are actually trying to create, not just the company the state assumes they have.",
-          "Most founders wait until something breaks to fix this. By then, the leverage is gone.",
-          "If you’re building something real, don’t leave this to a template. Let’s structure it correctly from day one.",
-        ],
-      },
-    ],
+    title: "Do I Need an Operating Agreement for My Texas LLC?",
+    seoTitle: "Do I Need an Operating Agreement for My Texas LLC?",
+    excerpt: "You can form a Texas LLC without a written operating agreement. Consider what happens when owners disagree about pay, control or a buyout.",
+    subtitle: "",
+    readTime: "4 min read",
+    sections: [],
+    content: (
+      <article className="text-neutral-300 leading-relaxed">
+      <p className="mt-4 leading-8">You can form a Texas LLC without ever preparing a written operating agreement. The Secretary of State does not require you to submit one with your certificate of formation.</p>
+      <p className="mt-4 leading-8">What you have accomplished at that point is forming the company. You may still have quite a bit of work to do in determining how you intend to operate it.</p>
+      <p className="mt-4 leading-8">Suppose you and a friend each contribute $25,000 to start a business. You agree to split ownership equally. You plan to work in the business full time, and your friend intends to remain employed elsewhere until the company can afford to pay both of you.</p>
+      <p className="mt-4 leading-8">Six months later, the business is profitable. You would like to start paying yourself a salary. Your friend believes the two of you agreed to split everything equally.</p>
+      <p className="mt-4 leading-8">Did you agree to split the profits equally after compensating yourself for running the business, or did you agree that both of you would receive the same amount of money regardless of the work performed?</p>
+      <p className="mt-4 leading-8">Those are two considerably different financial arrangements.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What happens if we never signed an operating agreement?</h2>
+      <p className="mt-4 leading-8">Texas refers to an LLC’s <Link href="/glossary/operating-agreement">operating agreement</Link> as a company agreement. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.001.">Section 101.001</a> of the Texas Business Organizations Code, a company agreement may be written, oral or implied.</p>
+      <p className="mt-4 leading-8">When a business owner tells me the company does not have an operating agreement, I would want to know whether the owners ever discussed how the company would operate, what they agreed to and how they have conducted themselves since forming the business.</p>
+      <p className="mt-4 leading-8">There may be several years of emails, financial records, meeting minutes and communications with the company’s accountant that help establish portions of that arrangement.</p>
+      <p className="mt-4 leading-8">The difficulty is determining how much of the arrangement those records actually establish.</p>
+      <p className="mt-4 leading-8">You may have very good evidence that you agreed to divide profits equally and absolutely nothing addressing what happens when one of you decides to leave or wants to <Link href="/insights/how-to-remove-a-member-from-a-texas-llc">remove another member</Link>.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Do I need one if I own 100% of the company?</h2>
+      <p className="mt-4 leading-8">If you are the only member of your LLC, you probably do not need to spend much time negotiating voting rights with yourself.</p>
+      <p className="mt-4 leading-8">You may, however, need to establish who can operate the business if you become incapacitated, what authority you have delegated to employees and <Link href="/insights/what-happens-to-a-texas-llc-when-a-member-dies">what happens to the company when you die</Link>.</p>
+      <p className="mt-4 leading-8">Those issues become particularly important if you are the only person authorized to access the company’s accounts, approve payroll or sign customer contracts.</p>
+      <p className="mt-4 leading-8">A single-member operating agreement should be drafted around the way that particular business operates.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Can I use a template?</h2>
+      <p className="mt-4 leading-8">Certainly. There are circumstances where a relatively straightforward operating agreement may adequately address what a business owner needs.</p>
+      <p className="mt-4 leading-8">My concern with using a template is whether you understand the arrangement you are adopting.</p>
+      <p className="mt-4 leading-8">If your agreement allows either owner to initiate a mandatory buyout, have you considered what happens if your business partner exercises that right while you are in the middle of negotiating financing for an expansion?</p>
+      <p className="mt-4 leading-8">The provision may be perfectly enforceable and still create a considerable financial problem for you.</p>
+      <p className="mt-4 leading-8">Before you sign an operating agreement, work through a few situations that could realistically occur in your business. Have one owner leave, have the company run short on cash and have the owners <Link href="/insights/50-50-founder-equity-splits-hidden-risk-startup-deadlocks">disagree about whether to accept an offer</Link> to purchase the business.</p>
+      <p className="mt-4 leading-8">If you cannot determine what happens next by reading the agreement, I would address that while everyone is still getting along.</p>
+      <p className="mt-4 leading-8">I have put together a more detailed discussion of the <Link href="/insights/texas-llc-operating-agreement-checklist">12 provisions I would review in a Texas LLC operating agreement</Link>.</p>
+      </article>
+    ),
   },
   {
     slug: "intellectual-property-risks-startups",
@@ -900,13 +864,13 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "50-50-founder-equity-splits-hidden-risk-startup-deadlocks",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "50/50 LLC Deadlock in Texas: What Happens When Neither Owner Can Decide?",
     excerpt:
       "A 50/50 LLC deadlock occurs when two owners with equal voting power cannot agree on a decision requiring approval from both of them.",
     seoTitle: "50/50 Texas LLC Deadlock: What Can Owners Do? | Vertalis",
     date: "June 2026",
-    updatedDate: "2026-09-04",
     readTime: "7 min read",
     subtitle: "",
     sections: [],
@@ -927,11 +891,12 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "business-partner-taking-money-from-company-texas",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "What Can I Do If My Business Partner Is Taking Money From the Company in Texas?",
+    seoTitle: "Can My Business Partner Take Money From Our Company?",
     excerpt:
       "If your business partner is taking money from the company without authorization, you may be able to demand records, restrict future transactions, pursue repayment, seek emergency court relief, or bring claims on behalf of the company.",
-    seoTitle: "Is Your Business Partner Taking Company Money in Texas?",
     seoDescription: "Learn which records to gather, what your company agreement says about withdrawals and how Texas business owners can respond to unauthorized transfers.",
     date: "September 2026",
     readTime: "6 min read",
@@ -941,6 +906,7 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "what-happens-to-a-texas-llc-when-a-member-dies",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "What Happens to a Texas LLC When a Member Dies?",
     excerpt:
@@ -1045,8 +1011,10 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "can-my-business-partner-make-decisions-without-me",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "Can My Business Partner Make Decisions Without Me?",
+    seoTitle: "Can My Business Partner Sign Contracts Without Me in Texas?",
     excerpt:
       "Yes. A business partner may be able to make certain decisions without your approval, even if you both own the company.",
     date: "September 2026",
@@ -1057,11 +1025,12 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "how-can-a-member-leave-a-texas-llc",
+    updatedDate: "December 19, 2026",
     category: "Governance",
-    title: "How Can a Member Leave a Texas LLC—and Can They Force a Buyout?",
+    title: "How Can a Member Leave a Texas LLC, and Can They Force a Buyout?",
+    seoTitle: "How to Leave a Texas LLC and Negotiate a Buyout",
     excerpt:
       "A member of a Texas LLC cannot always resign, surrender their ownership, and require the company to pay them for it.",
-    seoTitle: "Leaving a Texas LLC: Can a Member Force a Buyout?",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",
@@ -1070,6 +1039,7 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "can-my-business-partner-force-me-out-of-a-texas-llc",
+    updatedDate: "December 19, 2026",
     category: "Governance",
     title: "Can My Business Partner Force Me Out of a Texas LLC?",
     excerpt:
@@ -1082,11 +1052,12 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "how-to-remove-a-member-from-a-texas-llc",
+    updatedDate: "December 19, 2026",
     category: "Governance",
-    title: "How to Remove a Member From a Texas LLC—Even If They Refuse to Leave",
+    title: "How to Remove a Member From a Texas LLC Even If They Refuse to Leave",
+    seoTitle: "How to Remove a Member From a Texas LLC",
     excerpt:
       "A Texas LLC cannot ordinarily remove a member simply because the other owners want them gone.",
-    seoTitle: "How to Remove a Texas LLC Member Who Refuses to Leave",
     date: "September 2026",
     readTime: "7 min read",
     subtitle: "",

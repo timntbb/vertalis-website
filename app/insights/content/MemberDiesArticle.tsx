@@ -122,18 +122,11 @@ export default function MemberDiesArticle() {
       <p className="mt-4 leading-8">
         A lump-sum buyout may be impossible for a cash-sensitive business. An installment structure may be more practical, but the estate may require interest, security, financial reporting, and remedies if the company misses payments.
       </p>
-      <p className="mt-4 leading-8">
-        When <Link href="/services/company-ownership/buy-sell-succession">drafting a buy-sell agreement</Link>, I would want to know where the money is going to come from. Agreeing that your business partner&#39;s family should receive $500,000 for their ownership interest is relatively easy. Coming up with $500,000 while trying to keep the business operating without your partner is an entirely different matter.
-      </p>
-      <p className="mt-4 leading-8">
-        Life insurance can help fund the obligation. However, the policy owner, beneficiary, coverage amount, and intended use of the proceeds should align with the buyout structure.
-      </p>
-      <p className="mt-4 leading-8">
-        Insurance does not fix unclear documents.
-      </p>
-      <p className="mt-4 leading-8">
-        It funds a plan that must already exist.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What happens if the life insurance is insufficient?</h2>
+      <p className="mt-4 leading-8">Suppose you and your business partner each own half of a company valued at $2 million. Several years ago, the company purchased a $250,000 life insurance policy on each of you for the purpose of <Link href="/services/company-ownership/buy-sell-succession">funding a mandatory buyout</Link>.</p>
+      <p className="mt-4 leading-8">Your partner dies. Assuming the agreement requires the company to purchase the deceased member’s interest for $1 million and the company receives the full $250,000 in available insurance proceeds, someone still needs to account for the remaining $750,000.</p>
+      <p className="mt-4 leading-8">If the agreement requires payment within ninety days, you may be negotiating financing while attempting to operate the business without your partner.</p>
+      <p className="mt-4 leading-8">When drafting a buy-sell agreement, check who owns the policy and who receives the proceeds. I would periodically compare the company’s current value, the purchase obligations established in the agreement and the insurance available to fund those obligations.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Single-Member LLCs Require Special Planning
       </h2>
@@ -147,7 +140,7 @@ export default function MemberDiesArticle() {
         Under Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.11.htm#:~:text=Sec.%2011.056.">§ 11.056</a>, termination of the continued membership of the last remaining member is an event requiring winding up unless the statutory continuation requirements are satisfied.
       </p>
       <p className="mt-4 leading-8">
-        Current Texas law generally permits the legal representative or successor of the last member to agree to continue the company and become a member—or designate another person to become a member—within one year after termination of the last membership, or within the period provided by the operating agreement. The agreement can also specifically provide a method for admitting a successor member.
+        Current Texas law generally permits the legal representative or successor of the last member to agree to continue the company and become a member, or designate another person to become a member, within one year after termination of the last membership, or within the period provided by the operating agreement. The agreement can also specifically provide a method for admitting a successor member.
       </p>
       <p className="mt-4 leading-8">
         That statutory window should not become the company’s succession plan.
@@ -176,9 +169,8 @@ export default function MemberDiesArticle() {
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Operational Authority Cannot Wait for Probate
       </h2>
-      <p className="mt-6 leading-8">
-        Ownership is only one part of continuity.
-      </p>
+      <p className="mt-4 leading-8">There is also a much more immediate question. Who is going to make payroll on Friday?</p>
+      <p className="mt-4 leading-8">If the deceased member was the only individual authorized to approve payroll, access the company’s banking platform or manage a critical vendor account, the company may experience an operational problem long before anyone determines the value of the membership interest.</p>
       <p className="mt-4 leading-8">
         The company should also know who can immediately access and control:
       </p>
@@ -217,7 +209,7 @@ export default function MemberDiesArticle() {
         A properly structured agreement can serve both.
       </p>
       <p className="mt-4 leading-8">
-        Without one, Texas law may keep the LLC alive—but it cannot guarantee that the business, the surviving owners, and the family will move forward without conflict.
+        Without one, Texas law may keep the LLC alive, but it cannot guarantee that the business, the surviving owners, and the family will move forward without conflict.
       </p>
     </article>
   );

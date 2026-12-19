@@ -4,7 +4,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
   return (
     <article className="text-neutral-300 leading-relaxed">
       <p className="mt-6 leading-8">
-        Yes. A business partner may be able to make certain decisions without your approval—even if you both own the company.
+        Yes. A business partner may be able to make certain decisions without your approval, even if you both own the company.
       </p>
       <p className="mt-4 leading-8">
         Whether they have that authority depends on how the LLC is managed, how <Link href="/glossary/voting-rights">voting rights</Link> are allocated, what authority has been delegated, and what the operating agreement requires for that particular decision.
@@ -42,7 +42,7 @@ export default function PartnerDecisionsWithoutMeArticle() {
         A member may own a substantial part of the company without managing daily operations. A manager may control the business without owning any of it. An officer may have authority to sign certain contracts without asking every member first.
       </p>
       <p className="mt-4 leading-8">
-        The <Link href="/insights/operating-agreement-backbone-of-your-company">operating agreement</Link> connects those roles—or separates them.
+        The <Link href="/insights/operating-agreement-backbone-of-your-company">operating agreement</Link> determines how those roles fit together.
       </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Is the LLC Member-Managed or Manager-Managed?
@@ -152,34 +152,16 @@ export default function PartnerDecisionsWithoutMeArticle() {
       <p className="mt-4 leading-8">
         A partner cannot necessarily avoid an approval requirement by labeling an extraordinary transaction “ordinary business.”
       </p>
-      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-        Can Your Partner Sign a Contract Without You?
-      </h2>
-      <p className="mt-6 leading-8">
-        Possibly.
-      </p>
-      <p className="mt-4 leading-8">
-        A governing person or officer with actual or apparent authority may act as an agent of the LLC. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.254.">Section 101.254</a> of the Texas Business Organizations Code, an authorized person’s actions in the apparent ordinary course of business can bind the company unless that person lacked actual authority and the third party knew about the limitation.
-      </p>
-      <p className="mt-4 leading-8">
-        That creates two different questions:
-      </p>
-      <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-        <li>Did your partner violate an internal restriction?</li>
-        <li>Is the LLC still bound to the third party?</li>
-      </ul>
-      <p className="mt-4 leading-8">
-        The answers may be different.
-      </p>
-      <p className="mt-4 leading-8">
-        Suppose one member signs a vendor agreement exceeding an internal spending limit. The company may still face an enforceable contract if the vendor reasonably believed the member had authority and did not know about the restriction.
-      </p>
-      <p className="mt-4 leading-8">
-        The other members may have an internal claim against the person who exceeded their authority. That does not automatically erase the company’s external obligation.
-      </p>
-      <p className="mt-4 leading-8">
-        Private limitations are most effective when the company documents, follows, and communicates them consistently.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">My partner signed a contract without my permission. Are we bound?</h2>
+      <p className="mt-4 leading-8">Suppose your operating agreement requires both members to approve any purchase exceeding $25,000.</p>
+      <p className="mt-4 leading-8">Your business partner signs a $75,000 equipment purchase agreement without discussing it with you. The equipment supplier delivers the machinery and sends the company an invoice.</p>
+      <p className="mt-4 leading-8">You call the supplier and explain that your partner did not have permission to make the purchase.</p>
+      <p className="mt-4 leading-8">The supplier’s response is fairly predictable. Your partner has been purchasing equipment on behalf of the company for the last three years, and nobody ever mentioned a $25,000 limitation.</p>
+      <p className="mt-4 leading-8">I would want to know what authority your partner held, what the supplier knew about that authority and whether purchasing this particular equipment appeared to be part of the company’s ordinary business.</p>
+      <p className="mt-4 leading-8">Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.254.">Section 101.254</a> of the Texas Business Organizations Code, an LLC agent covered by that section who appears to be conducting the company’s ordinary business generally binds the company unless the agent lacked actual authority and the other party knew it. An act outside the apparent ordinary course requires authorization under the statute.</p>
+      <p className="mt-4 leading-8">You may have a legitimate complaint against your business partner and still have a $75,000 obligation to the supplier.</p>
+      <p className="mt-4 leading-8">Your bank may allow either owner to initiate a wire transfer. Your operating agreement may require both owners to approve the underlying expenditure.</p>
+      <p className="mt-4 leading-8">If you intend to require two approvals to prevent <Link href="/insights/business-partner-taking-money-from-company-texas">unauthorized withdrawals from company accounts</Link>, determine whether the bank’s actual procedures reflect that arrangement.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Can Your Partner Act Without Holding a Meeting?
       </h2>

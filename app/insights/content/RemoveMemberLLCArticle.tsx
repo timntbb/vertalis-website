@@ -1,3 +1,5 @@
+import InsightTable from "./InsightTable";
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function RemoveMemberLLCArticle() {
@@ -46,7 +48,7 @@ export default function RemoveMemberLLCArticle() {
         <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.107.">Section 101.107</a> of the Texas Business Organizations Code provides that a member of a Texas LLC may not withdraw or be expelled from the company.
       </p>
       <p className="mt-4 leading-8">
-        But that is a default rule—not necessarily the final rule.
+        That is the statutory starting point.
       </p>
       <p className="mt-4 leading-8">
         Texas LLC law gives owners significant freedom to establish different rules in their Operating Agreement. The agreement can create circumstances under which a member may withdraw, be expelled, or be required to sell their interest.
@@ -87,27 +89,53 @@ export default function RemoveMemberLLCArticle() {
       <p className="mt-4 leading-8">
         Without those mechanics, a removal provision can create a second dispute instead of resolving the first.
       </p>
-      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-        A Vote Alone May Not Be Enough
-      </h2>
-      <p className="mt-6 leading-8">
-        This issue was illustrated in a recent Dallas Court of Appeals decision involving an LLC whose majority owner attempted to remove another member by vote.
-      </p>
-      <p className="mt-4 leading-8">
-        The court emphasized that Texas law distinguishes a membership interest from management rights. It also explained that an LLC may modify the default restriction on expulsion through its Operating Agreement—but the agreement must actually provide the authority being exercised.
-      </p>
-      <p className="mt-4 leading-8">
-        In that case, the agreement addressed voluntary withdrawal and the removal of managers. It did not clearly authorize the involuntary expulsion of a member for failure to perform. The court rejected the idea that the member’s ownership could simply be treated as eliminated because the other owner voted to remove him.
-      </p>
-      <p className="mt-4 leading-8">
-        The lesson is practical:
-      </p>
-      <p className="mt-4 leading-8">
-        Authority to remove a manager is not automatically authority to confiscate that manager’s ownership.
-      </p>
-      <p className="mt-4 leading-8">
-        Calling a meeting, recording a vote, changing the locks, or issuing a new ownership schedule does not cure the absence of contractual authority.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Can I remove a member if we never signed an operating agreement?</h2>
+      <p className="mt-4 leading-8">Possibly, but I would start by determining whether you actually have a company agreement.</p>
+      <p className="mt-4 leading-8">Texas law recognizes written, oral and implied company agreements under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.001.">Section 101.001</a>. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.052.">Section 101.052</a>(g), a member may also be bound by an existing company agreement even if that member never signed it.</p>
+      <p className="mt-4 leading-8">Suppose three individuals form a Texas LLC. An attorney prepares a thirty-page operating agreement and emails it to all three members. Nobody signs it.</p>
+      <p className="mt-4 leading-8">For the next four years, the members divide profits according to the percentages identified in the agreement, make the capital contributions contemplated by the agreement and conduct annual meetings using the procedures outlined in the agreement.</p>
+      <p className="mt-4 leading-8">One member then stops working in the business. The remaining two members pull up the original document and discover a provision allowing them to purchase a member’s interest if that member fails to perform certain responsibilities.</p>
+      <p className="mt-4 leading-8">Can they enforce it?</p>
+      <p className="mt-4 leading-8">I would want to see considerably more than the unsigned document, starting with the <Link href="/insights/are-oral-email-and-text-agreements-enforceable-in-texas">emails and communications between the members</Link>.</p>
+      <InsightTable label="Evidence" rows={[
+        [
+                "Evidence",
+                "What it may help establish"
+        ],
+        [
+                "Emails circulating the agreement",
+                "Whether the document was proposed, accepted or still being negotiated"
+        ],
+        [
+                "Earlier drafts and revisions",
+                "Which provisions remained disputed"
+        ],
+        [
+                "Meeting minutes and written consents",
+                "Whether the owners previously relied on the agreement"
+        ],
+        [
+                "Distributions and financial records",
+                "Whether the parties followed particular economic arrangements"
+        ],
+        [
+                "Communications concerning removal",
+                "Whether the parties discussed or accepted the specific removal mechanism"
+        ],
+        [
+                "Signature and effective-date provisions",
+                "Whether execution was intended as a condition of effectiveness"
+        ]
+]} />
+      <p className="mt-4 leading-8">The fact that all three members agreed to divide profits in a particular manner may be persuasive evidence of that arrangement. I would be considerably more cautious about concluding that the same conduct establishes an agreement allowing two members to forcibly purchase the third member’s interest.</p>
+      <p className="mt-4 leading-8">I would also want to know whether anyone objected to the removal provision, whether the parties conditioned the agreement’s effectiveness on execution and whether a different agreement was already in place.</p>
+      <p className="mt-4 leading-8">There is a considerable difference between establishing that the members reached an agreement concerning certain aspects of the business and establishing that a particular thirty-page document governs their entire relationship.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">A Vote Alone May Not Be Enough</h2>
+      <p className="mt-4 leading-8">In <a href="https://law.justia.com/cases/texas/fifth-court-of-appeals/2026/05-25-01351-cv.html"><em>Inman v. Loe</em></a>, the Dallas Court of Appeals considered a dispute involving an LLC member who had been excluded from company operations and was subsequently the subject of a formal vote attempting to remove him from the company.</p>
+      <p className="mt-4 leading-8">The company agreement addressed voluntary withdrawal and the removal of individuals from management positions. It did not provide the involuntary member expulsion procedure the other owner attempted to exercise.</p>
+      <p className="mt-4 leading-8">In determining when the claims accrued, the court distinguished the earlier exclusion from management from the later attempt to deprive Inman of his ownership interest. The court reversed the trial court’s judgment and remanded the case for further proceedings.</p>
+      <p className="mt-4 leading-8">If your operating agreement authorizes you to remove a manager, read the provision carefully before assuming it also allows you to acquire that person’s ownership interest.</p>
+      <AttorneyConsultation topic="removal" heading="Trying to remove a member from your LLC?" description="Talk with Tim about your company’s ownership structure, any agreements between the members and the circumstances that led you to consider removal." />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         What If the Agreement Does Not Permit Removal?
       </h2>
@@ -148,7 +176,7 @@ export default function RemoveMemberLLCArticle() {
         A member’s misconduct may support claims for breach of the Operating Agreement, misuse of company assets, fraud, or other violations depending on the documents and facts.
       </p>
       <p className="mt-4 leading-8">
-        The appropriate remedy may be damages, an injunction, an accounting, or enforcement of a contractual obligation—not automatic forfeiture of ownership.
+        The appropriate remedy may be damages, an injunction, an accounting, or enforcement of a contractual obligation. Forfeiture of ownership does not automatically follow.
       </p>
       <p className="mt-4 leading-8">
         That difference matters.
@@ -256,7 +284,7 @@ export default function RemoveMemberLLCArticle() {
         But when none of those paths exists, the other members cannot safely manufacture an expulsion process after the relationship has already broken down.
       </p>
       <p className="mt-4 leading-8">
-        Ownership is a legal right—not an internal job title.
+        Ownership can survive a change in job title.
       </p>
       <p className="mt-4 leading-8">
         The time to design the exit is before anyone needs to use it.

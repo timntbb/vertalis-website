@@ -1,3 +1,5 @@
+import InsightTable from "./InsightTable";
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function PartnerTakingMoneyArticle() {
@@ -45,6 +47,37 @@ export default function PartnerTakingMoneyArticle() {
       <p className="mt-4 leading-8">
         Bank permissions determine what a person can physically do. The operating agreement and <Link href="/insights/can-my-business-partner-make-decisions-without-me">company approvals</Link> help determine what that person is legally permitted to do.
       </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Where did the money come from?</h2>
+      <p className="mt-4 leading-8">Suppose you discover that your business partner transferred $30,000 from the company’s operating account into a personal account.</p>
+      <p className="mt-4 leading-8">I would want to know where that $30,000 came from.</p>
+      <p className="mt-4 leading-8">If the company had $200,000 in accumulated profits and the owners regularly took distributions, the analysis may be considerably different than if the company drew $30,000 on a line of credit that morning to purchase equipment.</p>
+      <p className="mt-4 leading-8">That distinction becomes particularly important if you <Link href="/insights/personal-guarantee-for-a-business-loan">personally guaranteed the line of credit</Link>.</p>
+      <InsightTable label="Transaction" rows={[
+        [
+                "Transaction",
+                "What I would want to review"
+        ],
+        [
+                "Owner distribution",
+                "Distribution provisions, prior distributions and available company funds"
+        ],
+        [
+                "Salary or bonus",
+                "Compensation arrangements and required approvals"
+        ],
+        [
+                "Expense reimbursement",
+                "Receipts, business purpose and reimbursement history"
+        ],
+        [
+                "Repayment of a member loan",
+                "Loan documents, accounting entries and repayment terms"
+        ],
+        [
+                "Transfer of borrowed funds",
+                "Loan restrictions, authorization, intended use and personal guarantees"
+        ]
+]} />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Preserve the Financial Evidence
       </h2>
@@ -81,6 +114,7 @@ export default function PartnerTakingMoneyArticle() {
       <p className="mt-4 leading-8">
         A pattern of disguised payments is a different problem.
       </p>
+      <AttorneyConsultation topic="withdrawal" heading="Concerned about a withdrawal from your company’s account?" description="Talk with Tim about the transaction, your access to company records and whether upcoming financial obligations require prompt attention." />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Texas LLC Members May Have Inspection Rights
       </h2>
@@ -133,7 +167,7 @@ export default function PartnerTakingMoneyArticle() {
         If a partner takes money belonging to the LLC, the primary injury is often suffered by the company.
       </p>
       <p className="mt-4 leading-8">
-        That matters because a member cannot always recover personally for an injury belonging to the entity. The claim may need to be brought derivatively—that is, by a member acting on behalf of the LLC.
+        That matters because a member cannot always recover personally for an injury belonging to the entity. The claim may need to be brought derivatively, that is, by a member acting on behalf of the LLC.
       </p>
       <p className="mt-4 leading-8">
         Texas provides procedures for derivative proceedings involving LLCs in <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.451.">Sections 101.451 through 101.463</a> of the Business Organizations Code. Those provisions address matters including standing, demands, control of the litigation, and closely held LLCs.
@@ -157,7 +191,7 @@ export default function PartnerTakingMoneyArticle() {
         But the labels should not be assumed.
       </p>
       <p className="mt-4 leading-8">
-        The Supreme Court of Texas has explained that LLC members do not owe formal fiduciary duties to one another merely because they are co-members. Whether a duty exists may depend on the person’s role, the operating agreement, the relationship between the parties, and whether the claim is being asserted for the company. See Bertucci v. Watkins.
+        In <a href="https://www.txcourts.gov/media/1460161/230329.pdf"><em>Bertucci v. Watkins</em></a>, 709 S.W.3d 534 (Tex. 2025), the Supreme Court of Texas explained that LLC members do not owe formal fiduciary duties to one another merely because they are co-members. Whether a duty exists may depend on the person’s role, the operating agreement, the relationship between the parties, and whether the claim is being asserted for the company. See Bertucci v. Watkins.
       </p>
       <p className="mt-4 leading-8">
         That distinction is important.
@@ -189,6 +223,10 @@ export default function PartnerTakingMoneyArticle() {
       <p className="mt-4 leading-8">
         It is a last-stage remedy when the company’s structure has materially broken down.
       </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What if the money is returned?</h2>
+      <p className="mt-4 leading-8">Returning the money may resolve the most immediate concern. It may also leave several outstanding issues.</p>
+      <p className="mt-4 leading-8">Did the company incur interest on borrowed funds? Did a vendor cancel an order because the company could not make a payment? Does the same person still have unrestricted authority to initiate another transfer?</p>
+      <p className="mt-4 leading-8">If the owners intend to continue operating together, I would address those issues as part of the resolution.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Separate the Business Problem From the Personal Conflict
       </h2>

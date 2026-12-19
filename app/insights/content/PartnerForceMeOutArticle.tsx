@@ -1,3 +1,4 @@
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function PartnerForceMeOutArticle() {
@@ -64,6 +65,13 @@ export default function PartnerForceMeOutArticle() {
       <p className="mt-4 leading-8">
         Legally, you may still be an owner.
       </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">I have been locked out of everything. Do I still own the company?</h2>
+      <p className="mt-4 leading-8">You arrive at work on Monday morning and your key no longer opens the door. Your company email has been disabled, the bank has removed your online access and your business partner has informed the employees that you are no longer associated with the company.</p>
+      <p className="mt-4 leading-8">You may still own 50% of it.</p>
+      <p className="mt-4 leading-8">I would want to determine who authorized each of those actions, what positions you held and whether anyone actually exercised a contractual right to purchase or otherwise terminate your membership interest.</p>
+      <p className="mt-4 leading-8">I would also want to know when each action occurred. Being excluded from management and being deprived of an ownership interest may involve different legal injuries and different deadlines.</p>
+      <p className="mt-4 leading-8">In <a href="https://law.justia.com/cases/texas/fifth-court-of-appeals/2026/05-25-01351-cv.html"><em>Inman v. Loe</em></a>, the Dallas Court of Appeals distinguished an owner’s exclusion from management in 2009 from a formal vote attempting to take away his ownership in 2010. That distinction affected when the limitations period began. The court reversed the trial court’s judgment and sent the case back for further proceedings.</p>
+      <AttorneyConsultation topic="lockout" heading="Has your business partner locked you out?" description="Talk with Tim about your ownership interest, the actions your business partner has taken and any notices or proposed buyout agreements you have received." />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Texas Does Not Automatically Permit Expulsion
       </h2>
@@ -92,7 +100,7 @@ export default function PartnerForceMeOutArticle() {
         A partner does not need to formally expel you to make continued ownership painful.
       </p>
       <p className="mt-4 leading-8">
-        A squeeze-out—or freeze-out—occurs when controlling owners use their authority to isolate or financially pressure another member.
+        A squeeze-out, sometimes called a freeze-out, occurs when controlling owners use their authority to isolate or financially pressure another member.
       </p>
       <p className="mt-4 leading-8">
         Common tactics include:
@@ -152,7 +160,7 @@ export default function PartnerForceMeOutArticle() {
         That does not mean you must accept.
       </p>
       <p className="mt-4 leading-8">
-        A sale becomes mandatory only if an enforceable provision or other legal mechanism requires it. Otherwise, the offer is still a proposal—even if it arrives with a short deadline and aggressive language.
+        A sale becomes mandatory only if an enforceable provision or other legal mechanism requires it. Otherwise, the offer is still a proposal, even if it arrives with a short deadline and aggressive language.
       </p>
       <p className="mt-4 leading-8">
         Before accepting, examine:
@@ -198,15 +206,7 @@ export default function PartnerForceMeOutArticle() {
       <p className="mt-6 leading-8">
         Do not assume that a meeting notice, resolution, tax document, or public filing conclusively ended your ownership.
       </p>
-      <p className="mt-4 leading-8">
-        In Inman v. Loe, an LLC owner voted to remove another individual as both a member and director. The operating agreement addressed management removal and voluntary withdrawal, but it did not clearly authorize the involuntary expulsion attempted in the case.
-      </p>
-      <p className="mt-4 leading-8">
-        The court emphasized the distinction between management and ownership.
-      </p>
-      <p className="mt-4 leading-8">
-        A resolution cannot create a power that the operating agreement does not provide.
-      </p>
+      <p className="mt-4 leading-8">If you discovered <Link href="/insights/business-partner-taking-money-from-company-texas">unexplained transfers from company accounts</Link> before losing access, make a separate record of the transaction dates and the amounts involved.</p>
       <p className="mt-4 leading-8">
         If an attempted removal has occurred, preserve the operating agreement, amendments, tax records, meeting notices, written consents, financial statements, and communications surrounding the decision.
       </p>
