@@ -251,6 +251,9 @@ export default function PartnerDecisionsWithoutMeArticle() {
       <p className="mt-4 leading-8">
         Stopping the transaction and allocating responsibility are different problems.
       </p>
+      <p className="mt-4 leading-8">
+        One of the first questions I would ask a business owner dealing with a <Link href="/services/disputes-litigation/owner-partner-disputes">dispute between LLC members</Link> is whether they want to stop a particular decision or whether they are questioning their ability to continue doing business with their partner. Those are two very different conversations.
+      </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Authority Should Be Designed, Not Assumed
       </h2>
