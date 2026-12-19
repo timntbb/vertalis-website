@@ -8,7 +8,7 @@ declare global {
 }
 
 type Mode = "schedule" | "message";
-const places = ["attorney_card", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
+const places = ["attorney_card", "navigation", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
 type Place = typeof places[number];
 type Context = { landing_id: string; origin_id: string; cta_location: Place; at: number };
 const paths = new Map<string, string>(Object.entries(contentIds));
