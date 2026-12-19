@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { trackAttorneyCard } from "@/lib/analytics";
 import styles from "./LeaseConsultation.module.css";
@@ -40,7 +40,7 @@ export default function LeaseConsultation() {
         <div className={styles.panel}>
           <div className={styles.links}>
             <strong>Choose a time with Tim</strong>
-            <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab ↗</a>
+            <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
           <p>Please omit confidential details. Booking does not create an attorney-client relationship.</p>
           {activated && <Calendar name="" email="" namespace="lease-consultation" />}

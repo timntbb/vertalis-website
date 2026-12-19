@@ -5,6 +5,8 @@ import { useEffect, useState } from "react";
 import { trackBooking, trackEvent } from "@/lib/analytics";
 
 export default function BookingCalendar({ name, email, namespace = "legal-consultation" }: { name: string; email: string; namespace?: string }) {
+  const inlineLease = namespace === "lease-consultation";
+  const theme = inlineLease ? "dark" : "light";
   const [ready, setReady] = useState(false);
   const [slow, setSlow] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
@@ -46,7 +48,7 @@ export default function BookingCalendar({ name, email, namespace = "legal-consul
           cal("off", { action: "bookingSuccessfulV2", callback: onBooking });
         };
         cal("ui", {
-          theme: "light",
+          theme,
           cssVarsPerTheme: { light: { "cal-brand": "#9C4313" }, dark: { "cal-brand": "#B65E2E" } },
           hideEventTypeDetails: true,
           layout: "month_view",
@@ -61,7 +63,7 @@ export default function BookingCalendar({ name, email, namespace = "legal-consul
       window.clearTimeout(timer);
       unsubscribe?.();
     };
-  }, [namespace]);
+  }, [namespace, theme]);
 
   if (unavailable) {
     return <div role="status" className="calendar-status">The embedded calendar is unavailable. {namespace === "legal-consultation" ? "Please use the direct calendar link above, email Tim, or switch to “Send a message.”" : "Please use the direct calendar link above or send a message."}</div>;
@@ -73,8 +75,8 @@ export default function BookingCalendar({ name, email, namespace = "legal-consul
       <div className="calendar-frame relative overflow-hidden bg-white" data-loading={!ready} aria-label="Consultation booking calendar">
         {!ready && !slow && <p role="status" className="pointer-events-none absolute inset-x-4 top-10 text-center text-base text-neutral-700">Loading available times…</p>}
         <Cal namespace={namespace} calLink="vertalislc/legal-consultation"
-          style={{ width: "100%", height: "760px", overflow: "auto" }}
-          config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme: "light", ...(name ? { name } : {}), ...(email ? { email } : {}) }} />
+          style={{ width: "100%", ...(inlineLease ? { height: "auto" } : { height: "760px", overflow: "auto" }) }}
+          config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme, ...(name ? { name } : {}), ...(email ? { email } : {}) }} />
       </div>
     </div>
   );
