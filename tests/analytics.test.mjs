@@ -165,3 +165,40 @@ test("actual embed callbacks handle slow, ready, error and cleanup without netwo
   assert.equal(listeners.size,0);
   assert.deepEqual(c.events.map(e=>e[1]),["calendar_slow","calendar_ready","calendar_error","booking_confirmed"]);
 });
+
+test("article disclosure mounts the calendar only after opening, then keeps it available", () => {
+  const c = client();
+  let activated = false;
+  const jsx = (type,props) => ({type,props});
+  const imports = {
+    "react/jsx-runtime": { jsx,jsxs:jsx },
+    "react": { useState: () => [activated, value=>{activated=value;}] },
+    "next/image": "image", "next/link": "link", "lucide-react": { ChevronDown:"icon" },
+    "next/dynamic": () => "calendar",
+    "@/lib/analytics": c.api, "./LeaseConsultation.module.css": {},
+  };
+  const ctx = { exports:{}, require:k=>imports[k], window:{matchMedia:()=>({matches:true})} };
+  vm.runInNewContext(compile("app/insights/content/LeaseConsultation.tsx"),ctx);
+  function nodes(n) {
+    if (Array.isArray(n)) return n.flatMap(nodes);
+    return n?.props ? [n,...nodes(n.props.children)] : [];
+  }
+  const render = () => nodes(ctx.exports.default());
+  const toggle = open => render().find(n=>n.type==="details").props.onToggle({
+    currentTarget:{open,scrollIntoView: opt=>assert.equal(opt.behavior,"instant")},
+  });
+  assert.ok(!render().some(n=>n.type==="calendar"));
+  toggle(true);
+  assert.equal(render().find(n=>n.type==="calendar").props.namespace,"lease-consultation");
+  toggle(false);
+  assert.ok(render().some(n=>n.type==="calendar"));
+  toggle(true);
+  c.api.trackBooking({uid:"private",status:"ACCEPTED"});
+  assert.deepEqual(c.events.map(e=>e[1]),["consultation_click","consultation_click","booking_confirmed"]);
+  for (const [,,params] of c.events) {
+    assert.equal(params.origin_id,"V068");
+    assert.equal(params.cta_location,"attorney_card");
+  }
+  assert.ok(render().some(n=>n.props.href===external));
+  assert.ok(render().some(n=>n.props.href==="/about/tim-nichols"));
+});

@@ -1,3 +1,4 @@
+import LeaseConsultation from "./LeaseConsultation";
 import Link from "next/link";
 export default function ExitCommercialLeaseArticle() {
   return (
@@ -206,6 +207,7 @@ export default function ExitCommercialLeaseArticle() {
       <p className="mt-4 leading-8">
         Otherwise, the owner may close the business and remain personally connected to years of future rent.
       </p>
+      <LeaseConsultation />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Calculate the Exit Before Choosing It
       </h2>

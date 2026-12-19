@@ -1,0 +1,69 @@
+.card {
+  --pad: clamp(1.2rem, 3vw, 2rem);
+  scroll-margin-top: 7rem;
+  margin-block: 2.5rem;
+  padding: var(--pad);
+  border: 1px solid #49413a;
+  border-top: 2px solid #b85a1e;
+  border-radius: 5px;
+  background:
+    linear-gradient(100deg, #17181b 12%, #151619ef 52%, #10111485),
+    url("/design/structure.webp") right top / auto 21rem no-repeat, #111216;
+  color: #f5f2ef;
+  min-width: 0;
+}
+.card .bio {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.bio img { width: 4.5rem; height: 4.5rem; border-radius: 50%; border: 1px solid #ffffff38; }
+.bio strong { display: block; font-size: 1.4rem; letter-spacing: -.03em; }
+.bio:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.bio span span { font-size: .94rem; color: #e88d47; }
+.card h3 {
+  margin: 1.3rem 0 .55rem;
+  font-size: clamp(1.32rem, 2vw, 1.6rem);
+  font-weight: 500;
+  letter-spacing: -.03em;
+  line-height: 1.25;
+}
+.card p { max-width: 53ch; color: #d2cdc6; font-size: 1rem; line-height: 1.6; margin: 0 0 1.45rem; }
+.card details { scroll-margin-top: 7rem; }
+.card summary { cursor: pointer; list-style: none; max-width: 100%; }
+.card summary::-webkit-details-marker { display: none; }
+.card summary svg { flex-shrink: 0; }
+.card details[open] svg { transform: rotate(180deg); }
+.hide, .card details[open] .show { display: none; }
+.card details[open] .hide { display: inline; }
+.panel {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #ffffff26;
+  font-size: .9rem;
+  line-height: 1.65;
+}
+.links { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem; }
+.links strong { font-size: 1.05rem; }
+.panel p { margin: .65rem 0 1rem; font-size: .86rem; max-width: none; }
+.panel :global(.calendar-frame) { border-radius: 5px; color-scheme: light; }
+.panel :global(.calendar-status) { margin-bottom: 1rem; }
+.message { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; }
+.card :focus-visible { outline: 2px solid #ffb683; outline-offset: 5px; }
+@media (max-width: 640px) {
+  .card { margin-inline: -.6rem; }
+  .bio img { width: 3.625rem; height: 3.625rem; }
+  .bio strong { font-size: 1.2rem; }
+  .bio span span { font-size: .82rem; }
+  .card summary { width: 100%; gap: .55rem; padding-inline: .6rem; }
+  .card p { font-size: .94rem; }
+  .panel p { font-size: .84rem; }
+  .panel :global(.calendar-frame) { margin-inline: calc(.4rem - var(--pad)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card details[open] .panel { animation: enterCalendar .23s ease-out; }
+  @keyframes enterCalendar { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+}

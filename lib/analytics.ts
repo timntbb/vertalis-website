@@ -8,7 +8,7 @@ declare global {
 }
 
 type Mode = "schedule" | "message";
-const places = ["navigation", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
+const places = ["attorney_card", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
 type Place = typeof places[number];
 type Context = { landing_id: string; origin_id: string; cta_location: Place; at: number };
 const paths = new Map<string, string>(Object.entries(contentIds));
@@ -105,7 +105,14 @@ export function trackEvent(name: keyof typeof actions, mode?: Mode) {
   }
 }
 
+export function trackAttorneyCard() {
+  if (!enabled) return;
+  remember({ ...current(), origin_id: page(), cta_location: "attorney_card", at: Date.now() });
+  trackEvent("consultation_click", "schedule");
+}
+
 function placement(link: Element): Place {
+  if (link.closest("#lease-consultation")) return "attorney_card";
   if (link.closest("footer")) return "footer";
   if (link.closest(".insight-reading-rail")) return "reading_rail";
   if (link.closest("article")) return "article";
