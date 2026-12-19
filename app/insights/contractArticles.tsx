@@ -17,6 +17,7 @@ const linkTargets: Record<string, string> = {
   "Master Services Agreement Drafting": "/insights/master-services-agreement-drafting",
   "3 Contracts Before Your First Customer": "/insights/three-contracts-before-your-first-customer",
   "Contact Vertalis": "/consultation",
+  "review the master services agreement and statement of work together": "/services/contracts-transactions/master-services-agreements",
 };
 function linked(text: string): ReactNode {
   return text.split(/(\{\{[^}]+\}\})/g).map((part, index) => {
@@ -158,7 +159,8 @@ export const contractArticles: InsightPost[] = [
         "For example, a website development SOW may require completion of an initial design, customer approval, development of the website, testing, and final delivery.",
         "The agreement may also establish how long the customer has to review a deliverable, how deficiencies must be communicated, and what corrective work is required before acceptance.",
         "Clearly defined acceptance procedures can reduce uncertainty concerning whether contractual performance requirements have been satisfied.",
-        "Where appropriate, payment obligations may also be tied to particular milestones or acceptance events. These arrangements should be coordinated with the MSA and any applicable {{Customer Order Form Drafting}} to avoid inconsistent payment or termination provisions."
+        "Where appropriate, payment obligations may also be tied to particular milestones or acceptance events. These arrangements should be coordinated with the MSA and any applicable {{Customer Order Form Drafting}} to avoid inconsistent payment or termination provisions.",
+        "This is one reason I would {{review the master services agreement and statement of work together}}. Your SOW may say that payment is due upon completion while your MSA gives the customer thirty days to determine whether the work is acceptable."
       ]},
       {heading: "Building a Clearer Project Framework", paragraphs: [
         "A Statement of Work provides businesses with an opportunity to define project expectations before services begin. By identifying deliverables, responsibilities, timelines, and procedures for managing changes, an SOW can help establish a more predictable working relationship.",

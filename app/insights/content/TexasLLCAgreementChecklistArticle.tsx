@@ -21,6 +21,9 @@ export default function TexasLLCAgreementChecklistArticle() {
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">4. Voting Rights and Major Decisions</h2>
         <p className="mt-5 leading-8">Not every company decision should require unanimous approval. At the same time, not every decision should be left to one managing member. A well-structured agreement distinguishes routine operational decisions from significant actions such as admitting members, taking on substantial debt, selling major assets, or changing the company&#39;s ownership structure. It should specify approval thresholds, notice requirements, and any quorum or meeting procedures.</p>
+        <p className="mt-4 leading-8">
+          When <Link href="/services/company-ownership/operating-agreements">drafting or updating an LLC operating agreement</Link>, I would want to know which decisions you are comfortable letting your business partner make without picking up the phone and calling you first.
+        </p>
         <p className="mt-8 text-sm leading-7 text-neutral-300">
           Further reading: <Link href="/insights/can-my-business-partner-make-decisions-without-me" className="font-medium text-[#d37a43] underline decoration-[#d37a43]/40 underline-offset-4">Can My Business Partner Make Decisions Without Me?</Link>
         </p>

@@ -109,6 +109,9 @@ export default function ExitCommercialLeaseArticle() {
       <p className="mt-4 leading-8">
         Without a written surrender and release, the parties may later disagree about whether the landlord accepted the termination or merely took possession to protect and relet the property.
       </p>
+      <p className="mt-4 leading-8">
+        If you need <Link href="/services/disputes-litigation/commercial-lease-disputes">help negotiating a commercial lease exit</Link>, the first question I would want answered is what obligations you will still have after you hand over the keys.
+      </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Assign or Sublease the Space
       </h2>
