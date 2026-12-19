@@ -6,24 +6,32 @@ import Link from "next/link";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { trackAttorneyCard } from "@/lib/analytics";
-import styles from "./LeaseConsultation.module.css";
+import styles from "./AttorneyConsultation.module.css";
 
 const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
   ssr: false,
   loading: () => <div role="status">Loading available times…</div>,
 });
 
-export default function LeaseConsultation() {
+type Props = {
+  topic: "lease" | "llc" | "software" | "sow";
+  heading: string;
+  description: string;
+};
+
+export default function AttorneyConsultation({ topic, heading, description }: Props) {
+  const id = topic + "-consultation";
+  const label = topic + "-question";
   const [activated, setActivated] = useState(false);
 
   return (
-    <aside id="lease-consultation" aria-labelledby="lease-question" data-markdown="omit" className={styles.card}>
+    <aside data-attorney-card="" id={id} aria-labelledby={label} data-markdown="omit" className={styles.card}>
       <Link href="/about/tim-nichols" className={styles.bio}>
         <Image src="/about/tim-nichols/tim-headshot.jpg" alt="" width={72} height={72} />
         <span><strong>Tim Nichols</strong><span>Texas Business Attorney</span></span>
       </Link>
-      <h3 id="lease-question">Does the release cover you personally?</h3>
-      <p>Talk with Tim about what to ask the landlord before you agree to move out.</p>
+      <h3 id={label}>{heading}</h3>
+      <p>{description}</p>
       <details onToggle={event => {
         const panel = event.currentTarget;
         if (!panel.open) return;
@@ -43,7 +51,7 @@ export default function LeaseConsultation() {
             <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
           <p>Please omit confidential details. Booking does not create an attorney-client relationship.</p>
-          {activated && <Calendar name="" email="" namespace="lease-consultation" />}
+          {activated && <Calendar name="" email="" namespace={id} />}
           <Link className={styles.message} href="/consultation?view=message">Send a message instead</Link>
         </div>
       </details>

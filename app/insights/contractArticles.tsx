@@ -1,10 +1,11 @@
+import AttorneyConsultation from "./content/AttorneyConsultation";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { InsightPost } from "./data";
 
 // These articles use the existing Insights page metadata, Article JSON-LD and layout.
 // Markdown-style internal link markers in the editorial copy become real Next.js links.
-type Section = { heading: string; paragraphs?: string[]; bullets?: string[] };
+type Section = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: ReactNode };
 const linkTargets: Record<string, string> = {
   "Master Services Agreement (MSA)": "/glossary/master-services-agreement",
   "Statement of Work (SOW)": "/glossary/statement-of-work",
@@ -29,6 +30,7 @@ function body(sections: Section[]) {
       <h2>{section.heading}</h2>
       {section.paragraphs?.map((p, i) => <p key={i}>{linked(p)}</p>)}
       {section.bullets ? <ul>{section.bullets.map((b, i) => <li key={i}>{linked(b)}</li>)}</ul> : null}
+      {section.after}
     </section>)}
     <p>Vertalis Legal Counsel, PLLC assists businesses with drafting, reviewing, and updating commercial agreements. <Link href="/consultation">Contact Vertalis</Link> to discuss your company&#39;s contracting needs.</p>
   </article>;
@@ -142,7 +144,7 @@ export const contractArticles: InsightPost[] = [
         "Fees and Payment: Project pricing, payment milestones, expenses, and applicable billing arrangements.",
         "Change Procedures: How modifications to the scope, deliverables, or project timeline must be requested and approved."
       ]},
-      {heading: "Managing Scope Creep and Project Changes", paragraphs: [
+      {heading: "Managing Scope Creep and Project Changes", after: <AttorneyConsultation topic="sow" heading="Are you getting paid for the extra work?" description="Talk with Tim about structuring your contracts so that changes in project scope, pricing and deadlines are addressed before the additional work begins." />, paragraphs: [
         "The level of detail should reflect the complexity of the services being performed. A relatively straightforward consulting engagement may require only a brief SOW, while a complex software development project may benefit from detailed technical specifications and milestone schedules.",
         "One of the primary benefits of a clearly drafted SOW is its ability to help businesses manage scope creep, which occurs when requested work gradually expands beyond the originally agreed services.",
         "For example, a company engaged to develop a five-page website may receive additional requests for e-commerce functionality, customer portals, or third-party software integrations.",

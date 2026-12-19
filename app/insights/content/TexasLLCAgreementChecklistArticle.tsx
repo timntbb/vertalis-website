@@ -1,3 +1,4 @@
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function TexasLLCAgreementChecklistArticle() {
@@ -36,6 +37,7 @@ export default function TexasLLCAgreementChecklistArticle() {
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">7. Future Capital Calls and Additional Funding</h2>
         <p className="mt-5 leading-8">What happens when the company needs another $100,000 and one member refuses to contribute? The agreement should explain whether additional contributions may be required, who can authorize a capital call, and what consequences follow if a member does not participate. Possible structures may involve member loans, agreed dilution mechanisms, or other negotiated consequences. Those outcomes should not be assumed. They must be supported by the governing documents and applicable law. When capital becomes necessary, unclear funding obligations can turn a temporary cash problem into a permanent ownership dispute.</p>
       </section>
+      <AttorneyConsultation topic="llc" heading="What happens if your business partner won&apos;t put in more money?" description="Talk with Tim about how your operating agreement can address additional funding, ownership percentages and disagreements between members." />
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">8. Transfers of Ownership and Admission of New Members</h2>
         <p className="mt-5 leading-8">A member&#39;s ability to transfer economic rights is not necessarily equivalent to transferring full membership and management rights. The agreement should address permitted transfers, required approvals, rights of first refusal, transfers to family members or trusts, and the process for admitting new members. Without these provisions, an owner may discover that selling an interest is far more complicated than anticipated. The company should know who may become an owner before an attempted transfer occurs.</p>

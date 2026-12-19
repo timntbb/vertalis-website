@@ -1,3 +1,4 @@
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function DeveloperOwnershipArticle() {
@@ -112,6 +113,7 @@ export default function DeveloperOwnershipArticle() {
       <p className="mt-4 leading-8">
         Owning the copyright does not help much if the business cannot access, deploy, or maintain the software.
       </p>
+      <AttorneyConsultation topic="software" heading="Could you replace your developer tomorrow?" description="Talk with Tim about who owns your software, who controls your source code and what your company needs if the development relationship ends." />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Preexisting Code, Open-Source Software, and Subcontractors
       </h2>

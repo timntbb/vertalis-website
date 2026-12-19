@@ -175,15 +175,15 @@ test("article disclosure mounts the calendar only after opening, then keeps it a
     "react": { useState: () => [activated, value=>{activated=value;}] },
     "next/image": "image", "next/link": "link", "lucide-react": { ChevronDown:"icon" },
     "next/dynamic": () => "calendar",
-    "@/lib/analytics": c.api, "./LeaseConsultation.module.css": {},
+    "@/lib/analytics": c.api, "./AttorneyConsultation.module.css": {},
   };
   const ctx = { exports:{}, require:k=>imports[k], window:{matchMedia:()=>({matches:true})} };
-  vm.runInNewContext(compile("app/insights/content/LeaseConsultation.tsx"),ctx);
+  vm.runInNewContext(compile("app/insights/content/AttorneyConsultation.tsx"),ctx);
   function nodes(n) {
     if (Array.isArray(n)) return n.flatMap(nodes);
     return n?.props ? [n,...nodes(n.props.children)] : [];
   }
-  const render = () => nodes(ctx.exports.default());
+  const render = () => nodes(ctx.exports.default({topic:"lease", heading:"Question", description:"Description"}));
   const toggle = open => render().find(n=>n.type==="details").props.onToggle({
     currentTarget:{open,scrollIntoView: opt=>assert.equal(opt.behavior,"instant")},
   });
@@ -201,4 +201,45 @@ test("article disclosure mounts the calendar only after opening, then keeps it a
   }
   assert.ok(render().some(n=>n.props.href===external));
   assert.ok(render().some(n=>n.props.href==="/about/tim-nichols"));
+});
+
+test("Article calendar and fallback keep V043 attribution", () => {
+  const c = client("/insights/texas-llc-operating-agreement-checklist");
+  c.api.trackAttorneyCard();
+  c.click(external, "[data-attorney-card]");
+  assert.deepEqual(c.events.map(e => e[1]), ["consultation_click", "calendar_external"]);
+  for (const [,,params] of c.events) {
+    assert.equal(params.origin_id, "V043");
+    assert.equal(params.cta_location, "attorney_card");
+  }
+});
+test("Article calendar and fallback keep V064 attribution", () => {
+  const c = client("/insights/you-paid-a-developer-to-build-your-app");
+  c.api.trackAttorneyCard();
+  c.click(external, "[data-attorney-card]");
+  assert.deepEqual(c.events.map(e => e[1]), ["consultation_click", "calendar_external"]);
+  for (const [,,params] of c.events) {
+    assert.equal(params.origin_id, "V064");
+    assert.equal(params.cta_location, "attorney_card");
+  }
+});
+test("Article calendar and fallback keep V047 attribution", () => {
+  const c = client("/insights/statement-of-work-drafting");
+  c.api.trackAttorneyCard();
+  c.click(external, "[data-attorney-card]");
+  assert.deepEqual(c.events.map(e => e[1]), ["consultation_click", "calendar_external"]);
+  for (const [,,params] of c.events) {
+    assert.equal(params.origin_id, "V047");
+    assert.equal(params.cta_location, "attorney_card");
+  }
+});
+test("Article calendar and fallback keep V068 attribution", () => {
+  const c = client("/insights/can-a-business-get-out-of-a-commercial-lease-in-texas");
+  c.api.trackAttorneyCard();
+  c.click(external, "[data-attorney-card]");
+  assert.deepEqual(c.events.map(e => e[1]), ["consultation_click", "calendar_external"]);
+  for (const [,,params] of c.events) {
+    assert.equal(params.origin_id, "V068");
+    assert.equal(params.cta_location, "attorney_card");
+  }
 });
