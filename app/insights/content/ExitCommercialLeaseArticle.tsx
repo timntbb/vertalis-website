@@ -1,3 +1,4 @@
+import InsightTable from "./InsightTable";
 import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 export default function ExitCommercialLeaseArticle() {
@@ -163,7 +164,7 @@ export default function ExitCommercialLeaseArticle() {
         Texas law recognizes concepts such as constructive eviction, but those claims are fact-specific and generally require serious interference with the tenant’s use of the property. The tenant’s conduct and timing can also matter.
       </p>
       <p className="mt-4 leading-8">
-        Declaring the lease terminated without sufficient grounds may place the tenant—not the landlord—in breach.
+        Declaring the lease terminated without sufficient grounds may place the tenant in breach.
       </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         What Happens If the Business Simply Moves Out?
@@ -204,57 +205,25 @@ export default function ExitCommercialLeaseArticle() {
       <p className="mt-4 leading-8">
         Ending the LLC’s liability does not necessarily release the guarantor. Assigning the lease may not release the guarantor either.
       </p>
-      <p className="mt-4 leading-8">
-        The surrender or assignment agreement should expressly address the guarantee and identify whether the landlord is releasing it.
-      </p>
-      <p className="mt-4 leading-8">
-        Otherwise, the owner may close the business and remain personally connected to years of future rent.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Who did the landlord agree to release?</h2>
+      <p className="mt-4 leading-8">If your LLC signed the lease and you signed a personal guaranty, I would want to see where the landlord agreed to release you by name and which obligations the release covers.</p>
+      <p className="mt-4 leading-8">In <a href="https://law.justia.com/cases/texas/fifth-court-of-appeals/2023/05-21-01150-cv.html">Page v. 3838 Oak Lawn Ave (TX) Owner, LLC</a>, the Dallas court of appeals concluded that the guarantors had failed to raise their release defense in time. The court went on to explain why the settlement would not have helped them anyway. The landlord had reserved claims against others, and the settlement did not mention the guarantors or their guaranty.</p>
+      <p className="mt-4 leading-8">I would ask the landlord to expressly release both the company and the guarantor in the same surrender agreement. If the landlord wants to reserve a claim for unpaid rent, repairs or year-end charges, identify each exception and who remains responsible for it.</p>
       <AttorneyConsultation topic="lease" heading="Does the release cover you personally?" description="Talk with Tim about what to ask the landlord before you agree to move out." />
-      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-        Calculate the Exit Before Choosing It
-      </h2>
-      <p className="mt-6 leading-8">
-        A business should compare the likely cost of each available option:
-      </p>
-      <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-        <li>Remaining rent and additional charges</li>
-        <li>Early-termination fees</li>
-        <li>Assignment or sublease costs</li>
-        <li>Restoration expenses</li>
-        <li>Reletting commissions</li>
-        <li>The security deposit</li>
-        <li>Personal-guarantee exposure</li>
-        <li>Litigation and collection costs</li>
-        <li>The value of staying operational during negotiations</li>
-      </ul>
-      <p className="mt-4 leading-8">
-        The cheapest legal argument is not always the best commercial solution.
-      </p>
-      <p className="mt-4 leading-8">
-        A negotiated payment may cost less than abandoning the space and disputing damages for the next two years. A sublease may preserve value but keep the original tenant exposed. Remaining in place may be expensive but still less damaging than a default.
-      </p>
-      <p className="mt-4 leading-8">
-        The exit should be evaluated as a transaction.
-      </p>
-      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-        Plan the Exit Before Returning the Keys
-      </h2>
-      <p className="mt-6 leading-8">
-        A business can sometimes get out of a Texas commercial lease.
-      </p>
-      <p className="mt-4 leading-8">
-        It may exercise a contractual termination right, negotiate a surrender, transfer the lease, or rely on a legally sufficient landlord default. What it generally cannot do is treat moving out as the end of the obligation.
-      </p>
-      <p className="mt-4 leading-8">
-        The critical documents are the lease, amendments, guarantee, notices, and any proposed surrender or assignment agreement.
-      </p>
-      <p className="mt-4 leading-8">
-        A commercial lease creates a long-term allocation of risk.
-      </p>
-      <p className="mt-4 leading-8">
-        Getting out requires more than leaving the space. It requires a structure that ends the liability.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What would it cost to get out of the lease?</h2>
+      <p className="mt-4 leading-8">Assume you have three years left on a lease. Base rent is $5,000 a month and the additional charges run another $1,000. If those amounts stay the same, you have $216,000 in scheduled payments left.</p>
+      <InsightTable label="What would it cost to get out of the lease?" rows={[
+          ["Option", "Illustrative cost", "What remains open"],
+          ["Stay for 36 months", "$216,000 at $6,000 per month", "You retain the use of the space."],
+          ["Negotiate a surrender", "$36,000 for a release of the tenant and guarantor", "Check for exclusions and the treatment of the deposit."],
+          ["Assign the lease", "$15,000 upfront in assumed transfer costs", "No release assumed. What if the new tenant defaults?"],
+          ["Sublease for $4,500 a month", "$54,000 shortfall over 36 months", "Assumes immediate occupancy and every payment collected."],
+        ]} />
+      <p className="mt-4 leading-8">The $15,000 assignment looks like the cheapest way out. Now suppose the landlord will release both you and the company for $36,000 but wants your guaranty to stay in place if you assign the lease. Is it worth another $21,000 to know that a missed payment two years from now will be somebody else’s problem?</p>
+      <p className="mt-4 leading-8">These figures assume any required consents are in place. They compare cash payments and leave out other expenses, including any restoration work, commissions and adjustments to the security deposit. They do not calculate damages for abandoning the lease.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What can you offer the landlord?</h2>
+      <p className="mt-4 leading-8">If the tenant next door wants to expand into your space, a firm move-out date may be worth more to the landlord than another month of rent. Find out when the space is needed and what condition it has to be in.</p>
+      <p className="mt-4 leading-8">Bring the signed lease, amendments, guaranty, latest rent statement, notices and any proposed transfer or surrender documents to the discussion.</p>
     </article>
   );
 }

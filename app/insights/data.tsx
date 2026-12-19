@@ -966,11 +966,12 @@ export const insightPosts: InsightPost[] = [
   {
     slug: "you-paid-a-developer-to-build-your-app",
     category: "Intellectual Property",
-    title: "You Paid a Developer to Build Your App—but Does Your Company Own It?",
+    title: "You Paid a Developer to Build Your App, but Does Your Company Own It?",
     excerpt:
       "Paying a developer to build an application does not necessarily mean your company owns the resulting code.",
     seoTitle: "You Paid a Developer. Does Your Company Own the App?",
     date: "September 2026",
+    updatedDate: "December 19, 2026",
     readTime: "6 min read",
     subtitle: "",
     sections: [],
@@ -1020,6 +1021,7 @@ export const insightPosts: InsightPost[] = [
     excerpt:
       "A Texas business may be able to exit a commercial lease, but closing the location or returning the keys does not automatically end the lease.",
     date: "September 2026",
+    updatedDate: "December 19, 2026",
     readTime: "6 min read",
     subtitle: "",
     sections: [],

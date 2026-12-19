@@ -1,3 +1,4 @@
+import InsightTable from "./InsightTable";
 import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
@@ -8,7 +9,7 @@ export default function DeveloperOwnershipArticle() {
         Paying a developer to build an application does not necessarily mean your company owns the resulting code.
       </p>
       <p className="mt-4 leading-8">
-        If the developer is an independent contractor, ownership depends heavily on the written agreement between the parties. Without an effective <Link href="/glossary/ip-assignment">intellectual property assignment</Link>, the developer may retain ownership of important parts of the product—even after receiving full payment.
+        If the developer is an independent contractor, ownership depends heavily on the written agreement between the parties. Without an effective <Link href="/glossary/ip-assignment">intellectual property assignment</Link>, the developer may retain ownership of important parts of the product even after receiving full payment.
       </p>
       <p className="mt-4 leading-8">
         That distinction can remain invisible while the relationship is working.
@@ -20,13 +21,13 @@ export default function DeveloperOwnershipArticle() {
         Paying for Development Is Not the Same as Buying the Copyright
       </h2>
       <p className="mt-6 leading-8">
-        A development invoice ordinarily proves that the company paid for services. It does not, by itself, establish that the developer transferred every intellectual property right created while performing those services.
+        A development invoice tells you what the developer billed. A payment record may establish that your company paid it. To determine what rights changed hands, I would want to see the agreement and any assignment the developer signed.
       </p>
       <p className="mt-4 leading-8">
         Under federal <Link href="/glossary/copyright">copyright</Link> law, ownership generally begins with the author of the work. For qualifying work created by an employee within the scope of employment, the employer is generally considered the author. Independent contractors are treated differently.
       </p>
       <p className="mt-4 leading-8">
-        A transfer of copyright ownership generally must be documented in a writing signed by the copyright owner. That requirement appears in <a href="https://www.copyright.gov/title17/92chap2.html#204">17 U.S.C. § 204</a>.
+        A transfer of copyright ownership generally must be documented in a writing signed by the copyright owner or the owner’s authorized agent. That requirement appears in <a href="https://www.copyright.gov/title17/92chap2.html#204">17 U.S.C. § 204</a>.
       </p>
       <p className="mt-4 leading-8">
         Without that written transfer, the company may have paid for a functioning product while failing to acquire the underlying ownership rights.
@@ -161,12 +162,18 @@ export default function DeveloperOwnershipArticle() {
       <p className="mt-4 leading-8">
         This becomes more difficult after a payment dispute, termination, or breakdown in the relationship. Once leverage changes, a developer may demand additional compensation before signing an assignment or transferring control.
       </p>
-      <p className="mt-4 leading-8">
-        The best time to establish ownership is before development begins.
-      </p>
-      <p className="mt-4 leading-8">
-        The second-best time is before conflict appears.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Could another developer put out a release on Monday?</h2>
+      <p className="mt-4 leading-8">Suppose you paid $75,000 to have an application built. Customers are using it, the subscription payments are coming in and you can log in as an administrator. Then the developer stops returning your calls.</p>
+      <p className="mt-4 leading-8">You hire someone else to fix a billing problem. The first thing the new developer asks for is the version of the code currently running in production. You send over a ZIP file the original developer delivered six months ago. Three updates have gone out since then.</p>
+      <p className="mt-4 leading-8">Your administrator account lets you issue a refund. It does very little for the person you just hired to correct the problem that caused the refund.</p>
+      <InsightTable label="Could another developer put out a release on Monday?" rows={[
+          ["Ask your team to demonstrate", "What you are checking"],
+          ["Locate the deployed version in the company’s repository.", "Whether you have the current source, its history and access to the relevant dependencies."],
+          ["Build that version in a separate test environment.", "Whether a replacement team can use the documentation and tools without the original developer’s personal accounts."],
+          ["Identify who controls hosting, backups, the domain and billing integrations.", "Whether the company can administer and recover its accounts through authorized personnel."],
+          ["Match each material component to an assignment or license.", "Whether the company has the rights it needs to operate, modify and transfer the product."],
+        ]} />
+      <p className="mt-4 leading-8">If you are still negotiating the development agreement, make the handoff part of the last milestone. For custom software, I would negotiate a test deployment by someone other than the original developer. Have that person build and run the application in an authorized test environment using the materials delivered to your company. If the final invoice is already due, read the payment and cure provisions before you decide to hold it. You may have agreed that the assignment takes effect only after payment in full.</p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Ownership Problems Surface During Due Diligence
       </h2>
@@ -179,21 +186,8 @@ export default function DeveloperOwnershipArticle() {
       <p className="mt-4 leading-8">
         If the company cannot demonstrate how ownership moved from each creator to the business, the issue can delay financing, reduce valuation, require special indemnities, or stop a transaction entirely.
       </p>
-      <p className="mt-4 leading-8">
-        Investors are not merely purchasing access to a product. They are investing in a company that must be able to prove it owns—or has sufficiently broad rights to use—its core assets.
-      </p>
-      <p className="mt-4 leading-8">
-        If software is central to the business, intellectual property ownership should not be treated as boilerplate.
-      </p>
-      <p className="mt-4 leading-8">
-        It is part of the company’s foundation.
-      </p>
-      <p className="mt-4 leading-8">
-        The product may work perfectly.
-      </p>
-      <p className="mt-4 leading-8">
-        But if the ownership structure does not, the company may have built its most valuable asset on rights it cannot fully control.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What would you show a buyer?</h2>
+      <p className="mt-4 leading-8">A buyer asks for the agreement covering the developer who wrote the billing module. You produce your contract with the agency. The agency tells you it subcontracted that part of the project. Now you need to trace the rights from the person who wrote the module through the agency to your company, or identify the license that permits the use the buyer has in mind.</p>
     </article>
   );
 }
