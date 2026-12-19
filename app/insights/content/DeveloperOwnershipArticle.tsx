@@ -85,6 +85,9 @@ export default function DeveloperOwnershipArticle() {
       <p className="mt-4 leading-8">
         Generic language copied from an unrelated consulting agreement may leave gaps.
       </p>
+      <p className="mt-4 leading-8">
+        A <Link href="/services/people-operations/confidentiality-ip-assignment">review of your software IP assignment</Link> should account for what your developer actually built, what they brought into the project and what your company needs to continue operating the product.
+      </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Ownership and Control Are Different Problems
       </h2>
