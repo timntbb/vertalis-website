@@ -1,3 +1,4 @@
+import { published } from "./faq/registry";
 import { practices } from "./services/data";
 import { offerings } from "./services/offerings";
 import type { MetadataRoute } from "next";
@@ -21,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...offerings.map(({ href }) => ({ url: siteUrl + href })),
     { url: `${siteUrl}/insights` },
     { url: `${siteUrl}/glossary` },
+    ...(published.length ? [{ url: siteUrl + "/faq" }, ...published.map(p => ({ url: siteUrl + p.path, ...(p.updated ? { lastModified: p.updated } : {}) }))] : []),
     { url: `${siteUrl}/terms-of-use` },
   ];
 

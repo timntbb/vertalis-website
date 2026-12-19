@@ -159,5 +159,9 @@
   "/glossary/vetcert": "V157",
   "/glossary/voting-rights": "V158",
   "/glossary/work-made-for-hire": "V159",
-  "/glossary/worker-misclassification": "V160"
+  "/glossary/worker-misclassification": "V160",
+  "/faq": "V161",
+  "/faq/formation-cost": "V162",
+  "/faq/assumed-name": "V163",
+  "/faq/final-pay": "V164"
 }

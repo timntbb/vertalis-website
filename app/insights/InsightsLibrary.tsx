@@ -89,6 +89,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
         <nav aria-label="Business law resources" className="insights-resource-nav">
           <Link href="/insights" aria-current="page">Articles &amp; guides <span>{posts.length}</span></Link>
           <Link href="/glossary">Business law glossary <span>{glossaryTermCount} terms</span><ArrowUpRight aria-hidden="true" /></Link>
+          {process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" && <Link href="/faq">Business FAQ <ArrowUpRight aria-hidden="true" /></Link>}
         </nav>
       </PageHero>
 

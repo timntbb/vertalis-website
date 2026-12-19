@@ -105,6 +105,21 @@ export function trackEvent(name: keyof typeof actions, mode?: Mode) {
   }
 }
 
+// The directory never passes the search string or a fragment to analytics.
+const faqActions = ["faq_search", "faq_no_results", "faq_topic", "faq_select", "faq_copy", "faq_insight", "faq_service"] as const;
+export function trackFaq(name: typeof faqActions[number], id?: string) {
+  if (!enabled || !faqActions.includes(name) || typeof window === "undefined") return;
+  try {
+    window.gtag?.("event", name, {
+      tracking_version: "v2", content_id: page(), landing_id: current().landing_id,
+      ...(id && /^Q[0-9]{3,6}$/.test(id) ? { question_id: id } : {}),
+      page_location: window.location.origin + (paths.has(window.location.pathname) ? window.location.pathname : "/"),
+    });
+  } catch {
+    // Navigation always takes priority.
+  }
+}
+
 export function trackAttorneyCard() {
   if (!enabled) return;
   remember({ ...current(), origin_id: page(), cta_location: "attorney_card", at: Date.now() });
@@ -133,6 +148,10 @@ export function trackLink(event: MouseEvent) {
   if (url.origin === "https://cal.com" && url.pathname === "/vertalislc/legal-consultation") {
     trackEvent("calendar_external", "schedule");
     return;
+  }
+  if (window.location.pathname.startsWith("/faq") && link.closest("main") && url.origin === window.location.origin) {
+    if (url.pathname.startsWith("/insights/")) trackFaq("faq_insight");
+    if (url.pathname.startsWith("/services/")) trackFaq("faq_service");
   }
   if (url.origin !== window.location.origin || url.pathname !== "/consultation") return;
   const prior = current();

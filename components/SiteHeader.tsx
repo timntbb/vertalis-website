@@ -30,6 +30,7 @@ const about = [
 const resources = [
   ["Articles & practical guides", "/insights"],
   ["Business law glossary", "/glossary"],
+  ...(process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" ? [["Small business FAQ", "/faq"] as const] : []),
 ] as const;
 
 type Disclosure = "services" | "about" | "resources";
@@ -122,7 +123,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
 
   function desktopDisclosure(id: Disclosure, label: string, items: NavigationItems, href?: string): ReactNode {
     const expanded = desktopOpen === id;
-    const selected = href ? active(href) || (id === "resources" && active("/glossary")) : active("/about");
+    const selected = href ? active(href) || (id === "resources" && (active("/glossary") || active("/faq"))) : active("/about");
     return (
       <div className={styles.group} data-current={selected} data-open={expanded}
         onBlur={event => {
@@ -218,6 +219,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
             </div>
             <Link href="/insights" onClick={closeNavigation} data-current={active("/insights")} className={`${styles.menuLink} text-neutral-300`}>Insights & guides</Link>
             <Link href="/glossary" onClick={closeNavigation} data-current={active("/glossary")} className={`${styles.menuLink} text-neutral-300`}>Business law glossary</Link>
+            {process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" && <Link href="/faq" onClick={closeNavigation} data-current={active("/faq")} className={`${styles.menuLink} text-neutral-300`}>Small business FAQ</Link>}
             <Link href={contactHref} onClick={closeNavigation} data-current={active("/consultation")} className={`${styles.menuLink} text-neutral-300`}>Contact</Link>
           </nav>
           <Link href={bookingHref} onClick={closeNavigation} className={`${styles.cta} mt-4 w-full`}>Schedule a free consultation</Link>
