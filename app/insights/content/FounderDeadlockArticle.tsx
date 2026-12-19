@@ -1,3 +1,4 @@
+import InsightTable from "./InsightTable";
 import Link from "next/link";
 
 export default function FounderDeadlockArticle() {
@@ -132,7 +133,7 @@ export default function FounderDeadlockArticle() {
         Mediation does not guarantee a decision. The mediator helps the owners negotiate but does not ordinarily choose who wins.
       </p>
       <p className="mt-4 leading-8">
-        It is a process for finding agreement—not a substitute for one.
+        It is a process for helping the owners reach an agreement.
       </p>
       <h3 className="mt-8 text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
         A Neutral Tie-Breaker
@@ -161,24 +162,12 @@ export default function FounderDeadlockArticle() {
       <p className="mt-4 leading-8">
         Clear boundaries matter. If both owners believe the same decision falls within their area, the delegation becomes the next dispute.
       </p>
-      <h3 className="mt-8 text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
-        A Buy-Sell Process
-      </h3>
-      <p className="mt-6 leading-8">
-        A buy-sell provision allows one owner to trigger a process through which one member buys the other’s interest.
-      </p>
-      <p className="mt-4 leading-8">
-        One version permits the initiating owner to name a price. The other owner must then choose whether to sell at that price or buy the initiating owner’s interest on the same terms.
-      </p>
-      <p className="mt-4 leading-8">
-        That structure encourages a realistic price because the person setting it does not know whether they will become the buyer or seller.
-      </p>
-      <p className="mt-4 leading-8">
-        But equal mechanics do not always produce equal outcomes.
-      </p>
-      <p className="mt-4 leading-8">
-        If one owner has significantly better access to capital, the process may favor that person. Financing, payment terms, valuation information, and personal guarantees must be considered when the provision is drafted.
-      </p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Would you be comfortable receiving the same offer?</h2>
+      <p className="mt-4 leading-8">One approach to resolving a deadlock is to allow either owner to establish a price at which the other owner must elect to purchase or sell.</p>
+      <p className="mt-4 leading-8">Suppose you offer to purchase your partner’s 50% interest for $400,000. Under the agreement, your partner can accept the offer or purchase your interest for the same $400,000.</p>
+      <p className="mt-4 leading-8">On paper, both parties have the same opportunity.</p>
+      <p className="mt-4 leading-8">Now assume your partner has $2 million in available cash and you would need sixty days to arrange financing. The agreement gives you fifteen days to close.</p>
+      <p className="mt-4 leading-8">How comfortable are you with that provision now?</p>
       <h3 className="mt-8 text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
         A Sale or Winding-Up Trigger
       </h3>
@@ -194,6 +183,32 @@ export default function FounderDeadlockArticle() {
       <p className="mt-4 leading-8">
         It should be used intentionally.
       </p>
+      <InsightTable label="Deadlock mechanism" rows={[
+        [
+                "Deadlock mechanism",
+                "Potential disadvantage"
+        ],
+        [
+                "Mediation",
+                "Either owner may ultimately refuse to settle"
+        ],
+        [
+                "Independent tie-breaker",
+                "An outside party may decide a significant business issue"
+        ],
+        [
+                "Mandatory appraisal",
+                "Valuation costs and disagreements over methodology"
+        ],
+        [
+                "Buy-sell election",
+                "The better-funded owner may have a substantial advantage"
+        ],
+        [
+                "Sale of the company",
+                "Both owners may lose a business they wanted to retain"
+        ]
+]} />
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Can One Owner Force the Other Out?
       </h2>
@@ -204,7 +219,7 @@ export default function FounderDeadlockArticle() {
         As discussed in <Link href="/insights/how-to-remove-a-member-from-a-texas-llc" className="font-medium text-neutral-200 underline decoration-[#d37a43]/45 underline-offset-4 transition-colors hover:text-[#d37a43]">How to Remove a Member From a Texas LLC</Link>, a forced sale or expulsion generally requires support in the operating agreement or another valid transaction.
       </p>
       <p className="mt-4 leading-8">
-        The owners can negotiate a buyout after the dispute begins. That is often the most practical solution.
+        The owners can <Link href="/insights/how-can-a-member-leave-a-texas-llc">negotiate a buyout</Link> after the dispute begins. That is often the most practical solution.
       </p>
       <p className="mt-4 leading-8">
         But neither person should assume that frustration creates a buyout right the documents never established.
@@ -228,26 +243,14 @@ export default function FounderDeadlockArticle() {
         It threatens the existence of the company itself. Litigation also adds expense and uncertainty while the business is already struggling to act.
       </p>
       <p className="mt-4 leading-8">
-        Judicial winding up is a last-resort exit—not a replacement for a missing deadlock provision.
+        Judicial winding up is a last resort for an unresolved deadlock.
       </p>
       <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
         Equality Needs an Exit Mechanism
       </h2>
-      <p className="mt-6 leading-8">
-        Giving one owner 51% can prevent certain ties, but it also gives that person permanent voting control. That may create a different problem rather than solve the first one.
-      </p>
-      <p className="mt-4 leading-8">
-        The better structure may be equal economics with clearly allocated operational authority, limited reserved matters, and a defined deadlock process.
-      </p>
-      <p className="mt-4 leading-8">
-        A 50/50 ownership structure can work.
-      </p>
-      <p className="mt-4 leading-8">
-        But equality without an exit mechanism is mutual veto power.
-      </p>
-      <p className="mt-4 leading-8">
-        The time to decide what happens when the owners disagree is while they still agree.
-      </p>
+      <p className="mt-4 leading-8">Giving one owner 51% may prevent certain ties if voting power follows ownership and a simple majority is enough for the decision at hand.</p>
+      <p className="mt-4 leading-8">If you are negotiating a 50/50 operating agreement, I would spend as much time discussing how you intend to resolve a disagreement as you spend negotiating the ownership percentage.</p>
+      <p className="mt-4 leading-8">Giving both owners an equal vote is relatively easy. Determining what happens when they exercise those votes differently requires considerably more thought.</p>
     </article>
   );
 }

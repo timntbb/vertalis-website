@@ -13,6 +13,9 @@ export default function TexasLLCAgreementChecklistArticle() {
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">2. Initial Capital Contributions</h2>
         <p className="mt-5 leading-8">Members may contribute cash, property, intellectual property, or services, depending on the agreed structure. The operating agreement should identify what each member is contributing, when the contribution is required, and whether any obligation remains outstanding. It should distinguish capital contributions from loans to the company. A member who contributes $100,000 and a member who contributes services may both receive ownership, but their respective rights and obligations should be clearly established.</p>
+      <p className="mt-4 leading-8">Suppose you contribute $50,000 when the company is formed. Your business partner agrees to contribute another $50,000 when the company signs a lease. You sign the lease, pay the security deposit and begin ordering equipment. Your partner then decides he is no longer comfortable putting that much money into the business.</p>
+      <p className="mt-4 leading-8">Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.151.">Section 101.151</a> of the Texas Business Organizations Code, a promise to make a capital contribution must be in writing and signed by the person making the promise to be enforceable.</p>
+      <p className="mt-4 leading-8">I would want that commitment documented before the company starts spending money in reliance on it.</p>
       </section>
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">3. Management Authority and Company Control</h2>
@@ -24,9 +27,9 @@ export default function TexasLLCAgreementChecklistArticle() {
         <p className="mt-4 leading-8">
           When <Link href="/services/company-ownership/operating-agreements">drafting or updating an LLC operating agreement</Link>, I would want to know which decisions you are comfortable letting your business partner make without picking up the phone and calling you first.
         </p>
-        <p className="mt-8 text-sm leading-7 text-neutral-300">
-          Further reading: <Link href="/insights/can-my-business-partner-make-decisions-without-me" className="font-medium text-[#d37a43] underline decoration-[#d37a43]/40 underline-offset-4">Can My Business Partner Make Decisions Without Me?</Link>
-        </p>
+      <p className="mt-4 leading-8">Consider a company with three members. You own 80% of the company, and the other two members each own 10%.</p>
+      <p className="mt-4 leading-8">If your intention is to control the company’s decisions, make sure the voting provisions accomplish that objective. Under the Texas statutory default in <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.354.">Section 101.354</a>, each member generally receives an equal vote at a meeting of the members.</p>
+      <p className="mt-4 leading-8">Depending on the decision and the applicable approval requirements, the two individuals who collectively own 20% of the company may be able to <Link href="/insights/can-my-business-partner-make-decisions-without-me">outvote you</Link>.</p>
       </section>
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">5. Profits, Losses, and Distributions</h2>
@@ -52,8 +55,11 @@ export default function TexasLLCAgreementChecklistArticle() {
       <section className="mt-11">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">10. Member Withdrawal, Removal, and Buyout Rights</h2>
         <p className="mt-5 leading-8">This is one of the most commonly overlooked provisions. Under the default rule in Texas Business Organizations Code <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#:~:text=Sec.%20101.107.">§ 101.107</a>, a member generally may not withdraw or be expelled from an LLC. A properly drafted company agreement can alter that default framework. The agreement should specify whether members may voluntarily leave, under what circumstances an involuntary buyout may occur, how the interest is valued, and how the purchase price will be paid. Without a contractual mechanism, removing a difficult business partner may be substantially more complicated than the remaining members expect.</p>
+      <p className="mt-4 leading-8">An agreement requiring the company to <Link href="/insights/how-can-a-member-leave-a-texas-llc">purchase a departing member’s interest</Link> for $500,000 within thirty days may provide that member with a very attractive exit.</p>
+      <p className="mt-4 leading-8">If the company has $40,000 in available cash, the remaining owners have a problem.</p>
+      <p className="mt-4 leading-8">Determine how the purchase will be funded, whether installment payments are permitted, what security the departing owner receives and what happens if the company misses a payment.</p>
         <p className="mt-8 text-sm leading-7 text-neutral-300">
-          Further reading: <Link href="/insights/how-to-remove-a-member-from-a-texas-llc" className="font-medium text-[#d37a43] underline decoration-[#d37a43]/40 underline-offset-4">How to Remove a Member From a Texas LLC—Even If They Refuse to Leave</Link>
+          Further reading: <Link href="/insights/how-to-remove-a-member-from-a-texas-llc" className="font-medium text-[#d37a43] underline decoration-[#d37a43]/40 underline-offset-4">How to Remove a Member From a Texas LLC, Even If They Refuse to Leave</Link>
         </p>
       </section>
       <section className="mt-11">
