@@ -129,6 +129,7 @@ export default function InsightsLibrary({ posts, glossaryTermCount }: InsightsLi
                 {insightCategories.map(category => <option key={category.slug} value={category.slug}>{category.label}</option>)}
               </select>
             </div>
+            <Link href="/faq" className="insights-rail-link">Need a quick answer?<span>Small business FAQ <ArrowUpRight aria-hidden="true" /></span></Link>
             <Link href="/glossary" className="insights-rail-link">Looking for a definition?<span>Explore the glossary <ArrowUpRight aria-hidden="true" /></span></Link>
           </aside>
 

@@ -1,3 +1,4 @@
+import { questions } from "./faq/data";
 import { practices } from "./services/data";
 import { offerings } from "./services/offerings";
 import type { MetadataRoute } from "next";
@@ -20,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...practices.map(({ slug }) => ({ url: `${siteUrl}/services/${slug}` })),
     ...offerings.map(({ href }) => ({ url: siteUrl + href })),
     { url: `${siteUrl}/insights` },
+    { url: `${siteUrl}/faq` },
+    ...questions.map(q=>({url:siteUrl+"/faq/"+q.slug})),
     { url: `${siteUrl}/glossary` },
     { url: `${siteUrl}/terms-of-use` },
   ];
