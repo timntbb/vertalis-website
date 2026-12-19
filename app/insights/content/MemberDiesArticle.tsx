@@ -123,6 +123,9 @@ export default function MemberDiesArticle() {
         A lump-sum buyout may be impossible for a cash-sensitive business. An installment structure may be more practical, but the estate may require interest, security, financial reporting, and remedies if the company misses payments.
       </p>
       <p className="mt-4 leading-8">
+        When <Link href="/services/company-ownership/buy-sell-succession">drafting a buy-sell agreement</Link>, I would want to know where the money is going to come from. Agreeing that your business partner&#39;s family should receive $500,000 for their ownership interest is relatively easy. Coming up with $500,000 while trying to keep the business operating without your partner is an entirely different matter.
+      </p>
+      <p className="mt-4 leading-8">
         Life insurance can help fund the obligation. However, the policy owner, beneficiary, coverage amount, and intended use of the proceeds should align with the buyout structure.
       </p>
       <p className="mt-4 leading-8">
