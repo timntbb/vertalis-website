@@ -47,8 +47,8 @@ export default function ConsultationClient() {
     const params = new URLSearchParams(searchParams.toString());
     params.set("view", nextView);
     router.replace(`/consultation?${params.toString()}`, { scroll: false });
-    if (nextView === "schedule" && view !== "schedule") {
-      trackEvent("consultation_click", { source: "consultation" });
+    if (nextView !== view) {
+      trackEvent("consultation_mode_change", nextView);
     }
   };
 
@@ -82,7 +82,7 @@ export default function ConsultationClient() {
       const data = await response.json();
       if (!response.ok || data.success !== true) throw new Error("Delivery was not confirmed.");
       setSubmitted(true);
-      if (!form.website) trackEvent("generate_lead", { source: "consultation", method: "contact_form" });
+      if (!form.website) trackEvent("generate_lead", "message");
     } catch {
       setError("We couldn’t confirm delivery. Your entries are still here. Please try again or use the email or calendar link below.");
     } finally {
@@ -169,8 +169,7 @@ export default function ConsultationClient() {
                 <h2 id="schedule-heading">Choose a time with Tim</h2>
                 <p>Book directly to discuss your goals and deadlines. If Vertalis can help, you’ll discuss scope and fees before work begins.</p>
               </div>
-              <a href={bookingLink} target="_blank" rel="noopener noreferrer"
-                onClick={() => trackEvent("consultation_click", { source: "consultation" })}>Open calendar in a new tab <ArrowUpRight aria-hidden="true" size={17} /></a>
+              <a href={bookingLink} target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight aria-hidden="true" size={17} /></a>
             </div>
             {notice}
             <BookingCalendar name={form.name.trim()} email={form.email.trim()} />

@@ -212,7 +212,7 @@ test("confirmed delivery sends entered information and records one lead without 
   assert.match(ui.messages("status").join(" "), /message has been sent/i);
   assert.equal(ui.find(node => node.props.type === "submit").props.disabled, true);
   assert.deepEqual(JSON.parse(JSON.stringify(ui.events)), [
-    { name: "generate_lead", properties: { source: "consultation", method: "contact_form" } },
+    { name: "generate_lead", properties: "message" },
   ]);
   await ui.submit();
   assert.equal(ui.requests.length, 1, "A confirmed message cannot be resent unchanged");
@@ -295,4 +295,16 @@ test("honeypot acknowledgement never records a lead", async () => {
   ui.render();
   assert.equal(JSON.parse(ui.requests[0].options.body).website, "automated input");
   assert.equal(ui.events.length, 0);
+});
+
+test("only actual mode switches count, never as acquisition clicks", () => {
+  const ui = consultation();
+  ui.activate("Send a message");
+  ui.activate("Schedule a free consultation");
+  ui.render();
+  ui.activate("send a message");
+  assert.deepEqual(ui.events, [
+    { name: "consultation_mode_change", properties: "schedule" },
+    { name: "consultation_mode_change", properties: "message" },
+  ]);
 });

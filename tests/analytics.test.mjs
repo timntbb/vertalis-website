@@ -4,42 +4,164 @@ import vm from "node:vm";
 import test from "node:test";
 import ts from "typescript";
 
-const code = ts.transpileModule(readFileSync(new URL("../lib/analytics.ts", import.meta.url), "utf8"), {
-  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
+const ids = JSON.parse(read("lib/content-ids.json"));
+const compile = path => ts.transpileModule(read(path), {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022,
+    jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true },
 }).outputText;
+const code = compile("lib/analytics.ts");
+const lease = "/insights/can-a-business-get-out-of-a-commercial-lease-in-texas";
+const site = "https://vertalislegal.com";
+const external = "https://cal.com/vertalislc/legal-consultation";
 
-function analytics(window) {
-  const context = vm.createContext({ exports: {}, ...(window ? { window } : {}) });
-  vm.runInContext(code, context);
-  return context.exports;
+function client(path = lease, options = {}) {
+  const events = [];
+  const storage = options.storage ?? new Map();
+  let now = 10000000;
+  const window = {
+    location: new URL(path, site),
+    performance: { getEntriesByType: () => [{ type: options.nav ?? "navigate" }] },
+    sessionStorage: {
+      getItem: k => storage.get(k),
+      setItem: (k, v) => storage.set(k, v),
+    },
+    gtag: (...args) => events.push(args),
+    ...options.window,
+  };
+  class Element {}
+  const context = { exports: {}, window, Element, URL, Date: { now: () => now },
+    document: { referrer: options.referrer ?? "" },
+    require: name => { assert.equal(name, "./content-ids.json"); return ids; } };
+  vm.runInNewContext(code, context);
+  const api = context.exports;
+  if (!options.preview) api.startAnalytics();
+  function click(href, selector = "article", more = {}) {
+    const link = {
+      hasAttribute: () => false,
+      getAttribute: name => name === "href" ? href : null,
+      closest: s => s === selector ? link : null,
+    };
+    const target = new Element();
+    target.closest = s => s === "a[href]" ? link : null;
+    api.trackLink({ target, ...more });
+  }
+  return { api, events, click, storage, window, expire: () => { now += 1800001; } };
 }
 
-test("only successful booking states count; repeated callbacks count once per state", () => {
-  const calls = [];
-  const { trackBooking } = analytics({ gtag: (...args) => calls.push(args) });
-  trackBooking({ uid: "first", status: "CANCELLED" });
-  trackBooking({ status: "ACCEPTED" });
-  assert.equal(calls.length, 0);
-  trackBooking({ uid: "first", status: "PENDING" });
-  trackBooking({ uid: "first", status: "PENDING" });
-  trackBooking({ uid: "first", status: "ACCEPTED" });
-  trackBooking({ uid: "first", status: "ACCEPTED" });
-  trackBooking({ uid: "second", status: "ACCEPTED" });
-  assert.deepEqual(calls.map(call => call[1]), ["booking_requested", "booking_confirmed", "booking_confirmed"]);
-  assert.ok(calls.every(call => !JSON.stringify(call).includes("first")));
-  assert.ok(calls.every(call => !JSON.stringify(call).includes("second")));
+test("stable public IDs and the lease pilot path", () => {
+  assert.equal(new Set(Object.values(ids)).size, Object.keys(ids).length);
+  assert.equal(ids[lease], "V068");
+  for (const [path, id] of Object.entries(ids)) {
+    assert.match(path, /^\/[a-z0-9/-]*$/);
+    assert.match(id, /^V\d+$/);
+  }
 });
 
-test("events queue before the Google tag loads", () => {
-  const window = {};
-  analytics(window).trackEvent("generate_lead", { source: "consultation", method: "contact_form" });
-  assert.equal(JSON.stringify(window.dataLayer), JSON.stringify([
-    ["event", "generate_lead", { source: "consultation", method: "contact_form" }],
-  ]));
+test("first page, immediate CTA and placement survive a reload without personal data", () => {
+  const c = client(lease + "?email=private@example.test");
+  c.window.location = new URL("/services/disputes-litigation/commercial-lease-disputes", site);
+  c.click("/consultation?view=schedule&note=private", "main.offering");
+  const r = client("/consultation?note=private", { storage: c.storage, nav: "reload" });
+  r.api.trackBooking({ uid: "secret", status: "ACCEPTED", email: "private" });
+  for (const [, , payload] of [...c.events, ...r.events]) {
+    assert.equal(payload.landing_id, "V068");
+    assert.equal(payload.origin_id, "V036");
+    assert.equal(payload.cta_location, "service_detail");
+    assert.equal(payload.destination_mode, "schedule");
+    assert.equal("source" in payload, false);
+  }
+  assert.doesNotMatch(JSON.stringify([c.events, r.events, [...c.storage]]), /private|secret|@/);
 });
 
-test("unavailable or failing analytics cannot break a submission", () => {
-  assert.doesNotThrow(() => analytics().trackEvent("generate_lead", { source: "contact_box" }));
-  const tracking = analytics({ gtag: () => { throw new Error("blocked"); } });
-  assert.doesNotThrow(() => tracking.trackEvent("generate_lead", { source: "contact_box" }));
+test("message and schedule links, nested targets and external handoff", () => {
+  const c = client();
+  c.click("/consultation?view=message", "header, nav");
+  c.click("/consultation", ".insight-reading-rail");
+  c.click("https://other.test/consultation");
+  c.click("https://cal.com/other");
+  c.click("#contact");
+  c.click(external);
+  assert.deepEqual(c.events.map(([,name,p]) => [name,p.destination_mode,p.cta_location]), [
+    ["consultation_click","message","navigation"],
+    ["consultation_click","schedule","reading_rail"],
+    ["calendar_external","schedule","reading_rail"],
+  ]);
+});
+
+test("direct, expired and modified visits do not inherit an unrelated CTA", () => {
+  const c = client();
+  c.click("/consultation", "article", { metaKey: true });
+  c.api.trackEvent("calendar_ready", "schedule");
+  assert.equal(c.events.at(-1)[2].origin_id, "unknown");
+  c.click("/consultation");
+  const direct = client("/consultation", { storage: new Map(c.storage) });
+  direct.api.trackEvent("calendar_ready");
+  assert.equal(direct.events[0][2].cta_location, "direct");
+  c.expire();
+  c.window.location = new URL("/consultation",site);
+  c.api.trackEvent("calendar_ready");
+  assert.equal(c.events.at(-1)[2].landing_id, "V008");
+});
+
+test("malformed saved values and unknown URLs never pass through", () => {
+  const c = client("/consultation", { nav: "reload", storage: new Map([["vertalis:consultation:v2",
+    JSON.stringify({ at: 10000000, origin_id: "private", landing_id: "private", cta_location: "private" })]]) });
+  c.api.trackEvent("generate_lead", { details: "private" });
+  const other = client("/private?email=private");
+  other.click("/consultation");
+  assert.doesNotMatch(JSON.stringify([c.events, other.events]), /private/);
+});
+
+test("duplicate and out-of-order callbacks count once per state", () => {
+  const {api,events} = client();
+  api.trackBooking();
+  api.trackBooking({ status:"ACCEPTED" });
+  for (const status of ["CANCELLED","PENDING","PENDING","ACCEPTED","ACCEPTED","PENDING"]) {
+    api.trackBooking({ uid: "first-secret", status });
+  }
+  api.trackBooking({ uid:"second-secret", status:"ACCEPTED" });
+  assert.deepEqual(events.map(call => call[1]), ["booking_requested","booking_confirmed","booking_confirmed"]);
+  assert.doesNotMatch(JSON.stringify(events), /secret/);
+});
+
+test("disabled, blocked, and queued analytics never prevent interaction", () => {
+  const p = client("/", { preview:true });
+  p.api.trackBooking({uid:"secret",status:"ACCEPTED"});
+  p.click("/consultation");
+  p.api.trackEvent("generate_lead");
+  assert.equal(p.storage.size + p.events.length, 0);
+  const q = client("/", { window:{ gtag:undefined, sessionStorage:null } });
+  q.click("/consultation");
+  assert.equal(q.window.dataLayer[0][1], "consultation_click");
+  assert.doesNotThrow(() => client("/", { window:{ gtag(){ throw Error("blocked"); } } }).click("/consultation"));
+});
+
+const booking = compile("app/consultation/BookingCalendar.tsx");
+test("actual embed callbacks handle slow, ready, error and cleanup without network", async () => {
+  const c = client("/consultation");
+  const listeners = new Map();
+  let timer, cleanup;
+  const jsx = () => null;
+  const imports = {
+    "react/jsx-runtime": { jsx, jsxs:jsx },
+    react: { useState: () => [false,()=>{}], useEffect: f => { cleanup = f(); } },
+    "@/lib/analytics": c.api,
+    "@calcom/embed-react": { getCalApi: async () => (action, config) => {
+      if (action === "on") listeners.set(config.action,config.callback);
+      if (action === "off") listeners.delete(config.action);
+    }},
+  };
+  const ctx = {exports:{},require:k=>imports[k],window:{setTimeout:f=>{timer=f;},clearTimeout:()=>{}}};
+  vm.runInNewContext(booking, ctx);
+  ctx.exports.default({name:"",email:""});
+  await new Promise(resolve=>setImmediate(resolve));
+  timer();
+  for (const key of ["linkReady","linkReady","linkFailed","linkFailed"]) listeners.get(key)();
+  const booked = listeners.get("bookingSuccessfulV2");
+  booked({detail:{data:{uid:"a",status:"ACCEPTED"}}});
+  cleanup();
+  booked({detail:{data:{uid:"b",status:"ACCEPTED"}}});
+  assert.equal(listeners.size,0);
+  assert.deepEqual(c.events.map(e=>e[1]),["calendar_slow","calendar_ready","calendar_error","booking_confirmed"]);
 });

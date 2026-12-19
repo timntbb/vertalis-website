@@ -1,5 +1,4 @@
-type AnalyticsEvent = "consultation_click" | "generate_lead" | "booking_confirmed" | "booking_requested";
-type EventParameters = { source: "navigation" | "service_detail" | "content" | "consultation" | "contact_box"; method?: "contact_form" | "cal_embed" };
+import contentIds from "./content-ids.json";
 
 declare global {
   interface Window {
@@ -8,29 +7,143 @@ declare global {
   }
 }
 
-// Only fixed labels are accepted here. Never pass contact details or matter text.
-export function trackEvent(name: AnalyticsEvent, parameters: EventParameters) {
-  if (typeof window === "undefined") return;
+type Mode = "schedule" | "message";
+const places = ["navigation", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
+type Place = typeof places[number];
+type Context = { landing_id: string; origin_id: string; cta_location: Place; at: number };
+const paths = new Map<string, string>(Object.entries(contentIds));
+const validIds = new Set(paths.values());
+const key = "vertalis:consultation:v2";
+const ttl = 30 * 60 * 1000;
+let context: Context | undefined;
+let enabled = false;
+
+function page() {
+  return paths.get(window.location.pathname) ?? "unknown";
+}
+
+function fresh(): Context {
+  const id = page();
+  return { landing_id: id, origin_id: "unknown", cta_location: id === contentIds["/consultation"] ? "direct" : "unknown", at: Date.now() };
+}
+
+function remember(next: Context) {
+  context = next;
   try {
-    if (window.gtag) window.gtag("event", name, parameters);
+    window.sessionStorage.setItem(key, JSON.stringify(next));
+  } catch {
+    // Memory still works on client navigation when storage is blocked.
+  }
+}
+
+function current() {
+  if (!context || context.at > Date.now() || Date.now() - context.at >= ttl) return fresh();
+  return context;
+}
+
+// Called once by the production layout. A fresh external or direct visit starts over.
+export function startAnalytics() {
+  enabled = true;
+  if (context) return;
+  let next = fresh();
+  try {
+    const nav = window.performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    const sameSite = document.referrer && new URL(document.referrer).origin === window.location.origin;
+    if (sameSite || nav?.type === "reload" || nav?.type === "back_forward") {
+      const saved = JSON.parse(window.sessionStorage.getItem(key) ?? "null");
+      if (saved && Number.isFinite(saved.at) && saved.at <= Date.now() && Date.now() - saved.at < ttl) {
+        next.landing_id = validIds.has(saved.landing_id) ? saved.landing_id : "unknown";
+        if (page() === contentIds["/consultation"]) {
+          next.origin_id = validIds.has(saved.origin_id) ? saved.origin_id : "unknown";
+          next.cta_location = places.includes(saved.cta_location) ? saved.cta_location : "unknown";
+        }
+      }
+    }
+  } catch {
+    // Invalid storage and unsupported navigation APIs cannot block the site.
+  }
+  remember(next);
+}
+
+const actions = {
+  consultation_click: {},
+  consultation_mode_change: {},
+  calendar_external: { method: "cal_external" },
+  calendar_ready: { method: "cal_embed" },
+  calendar_slow: { method: "cal_embed" },
+  calendar_error: { method: "cal_embed" },
+  generate_lead: { method: "contact_form" },
+  booking_requested: { method: "cal_embed" },
+  booking_confirmed: { method: "cal_embed" },
+};
+
+// Rebuild every payload from fixed labels. Never forward event objects, form fields or booking IDs.
+export function trackEvent(name: keyof typeof actions, mode?: Mode) {
+  if (!enabled || typeof window === "undefined" || !Object.prototype.hasOwnProperty.call(actions, name)) return;
+  try {
+    const { landing_id, origin_id, cta_location } = current();
+    remember({ landing_id, origin_id, cta_location, at: Date.now() });
+    const params = {
+      tracking_version: "v2", landing_id, origin_id, cta_location,
+      ...actions[name],
+      ...(mode === "schedule" || mode === "message" ? { destination_mode: mode } : {}),
+      // Do not include arbitrary query values or fragments on these custom events.
+      page_location: window.location.origin + (paths.has(window.location.pathname) ? window.location.pathname : "/"),
+    };
+    if (window.gtag) window.gtag("event", name, params);
     else {
       window.dataLayer ??= [];
-      window.dataLayer.push(["event", name, parameters]);
+      // The Google tag queue expects an arguments object.
+      const queue = window.dataLayer;
+      const enqueue = function (...args: unknown[]) {
+        if (args.length) queue.push(arguments);
+      };
+      enqueue("event", name, params);
     }
   } catch {
     // Measurement must never interrupt an inquiry or booking.
   }
 }
 
-// Keep booking identifiers in memory only; never send them to analytics.
-const trackedBookings = new Set<string>();
-export function trackBooking(data: { uid?: string; status?: string }) {
-  if (!data.uid) return;
-  if (data.status !== "ACCEPTED" && data.status !== "PENDING") return;
-  const key = `${data.uid}:${data.status}`;
-  if (trackedBookings.has(key)) return;
-  trackedBookings.add(key);
-  trackEvent(data.status === "ACCEPTED" ? "booking_confirmed" : "booking_requested", {
-    source: "consultation", method: "cal_embed",
-  });
+function placement(link: Element): Place {
+  if (link.closest("footer")) return "footer";
+  if (link.closest(".insight-reading-rail")) return "reading_rail";
+  if (link.closest("article")) return "article";
+  if (link.closest('[aria-label="Talk with Vertalis"]')) return "contact_box";
+  if (link.closest("main.offering")) return "service_detail";
+  if (link.closest("main")) return "content";
+  return link.closest("header, nav") ? "navigation" : "content";
+}
+
+export function trackLink(event: MouseEvent) {
+  if (!enabled || !(event.target instanceof Element)) return;
+  const link = event.target.closest("a[href]");
+  if (!link || link.hasAttribute("download")) return;
+  const href = link.getAttribute("href");
+  if (!href || href.startsWith("#")) return;
+  let url: URL;
+  try { url = new URL(href, window.location.href); } catch { return; }
+  if (url.origin === "https://cal.com" && url.pathname === "/vertalislc/legal-consultation") {
+    trackEvent("calendar_external", "schedule");
+    return;
+  }
+  if (url.origin !== window.location.origin || url.pathname !== "/consultation") return;
+  const prior = current();
+  const origin = page();
+  const separate = event.ctrlKey || event.metaKey || event.shiftKey || link.getAttribute("target") === "_blank";
+  if (origin !== contentIds["/consultation"]) {
+    context = { ...prior, origin_id: origin, cta_location: placement(link) };
+  }
+  trackEvent("consultation_click", url.searchParams.get("view") === "message" ? "message" : "schedule");
+  if (separate) remember(prior);
+}
+
+// Per-document deduplication only. No booking identifier is stored or sent to GA.
+const trackedBookings = new Map<string, string>();
+export function trackBooking(data?: { uid?: string; status?: string }) {
+  if (!enabled || !data?.uid || (data.status !== "ACCEPTED" && data.status !== "PENDING")) return;
+  const previous = trackedBookings.get(data.uid);
+  if (previous === "ACCEPTED" || previous === data.status) return;
+  trackedBookings.set(data.uid, data.status);
+  trackEvent(data.status === "ACCEPTED" ? "booking_confirmed" : "booking_requested", "schedule");
 }

@@ -2,7 +2,7 @@
 
 import Cal, { getCalApi } from "@calcom/embed-react";
 import { useEffect, useState } from "react";
-import { trackBooking } from "@/lib/analytics";
+import { trackBooking, trackEvent } from "@/lib/analytics";
 
 export default function BookingCalendar({ name, email }: { name: string; email: string }) {
   const [ready, setReady] = useState(false);
@@ -12,21 +12,30 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
   useEffect(() => {
     let cancelled = false;
     let unsubscribe: (() => void) | undefined;
-    const timer = window.setTimeout(() => { if (!cancelled) setSlow(true); }, 7000);
+    const reported = new Set<string>();
+    const report = (event: "calendar_slow" | "calendar_ready" | "calendar_error") => {
+      if (cancelled || reported.has(event)) return;
+      reported.add(event);
+      trackEvent(event, "schedule");
+    };
+    const timer = window.setTimeout(() => {
+      if (!cancelled) setSlow(true);
+      report("calendar_slow");
+    }, 7000);
     void (async () => {
       try {
         const cal = await getCalApi({ namespace: "legal-consultation" });
         if (cancelled) return;
         const onReady = () => {
           window.clearTimeout(timer);
-          if (!cancelled) { setReady(true); setSlow(false); }
+          if (!cancelled) { setReady(true); setSlow(false); report("calendar_ready"); }
         };
         const onFailed = () => {
           window.clearTimeout(timer);
-          if (!cancelled) setUnavailable(true);
+          if (!cancelled) { setUnavailable(true); report("calendar_error"); }
         };
         const onBooking = (event: CustomEvent<{ data: { uid?: string; status?: string } }>) => {
-          trackBooking(event.detail.data);
+          if (!cancelled) trackBooking(event.detail?.data);
         };
         cal("on", { action: "linkReady", callback: onReady });
         cal("on", { action: "linkFailed", callback: onFailed });
@@ -44,7 +53,7 @@ export default function BookingCalendar({ name, email }: { name: string; email: 
         });
       } catch {
         window.clearTimeout(timer);
-        if (!cancelled) setUnavailable(true);
+        if (!cancelled) { setUnavailable(true); report("calendar_error"); }
       }
     })();
     return () => {
