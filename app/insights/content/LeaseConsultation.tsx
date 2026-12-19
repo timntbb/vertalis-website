@@ -1,0 +1,52 @@
+"use client";
+
+import dynamic from "next/dynamic";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
+import { useState } from "react";
+import { trackAttorneyCard } from "@/lib/analytics";
+import styles from "./LeaseConsultation.module.css";
+
+const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
+  ssr: false,
+  loading: () => <div role="status">Loading available times…</div>,
+});
+
+export default function LeaseConsultation() {
+  const [activated, setActivated] = useState(false);
+
+  return (
+    <aside id="lease-consultation" aria-labelledby="lease-question" data-markdown="omit" className={styles.card}>
+      <Link href="/about/tim-nichols" className={styles.bio}>
+        <Image src="/about/tim-nichols/tim-headshot.jpg" alt="" width={72} height={72} />
+        <span><strong>Tim Nichols</strong><span>Texas Business Attorney</span></span>
+      </Link>
+      <h3 id="lease-question">Does the release cover you personally?</h3>
+      <p>Talk with Tim about what to ask the landlord before you agree to move out.</p>
+      <details onToggle={event => {
+        const panel = event.currentTarget;
+        if (!panel.open) return;
+        setActivated(true);
+        trackAttorneyCard();
+        const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        panel.scrollIntoView({ block: "start", behavior: reduced ? "instant" : "smooth" });
+      }}>
+        <summary className="button-primary">
+          <span className={styles.show}>Schedule a Free Consultation</span>
+          <span className={styles.hide}>Hide calendar</span>
+          <ChevronDown aria-hidden="true" size={18} />
+        </summary>
+        <div className={styles.panel}>
+          <div className={styles.links}>
+            <strong>Choose a time with Tim</strong>
+            <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight size={16} aria-hidden="true" /></a>
+          </div>
+          <p>Please omit confidential details. Booking does not create an attorney-client relationship.</p>
+          {activated && <Calendar name="" email="" namespace="lease-consultation" />}
+          <Link className={styles.message} href="/consultation?view=message">Send a message instead</Link>
+        </div>
+      </details>
+    </aside>
+  );
+}
