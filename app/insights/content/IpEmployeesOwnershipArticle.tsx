@@ -1,332 +1,69 @@
 import Link from "next/link";
+import InsightTable from "./InsightTable";
 
 export default function IpEmployeesOwnershipArticle() {
   return (
-    <article className="mx-auto max-w-4xl text-neutral-300 leading-relaxed">
-      <p className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-        How startup IP ownership can unravel across founders, contractors, and employees before investors ever wire capital.
-      </p>
-
-      <p className="mt-6 leading-8">
-        Intellectual property ownership can change dramatically depending on how
-        employment agreements, invention assignment clauses, restrictive
-        covenants, and startup intellectual property protections are written, and
-        more importantly, how they apply to founders, contractors, and employees.
-        Most founders never think about startup IP ownership until someone asks a
-        single question during investor <Link href="/glossary/due-diligence">due diligence</Link>:
-      </p>
-
-      <p className="mt-6 text-lg font-semibold text-white">
-        &quot;Who actually owns the product?&quot;
-      </p>
-
-      <p className="mt-6 leading-8">
-        That one question alone can stop an investor in their tracks.
-      </p>
-
-      <p className="mt-4 leading-8">
-        Imagine this scenario. You are sitting at your desk one day and realize
-        you can build a better product than the company you currently work for.
-        There is a market for it, the current solution is inefficient, and you
-        know exactly how to improve it. Over the next six months you quietly
-        write the code, build the platform, design the brand, and launch the
-        business while still employed elsewhere. Eventually traction starts
-        building, users begin signing up, and investors become interested. You
-        leave your employer and decide to go all in on the startup.
-      </p>
-
-      <p className="mt-4 leading-8">Then startup due diligence begins.</p>
-
-      <p className="mt-4 leading-8">
-        An investor asks who owns the intellectual property behind the software
-        platform, application, codebase, or technology. Suddenly everything slows
-        down.
-      </p>
-
-      <p className="mt-4 leading-8">
-        Many founders fail to realize that prior employers often impose:
-      </p>
-
-      <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-        <li>invention assignment clauses,</li>
-        <li>confidentiality provisions,</li>
-        <li>restrictive covenants,</li>
-        <li>employee intellectual property agreements,</li>
-        <li>
-          or ownership language broad enough to claim rights over products
-          developed during employment.
-        </li>
-      </ul>
-
-      <p className="mt-6 leading-8">
-        If the chain of ownership is unclear, your former employer may argue that
-        they own part, or all, of what you built. Whether that claim succeeds
-        depends heavily on the facts surrounding development:
-      </p>
-
-      <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-        <li>Where was the software developed?</li>
-        <li>Was company equipment used?</li>
-        <li>Was development done during work hours?</li>
-        <li>Does the startup overlap with the employer&#39;s business?</li>
-        <li>What does the employment agreement actually say?</li>
-        <li>
-          What state law governs enforcement of the non-compete or invention
-          assignment clause?
-        </li>
-      </ul>
-
-      <p className="mt-6 leading-8">All of those questions matter.</p>
-
-      <p className="mt-4 leading-8">
-        From an investor&#39;s perspective, uncertainty itself is the problem.
-        Investors do not want to deploy capital into a startup company that may
-        not own its own intellectual property. Even if the founder ultimately
-        wins the legal argument, the mere existence of a credible ownership
-        dispute can create enough risk to derail fundraising, mergers and
-          acquisitions, venture capital investment, or strategic partnerships. For
-          the broader five-risk version of this problem, see <Link href="/insights/intellectual-property-risks-startups">Intellectual Property Risks in Startups</Link>.
-      </p>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          State Law Matters for Startup Intellectual Property
-        </h2>
-
-        <p className="mt-6 leading-8">
-          Some states are significantly more founder-friendly than others when it
-          comes to restrictive covenants, employee invention assignment
-          agreements, and startup intellectual property ownership.
-        </p>
-
-        <p className="mt-4 leading-8">
-          California, Minnesota, North Dakota, Oklahoma, Wyoming, and Washington
-          D.C. have all imposed substantial limits on various forms of non-compete
-          enforcement and employee ownership restrictions.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Texas, on the other hand, is generally much more employer-friendly and
-          will often enforce properly drafted restrictive covenants and invention
-          assignment clauses when they are tied to legitimate business interests
-          and drafted within reasonable scope. Founders operating in Texas
-          startups need to be especially careful about how products are developed
-          while employed elsewhere.
-        </p>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Reducing the Risk of an Employer Intellectual Property Claim
-        </h2>
-
-        <p className="mt-6 leading-8">
-          There is no universal formula that guarantees protection from an
-          employer intellectual property claim, but founders can substantially
-          reduce risk by maintaining clear separation between employment
-          activities and startup development.
-        </p>
-
-        <section className="mt-8">
-          <h3 className="text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
-            1. Do Not Develop During Work Hours
-          </h3>
-
-          <p className="mt-4 leading-8">
-            Conducting startup product development while actively being paid by
-            another employer creates immediate problems. Even partial overlap can
-            become damaging later during litigation, investor due diligence, or
-            acquisition review.
-          </p>
-        </section>
-
-        <section className="mt-8">
-          <h3 className="text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
-            2. Never Use Company Equipment or Resources
-          </h3>
-
-          <p className="mt-4 leading-8">
-            Using employer laptops, cloud infrastructure, software licenses,
-            internal tools, proprietary datasets, or company repositories can
-            severely undermine startup IP ownership arguments. A founder may spend
-            thousands of hours independently developing a software platform, but a
-            few hours of development on company equipment can become a major
-            evidentiary issue later.
-          </p>
-        </section>
-
-        <section className="mt-8">
-          <h3 className="text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
-            3. Document Everything
-          </h3>
-
-          <p className="mt-4 leading-8">
-            Documentation matters far more than most founders realize. Founders
-            should maintain records showing:
-          </p>
-
-          <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-            <li>when software development occurred,</li>
-            <li>what devices were used,</li>
-            <li>where repositories were hosted,</li>
-            <li>who contributed to development,</li>
-            <li>and how the startup product evolved over time.</li>
-          </ul>
-
-          <p className="mt-6 leading-8">
-            The ability to demonstrate a clean and independent chain of
-            development can become critically important if startup ownership is
-            ever challenged.
-          </p>
-        </section>
-
-        <section className="mt-8">
-          <h3 className="text-xl font-semibold tracking-[-0.025em] text-white md:text-2xl">
-            4. Avoid Heavy Product Overlap
-          </h3>
-
-          <p className="mt-4 leading-8">
-            The more closely a startup resembles the employer&#39;s business, the
-            greater the likelihood of conflict. A software engineer working for a
-            medical records company who builds a fishing analytics application on
-            weekends is in a much safer position than a developer building a
-            competing medical records platform using similar architecture,
-            functionality, or source code.
-          </p>
-
-          <p className="mt-4 leading-8">Similarity matters.</p>
-          <p className="mt-4 leading-8">Industry overlap matters.</p>
-          <p className="mt-4 leading-8">Functional overlap matters.</p>
-
-          <p className="mt-4 leading-8">
-            Courts often look beyond surface-level branding and focus on whether
-            the founder leveraged confidential information, proprietary systems,
-            trade secrets, or employer-developed methodologies.
-          </p>
-        </section>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Founders Using Contractors and Freelance Developers
-        </h2>
-
-        <p className="mt-6 leading-8">
-          Early-stage startups rarely have unlimited cash, which means many
-          founders turn to:
-        </p>
-
-        <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-          <li>overseas developers,</li>
-          <li><Link href="/insights/you-paid-a-developer-to-build-your-app">freelance software engineers</Link>,</li>
-          <li>independent contractors,</li>
-          <li>or short-term technical contributors</li>
-        </ul>
-
-        <p className="mt-6 leading-8">
-          instead of building an expensive in-house development team.
-        </p>
-
-        <p className="mt-4 leading-8">
-          That flexibility helps startups move quickly, but it also creates startup
-          intellectual property ownership problems if agreements are not handled
-          correctly.
-        </p>
-
-        <p className="mt-4 leading-8">
-          One of the most common startup mistakes is assuming the company
-          automatically owns work created by independent contractors. In many
-          situations, it does not. Without properly drafted agreements containing:
-        </p>
-
-        <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-          <li>invention assignment provisions,</li>
-          <li>work-for-hire language,</li>
-          <li>confidentiality obligations,</li>
-          <li>intellectual property transfer provisions,</li>
-          <li>and explicit ownership clauses,</li>
-        </ul>
-
-        <p className="mt-6 leading-8">
-          the contractor may retain ownership rights to portions of the software
-          codebase, branding, designs, or underlying intellectual property.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Many startups rely on handshake deals or assume platform agreements from
-          sites like Upwork are sufficient protection. Often they are not. If
-          ownership is unclear, venture capital firms, investors, or acquirers
-          will eventually find it during due diligence, especially when the same
-          contractors are also misclassified as explained in <Link href="/insights/employee-vs-contractor-structure">Employee vs. Independent Contractor: Structure, Not Labels</Link>.
-        </p>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Employees Inside the Startup
-        </h2>
-
-        <p className="mt-6 leading-8">
-          As startups begin hiring employees internally, the same protections
-          founders once resisted from prior employers become protections the
-          company now needs for itself.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Startup employees should have properly drafted agreements addressing:
-        </p>
-
-        <ul className="mt-4 ml-6 list-disc space-y-2 leading-8">
-          <li>confidentiality,</li>
-          <li>proprietary information,</li>
-          <li>invention assignment,</li>
-          <li>ownership of work product,</li>
-          <li>post-employment obligations,</li>
-          <li>protection of company data,</li>
-          <li>and intellectual property ownership rights.</li>
-        </ul>
-
-        <p className="mt-6 leading-8">
-          The purpose is not to create unnecessary restrictions or prevent
-          innovation. The purpose is to ensure the startup company can clearly
-          establish ownership over the assets it is building.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Because when investors evaluate a startup, they are not simply investing
-          in an idea.
-        </p>
-
-        <p className="mt-4 leading-8">
-          They are investing in whether the company actually owns what it claims to
-          have built.
-        </p>
-
-        <p className="mt-4 leading-8">
-          That distinction matters far more than most founders realize.
-        </p>
-      </section>
-
-      <section className="mt-12">
-        <p className="leading-8">
-          If you are building a startup and are unsure whether your intellectual
-          property is actually protected, now is the time to start asking those
-          questions, not after an investor, acquirer, or former employer raises
-          them for you. Intellectual property ownership problems are far easier to
-          prevent at the beginning than they are to untangle later during
-          litigation or startup due diligence.
-        </p>
-
-        <p className="mt-4 leading-8">
-          At Vertalis, we help founders build with structure from the start,
-          because protecting the company means protecting what the company is
-          actually built on.
-        </p>
-
-        <p className="mt-4 leading-8 font-medium text-white">
-          Start the conversation before ownership becomes the problem.
-        </p>
-      </section>
+    <article className="text-neutral-300 leading-relaxed">
+      <p className="mt-4 leading-8">You hire a software engineer to develop a new application for your company. During the course of employment, the engineer writes the source code, develops several internal tools and identifies a potentially patentable improvement to the product.</p>
+      <p className="mt-4 leading-8">Six months later, the engineer resigns.</p>
+      <p className="mt-4 leading-8">Your company paid the engineer’s salary, provided the computer and funded the development of the application. Do you own everything the engineer created?</p>
+      <p className="mt-4 leading-8">The answer depends in part on what was created, the circumstances surrounding its development and the agreements you entered into with the employee.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">Copyrights and inventions require different analysis</h2>
+      <p className="mt-4 leading-8">Federal copyright law generally treats an employer as the author and copyright owner of a qualifying <Link href="/glossary/work-made-for-hire">work made for hire</Link> created by an employee within the scope of employment, unless the parties expressly agree otherwise as to ownership in a signed writing. See <a href="https://www.copyright.gov/title17/92chap1.html">17 U.S.C. § 101</a> and <a href="https://www.copyright.gov/title17/92chap2.html">§ 201(b)</a>.</p>
+      <p className="mt-4 leading-8">Patent ownership presents a different issue. Rights in a patentable invention generally originate with the inventor, and the employment agreement, applicable legal doctrines and any subsequent assignment become particularly important. The Supreme Court addressed this starting point in <a href="https://supreme.justia.com/cases/federal/us/563/776/">Stanford v. Roche</a>, 563 U.S. 776 (2011).</p>
+      <p className="mt-4 leading-8">If your business develops software, manufactures products or employs individuals to develop new technology, I would want to review both issues.</p>
+      <InsightTable label="Ownership questions by type of work" rows={[
+        [
+                "What was created?",
+                "What I would review"
+        ],
+        [
+                "Software written by an employee",
+                "Employment status, assigned duties and copyright ownership"
+        ],
+        [
+                "Potentially patentable invention",
+                "Inventorship, assignment language and employment responsibilities"
+        ],
+        [
+                "Company training materials",
+                "Scope of employment and copyright ownership"
+        ],
+        [
+                "Preexisting software brought into the business",
+                "Prior ownership and applicable licensing rights"
+        ],
+        [
+                "Weekend side project",
+                "Employment agreement, development history and overlap with assigned work"
+        ],
+        [
+                "Software created by a freelancer",
+                "Contractor agreement, copyright assignment and licensing terms"
+        ]
+]} />
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What if the employee created it at home?</h2>
+      <p className="mt-4 leading-8">Assume you hire an accountant who develops a mobile application for scheduling youth baseball games on the weekends.</p>
+      <p className="mt-4 leading-8">Now assume you hire a software engineer to develop scheduling software for recreational sports organizations, and that employee develops a competing scheduling application on the weekends.</p>
+      <p className="mt-4 leading-8">Both employees used personal computers. Both worked outside regular business hours.</p>
+      <p className="mt-4 leading-8">I would approach those situations very differently.</p>
+      <p className="mt-4 leading-8">Working from home and using personal equipment may be relevant evidence. I would also want to know what each employee was hired to do, what information they used, when development began and what their employment agreements require.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What did the employee already own?</h2>
+      <p className="mt-4 leading-8">Suppose you hire a developer who spent the last three years building a software library that reduces development time considerably. You hired that particular developer, in part, because of their experience building the library.</p>
+      <p className="mt-4 leading-8">If you intend to incorporate it into your company’s commercial product, determine what rights you are acquiring before the developer begins using it.</p>
+      <p className="mt-4 leading-8">The employee may have no intention of transferring ownership of three years of independent work simply because you offered them a position. Your company may nevertheless need substantial rights to use, modify and distribute that software.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What if you started building your own company while employed elsewhere?</h2>
+      <p className="mt-4 leading-8">Suppose you spend six months building a product while working for another company. You leave your job, hire two developers and begin raising capital. An investor asks for the agreement you signed with your former employer.</p>
+      <p className="mt-4 leading-8">The first version of the software predates your resignation. The version you are selling today includes code written by all three of you. How much of that first version is still in the product?</p>
+      <p className="mt-4 leading-8">I would start with the development history. Preserve the original repository, dated commits and records identifying who contributed each component. Compare that timeline with your assigned responsibilities, the projects you worked on for your employer and the terms of any invention assignment.</p>
+      <p className="mt-4 leading-8">If you used customer data, internal tools or confidential specifications from your former employer, moving the code to a personal account does little to resolve that concern.</p>
+      <p className="mt-4 leading-8">When you <Link href="/services/people-operations/confidentiality-ip-assignment">review confidentiality and invention assignment provisions</Link>, identify what you agreed to transfer and what you agreed to keep confidential. Separately, review any <Link href="/services/people-operations/noncompetes-restrictive-covenants">restrictions on competitive employment</Link>. A restriction on soliciting customers answers a different question from who owns the code.</p>
+      <p className="mt-4 leading-8">Before approaching investors, address any gaps in the <Link href="/insights/intellectual-property-risks-startups">startup’s intellectual property records</Link>. If a founder wrote code before the company existed, find out how the company acquired the rights to that code.</p>
+      <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">What changes when you hire a freelancer?</h2>
+      <p className="mt-4 leading-8">A freelancer’s invoice may establish what you paid for a project without establishing ownership. For a specially commissioned work to qualify as a work made for hire, it must fall within a statutory category and the parties must expressly agree in a signed writing. An ordinary voluntary copyright transfer generally requires a writing signed by the owner or the owner’s authorized agent under <a href="https://www.copyright.gov/title17/92chap2.html">17 U.S.C. § 204(a)</a>.</p>
+      <p className="mt-4 leading-8">Check the actual <Link href="/insights/employee-vs-contractor-structure">working relationship</Link> and the signed agreements to <Link href="/insights/you-paid-a-developer-to-build-your-app">determine who owns software created by a developer</Link>. Ask which components came from subcontractors and which are licensed from someone else.</p>
+      <p className="mt-4 leading-8">If I were reviewing the intellectual property records of a company preparing for an acquisition, I would want to identify the individuals responsible for creating its most valuable assets and trace how the company acquired its rights from each of them.</p>
+      <p className="mt-4 leading-8">That is a considerably easier exercise when the appropriate documents are signed before the individuals begin working for you.</p>
     </article>
   );
 }
