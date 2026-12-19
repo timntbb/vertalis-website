@@ -1,3 +1,4 @@
+import WorkerClassificationArticle from "./content/WorkerClassificationArticle";
 import Link from "next/link";
 import ContractRedFlagsChecklistArticle from "./content/ContractRedFlagsChecklistArticle";
 import TexasLLCAgreementChecklistArticle from "./content/TexasLLCAgreementChecklistArticle";
@@ -83,13 +84,14 @@ export const insightPosts: InsightPost[] = [
   {
     slug: "first-employee-texas-legal-checklist",
     category: "Employment",
-    title: "9 Legal Steps to Take Before Hiring Your First Employee in Texas",
-    excerpt: "Nine legal steps to take before hiring your first Texas employee, including classification, payroll, verification, compensation, intellectual property, and workplace policies.",
-    seoTitle: "Hiring Your First Employee in Texas: 9 Legal Steps",
-    seoDescription: "Before hiring your first employee in Texas, review worker classification, payroll, wage compliance, I-9 verification, IP protection, and workplace policies.",
+    title: "How to Hire Your First Employee in Texas",
+    excerpt: "Hiring your first employee in Texas? Review payroll setup, required forms, new-hire reporting deadlines, employment agreements and workers’ compensation.",
+    seoTitle: "How to Hire Your First Employee in Texas: 9-Step Checklist",
+    seoDescription: "Hiring your first employee in Texas? Review payroll setup, required forms, new-hire reporting deadlines, employment agreements and workers’ compensation.",
     date: "November 6, 2026",
-    readTime: "6 min read",
-    subtitle: "Nine practical compliance and documentation steps for a Texas business preparing to hire its first employee.",
+    updatedDate: "December 19, 2026",
+    readTime: "8 min read",
+    subtitle: "",
     sections: [],
     content: <FirstEmployeeTexasChecklistArticle />,
   },
@@ -644,169 +646,17 @@ export const insightPosts: InsightPost[] = [
   },
   {
     slug: "employee-vs-contractor-structure",
-    category: "Governance",
-    title: "Employee vs. Independent Contractor: Structure, Not Labels",
-    excerpt:
-      "Worker classification is a structural allocation of cost, control, and risk. What begins as a handshake can turn into tax exposure, liability, and regulatory friction.",
+    category: "Employment",
+    title: "Employee or Independent Contractor in Texas? How to Tell the Difference",
+    excerpt: "Learn how Texas businesses should distinguish employees from independent contractors, evaluate 1099 arrangements and identify potential misclassification costs.",
+    seoTitle: "Employee vs. Independent Contractor in Texas: Key Differences",
+    seoDescription: "Learn how Texas businesses should distinguish employees from independent contractors, evaluate 1099 arrangements and identify potential misclassification costs.",
     date: "April 2026",
+    updatedDate: "December 19, 2026",
     readTime: "5 min read",
-    subtitle:
-      "Classification is not a compliance box. It is part of your company's legal architecture.",
+    subtitle: "",
     sections: [],
-    content: (
-      <article className="text-neutral-300 leading-relaxed">
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          The Cost of Informality
-        </h2>
-        <p className="mt-4">
-          Founders move fast. Early hires come through networks, introductions, and
-          &quot;we&#39;ll figure it out later&quot; conversations. A developer on a short-term
-          build, a marketer from Upwork, a friend helping with operations, it all
-          starts informally. But worker classification is one of those areas where
-          informality doesn&#39;t scale. What begins as a handshake can quickly turn
-          into tax exposure, liability, and regulatory friction that hits at
-          exactly the wrong time.
-        </p>
-
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Structure, Not Paperwork
-        </h2>
-        <p className="mt-4">
-          At its core, employee vs. contractor is not a paperwork distinction, it is
-          a structural allocation of cost, control, and risk. Employees sit inside
-          your company. You control how the work is performed, and in exchange, you
-          take on payroll taxes, unemployment obligations, and compliance with wage
-          and hour laws. Contractors sit outside your company. You pay for outcomes,
-          not process, and they carry their own taxes, benefits, and operational
-          risk. That flexibility is why early-stage companies lean heavily on
-          contractors, but it only works if the relationship actually reflects
-          independence.
-        </p>
-        <p className="mt-4">
-          The distinction matters because the law does not care what you call
-          someone. It looks at how the relationship functions. If a contractor
-          starts to look embedded, taking direction, working set hours, relying on
-          your business as a primary income source, the classification begins to
-          collapse. And when it collapses, it does not do so gradually. It converts
-          into back taxes, penalties, wage claims, and compliance obligations, often
-          all at once.
-        </p>
-
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          How the Law Actually Sees It
-        </h2>
-        <p className="mt-4">
-          There is no single form or contract that determines classification. At the
-          federal level, under <a href="https://www.govinfo.gov/link/uscode/26/3121">Internal Revenue Code § 3121(d)</a>, the analysis reduces
-          to control, who directs the work, who carries financial risk, and whether
-          the relationship reflects a business or a job.
-        </p>
-        <p className="mt-4">
-          Texas follows the same logic. Under the Texas Unemployment Compensation
-          Act, a worker is presumed to be an employee when three elements exist:
-          service, wages, and the right of direction and control. The key word is
-          &quot;right.&quot; You do not need to actively control the work. If you have the
-          ability to, that is enough.
-        </p>
-        <p className="mt-4">
-          What is often described as a &quot;20-factor test&quot; is better understood as a
-          control analysis across three categories:
-        </p>
-        <ul className="mt-4 ml-6 list-disc space-y-2">
-          <li>
-            <strong className="text-white">Behavioral control:</strong> Are you
-            directing how the work gets done, instructions, training, timing,
-            reporting?
-          </li>
-          <li>
-            <strong className="text-white">Financial control:</strong> Who bears the
-            cost structure, tools, expenses, and profit or loss?
-          </li>
-          <li>
-            <strong className="text-white">Independence and integration:</strong> Is
-            this person operating a separate business, or are they embedded in
-            yours?
-          </li>
-        </ul>
-        <p className="mt-4">
-          These are not checklists. They are signals. And they all point to a single
-          question: is this person building their own business, or helping you run
-          yours?
-        </p>
-
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Why Founders Get This Wrong
-        </h2>
-        <p className="mt-4">
-          Most misclassification does not come from bad intent. It comes from
-          informality.
-        </p>
-        <p className="mt-4">
-          Early-stage companies rely on speed. Roles are loosely defined.
-          Expectations evolve in real time. A contractor becomes &quot;part of the team.&quot;
-          They join Slack, attend meetings, take direction, and suddenly, without
-          anyone realizing it, they are no longer operating independently.
-        </p>
-        <p className="mt-4">
-          Handshake deals make this worse. Without clear agreements, there is no
-          defined scope, no boundary on control, no allocation of risk. The
-          relationship defaults to how it functions day-to-day, and that is exactly
-          what regulators analyze. You cannot contract around a bad structure, and
-          you cannot fix it after the fact without cost.
-        </p>
-        <p className="mt-4">
-          The same informality often creates ownership problems too, especially
-          when contractors are building valuable IP without the protections
-          covered in <Link href="/insights/intellectual-property-employees-ownership-problem">Intellectual Property, Employees, and the Ownership Problem That Can Kill a Startup</Link>.
-        </p>
-
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          The Real Risk: It Breaks When You Scale
-        </h2>
-        <p className="mt-4">
-          Misclassification rarely causes problems when everything is small. It shows
-          up when something changes:
-        </p>
-        <ul className="mt-4 ml-6 list-disc space-y-1">
-          <li>A contractor files for unemployment</li>
-          <li>A relationship ends poorly</li>
-          <li>You raise capital and undergo diligence</li>
-          <li>You grow and start formalizing operations</li>
-        </ul>
-        <p className="mt-4">
-          At that point, classification is no longer theoretical. It becomes a line
-          item, often with retroactive consequences.
-        </p>
-        <p className="mt-4">
-          Unexpected tax liability, back unemployment contributions, wage claims,
-          and potential penalties can all stack quickly. More importantly, it
-          creates friction in the exact moments your company needs to be clean,
-          scalable, and defensible, the same stage when investors also expect a
-          clean cap table and founder alignment in <Link href="/insights/what-is-vesting-and-why-founders-should-implement-it-early">What Is Vesting and Why Founders Should Implement It Early</Link>.
-        </p>
-
-        <h2 className="mt-12 text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          The Vertalis View
-        </h2>
-        <p className="mt-4">
-          Classification is not a compliance box. It is part of your company&#39;s legal
-          architecture.
-        </p>
-        <p className="mt-4">
-          Employees are infrastructure. Contractors are external operators. The
-          distinction should be intentional, designed into the role from the
-          beginning, not inferred later based on convenience.
-        </p>
-        <p className="mt-4">
-          If you want flexibility, structure for independence. If you want control,
-          build for employment. But do not blur the two.
-        </p>
-        <p className="mt-4">
-          Because in the early days, informality feels like speed.
-        </p>
-        <p className="mt-4">Later, it becomes cost.</p>
-      </article>
-    ),
+    content: <WorkerClassificationArticle />,
   },
   {
     slug: "fractional-general-counsel",
@@ -839,12 +689,13 @@ export const insightPosts: InsightPost[] = [
   {
     slug: "intellectual-property-employees-ownership-problem",
     category: "Intellectual Property",
-    title: "Intellectual Property, Employees, and the Ownership Problem That Can Kill a Startup",
-    excerpt:
-      "How employment agreements, invention assignment clauses, and contractor missteps can create IP ownership risk that derails investor due diligence.",
-    seoTitle: "Who Owns the IP Your Employees Create? | Vertalis",
+    title: "Who Owns the Intellectual Property Your Employees Create?",
+    excerpt: "Does your business own the software, inventions and other intellectual property employees create? Review copyright rules, assignments and side projects.",
+    seoTitle: "Who Owns the Intellectual Property Employees Create?",
+    seoDescription: "Does your business own the software, inventions and other intellectual property employees create? Review copyright rules, assignments and side projects.",
     date: "May 2026",
-    readTime: "9 min read",
+    updatedDate: "December 19, 2026",
+    readTime: "5 min read",
     subtitle: "",
     sections: [],
     content: <IpEmployeesOwnershipArticle />,

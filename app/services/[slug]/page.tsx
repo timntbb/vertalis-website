@@ -117,6 +117,9 @@ export default async function PracticePage({ params }: PageProps) {
         <section id="approach">
           <h2 className="section-kicker">Our approach</h2>
           <p>{practice.approach}</p>
+          {practice.slug === "people-operations" && (
+            <p>Start with our guide to <Link href="/insights/first-employee-texas-legal-checklist">hiring your first employee in Texas</Link> or review how to determine whether someone is an <Link href="/insights/employee-vs-contractor-structure">employee or independent contractor</Link>.</p>
+          )}
           <Link className="text-link" href="/consultation?view=schedule">Discuss your situation <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
       </div>

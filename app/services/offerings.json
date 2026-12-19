@@ -528,7 +528,7 @@
     "seoDescription": "Hiring in Texas? Vertalis helps employers document compensation, commissions, confidentiality and what happens when an employee leaves.",
     "intro": "A new sales hire asks what happens to a commission if the customer pays after the employee leaves. The best time to settle that question is before the first sale.",
     "question": "When is a commission earned?",
-    "scenario": "A signed order, a completed installation and a collected invoice can fall in three different quarters. If the offer letter promises a percentage of sales while the compensation plan uses collections, a departing employee and payroll may reach very different numbers.",
+    "scenario": "Suppose you offer a salesperson a 5% commission on a $200,000 contract. The salesperson negotiates the agreement, resigns before installation and the customer pays three months later. Whether your company owes the former employee $10,000 may depend on what your compensation agreement says about when the commission is earned. I would address that question before the salesperson closes the first deal.",
     "work": "We work with you to define what success in the role looks like and how you plan to reward it. We then align the offer letter, employment agreement and compensation schedule. We can address duties, reporting lines, incentive eligibility, notice expectations and the return of company property. We also review how termination provisions fit with the intended employment relationship and Texas wage obligations.",
     "insights": [
       "first-employee-texas-legal-checklist"
@@ -580,7 +580,7 @@
     "intro": "A contractor agreement works best when it describes how the relationship actually runs. Look at supervision, control and payment before choosing a form.",
     "question": "Who decides how the work gets done?",
     "scenario": "A consultant originally agreed to deliver a monthly report. Now a supervisor assigns daily tasks, sets working hours and approves time off. Even if the invoices look the same, the facts behind the arrangement have changed.",
-    "work": "The IRS considers the right to control how services are performed for federal employment tax purposes. Other laws can apply different tests. We ask your team how it assigns and supervises the work, compare that practice with the contract and flag classification concerns. We help document deliverables, expenses, access, intellectual property and termination. Significant payroll exposure warrants coordination with tax or employment specialists.",
+    "work": "The IRS considers the right to control how services are performed for federal employment tax purposes. Other laws can apply different tests. We ask your team how it assigns and supervises the work, compare that practice with the contract and flag classification concerns. We help document deliverables, expenses, access, intellectual property and termination. Significant payroll exposure warrants coordination with tax or employment specialists. If you have twelve individuals working under the same independent contractor agreement, a classification issue involving one of them may warrant reviewing all twelve relationships. We can help you evaluate how the work is actually performed and whether changes to the agreement, operating procedures or working arrangement are appropriate.",
     "insights": [
       "employee-vs-contractor-structure"
     ],
@@ -631,7 +631,7 @@
     "intro": "Paying a developer and receiving the source files may still leave a gap in ownership. Trace the rights from each contributor to the company that plans to sell the product.",
     "question": "What did the company actually acquire?",
     "scenario": "An agency delivers an app built by several freelancers. The company has an NDA with the agency and administrator access to the repository. Neither answers whether the freelancers transferred their rights or whether a reusable component can be distributed to customers.",
-    "work": "We trace a product from the people who built it to the customers who use it, reviewing confidentiality obligations, work-made-for-hire language and assignments along the way. Federal copyright law generally requires a signed writing for a voluntary transfer of copyright ownership. We can identify missing signatures, distinguish existing tools from new work and address legally protected disclosures in confidentiality terms.",
+    "work": "We trace a product from the people who built it to the customers who use it, reviewing confidentiality obligations, work-made-for-hire language and assignments along the way. Federal copyright law generally requires a signed writing for a voluntary transfer of copyright ownership. We can identify missing signatures, distinguish existing tools from new work and address legally protected disclosures in confidentiality terms. A confidentiality agreement may prevent a developer from disclosing your source code while leaving unresolved whether your company owns it. We address confidentiality, ownership and licensing separately so you understand which rights your business is acquiring.",
     "insights": [
       "intellectual-property-employees-ownership-problem",
       "you-paid-a-developer-to-build-your-app"
@@ -684,7 +684,7 @@
     "intro": "A departing employee wants to work in the same industry. Review the actual restrictions on clients, activities and information before deciding what the next role can include.",
     "question": "Which customers are covered?",
     "scenario": "A clause may reach clients the employee personally served, everyone in a region or even prospects listed in a database. A restriction on soliciting business may read differently from one that also bars accepting an unsolicited request. Start with the verbs and definitions in the signed agreement.",
-    "work": "Texas law generally examines the connection to an otherwise enforceable agreement and the reasonableness of limits on time, geography and activities. Profession-specific rules can change the analysis. We map the proposed work against the customers, territory and duties covered by the agreement. That gives you a clearer basis for planning a hire or a transition. We can negotiate written exceptions or revise employer forms.",
+    "work": "Texas law generally examines the connection to an otherwise enforceable agreement and the reasonableness of limits on time, geography and activities. Profession-specific rules can change the analysis. We map the proposed work against the customers, territory and duties covered by the agreement. That gives you a clearer basis for planning a hire or a transition. We can negotiate written exceptions or revise employer forms. Before hiring a salesperson from a competitor, find out whether the individual signed an agreement restricting contact with former customers. If your primary reason for hiring that person is the business you expect them to bring with them, those restrictions deserve attention before you extend the offer.",
     "insights": [
       "first-employee-texas-legal-checklist"
     ],
@@ -734,7 +734,7 @@
     "seoDescription": "Get ongoing legal support for contracts, employee questions and business policies. Set a scope for outside general counsel that fits your company.",
     "intro": "If every unusual contract, employee question and customer complaint lands on the owner’s desk, a few clear rules can give the team room to operate.",
     "question": "Which decisions need a lawyer each time?",
-    "scenario": "A sales manager wants to accept a customer’s revised payment schedule. Another customer asks for unlimited liability. Sending both through the same approval process can slow routine work while leaving the larger risk buried in an inbox.",
+    "scenario": "A sales manager wants to accept a customer’s revised payment schedule. Another customer asks for unlimited liability. Sending both through the same approval process can slow routine work while leaving the larger risk buried in an inbox. A company hiring its first employee may need an offer letter and a confidentiality agreement. A company hiring its fifteenth employee may also need consistent compensation plans, management procedures and someone to call before terminating an employee or responding to a wage complaint. The legal needs of the business change as the company grows.",
     "work": "We start with the decisions that keep landing on your desk. Together, we identify recurring questions, review policies and standard forms, and set out what your team can handle and who can approve exceptions. Ongoing counsel can include contract negotiations, governance records, personnel questions and early dispute assessment. We define the scope, billing arrangement and escalation process with you.",
     "insights": [
       "fractional-general-counsel",
