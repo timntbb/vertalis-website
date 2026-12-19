@@ -120,6 +120,12 @@ export default async function OfferingPage({ params }: Props) {
         <p className="services-copy">{item.scenario}</p>
         <h2 className="section-kicker">How Vertalis helps</h2>
         <p className="services-copy">{item.work}</p>
+        {service === "indemnity-guarantees" && (
+          <p className="services-copy">See how an indemnification exception can affect a <Link href="/insights/master-services-agreement-drafting">negotiated liability cap on a $50,000 contract</Link>.</p>
+        )}
+        {service === "commercial-leases" && (
+          <p className="services-copy">If you have already signed a lease and need to relocate, close a location or reduce expenses, review your <Link href="/insights/can-a-business-get-out-of-a-commercial-lease-in-texas">options for getting out of a commercial lease in Texas</Link>.</p>
+        )}
       </article>
       <aside aria-label="Related resources">
         <ReadingList heading="Related Insights" links={articles} />

@@ -919,6 +919,7 @@ export const insightPosts: InsightPost[] = [
     excerpt:
       "A Texas business generally cannot cancel a contract simply because the owner changed their mind, found a better deal, or later decided the agreement was too expensive.",
     date: "September 2026",
+    updatedDate: "December 19, 2026",
     readTime: "6 min read",
     subtitle: "",
     sections: [],
@@ -969,7 +970,8 @@ export const insightPosts: InsightPost[] = [
     title: "You Paid a Developer to Build Your App, but Does Your Company Own It?",
     excerpt:
       "Paying a developer to build an application does not necessarily mean your company owns the resulting code.",
-    seoTitle: "You Paid a Developer. Does Your Company Own the App?",
+    seoTitle: "Who Owns the Software You Paid a Developer to Build?",
+    seoDescription: "Paying a developer does not necessarily transfer copyright. Learn how to verify software ownership, source code access and intellectual property rights.",
     date: "September 2026",
     updatedDate: "December 19, 2026",
     readTime: "6 min read",
@@ -1018,6 +1020,7 @@ export const insightPosts: InsightPost[] = [
     slug: "can-a-business-get-out-of-a-commercial-lease-in-texas",
     category: "Contract Strategy",
     title: "Can a Business Get Out of a Commercial Lease in Texas?",
+    seoDescription: "Explore the cost of breaking a commercial lease in Texas, negotiating a surrender, assigning the lease and obtaining a release from a personal guarantee.",
     excerpt:
       "A Texas business may be able to exit a commercial lease, but closing the location or returning the keys does not automatically end the lease.",
     date: "September 2026",

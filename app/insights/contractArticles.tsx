@@ -8,6 +8,16 @@ import type { InsightPost } from "./data";
 // Markdown-style internal link markers in the editorial copy become real Next.js links.
 type Section = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: ReactNode };
 const linkTargets: Record<string, string> = {
+  "Master Services Agreement": "/insights/master-services-agreement-drafting",
+  "scope creep": "/glossary/scope-creep",
+  "customer order form|guide": "/insights/customer-order-form-drafting",
+  "refuses to pay the final invoice": "/insights/client-wont-pay-invoice-texas",
+  "statement of work": "/insights/statement-of-work-drafting",
+  "authority to bind the company": "/glossary/authority-to-bind-a-company",
+  "indemnification": "/glossary/indemnification",
+  "limitation of liability": "/glossary/limitation-of-liability",
+  "review indemnification and liability provisions": "/services/contracts-transactions/indemnity-guarantees",
+  "order of precedence": "/glossary/incorporation-by-reference-and-order-of-precedence",
   "Master Services Agreement (MSA)": "/glossary/master-services-agreement",
   "Statement of Work (SOW)": "/glossary/statement-of-work",
   "customer order form": "/glossary/customer-order-form",
@@ -23,7 +33,7 @@ const linkTargets: Record<string, string> = {
 function linked(text: string): ReactNode {
   return text.split(/(\{\{[^}]+\}\})/g).map((part, index) => {
     const label = part.startsWith("{{") && part.endsWith("}}") ? part.slice(2, -2) : null;
-    return label && linkTargets[label] ? <Link key={index} href={linkTargets[label]}>{label}</Link> : part;
+    return label && linkTargets[label] ? <Link key={index} href={linkTargets[label]}>{label.split("|")[0]}</Link> : part;
   });
 }
 function body(sections: Section[]) {
@@ -43,8 +53,8 @@ export const contractArticles: InsightPost[] = [
     slug: "master-services-agreement-drafting",
     category: "Contract Strategy",
     title: "Master Services Agreement Drafting: Building a Contract That Protects Your Business",
-    seoTitle: "Master Services Agreement Drafting Guide | Vertalis",
-    seoDescription: "Learn why businesses use MSAs, which provisions matter, and how master agreements coordinate with order forms, SOWs and customer obligations.",
+    seoTitle: "What Is a Master Services Agreement (MSA)? | Vertalis",
+    seoDescription: "Understand how an MSA works, which provisions to negotiate and how indemnification and liability limits can affect a $50,000 contract.",
     excerpt: "How an MSA creates consistent customer terms, helps prevent conflicting promises, and manages commercial risk.",
     subtitle: "How standardized customer agreements can improve consistency and reflect the realities of your business.",
     date: "October 22, 2026",
@@ -67,11 +77,9 @@ export const contractArticles: InsightPost[] = [
       {heading: "How an MSA Works with Order Forms and Statements of Work", paragraphs: [
         "An MSA is commonly used alongside an order form or Statement of Work (SOW).",
         "The MSA establishes the general contractual relationship, while an order form identifies the specific services or subscription package being purchased, applicable fees, billing arrangements, and service periods.",
-        "For example, a marketing agency offering several monthly service packages may use the same MSA across its customer relationships. Each customer's order form identifies the selected package, monthly fee, and service period without requiring a new agreement for every transaction.",
         "A Statement of Work (SOW) provides additional detail when a project requires specific deliverables, milestones, deadlines, acceptance criteria, or other performance requirements.",
-        "Not every business requires all three documents. An MSA and order form may be sufficient for standardized recurring services, while customized projects may benefit from a separate SOW.",
         "These documents should be coordinated to establish their relationship and address which provisions control if their terms conflict.",
-        "For additional information, see our guides to {{Customer Order Form Drafting}} and {{Statement of Work Drafting}}."
+        "If you sell the same software subscription to fifty customers, a {{customer order form|guide}} may be all you need to document the differences between those purchases. If one of those customers also wants you to build a custom integration with its accounting system, I would want a separate {{statement of work}} describing exactly what you agreed to build."
       ]},
       {heading: "An MSA Should Reflect the Company's Business Model", paragraphs: [
         "An MSA should reflect how a company actually operates, not simply contain protective legal language. There is no single, universally applicable MSA. These agreements are highly customizable and should account for the company's services, customer obligations, operational capabilities, and potential risks.",
@@ -92,10 +100,11 @@ export const contractArticles: InsightPost[] = [
       {heading: "Who can approve the additional work?", paragraphs: [
         "Your project manager gets a request for a customer portal. The customer’s marketing director wants it ready for a trade show and tells your team to go ahead. When the additional $7,500 shows up on the invoice, purchasing wants to know who authorized it.",
         "That is a question you can address once in the MSA. Identify who can approve an additional expense, how that approval is documented and whether the parties can change that process in an individual SOW. The specifications and cost of this particular portal belong in the change order.",
+        "The person you work with every day may have considerable discretion over the project and very little {{authority to bind the company}} to an additional expense. I would rather establish that person’s spending authority before my team puts another forty hours into the project.",
       ]},
       {heading: "How much risk are you taking on a $50,000 contract?", paragraphs: [
         "Suppose a new customer agrees to pay your company $50,000 a year. The customer’s attorney agrees to limit your liability to $50,000. You send the agreement back to your sales team and tell them you got the cap you wanted.",
-        "A few pages later, the agreement excludes all indemnification obligations from the cap. The indemnity provision requires you to defend the customer against certain third-party claims involving your work.",
+        "A few pages later, the agreement excludes all {{indemnification}} obligations from the {{limitation of liability}}. The indemnity provision requires you to defend the customer against certain third-party claims involving your work.",
         "Now assume a competitor claims that a photograph on the website you delivered infringes its copyright. The customer sends you the lawsuit and asks you to pay for its defense. Before you agree to pay the first legal bill, you need to know whether the defense obligation falls within the indemnity exception. If it does, the $50,000 cap you negotiated may do very little for you on this claim.",
       ], after: (<>
         <InsightTable label="How much risk are you taking on a $50,000 contract?" rows={[
@@ -109,6 +118,7 @@ export const contractArticles: InsightPost[] = [
       {heading: "What would you change before signing?", paragraphs: [
         "If the customer supplied the photograph at issue, I would start there. A provision excluding claims arising from customer-supplied material may do more for you in that situation than another round of negotiations over the dollar amount of the cap.",
         "If the customer insists on a separate limit for infringement claims, compare that limit with what your insurance actually covers and what you expect to earn on the account. The $50,000 is revenue. Only a portion of it is available to absorb a loss.",
+        "When I {{review indemnification and liability provisions}}, I want to know what the business stands to make on the contract, what a reasonably foreseeable claim could cost and how much of that exposure the business would have to pay out of pocket.",
         "Founders beginning their customer relationships may also benefit from {{3 Contracts Before Your First Customer}}.",
       ]},
     ])
@@ -117,8 +127,8 @@ export const contractArticles: InsightPost[] = [
     slug: "statement-of-work-drafting",
     category: "Contract Strategy",
     title: "Statement of Work Drafting: Defining Project Scope, Deliverables, and Expectations",
-    seoTitle: "Statement of Work (SOW) Drafting Guide | Vertalis",
-    seoDescription: "Learn how to draft statements of work that define deliverables, project milestones, customer responsibilities, acceptance and scope changes.",
+    seoTitle: "How to Write a Statement of Work (SOW) | Vertalis",
+    seoDescription: "Learn what to include in a statement of work, how to handle scope changes and when a customer can be invoiced. Includes a $15,000 project example.",
     excerpt: "A practical guide to defining project deliverables, milestones, acceptance and change orders in a statement of work.",
     subtitle: "Establish clearer project expectations with a well-structured statement of work.",
     date: "October 22, 2026",
@@ -136,7 +146,7 @@ export const contractArticles: InsightPost[] = [
         "For example, a software development company may use an MSA to establish general payment obligations, intellectual property rights, confidentiality requirements, liability limitations, and dispute resolution procedures.",
         "An accompanying SOW may then identify the application being developed, required functionality, project milestones, testing requirements, and delivery schedule.",
         "This structure allows the company to establish general contractual terms once while using individual SOWs for different projects.",
-        "An SOW should clearly identify the MSA governing the engagement and address how conflicting provisions are resolved. For more information about the broader contractual framework, see our guide to {{Master Services Agreement Drafting}}."
+        "If you are using a {{Master Services Agreement}}, identify the agreement that governs the project and establish which document controls if the two say something different. This becomes particularly important when you negotiate an exception for one customer that you have no intention of extending to anyone else."
       ]},
       {heading: "Defining the Scope of Work and Deliverables", paragraphs: [
         "One of the most important functions of an SOW is defining the scope of work, including the services and deliverables the provider agrees to furnish.",
@@ -155,7 +165,7 @@ export const contractArticles: InsightPost[] = [
       {heading: "What did you agree to build for $15,000?", paragraphs: [
         "Suppose you agree to build a five-page website for $15,000. Halfway through the project your customer asks where its customers will log in to check the status of their orders.",
         "You priced a website. Your customer expected a website that communicates with its order management system. Both of you are looking at the same five pages.",
-        "Before I call that scope creep, I would want to see the proposal, the SOW and anything you incorporated into either document. If you agreed to provide order tracking, the fact that you underestimated the cost of building it is a different problem.",
+        "Before I call that {{scope creep}}, I would want to see the proposal, the SOW and anything you incorporated into either document. If you agreed to provide order tracking, the fact that you underestimated the cost of building it is a different problem.",
       ], after: (<>
         <InsightTable label="What did you agree to build for $15,000?" rows={[
           ["The proposal says", "What the SOW could specify"],
@@ -171,7 +181,7 @@ export const contractArticles: InsightPost[] = [
         "For example, a website development SOW may require completion of an initial design, customer approval, development of the website, testing, and final delivery.",
         "The agreement may also establish how long the customer has to review a deliverable, how deficiencies must be communicated, and what corrective work is required before acceptance.",
         "Clearly defined acceptance procedures can reduce uncertainty concerning whether contractual performance requirements have been satisfied.",
-        "Where appropriate, payment obligations may also be tied to particular milestones or acceptance events. These arrangements should be coordinated with the MSA and any applicable {{Customer Order Form Drafting}} to avoid inconsistent payment or termination provisions.",
+        "If your {{customer order form|guide}} requires a 50% deposit, your SOW should account for that payment when establishing the remaining milestones. Otherwise, you may find yourself explaining to a customer why the invoices add up to more than the price they agreed to pay.",
         "This is one reason I would {{review the master services agreement and statement of work together}}. Your SOW may say that payment is due upon completion while your MSA gives the customer thirty days to determine whether the work is acceptable."
       ]},
       {heading: "What happens if the customer never signs off?", paragraphs: [
@@ -179,6 +189,7 @@ export const contractArticles: InsightPost[] = [
         "A contact form that sends inquiries to the wrong address may be a defect. A request to send every inquiry into a new sales platform may be additional work. I would want to know which of those items the customer believes gives it the right to hold up payment.",
         "The SOW should tell both sides how to report a deficiency, how long you have to correct it and when you can invoice the undisputed work.",
         "For a project like this, I would negotiate a review period that gives the customer time to test the site. For example, the parties might agree that the customer has five business days after receiving the finished site and testing instructions to identify in writing any material failure to meet the specifications. If the customer gives no such notice within that period, the site is deemed accepted for billing purposes. Spell out how the customer can report a defect that could not reasonably have been discovered during testing.",
+        "If the customer is already using your work and {{refuses to pay the final invoice}}, I would also want to see the communications surrounding delivery. An email asking you to add a new feature may tell a considerably different story than an email identifying something you failed to deliver.",
       ]},
     ])
   },
@@ -186,8 +197,8 @@ export const contractArticles: InsightPost[] = [
     slug: "customer-order-form-drafting",
     category: "Contract Strategy",
     title: "Customer Order Form Drafting: Defining Services, Pricing, and Customer Commitments",
-    seoTitle: "Customer Order Form Drafting Guide | Vertalis",
-    seoDescription: "Learn what a customer order form should include and how it works with an MSA to establish services, pricing, renewals and customer commitments.",
+    seoTitle: "What Is a Customer Order Form? Terms and Examples",
+    seoDescription: "See what a customer order form should include, how it works with an MSA and how a $2,500 monthly subscription can become a $35,000 commitment.",
     excerpt: "Understand how an order form works with an MSA and documents individual purchases and pricing.",
     subtitle: "Define customer purchases and commercial terms within a consistent contracting framework.",
     date: "October 22, 2026",
@@ -205,7 +216,7 @@ export const contractArticles: InsightPost[] = [
         "The MSA establishes the general contractual framework governing the business relationship, including payment obligations, intellectual property, confidentiality, warranties, limitations of liability, indemnification, and termination rights.",
         "The order form identifies the specific services purchased and the commercial terms applicable to that transaction.",
         "Together, the documents establish the contractual relationship, provided they are properly incorporated and accepted.",
-        "For additional information, see our guide to {{Master Services Agreement Drafting}}."
+        "Before you sign the order form, pull up the {{Master Services Agreement}} it references. You may have spent the last two weeks negotiating the monthly price without ever discussing what happens if the vendor fails to deliver."
       ]},
       {heading: "Is this a $2,500 purchase or a $35,000 commitment?", paragraphs: [
         "You agree to pay $2,500 a month for a software subscription. Three months into the relationship, your operations manager tells you the software takes longer to use than the spreadsheet it replaced. You ask the vendor to cancel at the end of the month.",
@@ -223,6 +234,7 @@ export const contractArticles: InsightPost[] = [
         <p>The first year costs $35,000. If you have paid the implementation fee and three monthly invoices, you have paid $12,500. That leaves $22,500 in scheduled subscription payments. Whether the vendor can collect that amount immediately is a separate question.</p>
         <p>You may also want to send a nonrenewal notice while you work through the cancellation request. If you let the example agreement renew at the same price, you are looking at another $30,000 in subscription fees. The implementation fee was a one-time expense.</p>
         <p>If you need a way out, negotiate it before signing. Suppose the vendor agrees to let you leave at the end of month three for a fee equal to two months of service. You have already paid $12,500. Another $5,000 brings your total to $17,500, provided the agreement expressly cancels the remaining payments and prevents renewal. Check when and how you have to give notice to exercise that option.</p>
+        <p>If you have already signed the order form and are trying to <Link href="/insights/can-a-business-cancel-a-contract-after-signing-it-in-texas">get out of the contract</Link>, take a look at the termination provisions before you send the vendor a cancellation email. Depending on why you are leaving, the agreement may require you to give the vendor written notice and an opportunity to correct the problem.</p>
       </>)},
       {heading: "What Should a Customer Order Form Include?", paragraphs: [
         "Although order forms vary depending on the business model, common provisions include:"
@@ -240,14 +252,14 @@ export const contractArticles: InsightPost[] = [
         "An order form should provide sufficient detail for both parties to understand what was purchased and the applicable commercial commitments.",
         "One important drafting consideration is ensuring that the order form and MSA operate together.",
         "An order form should clearly identify the governing MSA, including its applicable version where appropriate. The documents should also establish which provisions control if inconsistent terms appear in both agreements.",
-        "For example, an order form may specify a particular subscription period, while the MSA establishes general renewal and cancellation procedures. If those provisions are inconsistent, the contractual framework should identify which terms govern.",
+        "Suppose your order form gives you thirty days to prevent an automatic renewal, but the MSA requires sixty. If you send notice forty-five days before the renewal date, the {{order of precedence}} provision may determine whether you just committed your business to another year of service.",
         "Businesses should also consider whether customer-specific modifications require additional written approval."
       ]},
       {heading: "Which document did your customer approve?", paragraphs: [
         "Your salesperson sends a quote. The customer issues a purchase order referencing the quote and attaching its own purchasing terms. Your company sends an order form referencing your MSA. The implementation team starts work under a separate SOW.",
         "The quote shows what you offered. The purchase order tells you what the customer authorized internally and may propose additional terms. Your order form identifies the purchase, and the SOW describes the implementation work.",
         "Suppose the purchase order allows cancellation on thirty days’ notice. Your order form calls for a full year. I would want to see what each side received and accepted, when the documents were exchanged and what the MSA says about customer purchase orders. You can save yourself a considerable amount of work by resolving that discrepancy before you schedule implementation.",
-        "For customized projects, read about {{Statement of Work Drafting}}.",
+        "If the vendor is also responsible for migrating your customer data, configuring the software or building an integration, I would want those obligations spelled out in a {{statement of work}}. A line item that says “Implementation Services, $5,000” leaves quite a bit open to interpretation.",
       ]},
     ])
   },
