@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { trackBooking, trackEvent } from "@/lib/analytics";
 
 export default function BookingCalendar({ name, email, namespace = "legal-consultation" }: { name: string; email: string; namespace?: string }) {
-  const inlineLease = namespace === "lease-consultation";
-  const theme = inlineLease ? "dark" : "light";
+  const inlineArticle = namespace !== "legal-consultation";
+  const theme = inlineArticle ? "dark" : "light";
   const [ready, setReady] = useState(false);
   const [slow, setSlow] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
@@ -75,7 +75,7 @@ export default function BookingCalendar({ name, email, namespace = "legal-consul
       <div className="calendar-frame relative overflow-hidden bg-white" data-loading={!ready} aria-label="Consultation booking calendar">
         {!ready && !slow && <p role="status" className="pointer-events-none absolute inset-x-4 top-10 text-center text-base text-neutral-700">Loading available times…</p>}
         <Cal namespace={namespace} calLink="vertalislc/legal-consultation"
-          style={{ width: "100%", ...(inlineLease ? { height: "auto" } : { height: "760px", overflow: "auto" }) }}
+          style={{ width: "100%", ...(inlineArticle ? { height: "auto" } : { height: "760px", overflow: "auto" }) }}
           config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme, ...(name ? { name } : {}), ...(email ? { email } : {}) }} />
       </div>
     </div>

@@ -112,7 +112,7 @@ export function trackAttorneyCard() {
 }
 
 function placement(link: Element): Place {
-  if (link.closest("#lease-consultation")) return "attorney_card";
+  if (link.closest("[data-attorney-card]")) return "attorney_card";
   if (link.closest("footer")) return "footer";
   if (link.closest(".insight-reading-rail")) return "reading_rail";
   if (link.closest("article")) return "article";
