@@ -32,7 +32,7 @@ test("3A keeps the pilot out of public routes, recommendations and sitemap", () 
     const { pages, published, directory } = load("registry", env);
     assert.equal(published.length, 0);
     assert.equal(pages.length, env === "preview" ? 3 : 0);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 24 : 0);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 32 : 0);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -49,6 +49,14 @@ test("owners can search in everyday wording or use a full question", () => {
     visible.filter((q) => rank(term, q) > 0).sort((a, b) => rank(term, b) - rank(term, a));
   for (const [term, id] of Object.entries({
     "let someone go": "Q201",
+    "unreturned laptop": "Q307",
+    "forced resignation": "Q485",
+    "unused PTO": "Q308",
+    "damaged equipment": "Q486",
+    "commission after termination": "Q202",
+    severance: "Q203",
+    "expense reimbursement": "Q310",
+    "already ran payroll": "Q309",
     "last paycheck": "Q201",
     "free LLC": "Q206",
     "veteran exemption": "Q207",
@@ -95,4 +103,18 @@ test("DBA pilot is entity-focused with preserved anchors, tables and signature e
   assert.equal(page.items.filter((q) => q.table).length, 2);
   assert.equal(page.items.find((q) => q.id === "Q214").signature.length, 4);
   for (const q of page.items) for (const [, url] of q.links ?? []) assert.ok(url in ids);
+});
+
+test("Employer pilot preserves deep links and the four approved observations", () => {
+  const page = load("registry", "preview").pages.find((p) => p.slug === "final-pay");
+  assert.equal(page.items.length, 9);
+  assert.equal(page.items[0].anchor, "paycheck-deadline");
+  assert.equal(page.items[0].table.rows.length, 5);
+  assert.equal(page.items.filter((q) => q.personal).length, 3);
+  assert.match(page.beforeCard, /conference room/);
+  assert.equal(page.invitation.kind, "card");
+  assert.equal(page.items.find((q) => q.id === "Q308").policies.length, 2);
+  for (const q of page.items)
+    for (const [, url] of q.links ?? [])
+      assert.ok(url.startsWith("#") ? page.items.some((i) => i.anchor === url.slice(1)) : url in ids);
 });

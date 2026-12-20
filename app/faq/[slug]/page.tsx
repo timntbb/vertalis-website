@@ -106,7 +106,19 @@ export default async function FAQPage(props: Props) {
                 {q.afterTable?.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
+                {q.policies?.map(([label, body]) => (
+                  <blockquote className={s.example} key={label}>
+                    <p>
+                      <strong>{label}</strong>
+                      <br />
+                      {body}
+                    </p>
+                  </blockquote>
+                ))}
                 {q.example && <p className={s.example}>{q.example}</p>}
+                {q.afterExample?.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
                 {q.action && <p>{q.action}</p>}
                 {q.personal && <p className={s.example}>{q.personal}</p>}
                 {q.signature && (
@@ -137,6 +149,7 @@ export default async function FAQPage(props: Props) {
                 </div>
               </section>
             ))}
+            {p.beforeCard && <p className="text-lg leading-relaxed">{p.beforeCard}</p>}
             {invitation?.kind === "card" && (
               <AttorneyConsultation
                 topic="faq-final-pay"

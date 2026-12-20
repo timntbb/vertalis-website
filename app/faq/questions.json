@@ -577,61 +577,6 @@
     ]
   },
   {
-    "id": "Q201",
-    "destination": "/faq/final-pay",
-    "anchor": "paycheck-deadline",
-    "label": "Final paycheck deadline",
-    "status": "preview",
-    "aliases": "let someone go fired fire laid off layoff terminated termination dismiss leaving quit resigned resignation last check last paycheck final wages pay day payroll deadline employee leaves due how long after firing pay employee",
-    "title": "When do I have to issue a final paycheck in Texas?",
-    "answer": "For a private employer, the usual deadline after a discharge or layoff is six calendar days from separation. When an employee voluntarily quits, use the next regularly scheduled payday after the last day worked.",
-    "example": "A manager asks someone to resign instead of being fired. The resignation label alone may lead payroll to use the wrong deadline.",
-    "action": "Record who initiated the departure and its effective date. Check any separate commission or bonus payment schedule before closing payroll.",
-    "sources": [
-      [
-        "Texas Workforce Commission · Final pay",
-        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
-      ],
-      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"]
-    ]
-  },
-  {
-    "id": "Q202",
-    "destination": "/insights/commissions",
-    "anchor": "commissions",
-    "label": "Commissions",
-    "status": "hold",
-    "aliases": "",
-    "title": "Do I owe a sales commission after an employee leaves?",
-    "answer": "Possibly. Check what makes the commission earned and when the plan makes it payable. A plan that sets a specific payout date or interval can control timing after separation.",
-    "example": "A salesperson signed a deal in May, left in June and the customer paid in July. A booking-based plan may produce a different result from a collection-based plan.",
-    "action": "Compare the plan in effect for the sale with the order, payment record and departure date. Separate disputed commissions from wages already due.",
-    "sources": [
-      [
-        "Texas Workforce Commission · Final pay",
-        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
-      ]
-    ]
-  },
-  {
-    "id": "Q203",
-    "destination": "/guides/separation",
-    "anchor": "severance",
-    "label": "Severance",
-    "status": "hold",
-    "aliases": "",
-    "title": "Do Texas employers have to offer severance?",
-    "answer": "Texas generally does not require routine severance just because employment ends. Check written policies, agreements and benefit plans for commitments before deciding what to offer.",
-    "example": "A handbook promises a week of pay per year of service for layoffs. Review eligibility under that language before telling a departing employee there is no severance.",
-    "action": "Separate earned wages from any additional payment offered for a release. Have the release reviewed before presenting it to the employee.",
-    "sources": [
-      [
-        "Texas Workforce Commission · Final pay",
-        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
-      ]
-    ]
-  },
-  {
     "id": "Q204",
     "destination": "/faq/overtime",
     "anchor": "averaging",
@@ -658,5 +603,245 @@
     "example": "A clothing brand with a pending application can put ™ on its tags. Filing an application alone does not authorize the registration symbol.",
     "action": "Check packaging, product listings and website graphics before launch. Even after registration, match the symbol to the particular mark and goods covered.",
     "sources": [["USPTO · Trademark symbols", "https://www.uspto.gov/trademarks/basics/what-trademark"]]
+  },
+  {
+    "id": "Q201",
+    "destination": "/faq/final-pay",
+    "anchor": "paycheck-deadline",
+    "label": "Final paycheck deadlines",
+    "title": "When do I have to issue a final paycheck in Texas?",
+    "aliases": "let someone go fired fire quit quits laid off layoff discharged resignation termination deadline last check final wages last day six days calendar payday retirement abandoned job",
+    "status": "preview",
+    "answer": "Under the Texas Payday Law, the deadline for issuing an employee’s final paycheck generally depends on who initiated the separation. These rules apply to most private employers in Texas.",
+    "sources": [
+      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
+      [
+        "Texas Workforce Commission · Final pay",
+        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
+      ]
+    ],
+    "table": {
+      "caption": "Texas final paycheck deadlines by type of separation",
+      "headers": ["Type of separation", "Final paycheck deadline"],
+      "rows": [
+        ["Discharge", "Six calendar days after discharge"],
+        ["Layoff", "Six calendar days after layoff"],
+        ["Voluntary resignation", "Next scheduled payday"],
+        ["Voluntary retirement", "Next scheduled payday"],
+        ["Job abandonment", "Generally next scheduled payday"]
+      ]
+    },
+    "afterTable": [
+      "If you terminate an employee on a Wednesday, their final paycheck will generally be due the following Tuesday.",
+      "The six-day period includes weekends. If the deadline falls on a day your business is normally closed, the Texas Workforce Commission allows payment on the next regular workday.",
+      "Certain compensation arrangements, including commissions and bonuses, may have separate payment requirements."
+    ],
+    "links": [["Commissions after separation", "#commissions"]]
+  },
+  {
+    "id": "Q485",
+    "destination": "/faq/final-pay",
+    "anchor": "resignation-or-discharge",
+    "label": "Resignation or discharge",
+    "title": "What if an employee resigns instead of being fired?",
+    "aliases": "forced resignation resign or fired quit instead of termination resignation letter mutual agreement",
+    "status": "preview",
+    "answer": "The circumstances surrounding the resignation matter. If an employee voluntarily accepts another position and resigns from your company, their final paycheck is generally due on the next regularly scheduled payday.",
+    "sources": [
+      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
+      [
+        "Texas Workforce Commission · Final pay",
+        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
+      ]
+    ],
+    "example": "Assume you call an employee into your office and tell them they can either resign immediately or be terminated. The employee chooses to resign and signs a resignation letter.",
+    "paragraphs": [],
+    "action": "Under those circumstances, the Texas Workforce Commission generally considers the separation involuntary, even though you have a signed resignation letter. Determine who actually initiated the separation and whether continued employment was available to the employee before deciding which payment deadline applies."
+  },
+  {
+    "id": "Q309",
+    "destination": "/faq/final-pay",
+    "anchor": "payroll-cycle",
+    "label": "Payroll already processed",
+    "title": "Can I wait until my next payroll cycle to pay a terminated employee?",
+    "aliases": "already ran processed payroll off cycle fired pay period check cutoff",
+    "status": "preview",
+    "answer": "Only if your regular payroll cycle allows you to meet the applicable final paycheck deadline.",
+    "sources": [
+      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
+      ["Texas Labor Code § 61.017", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.017"]
+    ],
+    "paragraphs": [
+      "If you terminate an employee immediately after processing payroll and your next scheduled payday is two weeks away, you will generally need to arrange an off-cycle payment.",
+      "Your payroll provider’s processing schedule does not extend the statutory deadline.",
+      "Before terminating an employee, determine how much compensation is outstanding and whether your payroll provider can issue payment within the required timeframe. This is particularly important if you outsource payroll and have limited control over when payments are processed."
+    ]
+  },
+  {
+    "id": "Q307",
+    "destination": "/faq/final-pay",
+    "anchor": "company-property",
+    "label": "Unreturned property",
+    "title": "Can I withhold an employee’s final paycheck until they return company property?",
+    "aliases": "hold last check unreturned equipment laptop phone keys truck vehicle return property employee keeps laptop",
+    "status": "preview",
+    "answer": "Generally, no. An employee’s failure to return a company laptop, cell phone, vehicle, keys, or other equipment does not automatically authorize you to withhold their final paycheck.",
+    "sources": [
+      ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
+      ["TWC · Wage deductions", "https://efte.twc.texas.gov/texas_payday_law_deduction_summary.html"]
+    ],
+    "example": "An employee leaves your company with a $2,500 laptop and is owed $1,800 in outstanding wages. You may have a legitimate claim against the employee for the return of your equipment. That does not necessarily give you the right to keep their $1,800 paycheck.",
+    "action": "Texas law restricts an employer’s ability to withhold or divert earned wages. Unless you have a legally sufficient basis for a deduction, you should address the outstanding wages and recovery of company property separately.",
+    "personal": "Personally, I would much rather have a client pursue the recovery of a company laptop separately than create a wage dispute over the employee’s final paycheck. You may have a perfectly legitimate claim against the employee and still expose your business to unnecessary liability through the way you attempt to collect it.",
+    "links": [
+      ["Confidentiality and IP assignment", "/services/people-operations/confidentiality-ip-assignment"]
+    ]
+  },
+  {
+    "id": "Q486",
+    "destination": "/faq/final-pay",
+    "anchor": "deductions",
+    "label": "Damage and deductions",
+    "title": "Can I deduct money from an employee’s paycheck for damaged equipment or missing inventory?",
+    "aliases": "deductions broken tools lost property shortages wage authorization",
+    "status": "preview",
+    "answer": "Possibly, but you need to establish that the deduction is legally authorized. Under Texas law, an employer generally cannot deduct wages unless one of the following applies.",
+    "sources": [
+      ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
+      [
+        "40 Tex. Admin. Code § 821.28",
+        "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-28"
+      ],
+      [
+        "U.S. Department of Labor · Deductions",
+        "https://www.dol.gov/agencies/whd/fact-sheets/16-flsa-wage-deductions"
+      ]
+    ],
+    "checklist": [
+      "A court orders the deduction.",
+      "State or federal law authorizes the deduction.",
+      "The employee provides written authorization for a lawful deduction."
+    ],
+    "afterTable": [
+      "The written authorization must be sufficiently specific. A general statement in your employee handbook that employees are responsible for company property may be insufficient.",
+      "Federal wage laws also impose restrictions that can prevent certain deductions from reducing an employee’s compensation below the applicable minimum wage or interfering with required overtime compensation.",
+      "Before deducting the replacement cost of damaged equipment, review the signed authorization, the circumstances surrounding the damage, the amount involved, and the employee’s applicable wage protections."
+    ]
+  },
+  {
+    "id": "Q308",
+    "destination": "/faq/final-pay",
+    "anchor": "unused-pto",
+    "label": "Unused vacation and PTO",
+    "title": "Do I have to pay out unused vacation or PTO when an employee leaves?",
+    "aliases": "vacation payout unused pto accrued time off resigns leave handbook notice",
+    "status": "preview",
+    "answer": "Texas generally does not require private employers to pay out unused vacation or PTO unless a written agreement or written company policy specifically provides for payment upon separation.",
+    "sources": [
+      ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
+      [
+        "40 Tex. Admin. Code § 821.25",
+        "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-25"
+      ],
+      ["TWC · Accrued leave payouts", "https://efte.twc.texas.gov/accrued_leave_payouts.html"]
+    ],
+    "paragraphs": [
+      "Your employee handbook can create that obligation. Consider the following two hypothetical policies."
+    ],
+    "policies": [
+      [
+        "Policy A",
+        "Employees will receive payment for all accrued and unused vacation upon separation from employment."
+      ],
+      [
+        "Policy B",
+        "Employees who voluntarily resign and provide at least two weeks’ written notice will receive payment for accrued and unused vacation. Employees terminated for misconduct are ineligible for payment."
+      ]
+    ],
+    "action": "An employee terminated for misconduct could be entitled to payment under the first policy and ineligible under the second, assuming the policies are applicable and enforceable. Before issuing a final paycheck, review the actual language of your policy, any employment agreement, and the employee’s accrued leave balance.",
+    "personal": "I generally recommend that employers decide how they intend to handle unused vacation before hiring their first employee. If you intend to condition payment on advance notice, the circumstances of the separation, or another requirement, address it clearly in your written policy. Waiting until an employee leaves to decide what you meant is considerably more expensive.",
+    "links": [["Hiring your first employee in Texas", "/insights/first-employee-texas-legal-checklist"]]
+  },
+  {
+    "id": "Q202",
+    "destination": "/faq/final-pay",
+    "anchor": "commissions",
+    "label": "Commissions and bonuses",
+    "title": "Do I owe an employee commissions after they leave my company?",
+    "aliases": "commission bonus sales salesperson quits fired customer pays after termination earned unpaid",
+    "status": "preview",
+    "answer": "You may. One of the first questions to answer is when the employee earned the commission under the applicable compensation agreement.",
+    "sources": [
+      ["Texas Labor Code § 61.015", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.015"],
+      [
+        "40 Tex. Admin. Code § 821.26",
+        "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-26"
+      ],
+      [
+        "Perthuis v. Baylor Miraca Genetics Laboratories, LLC (PDF)",
+        "https://www.txcourts.gov/media/1454227/210036.pdf"
+      ]
+    ],
+    "example": "Assume your salesperson negotiates a $100,000 contract with a customer. The salesperson leaves your company two weeks later, and the customer makes its first payment the following month. Does the salesperson receive a commission?",
+    "afterExample": [
+      "That may depend on whether the commission was earned when the customer signed the contract, when your company received payment, when the services were completed, or when another contractual condition was satisfied.",
+      "Texas law also recognizes the procuring-cause doctrine, which can entitle a salesperson to commissions on transactions they procured when the parties’ agreement does not displace that default rule.",
+      "The date a commission is earned and the date it becomes payable may be different. Check the agreement for the payment schedule, including any terms that apply after employment ends."
+    ],
+    "action": "Before refusing to pay a former employee’s commission, review the compensation agreement, sales records, payment history, and communications surrounding the transaction.",
+    "personal": "If you compensate employees through commissions, I would encourage you to review your compensation agreement before a dispute develops. A sentence promising an employee 10% of sales leaves several important questions unanswered. What constitutes a sale? What happens if the customer cancels? What happens if the employee leaves before the customer pays? Those questions become considerably more expensive once there is a substantial commission at stake.",
+    "links": [["Employment agreement services", "/services/people-operations/employment-agreements"]]
+  },
+  {
+    "id": "Q310",
+    "destination": "/faq/final-pay",
+    "anchor": "expenses",
+    "label": "Disputed expenses",
+    "title": "Do I have to reimburse disputed business expenses after an employee leaves?",
+    "aliases": "expense report reimbursement travel mileage receipts hotel",
+    "status": "preview",
+    "answer": "Legitimate business expense reimbursements are generally treated separately from wages under the Texas Payday Law. That does not necessarily eliminate your obligation to reimburse an employee.",
+    "sources": [
+      [
+        "40 Tex. Admin. Code § 821.25",
+        "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-25"
+      ],
+      [
+        "U.S. Department of Labor · Deductions",
+        "https://www.dol.gov/agencies/whd/fact-sheets/16-flsa-wage-deductions"
+      ]
+    ],
+    "paragraphs": [
+      "Your employment agreement, reimbursement policy, prior approvals, and applicable federal wage requirements may affect whether payment is required."
+    ],
+    "example": "An employee submits $1,200 in travel expenses after being terminated. You recognize $800 in previously authorized expenses but question the remaining $400.",
+    "action": "Review the receipts, business purpose, authorization requirements, and applicable reimbursement policy. A dispute over a hotel receipt should not prevent you from issuing the employee’s otherwise undisputed final wages on time."
+  },
+  {
+    "id": "Q203",
+    "destination": "/faq/final-pay",
+    "anchor": "severance",
+    "label": "Severance and releases",
+    "title": "Do Texas employers have to offer severance pay?",
+    "aliases": "separation agreement waiver release termination severance package",
+    "status": "preview",
+    "answer": "Generally, no. Texas private employers are ordinarily not required to offer severance simply because they terminate an employee.",
+    "sources": [
+      ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
+      [
+        "40 Tex. Admin. Code § 821.25",
+        "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-25"
+      ],
+      [
+        "Texas Workforce Commission · Final pay",
+        "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
+      ]
+    ],
+    "paragraphs": [
+      "However, an employment agreement, written company policy, or applicable severance plan may create an obligation to pay it.",
+      "An employer may also voluntarily offer additional compensation in exchange for an enforceable separation agreement and release of claims.",
+      "If you are considering offering severance, distinguish between compensation the employee has already earned and additional compensation you are offering in exchange for the agreement."
+    ],
+    "action": "You should not condition payment of wages the employee is already entitled to receive on their willingness to sign a release."
   }
 ]

@@ -17,6 +17,8 @@ export type Question = Review & {
   aliases: string;
   sources: string[][];
   paragraphs?: string[];
+  policies?: string[][];
+  afterExample?: string[];
   signature?: string[];
   checklist?: string[];
   table?: { caption: string; headers: string[]; rows: string[][] };
@@ -37,6 +39,7 @@ type Topic = Review & {
   topic: string;
   title: string;
   accent: string;
+  beforeCard?: string;
   seoTitle?: string;
   summary: string;
   lead: string;
@@ -101,19 +104,24 @@ const topics: Topic[] = [
     status: "preview",
     area: "people-operations",
     topic: "Pay & hiring",
-    title: "Final pay",
-    accent: "for Texas employers",
-    summary: "When to issue a final paycheck after a resignation, layoff or discharge.",
-    lead: "For most Texas private employers, the deadline depends on who ended the employment relationship.",
+    title: "Final Paychecks",
+    accent: "for Texas Employers",
+    seoTitle: "Texas Final Paycheck Laws for Employers",
+    summary:
+      "Learn when Texas employers must issue final paychecks, whether wages can be withheld, and how to handle unused PTO, commissions and company property.",
+    lead: "If you terminate an employee in Texas, you generally have six calendar days to issue their final paycheck. If the employee voluntarily resigns, payment is generally due on the next regularly scheduled payday. What you owe can become considerably more complicated when commissions, unused vacation, or unreturned company property are involved.",
     related: [
       ["Employment agreement", "/glossary/employment-agreement"],
-      ["Hiring your first employee in Texas", "/insights/first-employee-texas-legal-checklist"],
-      ["Employment agreement services", "/services/people-operations/employment-agreements"],
+      ["Employee vs. independent contractor", "/insights/employee-vs-contractor-structure"],
+      ["Outside general counsel", "/services/people-operations/outside-general-counsel"],
     ],
+    beforeCard:
+      "From a business owner’s perspective, I understand wanting to resolve an employment problem quickly. From an attorney’s perspective, I would prefer to have the conversation about a potentially problematic termination before the employee is sitting across from you in the conference room.",
     invitation: {
       kind: "card",
-      heading: "Planning a termination?",
-      description: "We can discuss which pay agreements and separation dates could affect your next payroll.",
+      heading: "Preparing to terminate an employee?",
+      description:
+        "Before meeting with an employee, it is worth determining what compensation is outstanding, whether your existing agreements create additional payment obligations, and how you intend to recover company property. If you are concerned about an upcoming termination or a former employee is disputing their final compensation, we can discuss your circumstances and the appropriate next steps.",
     },
   },
 ];
