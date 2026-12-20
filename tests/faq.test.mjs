@@ -32,7 +32,7 @@ test("3A keeps the pilot out of public routes, recommendations and sitemap", () 
     const { pages, published, directory } = load("registry", env);
     assert.equal(published.length, 0);
     assert.equal(pages.length, env === "preview" ? 3 : 0);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 9 : 0);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 16 : 0);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -50,7 +50,13 @@ test("owners can search in everyday wording or use a full question", () => {
   for (const [term, id] of Object.entries({
     "let someone go": "Q201",
     "last paycheck": "Q201",
-    "free LLC": "Q190",
+    "free LLC": "Q206",
+    "veteran exemption": "Q207",
+    "virtual office": "Q210",
+    "name reservation": "Q209",
+    "rush filing": "Q208",
+    "ownership percentage": "Q459",
+    "LLC lawyer": "Q460",
     "registered agent": "Q191",
     "P.O. BOX": "Q192",
     "DBA expiration": "Q196",
@@ -59,4 +65,19 @@ test("owners can search in everyday wording or use a full question", () => {
     assert.equal(results(term)[0]?.id, id, term);
   for (const q of visible) assert.equal(results(q.title)[0].id, q.id);
   assert.equal(results("unrelatedxyz").length, 0);
+});
+
+test("Formation answers retain stable links, filing totals and vetted destinations", () => {
+  const page = load("registry", "preview").pages.find((p) => p.slug === "formation-cost");
+  assert.equal(page.items.length, 11);
+  for (const q of page.items) {
+    for (const [, href] of q.links ?? [])
+      assert.ok(href.startsWith("#") ? page.items.some((item) => "#" + item.anchor === href) : href in ids);
+  }
+  for (const link of ["filing-fee", "registered-agent", "mailing-address", "managers-or-members"])
+    assert.ok(page.items.some((q) => q.anchor === link));
+  const table = page.items.find((q) => q.id === "Q208").table;
+  assert.equal(table.rows.length, 4);
+  const dollars = (value) => Number(value.replace(/[$,]/g, ""));
+  for (const [, extra, total] of table.rows) assert.equal(300 + dollars(extra), dollars(total));
 });

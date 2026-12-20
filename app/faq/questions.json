@@ -5,14 +5,70 @@
     "anchor": "filing-fee",
     "label": "State filing fee",
     "status": "preview",
-    "aliases": "free llc cost costs price start starting business filing fee 300 dollars formation package form 205",
-    "title": "How much does it cost to form a Texas LLC?",
-    "answer": "The standard Texas filing fee for a regular LLC is $300. That covers the certificate of formation. Optional services can increase your total.",
-    "example": "If a formation company quotes you $550, ask what you get for the other $250. If that includes a year of registered agent service, what will the second year cost?",
-    "action": "Check the renewal price before you buy a package. If you qualify for a filing exemption, verify eligibility before paying.",
+    "aliases": "form formation filing fee costs price starting business 300 307 form 205 credit card convenience",
+    "title": "How much does it cost to start an LLC in Texas?",
+    "answer": "The Texas Secretary of State charges $300 to file a Certificate of Formation for a standard limited liability company.",
     "sources": [
-      ["Texas Secretary of State · Form 205", "https://www.sos.texas.gov/business/form-205-instructions"]
-    ]
+      [
+        "Certificate of Formation · Form 205 (PDF)",
+        "https://www.sos.texas.gov/sites/default/files/form-library/documents/205_boc_1.pdf"
+      ],
+      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"],
+      ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]
+    ],
+    "paragraphs": [
+      "You can complete the filing yourself using Form 205. If you pay the $300 filing fee online by credit card, the current convenience fee brings your total to $307.",
+      "Depending on your circumstances, you may also incur expenses for a registered agent, expedited processing, legal assistance, and preparing an operating agreement.",
+      "If you are forming a relatively straightforward single-member LLC and intend to handle everything yourself, the state filing fee may be your only formation expense."
+    ],
+    "links": [["Certificate of formation", "/glossary/certificate-of-formation"]]
+  },
+  {
+    "id": "Q206",
+    "destination": "/faq/formation-cost",
+    "anchor": "free-llc",
+    "label": "Free formation offers",
+    "status": "preview",
+    "aliases": "free llc services formation packages recurring charges renewals zero dollars advertised",
+    "title": "Can I really start an LLC for free?",
+    "answer": "You have probably seen advertisements offering to form your LLC for $0. Generally, the company is offering to waive its own preparation fee. You are still responsible for the applicable state filing fee.",
+    "sources": [["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]],
+    "paragraphs": [
+      "Before purchasing a formation package, look at what you are actually paying for and which services renew automatically."
+    ],
+    "example": "If a company charges you $550 to form a Texas LLC, $300 may go toward the state filing fee. What are you receiving for the additional $250? If the package includes a year of registered agent services, how much will you pay next year?",
+    "action": "Certain qualifying veteran-owned businesses can have the state filing fee waived entirely.",
+    "links": [["Veteran filing fee exemption", "#veteran-exemption"]]
+  },
+  {
+    "id": "Q207",
+    "destination": "/faq/formation-cost",
+    "anchor": "veteran-exemption",
+    "label": "Veteran fee exemption",
+    "status": "preview",
+    "aliases": "veteran owned business waiver fee exemption military verification documents 05-904 waived filing fees",
+    "title": "Can veterans form a Texas LLC for free?",
+    "answer": "Yes. Texas allows qualifying new veteran-owned businesses to form an LLC without paying the standard $300 filing fee.",
+    "sources": [
+      [
+        "Texas Comptroller · Veteran-owned businesses",
+        "https://comptroller.texas.gov/taxes/franchise/veteran-business.php"
+      ],
+      ["Comptroller Form 05-904 (PDF)", "https://comptroller.texas.gov/forms/05-904.pdf"],
+      ["Texas Veterans Commission", "https://tvc.texas.gov/"]
+    ],
+    "paragraphs": [
+      "To qualify, the business must be entirely owned by individuals who are honorably discharged veterans of the U.S. Armed Forces.",
+      "You will generally need to submit the following documents together."
+    ],
+    "checklist": [
+      "A Veteran Verification Letter from the Texas Veterans Commission for each owner.",
+      "Comptroller Form 05-904, Certification of New Veteran-Owned Business.",
+      "Your completed Certificate of Formation."
+    ],
+    "example": "One important distinction is that the business must be 100% veteran-owned. If you own 90% of the company and your non-veteran business partner owns the remaining 10%, the company will not qualify for this exemption.",
+    "action": "Qualifying businesses may also receive a franchise tax exemption for their initial five-year period, provided they remain eligible.",
+    "personal": "As an Air Force veteran, I took advantage of this exemption when I formed Vertalis Legal Counsel. If you qualify, I encourage you to obtain your verification letter before submitting your formation documents."
   },
   {
     "id": "Q191",
@@ -20,29 +76,59 @@
     "anchor": "registered-agent",
     "label": "Registered agent",
     "status": "preview",
-    "aliases": "serve myself own agent registered office texas llc form 205",
+    "aliases": "serve myself registered office commercial agent service llc form 205 resident",
     "title": "Can I be my own registered agent in Texas?",
-    "answer": "Yes, if you live in Texas and meet the registered office requirements. You can serve as an individual. The LLC itself cannot serve as its own agent.",
-    "example": "A contractor who spends weekdays at job sites may have trouble receiving legal papers at home during business hours.",
-    "action": "Choose a reliable Texas street address for service. Document the agent’s written or electronic consent and plan for absences.",
+    "answer": "Yes. If you are a Texas resident and satisfy the registered office requirements, you can serve as your LLC’s registered agent. The LLC itself cannot serve as its own registered agent.",
     "sources": [
-      ["Texas Secretary of State · Form 205", "https://www.sos.texas.gov/business/form-205-instructions"]
-    ]
+      [
+        "Texas Business Organizations Code § 5.201",
+        "https://tcss.legis.texas.gov/resources/BO/htm/BO.5.htm#5.201"
+      ],
+      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+    ],
+    "paragraphs": [
+      "Your registered agent is the person or organization designated to receive lawsuits and certain official notices on behalf of your company. The agent must consent in writing or electronically.",
+      "Whether you should serve as your own registered agent is a separate consideration.",
+      "If you spend most of your workday visiting customers, traveling between job sites, or otherwise away from your registered office, consider whether someone will be available to receive legal documents. You should also consider whether you are comfortable having your home address appear in public business records."
+    ],
+    "personal": "Personally, I generally recommend that business owners consider using a commercial registered agent. Between the privacy considerations and the potential consequences of missing service of a lawsuit, I believe it is an expense worth considering for most businesses."
   },
   {
     "id": "Q192",
     "destination": "/faq/formation-cost",
     "anchor": "mailing-address",
-    "label": "P.O. boxes and addresses",
+    "label": "P.O. boxes and mail",
     "status": "preview",
-    "aliases": "po box home address mail mailbox virtual office form 205",
+    "aliases": "po box home address mail mailbox post office form 205",
     "title": "Can I use a P.O. box for my Texas LLC?",
-    "answer": "Yes for the initial mailing address on Form 205. The registered office needs a Texas street address where the agent can receive legal papers in person during normal business hours.",
-    "example": "A store owner can have Comptroller correspondence sent to a post office box while a registered agent receives process at a separate office.",
-    "action": "Review each address field separately. A mailbox rental alone does not qualify as a registered office, even if the provider gives you a suite number.",
-    "sources": [
-      ["Texas Secretary of State · Form 205", "https://www.sos.texas.gov/business/form-205-instructions"]
+    "answer": "It depends on which address you are providing. Texas allows you to use a P.O. box for the initial mailing address listed on your Certificate of Formation. This is the address the Texas Comptroller uses to send tax information and correspondence.",
+    "sources": [["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]],
+    "paragraphs": [
+      "Your registered office, however, must have a physical Texas street address where your registered agent can receive service of process.",
+      "You can use different addresses for these purposes."
     ]
+  },
+  {
+    "id": "Q210",
+    "destination": "/faq/formation-cost",
+    "anchor": "virtual-office",
+    "label": "Virtual offices",
+    "status": "preview",
+    "aliases": "virtual office llc mailbox service suite address",
+    "title": "Can I use a virtual office as my LLC’s registered office?",
+    "answer": "Possibly. It depends on the services the virtual office actually provides.",
+    "sources": [
+      [
+        "Texas Business Organizations Code § 5.201",
+        "https://tcss.legis.texas.gov/resources/BO/htm/BO.5.htm#5.201"
+      ],
+      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+    ],
+    "paragraphs": [
+      "Renting a mailbox that comes with a street address and suite number does not automatically satisfy Texas registered office requirements.",
+      "The address must be one where your designated registered agent maintains a business office and can be personally served during normal business hours."
+    ],
+    "action": "Before signing up for a virtual office, ask whether the provider offers registered agent services, who will receive legal documents, and how those documents will be delivered to you."
   },
   {
     "id": "Q193",
@@ -50,14 +136,114 @@
     "anchor": "managers-or-members",
     "label": "Managers or members",
     "status": "preview",
-    "aliases": "owners management managing manager member managed form 205 article 3",
+    "aliases": "owners management managing manager member managed article 3 LLC",
     "title": "Do I list managers or members on Texas Form 205?",
-    "answer": "If the LLC initially has managers, list each initial manager. If it has no managers, list each initial member. Article 3 asks for their names and addresses.",
-    "example": "Two owners hire an operations director. Giving someone a job title alone does not settle which management structure the owners have chosen.",
-    "action": "Compare Article 3 with your proposed company agreement. Confirm who manages the LLC and who can sign before submitting the certificate.",
+    "answer": "Article 3 of Form 205 asks you to identify your LLC’s initial governing authority. If your LLC will be manager-managed, you list each initial manager. If your LLC will be member-managed, you list each initial member.",
     "sources": [
-      ["Texas Secretary of State · Form 205", "https://www.sos.texas.gov/business/form-205-instructions"]
+      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"],
+      [
+        "Texas Business Organizations Code § 101.251",
+        "https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#101.251"
+      ]
+    ],
+    "paragraphs": [
+      "A member is an owner of the LLC. A manager is someone authorized to manage the company and does not necessarily have to own any portion of it."
+    ],
+    "example": "Three individuals may own a company equally but agree that only one of them will manage its daily operations.",
+    "action": "Before completing Article 3, determine who will manage the company, what authority they will have, and which decisions will require approval from the other owners. Your operating agreement should address those decisions consistently with your formation documents.",
+    "links": [["LLC management structure", "/glossary/llc-management-structure"]]
+  },
+  {
+    "id": "Q209",
+    "destination": "/faq/formation-cost",
+    "anchor": "name-reservation",
+    "label": "Reserving a name",
+    "status": "preview",
+    "aliases": "reservation naming form 501 hold company name cost",
+    "title": "Can I reserve a business name before forming my Texas LLC?",
+    "answer": "Yes. You can reserve an available business name with the Texas Secretary of State by filing Form 501 and paying a $40 filing fee. The reservation lasts 120 days.",
+    "sources": [["Form 501 instructions", "https://www.sos.texas.gov/business/form-501-instructions"]],
+    "paragraphs": [
+      "You are not required to reserve a name before forming your LLC. If you are ready to file your Certificate of Formation and the name is available, you can generally proceed directly with the formation.",
+      "A name reservation also does not establish that your proposed business name is free from competing trademark rights."
     ]
+  },
+  {
+    "id": "Q208",
+    "destination": "/faq/formation-cost",
+    "anchor": "expedited-filing",
+    "label": "Expedited filing",
+    "status": "preview",
+    "aliases": "expedited processing effective date same day rush texas express delay fees next business day",
+    "title": "How much does it cost to expedite a Texas LLC filing?",
+    "answer": "Texas offers several expedited filing options for eligible formation documents.",
+    "sources": [
+      ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"],
+      [
+        "Texas Business Organizations Code § 4.052",
+        "https://tcss.legis.texas.gov/resources/BO/htm/BO.4.htm#4.052"
+      ],
+      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+    ],
+    "table": {
+      "caption": "Texas LLC fees by processing option",
+      "headers": ["Processing option", "Added fee", "Total with filing"],
+      "rows": [
+        ["Regular processing", "$0", "$300"],
+        ["Standard expedited", "$50", "$350"],
+        ["Next business day", "$500", "$800"],
+        ["Same day", "$750", "$1,050"]
+      ]
+    },
+    "afterTable": [
+      "These amounts exclude payment processing fees. Each expedited option has its own submission requirements and applicable deadlines.",
+      "Expediting your filing also does not override a delayed effective date specified in your Certificate of Formation."
+    ],
+    "example": "If you submit your formation documents in December and designate January 1 as your effective date, paying for expedited processing will not cause your LLC to come into existence in December."
+  },
+  {
+    "id": "Q459",
+    "destination": "/faq/formation-cost",
+    "anchor": "ownership-percentage",
+    "label": "Ownership percentages",
+    "status": "preview",
+    "aliases": "owners percent split shares equity founders partner 50 50 80 20 capital contributions form 205",
+    "title": "Does filing an LLC establish my ownership percentage?",
+    "answer": "No. The standard Texas Certificate of Formation does not require you to identify each member’s ownership percentage.",
+    "sources": [
+      [
+        "Certificate of Formation · Form 205 (PDF)",
+        "https://www.sos.texas.gov/sites/default/files/form-library/documents/205_boc_1.pdf"
+      ]
+    ],
+    "paragraphs": [
+      "Two people can be listed as the initial governing members of an LLC without owning equal interests in the company."
+    ],
+    "example": "You contribute $80,000 toward starting a business, and your business partner contributes $20,000. You may agree that ownership will be divided 80/20, or you may agree to split the company equally because your partner will be responsible for operating the business.",
+    "action": "Simply listing both of your names on Form 205 does not resolve that question. Your ownership arrangement should be documented in your operating agreement and supporting company records, along with how profits will be distributed, how decisions will be made, and what happens if either of you decides to leave.",
+    "links": [
+      ["Membership interest", "/glossary/membership-interest"],
+      [
+        "Do I need an operating agreement for my Texas LLC?",
+        "/insights/texas-llc-operating-agreement-checklist"
+      ]
+    ]
+  },
+  {
+    "id": "Q460",
+    "destination": "/faq/formation-cost",
+    "anchor": "attorney",
+    "label": "Hiring an attorney",
+    "status": "preview",
+    "aliases": "lawyer legal help start myself without hiring required formation",
+    "title": "Do I need an attorney to form an LLC in Texas?",
+    "answer": "No. Texas does not require you to hire an attorney to form an LLC, and many business owners are perfectly capable of completing the filing themselves.",
+    "sources": [["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]],
+    "paragraphs": [
+      "If you are starting a straightforward single-member LLC, you may be comfortable handling the formation on your own.",
+      "Where I believe an attorney becomes particularly valuable is when multiple owners are involved, someone is contributing significantly more capital than another owner, an investor is coming into the business, or the company will own valuable intellectual property or real estate."
+    ],
+    "action": "Completing Form 205 is usually the easy part. Determining how the business should be structured requires considerably more thought."
   },
   {
     "id": "Q194",

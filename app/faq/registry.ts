@@ -16,6 +16,12 @@ export type Question = Review & {
   answer: string;
   aliases: string;
   sources: string[][];
+  paragraphs?: string[];
+  checklist?: string[];
+  table?: { caption: string; headers: string[]; rows: string[][] };
+  afterTable?: string[];
+  personal?: string;
+  links?: string[][];
   example?: string;
   action?: string;
 };
@@ -30,11 +36,12 @@ type Topic = Review & {
   topic: string;
   title: string;
   accent: string;
+  seoTitle?: string;
   summary: string;
   lead: string;
   form?: number;
   related: [string, string][];
-  invitation?: { kind: "inline" | "card"; heading: string; description: string };
+  invitation?: { kind: "inline" | "card"; heading: string; description: string; followUp?: string };
 };
 const topics: Topic[] = [
   {
@@ -42,22 +49,25 @@ const topics: Topic[] = [
     status: "preview",
     area: "company-ownership",
     topic: "Starting an LLC",
-    title: "Texas LLC filing costs",
-    accent: "and Form 205",
-    summary: "State filing fees, registered agents, mailing addresses and who to list on Form 205.",
-    lead: "Texas charges $300 for a standard LLC filing. If you’re comparing formation packages, check which fees you’ll pay again next year.",
-    form: 205,
+    title: "Texas LLC Formation Costs",
+    accent: "and Filing Requirements",
+    seoTitle: "How Much Does It Cost to Start an LLC in Texas?",
+    summary:
+      "Texas charges $300 to form a standard LLC. Learn about Form 205, veteran exemptions, registered agents, expedited filing and optional expenses.",
+    lead: "Texas generally charges $300 to form a limited liability company. How much you ultimately spend depends on whether you handle the filing yourself, hire someone to assist you, and what your business needs beyond the certificate of formation.",
     related: [
-      ["Certificate of formation", "/glossary/certificate-of-formation"],
-      ["Texas LLC operating agreement checklist", "/insights/texas-llc-operating-agreement-checklist"],
+      ["Limited liability company", "/glossary/limited-liability-company"],
+      ["LLC vs. C corporation", "/insights/llc-vs-c-corp"],
       ["Business formation and restructuring", "/services/company-ownership/entity-formation-restructuring"],
       ["Using a different business name", "/faq/assumed-name"],
     ],
     invitation: {
       kind: "inline",
-      heading: "Forming an LLC with someone else?",
+      heading: "Forming an LLC with a business partner?",
       description:
-        "A call can help you identify which ownership and signing decisions to settle before you file.",
+        "Filing your Certificate of Formation is relatively straightforward. Deciding how much of the company each person owns, who controls the business, and what happens when someone wants to leave can be considerably more complicated.",
+      followUp:
+        "If you are starting a business with someone else, we can discuss your proposed ownership structure and what you should consider documenting before you move forward.",
     },
   },
   {

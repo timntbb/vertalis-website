@@ -18,7 +18,12 @@ async function lookup({ params }: Props) {
 }
 export async function generateMetadata(props: Props) {
   const p = await lookup(props);
-  return metadataFor(p.title + " " + p.accent + " | Vertalis", p.summary, p.path, p.status === "published");
+  return metadataFor(
+    (p.seoTitle ?? p.title + " " + p.accent) + " | Vertalis",
+    p.summary,
+    p.path,
+    p.status === "published",
+  );
 }
 export default async function FAQPage(props: Props) {
   const p = await lookup(props);
@@ -64,9 +69,58 @@ export default async function FAQPage(props: Props) {
                   <Copy anchor={q.anchor} label={q.label} id={q.id} />
                 </div>
                 <p>{q.answer}</p>
+                {q.paragraphs?.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+                {q.checklist && (
+                  <ul className={s.checklist}>
+                    {q.checklist.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+                {q.table && (
+                  <table className={s.fees}>
+                    <caption className="sr-only">{q.table.caption}</caption>
+                    <thead>
+                      <tr>
+                        {q.table.headers.map((h) => (
+                          <th key={h} scope="col">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {q.table.rows.map(([label, ...rest]) => (
+                        <tr key={label}>
+                          <th scope="row">{label}</th>
+                          {rest.map((value, i) => (
+                            <td key={i}>{value}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                )}
+                {q.afterTable?.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
                 {q.example && <p className={s.example}>{q.example}</p>}
                 {q.action && <p>{q.action}</p>}
+                {q.personal && <p className={s.example}>{q.personal}</p>}
                 <div className={s.sources}>
+                  {q.links?.map(([label, url]) =>
+                    url.startsWith("#") ? (
+                      <a key={url} href={url}>
+                        {label} ↓
+                      </a>
+                    ) : (
+                      <Link key={url} href={url}>
+                        {label} <ArrowUpRight size={15} aria-hidden />
+                      </Link>
+                    ),
+                  )}
                   {q.sources.map(([label, url]) => (
                     <a key={url} href={url}>
                       {label} <ArrowUpRight size={15} aria-hidden />
@@ -75,6 +129,24 @@ export default async function FAQPage(props: Props) {
                 </div>
               </section>
             ))}
+            {invitation?.kind === "card" && (
+              <AttorneyConsultation
+                topic="faq-final-pay"
+                heading={invitation.heading}
+                description={invitation.description}
+              />
+            )}
+            {invitation?.kind === "inline" && (
+              <aside className={s.cta} data-markdown="omit">
+                <p className="section-kicker">Talk with Vertalis</p>
+                <h2>{invitation.heading}</h2>
+                <p>{invitation.description}</p>
+                {invitation.followUp && <p className="mt-4">{invitation.followUp}</p>}
+                <Link href="/consultation?view=schedule" className="button-primary">
+                  Schedule a Free Consultation <ArrowUpRight size={17} />
+                </Link>
+              </aside>
+            )}
             <section className={s.resources}>
               <h2>Related resources</h2>
               {p.form && (
@@ -94,23 +166,6 @@ export default async function FAQPage(props: Props) {
                 </Link>
               ))}
             </section>
-            {invitation?.kind === "card" && (
-              <AttorneyConsultation
-                topic="faq-final-pay"
-                heading={invitation.heading}
-                description={invitation.description}
-              />
-            )}
-            {invitation?.kind === "inline" && (
-              <aside className={s.cta} data-markdown="omit">
-                <p className="section-kicker">Talk with Vertalis</p>
-                <h2>{invitation.heading}</h2>
-                <p>{invitation.description}</p>
-                <Link href="/consultation?view=schedule" className="button-primary">
-                  Schedule a Free Consultation <ArrowUpRight size={17} />
-                </Link>
-              </aside>
-            )}
             <p className={s.note}>
               {p.updated && (
                 <>
