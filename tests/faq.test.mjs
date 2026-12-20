@@ -27,16 +27,18 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("3A keeps the pilot out of public routes, recommendations and sitemap", () => {
+test("3B.4 releases only the 32 reviewed answers on three pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 0);
-    assert.equal(pages.length, env === "preview" ? 3 : 0);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 32 : 0);
+    assert.equal(published.length, 3);
+    assert.equal(questions.filter(q => q.status === "hold").length, 5);
+    assert.equal(pages.length, 3);
+    assert.equal(directory.flatMap((t) => t.items).length, 32);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
-        assert.equal(q.status, "preview");
+        assert.equal(q.status, "published");
+        assert.ok(q.reviewedOn && q.reviewDue > q.reviewedOn);
         assert.ok(q.sources.every(([, url]) => url.startsWith("https://")));
       }
     }
@@ -44,10 +46,15 @@ test("3A keeps the pilot out of public routes, recommendations and sitemap", () 
 });
 test("owners can search in everyday wording or use a full question", () => {
   const { rank } = load("search");
-  const visible = questions.filter((q) => q.status === "preview");
+  const visible = load("registry", "production").directory.flatMap(p => p.items);
   const results = (term) =>
     visible.filter((q) => rank(term, q) > 0).sort((a, b) => rank(term, b) - rank(term, a));
   for (const [term, id] of Object.entries({
+    "6 days": "Q201",
+    "six days": "Q201",
+    "two businesses": "Q194",
+    "fired employee": "Q201",
+    "procuring cause": "Q202",
     "let someone go": "Q201",
     "unreturned laptop": "Q307",
     "forced resignation": "Q485",
@@ -76,6 +83,7 @@ test("owners can search in everyday wording or use a full question", () => {
   }))
     assert.equal(results(term)[0]?.id, id, term);
   for (const q of visible) assert.equal(results(q.title)[0].id, q.id);
+  assert.ok(results("6 days").every(q => !["Q197", "Q215"].includes(q.id)));
   assert.equal(results("unrelatedxyz").length, 0);
 });
 

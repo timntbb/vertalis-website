@@ -45,12 +45,15 @@ type Topic = Review & {
   lead: string;
   form?: number;
   related: [string, string][];
-  invitation?: { kind: "inline" | "card"; heading: string; description: string; followUp?: string };
+  invitation?: { kind: "inline" | "card"; heading: string; description: string; example?: string; followUp?: string };
 };
 const topics: Topic[] = [
   {
     slug: "formation-cost",
-    status: "preview",
+    status: "published",
+    reviewedOn: "2026-12-20",
+    reviewDue: "2027-03-20",
+    updated: "2026-12-20",
     area: "company-ownership",
     topic: "Starting an LLC",
     title: "Texas LLC Formation Costs",
@@ -76,7 +79,10 @@ const topics: Topic[] = [
   },
   {
     slug: "assumed-name",
-    status: "preview",
+    status: "published",
+    reviewedOn: "2026-12-20",
+    reviewDue: "2027-03-20",
+    updated: "2026-12-20",
     area: "company-ownership",
     topic: "Business names",
     title: "Texas DBAs",
@@ -94,14 +100,18 @@ const topics: Topic[] = [
       kind: "inline",
       heading: "Another DBA or another LLC?",
       description:
-        "A $25 assumed name certificate may be all you need to introduce another brand. If you are bringing in a business partner, purchasing equipment, hiring employees, or expanding into another industry, there may be more to consider before operating everything through the same company.",
+        "If you are expanding an existing business, one of the first things I would want to know is what you have already built and what you are potentially exposing by introducing another business activity into the same company.",
+      example: "An established business may own equipment, maintain substantial cash reserves, employ workers, and have valuable customer relationships. Whether those assets should be exposed to the obligations of another business is worth considering before you begin operating under a new name.",
       followUp:
-        "We can discuss how your existing business is structured and whether another entity makes sense for what you are planning.",
+        "We can discuss your existing company, your plans for expansion, and whether a separate entity makes sense.",
     },
   },
   {
     slug: "final-pay",
-    status: "preview",
+    status: "published",
+    reviewedOn: "2026-12-20",
+    reviewDue: "2027-03-20",
+    updated: "2026-12-20",
     area: "people-operations",
     topic: "Pay & hiring",
     title: "Final Paychecks",
@@ -172,7 +182,11 @@ export const directory = pages.map(({ path, topic, title, accent, summary, items
   topic,
   title: title + " " + accent,
   summary,
-  items: items.map(({ id, title, answer, aliases, anchor }) => ({ id, title, answer, aliases, anchor })),
+  items: items.map((q) => ({
+    id: q.id, title: q.title, answer: q.answer, aliases: q.aliases, anchor: q.anchor,
+    body: [q.paragraphs, q.checklist, q.table?.rows, q.afterTable, q.policies,
+      q.example, q.afterExample, q.action, q.personal, q.signature].flat(2).filter(Boolean).join(" "),
+  })),
 }));
 export type DirectoryData = typeof directory;
 export const published = pages.filter((p) => p.status === "published");

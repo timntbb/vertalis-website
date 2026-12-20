@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { trackAttorneyCard } from "@/lib/analytics";
+import { consultationScope } from "@/lib/consultation-scope";
 import styles from "./AttorneyConsultation.module.css";
 
 const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
@@ -50,6 +51,7 @@ export default function AttorneyConsultation({ topic, heading, description }: Pr
             <strong>Choose a time with Tim</strong>
             <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
+          {topic === "faq-final-pay" && <p>{consultationScope}</p>}
           <p>Please omit confidential details. Booking does not create an attorney-client relationship.</p>
           {activated && <Calendar name="" email="" namespace={id} />}
           <Link className={styles.message} href="/consultation?view=message">Send a message instead</Link>

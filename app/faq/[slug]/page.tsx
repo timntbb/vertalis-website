@@ -6,6 +6,7 @@ import AttorneyConsultation from "../../insights/content/AttorneyConsultation";
 import { pages } from "../registry";
 import { Trail, Notice, metadataFor } from "../shared";
 import Copy from "../Copy";
+import { consultationScope } from "@/lib/consultation-scope";
 import s from "../faq.module.css";
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -63,7 +64,7 @@ export default async function FAQPage(props: Props) {
               {links}
             </details>
             {p.items.map((q) => (
-              <section key={q.id} id={q.anchor} tabIndex={-1} className={s.answer}>
+              <section key={q.id} id={q.anchor} data-question-id={q.id} tabIndex={-1} className={s.answer}>
                 <div className={s.heading}>
                   <h2>{q.title}</h2>
                   <Copy anchor={q.anchor} label={q.label} id={q.id} />
@@ -162,7 +163,9 @@ export default async function FAQPage(props: Props) {
                 <p className="section-kicker">Talk with Vertalis</p>
                 <h2>{invitation.heading}</h2>
                 <p>{invitation.description}</p>
+                {invitation.example && <p className="mt-4">{invitation.example}</p>}
                 {invitation.followUp && <p className="mt-4">{invitation.followUp}</p>}
+                <p className="mt-4">{consultationScope}</p>
                 <Link href="/consultation?view=schedule" className="button-primary">
                   Schedule a Free Consultation <ArrowUpRight size={17} />
                 </Link>

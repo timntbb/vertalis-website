@@ -11,7 +11,7 @@ export function metadataFor(title: string, description: string, path: string, li
     alternates: { canonical: url },
     openGraph: { ...sharedOpenGraph, title, description, url, type: "website" },
     twitter: { ...sharedTwitter, card: "summary_large_image", title, description },
-    ...(!live ? { robots: { index: false, follow: false } } : {}),
+    ...(!live || process.env.VERCEL_ENV !== "production" ? { robots: { index: false, follow: false } } : {}),
   };
 }
 export function Trail({ detail }: { detail?: [string, string] }) {
@@ -34,7 +34,7 @@ export function Trail({ detail }: { detail?: [string, string] }) {
 export function Notice() {
   return process.env.VERCEL_ENV === "preview" ? (
     <div data-markdown="omit" className={s.notice}>
-      Private preview · Draft answers for review · Scheduling uses the live calendar
+      Private preview · Scheduling uses the live calendar
     </div>
   ) : null;
 }

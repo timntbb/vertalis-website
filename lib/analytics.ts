@@ -10,7 +10,7 @@ declare global {
 type Mode = "schedule" | "message";
 const places = ["attorney_card", "navigation", "footer", "reading_rail", "article", "contact_box", "service_detail", "content", "direct", "unknown"] as const;
 type Place = typeof places[number];
-type Context = { landing_id: string; origin_id: string; cta_location: Place; at: number };
+type Context = { question_id?: string; landing_id: string; origin_id: string; cta_location: Place; at: number };
 const paths = new Map<string, string>(Object.entries(contentIds));
 const validIds = new Set(paths.values());
 const key = "vertalis:consultation:v2";
@@ -20,6 +20,15 @@ let enabled = false;
 
 function page() {
   return paths.get(window.location.pathname) ?? "unknown";
+}
+
+// Resolve a known section on the current page. Never store or transmit the hash.
+function faqOrigin() {
+  if (!window.location.pathname.startsWith("/faq/")) return undefined;
+  const anchor = window.location.hash.slice(1);
+  if (!/^[a-z0-9-]+$/.test(anchor)) return undefined;
+  const id = document.getElementById?.(anchor)?.dataset.questionId;
+  return id && /^Q[0-9]{3,6}$/.test(id) ? id : undefined;
 }
 
 function fresh(): Context {
@@ -54,6 +63,9 @@ export function startAnalytics() {
       if (saved && Number.isFinite(saved.at) && saved.at <= Date.now() && Date.now() - saved.at < ttl) {
         next.landing_id = validIds.has(saved.landing_id) ? saved.landing_id : "unknown";
         if (page() === contentIds["/consultation"]) {
+          if (typeof saved.question_id === "string" && /^Q[0-9]{3,6}$/.test(saved.question_id)) {
+            next.question_id = saved.question_id;
+          }
           next.origin_id = validIds.has(saved.origin_id) ? saved.origin_id : "unknown";
           next.cta_location = places.includes(saved.cta_location) ? saved.cta_location : "unknown";
         }
@@ -81,10 +93,11 @@ const actions = {
 export function trackEvent(name: keyof typeof actions, mode?: Mode) {
   if (!enabled || typeof window === "undefined" || !Object.prototype.hasOwnProperty.call(actions, name)) return;
   try {
-    const { landing_id, origin_id, cta_location } = current();
-    remember({ landing_id, origin_id, cta_location, at: Date.now() });
+    const { landing_id, origin_id, cta_location, question_id } = current();
+    remember({ landing_id, origin_id, cta_location, question_id, at: Date.now() });
     const params = {
       tracking_version: "v2", landing_id, origin_id, cta_location,
+      ...(question_id ? { question_id } : {}),
       ...actions[name],
       ...(mode === "schedule" || mode === "message" ? { destination_mode: mode } : {}),
       // Do not include arbitrary query values or fragments on these custom events.
@@ -122,7 +135,7 @@ export function trackFaq(name: typeof faqActions[number], id?: string) {
 
 export function trackAttorneyCard() {
   if (!enabled) return;
-  remember({ ...current(), origin_id: page(), cta_location: "attorney_card", at: Date.now() });
+  remember({ ...current(), question_id: faqOrigin(), origin_id: page(), cta_location: "attorney_card", at: Date.now() });
   trackEvent("consultation_click", "schedule");
 }
 
@@ -158,7 +171,7 @@ export function trackLink(event: MouseEvent) {
   const origin = page();
   const separate = event.ctrlKey || event.metaKey || event.shiftKey || link.getAttribute("target") === "_blank";
   if (origin !== contentIds["/consultation"]) {
-    context = { ...prior, origin_id: origin, cta_location: placement(link) };
+    context = { ...prior, question_id: faqOrigin(), origin_id: origin, cta_location: placement(link) };
   }
   trackEvent("consultation_click", url.searchParams.get("view") === "message" ? "message" : "schedule");
   if (separate) remember(prior);

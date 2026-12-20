@@ -116,6 +116,11 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
   const seoPost = post as typeof post & {
     seoDescription?: string;
   };
+  const faqLink = new Map([
+    ["texas-llc-operating-agreement-checklist", ["/faq/formation-cost#managers-or-members", "Who goes on Form 205?"]],
+    ["series-llc-vs-separate-llcs-in-texas", ["/faq/assumed-name#multiple-dbas", "Can one LLC operate under several DBAs?"]],
+    ["first-employee-texas-legal-checklist", ["/faq/final-pay#paycheck-deadline", "When is a final paycheck due?"]],
+  ]).get(post.slug);
   const articleUrl = `${siteUrl}/insights/${post.slug}`;
   const publishedIso = insightDateToIso(post.date);
   const updatedIso = insightDateToIso(post.updatedDate);
@@ -227,6 +232,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         <div className="site-container">
           <p className="section-kicker">Related legal services</p>
           <h2 id="related-services-heading" className="mt-3 text-2xl font-semibold tracking-tight text-white">Practical counsel for the next step.</h2>
+          {faqLink && <Link className="text-link mt-5 inline-block" href={faqLink[0]}>{faqLink[1]}</Link>}
           <div className="mt-5 flex flex-wrap gap-3"><RelatedOfferings kind="insights" slug={post.slug} />{relatedServices.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="button-secondary">{service.title}</Link>)}</div>
         </div>
       </section>

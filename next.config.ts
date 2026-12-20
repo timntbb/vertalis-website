@@ -6,12 +6,12 @@ const isProduction = process.env.VERCEL_ENV === "production";
 
 // Keep alternate and canonical headers paired in both directions. Only match
 // public page shapes so a Markdown request cannot advertise another .md copy.
-// Preview only until the first legal release. Never infer publication from a draft.
-const faqEnabled = process.env.VERCEL_ENV === "preview";
+// Public FAQ navigation. The registry separately excludes any unreviewed answers.
+const faqEnabled = true;
 const pageRoutes = [
   "/", "/services", "/insights", "/glossary", "/consultation", "/terms-of-use",
   "/services/:slug", "/insights/:slug", "/glossary/:slug", "/about/:slug",
-  "/services/:practice/:service",
+  "/services/:practice/:service", "/faq", "/faq/:slug",
 ];
 
 function pageHeaders(path: string) {

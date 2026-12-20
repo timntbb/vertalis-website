@@ -4,7 +4,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "filing-fee",
     "label": "State filing fee",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "form formation filing fee costs price starting business 300 307 form 205 credit card convenience",
     "title": "How much does it cost to start an LLC in Texas?",
     "answer": "The Texas Secretary of State charges $300 to file a Certificate of Formation for a standard limited liability company.",
@@ -17,7 +19,7 @@
       ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]
     ],
     "paragraphs": [
-      "You can complete the filing yourself using Form 205. If you pay the $300 filing fee online by credit card, the current convenience fee brings your total to $307.",
+      "You can complete the filing yourself using Form 205. If you pay the $300 filing fee online by credit card, the applicable convenience fee will bring your total to approximately $307. You will be able to review the total before submitting your payment.",
       "Depending on your circumstances, you may also incur expenses for a registered agent, expedited processing, legal assistance, and preparing an operating agreement.",
       "If you are forming a relatively straightforward single-member LLC and intend to handle everything yourself, the state filing fee may be your only formation expense."
     ],
@@ -28,7 +30,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "free-llc",
     "label": "Free formation offers",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "free llc services formation packages recurring charges renewals zero dollars advertised",
     "title": "Can I really start an LLC for free?",
     "answer": "You have probably seen advertisements offering to form your LLC for $0. Generally, the company is offering to waive its own preparation fee. You are still responsible for the applicable state filing fee.",
@@ -45,7 +49,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "veteran-exemption",
     "label": "Veteran fee exemption",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "veteran owned business waiver fee exemption military verification documents 05-904 waived filing fees",
     "title": "Can veterans form a Texas LLC for free?",
     "answer": "Yes. Texas allows qualifying new veteran-owned businesses to form an LLC without paying the standard $300 filing fee.",
@@ -55,7 +61,7 @@
         "https://comptroller.texas.gov/taxes/franchise/veteran-business.php"
       ],
       ["Comptroller Form 05-904 (PDF)", "https://comptroller.texas.gov/forms/05-904.pdf"],
-      ["Texas Veterans Commission", "https://tvc.texas.gov/"]
+      ["Veteran verification steps", "https://comptroller.texas.gov/taxes/franchise/veteran-business.php#:~:text=Verification%20Process%20for%20a%20New%20Veteran%2DOwned%20Business"]
     ],
     "paragraphs": [
       "To qualify, the business must be entirely owned by individuals who are honorably discharged veterans of the U.S. Armed Forces.",
@@ -66,8 +72,9 @@
       "Comptroller Form 05-904, Certification of New Veteran-Owned Business.",
       "Your completed Certificate of Formation."
     ],
+    "afterExample": ["There is another benefit that is frequently overlooked. A qualifying new veteran-owned business is also exempt from Texas franchise tax and generally does not have to file a Public Information Report or Ownership Information Report during its initial five-year period."],
     "example": "One important distinction is that the business must be 100% veteran-owned. If you own 90% of the company and your non-veteran business partner owns the remaining 10%, the company will not qualify for this exemption.",
-    "action": "Qualifying businesses may also receive a franchise tax exemption for their initial five-year period, provided they remain eligible.",
+    "action": "If your ownership structure changes during that period, you should determine whether the company continues to qualify and whether you need to notify the Texas Comptroller.",
     "personal": "As an Air Force veteran, I took advantage of this exemption when I formed Vertalis Legal Counsel. If you qualify, I encourage you to obtain your verification letter before submitting your formation documents."
   },
   {
@@ -75,7 +82,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "registered-agent",
     "label": "Registered agent",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "serve myself registered office commercial agent service llc form 205 resident",
     "title": "Can I be my own registered agent in Texas?",
     "answer": "Yes. If you are a Texas resident and satisfy the registered office requirements, you can serve as your LLC’s registered agent. The LLC itself cannot serve as its own registered agent.",
@@ -98,7 +107,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "mailing-address",
     "label": "P.O. boxes and mail",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "po box home address mail mailbox post office form 205",
     "title": "Can I use a P.O. box for my Texas LLC?",
     "answer": "It depends on which address you are providing. Texas allows you to use a P.O. box for the initial mailing address listed on your Certificate of Formation. This is the address the Texas Comptroller uses to send tax information and correspondence.",
@@ -113,7 +124,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "virtual-office",
     "label": "Virtual offices",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "virtual office llc mailbox service suite address",
     "title": "Can I use a virtual office as my LLC’s registered office?",
     "answer": "Possibly. It depends on the services the virtual office actually provides.",
@@ -135,7 +148,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "managers-or-members",
     "label": "Managers or members",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "owners management managing manager member managed article 3 LLC",
     "title": "Do I list managers or members on Texas Form 205?",
     "answer": "Article 3 of Form 205 asks you to identify your LLC’s initial governing authority. If your LLC will be manager-managed, you list each initial manager. If your LLC will be member-managed, you list each initial member.",
@@ -158,7 +173,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "name-reservation",
     "label": "Reserving a name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "reservation naming form 501 hold company name cost",
     "title": "Can I reserve a business name before forming my Texas LLC?",
     "answer": "Yes. You can reserve an available business name with the Texas Secretary of State by filing Form 501 and paying a $40 filing fee. The reservation lasts 120 days.",
@@ -173,12 +190,15 @@
     "destination": "/faq/formation-cost",
     "anchor": "expedited-filing",
     "label": "Expedited filing",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "expedited processing effective date same day rush texas express delay fees next business day",
     "title": "How much does it cost to expedite a Texas LLC filing?",
     "answer": "Texas offers several expedited filing options for eligible formation documents.",
     "sources": [
       ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"],
+      ["Texas Express deadlines", "https://www.sos.texas.gov/business/fee-schedule/texas-express"],
       [
         "Texas Business Organizations Code § 4.052",
         "https://tcss.legis.texas.gov/resources/BO/htm/BO.4.htm#4.052"
@@ -196,7 +216,8 @@
       ]
     },
     "afterTable": [
-      "These amounts exclude payment processing fees. Each expedited option has its own submission requirements and applicable deadlines.",
+      "These amounts exclude payment processing fees. If you are paying for same-day or next-business-day processing, pay attention to the submission deadline. The Texas Secretary of State currently requires eligible filings to be received by noon to qualify for the corresponding processing timeframe.",
+      "I would also confirm that your documents are complete before paying for expedited processing. Paying an additional $750 does not correct a defective Certificate of Formation.",
       "Expediting your filing also does not override a delayed effective date specified in your Certificate of Formation."
     ],
     "example": "If you submit your formation documents in December and designate January 1 as your effective date, paying for expedited processing will not cause your LLC to come into existence in December."
@@ -206,7 +227,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "ownership-percentage",
     "label": "Ownership percentages",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "owners percent split shares equity founders partner 50 50 80 20 capital contributions form 205",
     "title": "Does filing an LLC establish my ownership percentage?",
     "answer": "No. The standard Texas Certificate of Formation does not require you to identify each member’s ownership percentage.",
@@ -234,7 +257,9 @@
     "destination": "/faq/formation-cost",
     "anchor": "attorney",
     "label": "Hiring an attorney",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "aliases": "lawyer legal help start myself without hiring required formation",
     "title": "Do I need an attorney to form an LLC in Texas?",
     "answer": "No. Texas does not require you to hire an attorney to form an LLC, and many business owners are perfectly capable of completing the filing themselves.",
@@ -259,7 +284,9 @@
       ]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "example": "You form a company called North Texas Hospitality, LLC and open a restaurant called The Corner Table. North Texas Hospitality, LLC is the legal entity operating the restaurant, and The Corner Table is its assumed name.",
     "action": "The company still owns the restaurant, enters into contracts, employs workers, and remains responsible for the obligations of the business. Filing a DBA does not create another company.",
     "links": [["Limited liability company", "/glossary/limited-liability-company"]]
@@ -282,7 +309,9 @@
       ]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "If your company is formed as North Texas Hospitality, LLC but operates a restaurant under the name The Corner Table, you generally need to file an assumed name certificate for The Corner Table.",
       "If you conduct business under your LLC’s existing legal name, you generally do not need a separate DBA.",
@@ -305,7 +334,9 @@
       ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "Form 503 identifies the business, the assumed name, the duration of the registration, and the counties in which you intend to use the name. If you intend to operate under multiple assumed names, you must file a separate certificate for each one."
     ],
@@ -328,11 +359,13 @@
     "anchor": "multiple-dbas",
     "label": "Multiple DBAs",
     "title": "Can one Texas LLC have multiple DBAs?",
-    "aliases": "different brands business nickname trade names more than one assumed name two several dbas",
+    "aliases": "different brands business nickname trade names more than one assumed name two several dbas businesses companies",
     "answer": "Yes. A single Texas LLC can operate under multiple assumed names.",
     "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "example": "North Texas Hospitality, LLC could operate three restaurants under three different names, each with its own website, employees, branding, and customer base. The LLC would file a separate assumed name certificate for each restaurant.",
     "paragraphs": ["Each business still operates through the same legal entity."],
     "action": "If one restaurant becomes involved in a lawsuit and the plaintiff obtains a judgment against the LLC, assets owned by that LLC in connection with its other restaurants may also be available to satisfy the judgment. Separate branding does not create separate liability protection.",
@@ -347,7 +380,9 @@
     "answer": "If you are introducing another brand, offering a related service, or operating under a more marketable business name, a DBA may accomplish everything you need.",
     "sources": [["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "If you are starting another business with different owners, substantial equipment, separate investors, or a significantly different risk profile, forming another LLC may make more sense.",
       "Consider a business owner who operates a successful residential cleaning company and decides to expand into commercial construction. The owner could potentially operate both businesses through the same LLC using different assumed names. Whether the owner should expose the assets of an established cleaning business to the risks associated with construction is a considerably more important question."
@@ -387,7 +422,9 @@
       ["USPTO trademark search", "https://www.uspto.gov/trademarks/search"]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "The Texas Secretary of State may accept your assumed name certificate even though another business is already using the same or a similar name.",
       "Before spending money on signage, packaging, advertising, uniforms, and a website, determine whether another business may already have rights to the name you intend to use. That investigation should extend beyond searching for an identical name in the Secretary of State’s records."
@@ -403,7 +440,9 @@
     "answer": "Generally, yes, provided your bank recognizes the assumed name as belonging to the company that owns the account. Your bank may require a filed assumed name certificate and additional documentation before allowing you to deposit checks under that name.",
     "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "example": "If a customer writes a $15,000 check to your new business name and your bank has no record connecting that name to your LLC, you may experience a delay in receiving payment.",
     "action": "Before sending out invoices under a new business name, complete the required filings and confirm with your bank that it will accept payments made payable to that name.",
     "personal": "When preparing contracts, I generally recommend identifying the legal entity responsible for performing the agreement, followed by its assumed name. If a dispute develops, you want to be able to identify exactly which person or company owes the obligation.",
@@ -428,7 +467,9 @@
       ]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "If you intend to continue using the name, you can renew the registration by filing a new certificate during the six months preceding its expiration.",
       "Calendar the expiration date when you receive your filed certificate. Ten years is a long time to remember a filing obligation, particularly if the person who originally handled the paperwork is no longer with the company."
@@ -449,7 +490,9 @@
       ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "Examples include changes to the registrant’s legal name, business structure, identity, or location.",
       "If your company operates under several DBAs, review each certificate when making changes to the underlying company. Updating your Certificate of Formation does not automatically update your assumed name filings."
@@ -469,7 +512,9 @@
       ]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "example": "Suppose North Texas Hospitality, LLC converts into North Texas Hospitality, Inc. The restaurant sign still says The Corner Table. The assumed name certificate on file still identifies an LLC.",
     "action": "Check each assumed name filing against the company’s new legal name and entity type. Update the information your bank, vendors, and customers use to identify the company as well.",
     "links": [["Entity conversion", "/glossary/entity-conversion"]]
@@ -489,7 +534,9 @@
       ["Form 504 instructions", "https://www.sos.texas.gov/business/form-504-instructions"]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "For assumed name certificates filed with the Texas Secretary of State, the applicable document is Form 504. The standard filing fee is $10.",
       "Abandoning a DBA does not dissolve your LLC or eliminate obligations the company incurred while operating under that name."
@@ -513,7 +560,9 @@
       ]
     ],
     "destination": "/faq/assumed-name",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "paragraphs": [
       "Assume your company completes $40,000 worth of work under an unregistered assumed name, and your customer refuses to pay. Under Texas law, your company may be unable to maintain a lawsuit in state court arising from that transaction until it corrects the filing deficiency.",
       "A court may also award certain expenses incurred by another party in locating and serving a noncompliant business.",
@@ -610,8 +659,10 @@
     "anchor": "paycheck-deadline",
     "label": "Final paycheck deadlines",
     "title": "When do I have to issue a final paycheck in Texas?",
-    "aliases": "let someone go fired fire quit quits laid off layoff discharged resignation termination deadline last check final wages last day six days calendar payday retirement abandoned job",
-    "status": "preview",
+    "aliases": "let someone go fired fire quit quits laid off layoff discharged resignation termination deadline last check final wages last day six days calendar payday retirement abandoned job fired employee how long to pay a fired employee",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Under the Texas Payday Law, the deadline for issuing an employee’s final paycheck generally depends on who initiated the separation. These rules apply to most private employers in Texas.",
     "sources": [
       ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
@@ -645,8 +696,10 @@
     "label": "Resignation or discharge",
     "title": "What if an employee resigns instead of being fired?",
     "aliases": "forced resignation resign or fired quit instead of termination resignation letter mutual agreement",
-    "status": "preview",
-    "answer": "The circumstances surrounding the resignation matter. If an employee voluntarily accepts another position and resigns from your company, their final paycheck is generally due on the next regularly scheduled payday.",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
+    "answer": "If you give an employee the choice between resigning immediately and being fired, you should generally treat the separation as involuntary for purposes of determining when their final paycheck is due.",
     "sources": [
       ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
       [
@@ -654,9 +707,9 @@
         "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
       ]
     ],
-    "example": "Assume you call an employee into your office and tell them they can either resign immediately or be terminated. The employee chooses to resign and signs a resignation letter.",
+    "example": "Having the employee sign a resignation letter does not necessarily give you additional time to pay them.",
     "paragraphs": [],
-    "action": "Under those circumstances, the Texas Workforce Commission generally considers the separation involuntary, even though you have a signed resignation letter. Determine who actually initiated the separation and whether continued employment was available to the employee before deciding which payment deadline applies."
+    "action": "The Texas Workforce Commission generally looks at the circumstances surrounding the separation, including who initiated it and whether the employee had the option to continue working. If the separation is involuntary, the six-calendar-day payment deadline generally applies."
   },
   {
     "id": "Q309",
@@ -665,7 +718,9 @@
     "label": "Payroll already processed",
     "title": "Can I wait until my next payroll cycle to pay a terminated employee?",
     "aliases": "already ran processed payroll off cycle fired pay period check cutoff",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Only if your regular payroll cycle allows you to meet the applicable final paycheck deadline.",
     "sources": [
       ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
@@ -684,7 +739,9 @@
     "label": "Unreturned property",
     "title": "Can I withhold an employee’s final paycheck until they return company property?",
     "aliases": "hold last check unreturned equipment laptop phone keys truck vehicle return property employee keeps laptop",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Generally, no. An employee’s failure to return a company laptop, cell phone, vehicle, keys, or other equipment does not automatically authorize you to withhold their final paycheck.",
     "sources": [
       ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
@@ -704,7 +761,9 @@
     "label": "Damage and deductions",
     "title": "Can I deduct money from an employee’s paycheck for damaged equipment or missing inventory?",
     "aliases": "deductions broken tools lost property shortages wage authorization",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Possibly, but you need to establish that the deduction is legally authorized. Under Texas law, an employer generally cannot deduct wages unless one of the following applies.",
     "sources": [
       ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
@@ -735,7 +794,9 @@
     "label": "Unused vacation and PTO",
     "title": "Do I have to pay out unused vacation or PTO when an employee leaves?",
     "aliases": "vacation payout unused pto accrued time off resigns leave handbook notice",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Texas generally does not require private employers to pay out unused vacation or PTO unless a written agreement or written company policy specifically provides for payment upon separation.",
     "sources": [
       ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
@@ -769,7 +830,9 @@
     "label": "Commissions and bonuses",
     "title": "Do I owe an employee commissions after they leave my company?",
     "aliases": "commission bonus sales salesperson quits fired customer pays after termination earned unpaid",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "You may. One of the first questions to answer is when the employee earned the commission under the applicable compensation agreement.",
     "sources": [
       ["Texas Labor Code § 61.015", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.015"],
@@ -786,7 +849,9 @@
     "afterExample": [
       "That may depend on whether the commission was earned when the customer signed the contract, when your company received payment, when the services were completed, or when another contractual condition was satisfied.",
       "Texas law also recognizes the procuring-cause doctrine, which can entitle a salesperson to commissions on transactions they procured when the parties’ agreement does not displace that default rule.",
-      "The date a commission is earned and the date it becomes payable may be different. Check the agreement for the payment schedule, including any terms that apply after employment ends."
+      "The date a commission is earned and the date it becomes payable may be different. Check the agreement for the payment schedule, including any terms that apply after employment ends.",
+      "Assume your salesperson is entitled to a 10% commission on that $100,000 contract. You are now dealing with a $10,000 compensation dispute that may turn on a few sentences in an employment agreement or commission plan.",
+      "If you have several salespeople operating under the same compensation arrangement, I would also be concerned about whether the same issue exists throughout your business."
     ],
     "action": "Before refusing to pay a former employee’s commission, review the compensation agreement, sales records, payment history, and communications surrounding the transaction.",
     "personal": "If you compensate employees through commissions, I would encourage you to review your compensation agreement before a dispute develops. A sentence promising an employee 10% of sales leaves several important questions unanswered. What constitutes a sale? What happens if the customer cancels? What happens if the employee leaves before the customer pays? Those questions become considerably more expensive once there is a substantial commission at stake.",
@@ -799,7 +864,9 @@
     "label": "Disputed expenses",
     "title": "Do I have to reimburse disputed business expenses after an employee leaves?",
     "aliases": "expense report reimbursement travel mileage receipts hotel",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Legitimate business expense reimbursements are generally treated separately from wages under the Texas Payday Law. That does not necessarily eliminate your obligation to reimburse an employee.",
     "sources": [
       [
@@ -824,7 +891,9 @@
     "label": "Severance and releases",
     "title": "Do Texas employers have to offer severance pay?",
     "aliases": "separation agreement waiver release termination severance package",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-20",
+    "reviewDue": "2027-03-20",
     "answer": "Generally, no. Texas private employers are ordinarily not required to offer severance simply because they terminate an employee.",
     "sources": [
       ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
