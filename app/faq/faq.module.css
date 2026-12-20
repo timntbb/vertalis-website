@@ -457,3 +457,23 @@
     overflow-wrap: anywhere;
   }
 }
+
+.signature {
+  border: 1px solid #c9c1ba;
+  background: #fffdf9;
+  padding: clamp(0.8rem, 3vw, 1.5rem);
+  line-height: 1.6;
+  margin-bottom: 1.4rem;
+  overflow-wrap: anywhere;
+}
+.signature figcaption {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 0.8rem;
+}
+.signature div:first-of-type {
+  font-weight: 650;
+  margin-bottom: 1rem;
+}

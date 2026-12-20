@@ -32,7 +32,7 @@ test("3A keeps the pilot out of public routes, recommendations and sitemap", () 
     const { pages, published, directory } = load("registry", env);
     assert.equal(published.length, 0);
     assert.equal(pages.length, env === "preview" ? 3 : 0);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 16 : 0);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 24 : 0);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -61,6 +61,10 @@ test("owners can search in everyday wording or use a full question", () => {
     "P.O. BOX": "Q192",
     "DBA expiration": "Q196",
     "business nickname": "Q194",
+    "DBA bank account": "Q214",
+    "DBA vs LLC": "Q472",
+    "DBA filing fee": "Q471",
+    "DBA conversion": "Q215",
   }))
     assert.equal(results(term)[0]?.id, id, term);
   for (const q of visible) assert.equal(results(q.title)[0].id, q.id);
@@ -80,4 +84,15 @@ test("Formation answers retain stable links, filing totals and vetted destinatio
   assert.equal(table.rows.length, 4);
   const dollars = (value) => Number(value.replace(/[$,]/g, ""));
   for (const [, extra, total] of table.rows) assert.equal(300 + dollars(extra), dollars(total));
+});
+
+test("DBA pilot is entity-focused with preserved anchors, tables and signature example", () => {
+  const page = load("registry", "preview").pages.find((p) => p.slug === "assumed-name");
+  assert.equal(page.items.length, 12);
+  assert.doesNotMatch(JSON.stringify(page), /sole propriet|Q212/i);
+  for (const a of ["multiple-dbas", "expiration", "changes", "name-protection"])
+    assert.ok(page.items.some((q) => q.anchor === a));
+  assert.equal(page.items.filter((q) => q.table).length, 2);
+  assert.equal(page.items.find((q) => q.id === "Q214").signature.length, 4);
+  for (const q of page.items) for (const [, url] of q.links ?? []) assert.ok(url in ids);
 });

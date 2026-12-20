@@ -17,6 +17,7 @@ export type Question = Review & {
   aliases: string;
   sources: string[][];
   paragraphs?: string[];
+  signature?: string[];
   checklist?: string[];
   table?: { caption: string; headers: string[]; rows: string[][] };
   afterTable?: string[];
@@ -76,20 +77,23 @@ const topics: Topic[] = [
     area: "company-ownership",
     topic: "Business names",
     title: "Texas DBAs",
-    accent: "and assumed names",
-    summary: "Using multiple business names, protecting a brand, renewing a DBA and updating a filing.",
-    lead: "A Texas LLC can use more than one assumed name. Each name needs its own filing.",
-    form: 503,
+    accent: "and Assumed Names",
+    seoTitle: "How to File a DBA in Texas: Costs, Forms and Requirements",
+    summary:
+      "Learn when a Texas business needs a DBA, how to file an assumed name certificate, what it costs, and whether another LLC makes more sense.",
+    lead: "If your business operates under a name different from its legal name, you may need to file an assumed name certificate. For a Texas LLC, the standard filing fee is $25. Whether a DBA is the right way to structure your business is a separate question.",
     related: [
-      ["Limited liability company", "/glossary/limited-liability-company"],
-      ["Intellectual property risks for startups", "/insights/intellectual-property-risks-startups"],
       ["Company and ownership services", "/services/company-ownership"],
-      ["Forming a Texas LLC", "/faq/formation-cost"],
+      ["Texas LLC formation costs", "/faq/formation-cost"],
+      ["LLC operating agreement checklist", "/insights/texas-llc-operating-agreement-checklist"],
     ],
     invitation: {
       kind: "inline",
-      heading: "Adding another brand?",
-      description: "We can discuss whether the new operation belongs in your existing company.",
+      heading: "Another DBA or another LLC?",
+      description:
+        "A $25 assumed name certificate may be all you need to introduce another brand. If you are bringing in a business partner, purchasing equipment, hiring employees, or expanding into another industry, there may be more to consider before operating everything through the same company.",
+      followUp:
+        "We can discuss how your existing business is structured and whether another entity makes sense for what you are planning.",
     },
   },
   {

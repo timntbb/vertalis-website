@@ -246,64 +246,281 @@
     "action": "Completing Form 205 is usually the easy part. Determining how the business should be structured requires considerably more thought."
   },
   {
-    "id": "Q194",
+    "id": "Q469",
+    "anchor": "what-is-a-dba",
+    "label": "What a DBA means",
+    "title": "What is a DBA in Texas?",
+    "aliases": "meaning definition doing business as trade name assumed names dba vs llc",
+    "answer": "DBA stands for “doing business as.” Texas refers to a DBA as an assumed name. An assumed name allows a business to operate under a name different from its legal name.",
+    "sources": [
+      [
+        "Texas Business & Commerce Code § 71.002",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.002"
+      ]
+    ],
     "destination": "/faq/assumed-name",
+    "status": "preview",
+    "example": "You form a company called North Texas Hospitality, LLC and open a restaurant called The Corner Table. North Texas Hospitality, LLC is the legal entity operating the restaurant, and The Corner Table is its assumed name.",
+    "action": "The company still owns the restaurant, enters into contracts, employs workers, and remains responsible for the obligations of the business. Filing a DBA does not create another company.",
+    "links": [["Limited liability company", "/glossary/limited-liability-company"]]
+  },
+  {
+    "id": "Q470",
+    "anchor": "llc-requirements",
+    "label": "When an LLC needs a DBA",
+    "title": "Do I need a DBA if I already have an LLC?",
+    "aliases": "register assumed name county state file required certificate legal name",
+    "answer": "Generally, yes, if you regularly conduct business under a name different from the legal name listed on your Certificate of Formation.",
+    "sources": [
+      [
+        "Texas Business & Commerce Code § 71.101",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.101"
+      ],
+      [
+        "Texas Business & Commerce Code § 71.103",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.103"
+      ]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "If your company is formed as North Texas Hospitality, LLC but operates a restaurant under the name The Corner Table, you generally need to file an assumed name certificate for The Corner Table.",
+      "If you conduct business under your LLC’s existing legal name, you generally do not need a separate DBA.",
+      "Texas LLCs file assumed name certificates with the Texas Secretary of State. They are no longer required to make an additional filing with the county clerk."
+    ],
+    "links": [["Forming a Texas LLC", "/faq/formation-cost"]]
+  },
+  {
+    "id": "Q471",
+    "anchor": "filing-fee",
+    "label": "Filing fees and Form 503",
+    "title": "How much does it cost to file a DBA in Texas?",
+    "aliases": "filing fees price registration how file texas assumed name form 503 $25",
+    "answer": "The Texas Secretary of State charges $25 to file an assumed name certificate for an LLC or corporation.",
+    "sources": [
+      [
+        "Form 503 (PDF)",
+        "https://www.sos.texas.gov/sites/default/files/form-library/documents/503_boc_1.pdf"
+      ],
+      ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "Form 503 identifies the business, the assumed name, the duration of the registration, and the counties in which you intend to use the name. If you intend to operate under multiple assumed names, you must file a separate certificate for each one."
+    ],
+    "table": {
+      "caption": "Standard Texas assumed name filing fees",
+      "headers": ["Number of DBAs", "Standard state filing fees"],
+      "rows": [
+        ["One", "$25"],
+        ["Two", "$50"],
+        ["Three", "$75"],
+        ["Four", "$100"]
+      ]
+    },
+    "afterTable": [
+      "These amounts exclude payment processing fees, expedited services and professional assistance."
+    ]
+  },
+  {
+    "id": "Q194",
     "anchor": "multiple-dbas",
     "label": "Multiple DBAs",
-    "status": "preview",
-    "aliases": "business nickname trade names dba assumed names different brands doing business as",
     "title": "Can one Texas LLC have multiple DBAs?",
-    "answer": "Yes. A Texas LLC can operate under several assumed names. File a separate assumed name certificate for each one with the Secretary of State.",
-    "example": "One LLC runs a catering brand and a meal delivery brand. Each trade name can have its own filing, but both operations still belong to the same company.",
-    "action": "Use the legal entity name alongside the relevant DBA on contracts. If the businesses have different owners or risks, consider whether to separate them.",
-    "sources": [
-      ["Texas Secretary of State · Form 503", "https://www.sos.texas.gov/business/form-503-instructions"]
+    "aliases": "different brands business nickname trade names more than one assumed name two several dbas",
+    "answer": "Yes. A single Texas LLC can operate under multiple assumed names.",
+    "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "example": "North Texas Hospitality, LLC could operate three restaurants under three different names, each with its own website, employees, branding, and customer base. The LLC would file a separate assumed name certificate for each restaurant.",
+    "paragraphs": ["Each business still operates through the same legal entity."],
+    "action": "If one restaurant becomes involved in a lawsuit and the plaintiff obtains a judgment against the LLC, assets owned by that LLC in connection with its other restaurants may also be available to satisfy the judgment. Separate branding does not create separate liability protection.",
+    "links": [["Series LLC vs. separate LLCs", "/insights/series-llc-vs-separate-llcs-in-texas"]]
+  },
+  {
+    "id": "Q472",
+    "anchor": "dba-or-llc",
+    "label": "DBA or another LLC",
+    "title": "Should I file a DBA or form another LLC?",
+    "aliases": "dba vs llc separate companies liability risk assets structure protection",
+    "answer": "If you are introducing another brand, offering a related service, or operating under a more marketable business name, a DBA may accomplish everything you need.",
+    "sources": [["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "If you are starting another business with different owners, substantial equipment, separate investors, or a significantly different risk profile, forming another LLC may make more sense.",
+      "Consider a business owner who operates a successful residential cleaning company and decides to expand into commercial construction. The owner could potentially operate both businesses through the same LLC using different assumed names. Whether the owner should expose the assets of an established cleaning business to the risks associated with construction is a considerably more important question."
+    ],
+    "table": {
+      "caption": "Operating another brand under an existing Texas LLC compared with forming a separate LLC",
+      "headers": ["Consideration", "DBA under existing LLC", "Separate Texas LLC"],
+      "rows": [
+        ["Standard state filing fee", "$25", "$300"],
+        ["Creates a separate legal entity", "No", "Yes"],
+        ["Allows different branding", "Yes", "Yes"],
+        ["Creates a separate liability boundary", "No", "Generally"],
+        ["Can have its own ownership structure", "No", "Yes"],
+        ["Requires separate entity administration", "No", "Yes"]
+      ]
+    },
+    "afterTable": [
+      "A separate LLC’s liability protection depends on the circumstances, including contractual obligations, personal guarantees, and how the businesses are operated."
+    ],
+    "personal": "Personally, if a client is starting a substantially different business, I generally favor evaluating a separate entity before placing both operations under the same LLC. Saving $275 in state filing fees becomes considerably less appealing when you consider the value of the business you have already built and the additional exposure you may be introducing.",
+    "links": [
+      ["Entity formation and restructuring", "/services/company-ownership/entity-formation-restructuring"]
     ]
   },
   {
     "id": "Q195",
-    "destination": "/faq/assumed-name",
     "anchor": "name-protection",
     "label": "Name protection",
-    "status": "preview",
-    "aliases": "trademark trade name exclusive ownership business name taken dba",
-    "title": "Does filing a DBA in Texas protect my business name?",
-    "answer": "No. The filing tells the public who operates under that name. It does not give you exclusive rights or resolve competing trademark claims.",
-    "example": "A coffee shop can receive a filing confirmation while an earlier business is already using a confusingly similar name for related products.",
-    "action": "Before ordering signs, search similar spellings, sounds and local uses as well as trademark records. Investigate close matches before committing to the brand.",
+    "title": "Does filing a DBA protect my business name?",
+    "aliases": "trademark exclusive rights taken trade name assumed name",
+    "answer": "No. Filing an assumed name certificate gives the public a way to identify the person or company operating under that name. It does not give you exclusive rights to the name.",
     "sources": [
-      ["Texas Secretary of State · Form 503", "https://www.sos.texas.gov/business/form-503-instructions"]
+      [
+        "Texas Business & Commerce Code § 71.157",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.157"
+      ],
+      ["USPTO trademark search", "https://www.uspto.gov/trademarks/search"]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "The Texas Secretary of State may accept your assumed name certificate even though another business is already using the same or a similar name.",
+      "Before spending money on signage, packaging, advertising, uniforms, and a website, determine whether another business may already have rights to the name you intend to use. That investigation should extend beyond searching for an identical name in the Secretary of State’s records."
+    ],
+    "links": [["Intellectual property risks for startups", "/insights/intellectual-property-risks-startups"]]
+  },
+  {
+    "id": "Q214",
+    "anchor": "checks-and-contracts",
+    "label": "Checks and contracts",
+    "title": "Can I deposit a check made payable to my DBA?",
+    "aliases": "checks payments bank account accept brand before filing invoices sign contract signature block",
+    "answer": "Generally, yes, provided your bank recognizes the assumed name as belonging to the company that owns the account. Your bank may require a filed assumed name certificate and additional documentation before allowing you to deposit checks under that name.",
+    "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "example": "If a customer writes a $15,000 check to your new business name and your bank has no record connecting that name to your LLC, you may experience a delay in receiving payment.",
+    "action": "Before sending out invoices under a new business name, complete the required filings and confirm with your bank that it will accept payments made payable to that name.",
+    "personal": "When preparing contracts, I generally recommend identifying the legal entity responsible for performing the agreement, followed by its assumed name. If a dispute develops, you want to be able to identify exactly which person or company owes the obligation.",
+    "signature": [
+      "North Texas Hospitality, LLC, d/b/a The Corner Table",
+      "By: ____________________",
+      "Name: John Smith",
+      "Title: Manager"
     ]
   },
   {
     "id": "Q196",
-    "destination": "/faq/assumed-name",
     "anchor": "expiration",
     "label": "Expiration and renewal",
-    "status": "preview",
-    "aliases": "renewal renew expire expiration assumed name dba",
-    "title": "How long does a Texas LLC’s DBA last?",
-    "answer": "A Texas assumed name certificate can last up to ten years from filing. You can select a shorter term, so the actual expiration depends on the filed certificate.",
-    "example": "If the previous owner chose a five-year term, assuming you have a decade could leave the business operating under an expired filing.",
-    "action": "Locate the filed copy and calendar its actual expiration. Plan to file a new certificate during the six months before it expires if you still use the name.",
+    "title": "How long does a DBA last in Texas?",
+    "aliases": "dba renewal expires renew expiration assumed name certificate ten years",
+    "answer": "A Texas assumed name certificate can remain effective for up to 10 years from the date it is filed. You can select a shorter registration period, so check your original certificate before assuming you have the full 10 years.",
     "sources": [
-      ["Texas Secretary of State · Form 503", "https://www.sos.texas.gov/business/form-503-instructions"]
+      [
+        "Texas Business & Commerce Code § 71.151",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.151"
+      ]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "If you intend to continue using the name, you can renew the registration by filing a new certificate during the six months preceding its expiration.",
+      "Calendar the expiration date when you receive your filed certificate. Ten years is a long time to remember a filing obligation, particularly if the person who originally handled the paperwork is no longer with the company."
     ]
   },
   {
     "id": "Q197",
-    "destination": "/faq/assumed-name",
     "anchor": "changes",
-    "label": "Changing a filing",
-    "status": "preview",
-    "aliases": "change update correct amendment assumed name dba",
-    "title": "Can I amend a Texas assumed name certificate?",
-    "answer": "Texas does not offer an amendment or correction procedure for this filing. File a new certificate within 60 days of a change that makes the recorded information materially misleading.",
-    "example": "Your LLC changes its legal name while keeping its storefront brand. The public record for that brand may now identify the business by its old name.",
-    "action": "Compare the registrant’s current name and entity type with every existing certificate. Review all affected brands together.",
+    "label": "Amending a filing",
+    "title": "Can I amend an assumed name certificate in Texas?",
+    "aliases": "dba changes correction update amendment address 60 days",
+    "answer": "Texas does not provide a procedure for amending or correcting an existing assumed name certificate. If an event causes the information contained in the certificate to become materially misleading, you must file a new certificate within 60 days of that event.",
     "sources": [
-      ["Texas Secretary of State · Form 503", "https://www.sos.texas.gov/business/form-503-instructions"]
+      [
+        "Texas Business & Commerce Code § 71.152",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.152"
+      ],
+      ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "Examples include changes to the registrant’s legal name, business structure, identity, or location.",
+      "If your company operates under several DBAs, review each certificate when making changes to the underlying company. Updating your Certificate of Formation does not automatically update your assumed name filings."
     ]
+  },
+  {
+    "id": "Q215",
+    "anchor": "entity-changes",
+    "label": "LLC name changes and conversions",
+    "title": "What happens to my DBA if I change my LLC’s legal name or convert it into a corporation?",
+    "aliases": "conversion restructuring corporation company legal name changed update",
+    "answer": "If you continue using the assumed name, file a new certificate within 60 days of the legal name change or conversion. Texas identifies a change in the registrant’s name or form of organization as a material change.",
+    "sources": [
+      [
+        "Texas Business & Commerce Code § 71.152",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.152"
+      ]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "example": "Suppose North Texas Hospitality, LLC converts into North Texas Hospitality, Inc. The restaurant sign still says The Corner Table. The assumed name certificate on file still identifies an LLC.",
+    "action": "Check each assumed name filing against the company’s new legal name and entity type. Update the information your bank, vendors, and customers use to identify the company as well.",
+    "links": [["Entity conversion", "/glossary/entity-conversion"]]
+  },
+  {
+    "id": "Q213",
+    "anchor": "abandonment",
+    "label": "Canceling a DBA",
+    "title": "How do I cancel a DBA in Texas?",
+    "aliases": "abandonment stop close abandon terminate remove form 504",
+    "answer": "If you stop conducting business under an assumed name, you may file a statement of abandonment with the office where the certificate was originally filed.",
+    "sources": [
+      [
+        "Form 504 (PDF)",
+        "https://www.sos.texas.gov/sites/default/files/form-library/documents/504_boc_1.pdf"
+      ],
+      ["Form 504 instructions", "https://www.sos.texas.gov/business/form-504-instructions"]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "For assumed name certificates filed with the Texas Secretary of State, the applicable document is Form 504. The standard filing fee is $10.",
+      "Abandoning a DBA does not dissolve your LLC or eliminate obligations the company incurred while operating under that name."
+    ]
+  },
+  {
+    "id": "Q473",
+    "anchor": "unregistered-dba",
+    "label": "Operating without registration",
+    "title": "What happens if I operate under a DBA without registering it?",
+    "aliases": "unregistered dba penalties lawsuit sue registration expired contracts enforcement fine",
+    "answer": "Failing to file a required assumed name certificate does not automatically invalidate your contracts or prevent you from defending yourself in a lawsuit. It can, however, complicate your ability to enforce those contracts.",
+    "sources": [
+      [
+        "Texas Business & Commerce Code § 71.201",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.201"
+      ],
+      [
+        "Texas Business & Commerce Code § 71.202",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.202"
+      ]
+    ],
+    "destination": "/faq/assumed-name",
+    "status": "preview",
+    "paragraphs": [
+      "Assume your company completes $40,000 worth of work under an unregistered assumed name, and your customer refuses to pay. Under Texas law, your company may be unable to maintain a lawsuit in state court arising from that transaction until it corrects the filing deficiency.",
+      "A court may also award certain expenses incurred by another party in locating and serving a noncompliant business.",
+      "An intentional violation of Texas’s assumed name filing requirements can constitute a Class A misdemeanor under Section 71.202 of the Texas Business & Commerce Code. Simply discovering that a certificate expired or that a filing was overlooked does not, by itself, establish an intentional violation."
+    ],
+    "action": "If you discover that your business has been operating under an unregistered assumed name, address the filing issue promptly, particularly if a contractual dispute has already developed.",
+    "links": [["Collecting an unpaid invoice in Texas", "/insights/client-wont-pay-invoice-texas"]]
   },
   {
     "id": "Q198",

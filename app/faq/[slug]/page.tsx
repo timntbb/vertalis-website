@@ -109,6 +109,14 @@ export default async function FAQPage(props: Props) {
                 {q.example && <p className={s.example}>{q.example}</p>}
                 {q.action && <p>{q.action}</p>}
                 {q.personal && <p className={s.example}>{q.personal}</p>}
+                {q.signature && (
+                  <figure className={s.signature}>
+                    <figcaption>Example signature block</figcaption>
+                    {q.signature.map((line) => (
+                      <div key={line}>{line}</div>
+                    ))}
+                  </figure>
+                )}
                 <div className={s.sources}>
                   {q.links?.map(([label, url]) =>
                     url.startsWith("#") ? (
