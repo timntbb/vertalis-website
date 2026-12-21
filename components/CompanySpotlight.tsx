@@ -13,6 +13,8 @@ const companies = [
   { file: "km-construction-pros", name: "KM Construction Pros", width: 86 },
   { file: "stylized-a", name: "Auto Mastery", width: 50 },
   { file: "dhg-and-co", name: "DHG & Co.", width: 78 },
+  { file: "snipeon", name: "SnipeOn", width: 46 },
+  { file: "vivawise", name: "VivaWise", width: 46 },
 ];
 
 export default function CompanySpotlight({ compact = false }: { compact?: boolean }) {
