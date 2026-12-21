@@ -80,6 +80,7 @@
   opacity: 0;
 }
 .mark { width: var(--size); height: clamp(6rem, 10vw, 10rem); position: relative; margin: auto; }
+.monochrome { filter: brightness(0) invert(1); }
 .mark img { object-fit: contain; opacity: .84; }
 .showcase[data-compact=true] { background: #111113; }
 .showcase[data-compact=true] .inner { max-width: 74rem; padding-block: 1.75rem 1.2rem; }
