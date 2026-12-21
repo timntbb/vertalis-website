@@ -46,8 +46,9 @@ export function CounselPage() {
     <header className={s.hero}><div className="site-container">
       <p className={s.label}>Outside General Counsel · Texas</p>
       <h1>An attorney who <em>knows your business.</em></h1>
-      <p>When a customer asks you to change your contract, it helps to have an attorney who already knows what you sell, what you’ve promised and how you get paid.</p>
-      <div className={s.actions}><Link href="/consultation?view=schedule" className="button-primary">Schedule a Free Consultation <ArrowUpRight size={17} aria-hidden /></Link><a href="#review" className={s.line}>How it works ↓</a></div>
+      <p>Every time you hire a new attorney, you spend time explaining what your business does, how it operates and why a particular issue matters. You may also be paying that attorney to get up to speed.</p>
+      <p>As outside general counsel, I work with business owners and their management teams on an ongoing basis so that when a legal question comes up, we can spend more time addressing the issue and less time going over the background.</p>
+      <div className={s.actions}><Link href="/consultation?view=schedule" className="button-primary">Schedule a Free Consultation <ArrowUpRight size={17} aria-hidden /></Link><a href="#first-90-days" className={s.line}>How it works ↓</a></div>
     </div></header>
     <div className={s.paper}><section id="review" className={"site-container "+s.band}>
       <p className={s.label}>Day-to-day decisions</p><h2>What does outside general counsel handle?</h2>
@@ -68,13 +69,24 @@ export function CounselPage() {
         <Link href="/glossary/fractional-general-counsel">Counsel terminology</Link>{" "}
       </div></div>
     </section>
+    <section id="first-90-days" className={"site-container "+s.band}>
+      <h2>What would the first 90 days look like?</h2>
+      <p className={s.intro}>That depends on why you hired me. If you have a customer agreement sitting on your desk that needs to be signed by Friday, we’re probably going to start there.</p>
+      <p className={s.intro}>Once we have addressed the immediate issues, I want to understand how your business operates, where you make your money and what legal issues continue to take up your time.</p>
+      <div className={s.models}>
+        <div><h3>Understanding your business</h3><p>I want to know who owns the company, who makes decisions, how you generate revenue and what obligations you have already taken on. Depending on the business, that may involve reviewing your company agreement, customer contracts, employment documents, leases and other material agreements.</p></div>
+        <div><h3>Establishing priorities</h3><p>A business with fifteen employees and no written commission policy may have a considerably different set of priorities than a software company negotiating its first enterprise agreement. We’ll identify which issues warrant immediate attention, which can be addressed over time and what involvement makes sense for me going forward.</p></div>
+        <div><h3>Establishing a working relationship</h3><p>Your employees should know when they can handle something themselves, when they need management approval and when they should involve an attorney. We can establish those expectations, determine how legal work will be requested and agree on how we will communicate about ongoing matters and fees.</p></div>
+      </div>
+    </section>
     <div className={s.paper}><section id="pricing" className={"site-container "+s.band}>
       <p className={s.label}>Scope and fees</p><h2>How often do you need a lawyer?</h2>
       <p className={s.intro}>Start with the last three matters that took you away from running your company. Which ones are likely to come up again next month?</p>
       <div className={s.models}>{examples.map(([frequency,title,body])=><div key={title}><p className={s.label}>{frequency}</p><h3>{title}</h3><p>{body}</p></div>)}</div>
       <div className={s.note}><h3>What might you budget?</h3>
-      <p>For planning purposes, consider $1,500 to $3,500 per month for recurring contract and employment questions, or $5,000 or more for substantial involvement in leadership meetings and negotiations.</p>
-      <p>These are illustrations. Your fee depends on the work, volume and deadlines we agree on. Discussing a potential acquisition, for example, is a different assignment from negotiating the purchase and handling the closing. Confirm separately scoped work and fees before it begins.</p></div>
+      <p>Consider a business that spends $2,500 a month on legal services. Whether that business would benefit from an ongoing general counsel arrangement depends considerably on what it is paying an attorney to do.</p>
+      <p>If most of that expense comes from reviewing customer contracts, addressing employment issues and negotiating vendor agreements, there may be opportunities to make that work more efficient and predictable. If the expense comes from a single lawsuit, the analysis is considerably different.</p>
+      <p>At Vertalis, I generally start by looking at the work your business has needed over the last several months and what you anticipate needing going forward. From there, we can determine whether an hourly or monthly arrangement makes sense and what services should be included.</p></div>
       <CounselTools />
     </section></div>
     <section id="questions-title" className={"site-container "+s.split}>
@@ -86,7 +98,7 @@ export function CounselPage() {
       <div><p className={s.label}>Meet your attorney</p><h2>Tim Nichols</h2>
       <p>Before practicing law, I worked in engineering and project management. I know how quickly a contract issue can turn into a scheduling problem for the people responsible for delivering the work.</p>
       <Link className={s.line} href="/about/tim-nichols">About Tim · JD, MBA · Air Force veteran ↗</Link></div>
-      <AttorneyConsultation topic="gc-service" heading="Let’s talk about your business." description="Tell me what your company does and which decisions keep landing on your desk. We can discuss whether to start with one project or explore an ongoing arrangement."/>
+      <AttorneyConsultation topic="gc-service" heading="Could your business benefit from outside general counsel?" description="Tell me a little about your business, the legal work you have needed over the last several months and what you have coming up. We can discuss where I could be helpful, what an ongoing relationship might look like and how I would approach pricing. If it makes more sense to handle a particular matter individually, we can discuss that as well."/>
     </section>
   </div>;
 }

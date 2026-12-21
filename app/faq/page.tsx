@@ -7,7 +7,7 @@ import { Trail, Notice, metadataFor } from "./shared";
 import s from "./faq.module.css";
 export const metadata = metadataFor(
   "Texas Small Business FAQ | Vertalis Legal Counsel",
-  "Find Texas small business answers on LLC filing fees, DBAs and final pay, with practical examples and official sources.",
+  "Find Texas small business answers on LLC filing fees, DBAs, final pay and outside counsel, with practical examples and official sources.",
   "/faq",
   !!published.length,
 );

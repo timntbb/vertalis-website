@@ -72,7 +72,7 @@ export default function Directory({ pages }: { pages: DirectoryData }) {
             </div>
             <div className={s.suggest}>
               Try{" "}
-              {["Registered agent", "DBA", "Final pay"].map((v) => (
+              {["Registered agent", "DBA", "Final pay", "Outside counsel"].map((v) => (
                 <button key={v} onClick={() => change(v, "")}>
                   {v}
                 </button>

@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("3B.4 releases only the 32 reviewed answers on three pages", () => {
+test("4A releases 62 approved answers on eight pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 3);
+    assert.equal(published.length, 8);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, env === "preview" ? 8 : 3);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 62 : 32);
+    assert.equal(pages.length, 8);
+    assert.equal(directory.flatMap((t) => t.items).length, 62);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -45,7 +45,7 @@ test("3B.4 releases only the 32 reviewed answers on three pages", () => {
         }
         assert.equal(q.status, "published");
         assert.ok(q.reviewedOn && q.reviewDue > q.reviewedOn);
-        assert.ok(q.sources.every(([, url]) => url.startsWith("https://")));
+        assert.ok(q.sources.every(([, url]) => url.startsWith("https://") || url.split("#")[0] in ids));
       }
     }
   }
@@ -133,15 +133,14 @@ test("Employer pilot preserves deep links and the four approved observations", (
       assert.ok(url.startsWith("#") ? page.items.some((i) => i.anchor === url.slice(1)) : url in ids);
 });
 
-test("4A previews 30 counsel questions without committing plans to production", () => {
-  const {pages,directory}=load("registry","preview");
-  const {rank}=load("search");
-  const pilot=pages.filter(p=>p.status==="preview");
-  assert.equal(pilot.length,5);
-  assert.ok(pilot.every(p=>p.items.length===6));
-  const list=directory.flatMap(p=>p.items);
-  for(const q of pilot.flatMap(p=>p.items)){
-    assert.equal(list.slice().sort((a,b)=>rank(q.title,b)-rank(q.title,a))[0].id,q.id);
+test("4A publishes all five counsel groups with working service anchors", () => {
+  const groups = load("registry","production").published.filter(p=>/^V16[5-9]$/.test(ids[p.path]));
+  assert.equal(groups.length,5);
+  const service = read("components/Counsel.tsx")+read("components/CounselTools.tsx");
+  for (const group of groups) {
+    assert.equal(group.items.length,6);
+    for (const q of group.items) for (const [,url] of q.sources) {
+      if(url.startsWith("/services/") && url.includes("#")) assert.ok(service.includes('id="'+url.split("#")[1]+'"'));
+    }
   }
-  assert.ok(!load("registry","production").pages.some(p=>pilot.some(q=>p.path===q.path)));
 });

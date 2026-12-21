@@ -41,3 +41,13 @@
 .detail summary h3{display:inline;font:inherit}
 .reading{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;margin-top:1rem}
 .reading a{min-height:44px;display:inline-flex;align-items:center;color:#ffb27b;text-decoration:underline;text-underline-offset:.24rem}
+
+.hero p+p,.intro+.intro,.band h2+.intro{margin-top:1rem}
+.invite{margin:1rem 0;max-width:60ch}
+.invite button{margin-top:1rem}
+.fields{display:grid;grid-template-columns:1fr .8fr 1.5fr;gap:1rem}
+.fields label{min-width:0;font-size:.9rem}
+.fields input{display:block;width:100%;border-bottom:1px solid currentColor;padding:.45rem 0;font-size:1rem}
+.reviewItem{break-inside:avoid;margin:1rem 0}
+@media screen and (max-width:650px){.fields{grid-template-columns:1fr}.invite button{max-width:100%}}
+@media print{.fields input{padding:.15rem 0;font-size:10pt}.fields label,.print .check{font-size:10pt}.print .check{margin:.35rem 0}.reviewItem{margin:.7rem 0}.print h3{margin:0}}

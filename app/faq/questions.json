@@ -15,15 +15,26 @@
         "Certificate of Formation · Form 205 (PDF)",
         "https://www.sos.texas.gov/sites/default/files/form-library/documents/205_boc_1.pdf"
       ],
-      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"],
-      ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ],
+      [
+        "Texas filing fees",
+        "https://www.sos.texas.gov/business/fee-schedule"
+      ]
     ],
     "paragraphs": [
       "You can complete the filing yourself using Form 205. If you pay the $300 filing fee online by credit card, the applicable convenience fee will bring your total to approximately $307. You will be able to review the total before submitting your payment.",
       "Depending on your circumstances, you may also incur expenses for a registered agent, expedited processing, legal assistance, and preparing an operating agreement.",
       "If you are forming a relatively straightforward single-member LLC and intend to handle everything yourself, the state filing fee may be your only formation expense."
     ],
-    "links": [["Certificate of formation", "/glossary/certificate-of-formation"]]
+    "links": [
+      [
+        "Certificate of formation",
+        "/glossary/certificate-of-formation"
+      ]
+    ]
   },
   {
     "id": "Q206",
@@ -36,13 +47,23 @@
     "aliases": "free llc services formation packages recurring charges renewals zero dollars advertised",
     "title": "Can I really start an LLC for free?",
     "answer": "You have probably seen advertisements offering to form your LLC for $0. Generally, the company is offering to waive its own preparation fee. You are still responsible for the applicable state filing fee.",
-    "sources": [["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]],
+    "sources": [
+      [
+        "Texas filing fees",
+        "https://www.sos.texas.gov/business/fee-schedule"
+      ]
+    ],
     "paragraphs": [
       "Before purchasing a formation package, look at what you are actually paying for and which services renew automatically."
     ],
     "example": "If a company charges you $550 to form a Texas LLC, $300 may go toward the state filing fee. What are you receiving for the additional $250? If the package includes a year of registered agent services, how much will you pay next year?",
     "action": "Certain qualifying veteran-owned businesses can have the state filing fee waived entirely.",
-    "links": [["Veteran filing fee exemption", "#veteran-exemption"]]
+    "links": [
+      [
+        "Veteran filing fee exemption",
+        "#veteran-exemption"
+      ]
+    ]
   },
   {
     "id": "Q207",
@@ -60,8 +81,14 @@
         "Texas Comptroller · Veteran-owned businesses",
         "https://comptroller.texas.gov/taxes/franchise/veteran-business.php"
       ],
-      ["Comptroller Form 05-904 (PDF)", "https://comptroller.texas.gov/forms/05-904.pdf"],
-      ["Veteran verification steps", "https://comptroller.texas.gov/taxes/franchise/veteran-business.php#:~:text=Verification%20Process%20for%20a%20New%20Veteran%2DOwned%20Business"]
+      [
+        "Comptroller Form 05-904 (PDF)",
+        "https://comptroller.texas.gov/forms/05-904.pdf"
+      ],
+      [
+        "Veteran verification steps",
+        "https://comptroller.texas.gov/taxes/franchise/veteran-business.php#:~:text=Verification%20Process%20for%20a%20New%20Veteran%2DOwned%20Business"
+      ]
     ],
     "paragraphs": [
       "To qualify, the business must be entirely owned by individuals who are honorably discharged veterans of the U.S. Armed Forces.",
@@ -72,7 +99,9 @@
       "Comptroller Form 05-904, Certification of New Veteran-Owned Business.",
       "Your completed Certificate of Formation."
     ],
-    "afterExample": ["There is another benefit that is frequently overlooked. A qualifying new veteran-owned business is also exempt from Texas franchise tax and generally does not have to file a Public Information Report or Ownership Information Report during its initial five-year period."],
+    "afterExample": [
+      "There is another benefit that is frequently overlooked. A qualifying new veteran-owned business is also exempt from Texas franchise tax and generally does not have to file a Public Information Report or Ownership Information Report during its initial five-year period."
+    ],
     "example": "One important distinction is that the business must be 100% veteran-owned. If you own 90% of the company and your non-veteran business partner owns the remaining 10%, the company will not qualify for this exemption.",
     "action": "If your ownership structure changes during that period, you should determine whether the company continues to qualify and whether you need to notify the Texas Comptroller.",
     "personal": "As an Air Force veteran, I took advantage of this exemption when I formed Vertalis Legal Counsel. If you qualify, I encourage you to obtain your verification letter before submitting your formation documents."
@@ -93,7 +122,10 @@
         "Texas Business Organizations Code § 5.201",
         "https://tcss.legis.texas.gov/resources/BO/htm/BO.5.htm#5.201"
       ],
-      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ]
     ],
     "paragraphs": [
       "Your registered agent is the person or organization designated to receive lawsuits and certain official notices on behalf of your company. The agent must consent in writing or electronically.",
@@ -113,7 +145,12 @@
     "aliases": "po box home address mail mailbox post office form 205",
     "title": "Can I use a P.O. box for my Texas LLC?",
     "answer": "It depends on which address you are providing. Texas allows you to use a P.O. box for the initial mailing address listed on your Certificate of Formation. This is the address the Texas Comptroller uses to send tax information and correspondence.",
-    "sources": [["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]],
+    "sources": [
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ]
+    ],
     "paragraphs": [
       "Your registered office, however, must have a physical Texas street address where your registered agent can receive service of process.",
       "You can use different addresses for these purposes."
@@ -135,7 +172,10 @@
         "Texas Business Organizations Code § 5.201",
         "https://tcss.legis.texas.gov/resources/BO/htm/BO.5.htm#5.201"
       ],
-      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ]
     ],
     "paragraphs": [
       "Renting a mailbox that comes with a street address and suite number does not automatically satisfy Texas registered office requirements.",
@@ -155,7 +195,10 @@
     "title": "Do I list managers or members on Texas Form 205?",
     "answer": "Article 3 of Form 205 asks you to identify your LLC’s initial governing authority. If your LLC will be manager-managed, you list each initial manager. If your LLC will be member-managed, you list each initial member.",
     "sources": [
-      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"],
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ],
       [
         "Texas Business Organizations Code § 101.251",
         "https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#101.251"
@@ -166,7 +209,12 @@
     ],
     "example": "Three individuals may own a company equally but agree that only one of them will manage its daily operations.",
     "action": "Before completing Article 3, determine who will manage the company, what authority they will have, and which decisions will require approval from the other owners. Your operating agreement should address those decisions consistently with your formation documents.",
-    "links": [["LLC management structure", "/glossary/llc-management-structure"]]
+    "links": [
+      [
+        "LLC management structure",
+        "/glossary/llc-management-structure"
+      ]
+    ]
   },
   {
     "id": "Q209",
@@ -179,7 +227,12 @@
     "aliases": "reservation naming form 501 hold company name cost",
     "title": "Can I reserve a business name before forming my Texas LLC?",
     "answer": "Yes. You can reserve an available business name with the Texas Secretary of State by filing Form 501 and paying a $40 filing fee. The reservation lasts 120 days.",
-    "sources": [["Form 501 instructions", "https://www.sos.texas.gov/business/form-501-instructions"]],
+    "sources": [
+      [
+        "Form 501 instructions",
+        "https://www.sos.texas.gov/business/form-501-instructions"
+      ]
+    ],
     "paragraphs": [
       "You are not required to reserve a name before forming your LLC. If you are ready to file your Certificate of Formation and the name is available, you can generally proceed directly with the formation.",
       "A name reservation also does not establish that your proposed business name is free from competing trademark rights."
@@ -197,22 +250,51 @@
     "title": "How much does it cost to expedite a Texas LLC filing?",
     "answer": "Texas offers several expedited filing options for eligible formation documents.",
     "sources": [
-      ["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"],
-      ["Texas Express deadlines", "https://www.sos.texas.gov/business/fee-schedule/texas-express"],
+      [
+        "Texas filing fees",
+        "https://www.sos.texas.gov/business/fee-schedule"
+      ],
+      [
+        "Texas Express deadlines",
+        "https://www.sos.texas.gov/business/fee-schedule/texas-express"
+      ],
       [
         "Texas Business Organizations Code § 4.052",
         "https://tcss.legis.texas.gov/resources/BO/htm/BO.4.htm#4.052"
       ],
-      ["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ]
     ],
     "table": {
       "caption": "Texas LLC fees by processing option",
-      "headers": ["Processing option", "Added fee", "Total with filing"],
+      "headers": [
+        "Processing option",
+        "Added fee",
+        "Total with filing"
+      ],
       "rows": [
-        ["Regular processing", "$0", "$300"],
-        ["Standard expedited", "$50", "$350"],
-        ["Next business day", "$500", "$800"],
-        ["Same day", "$750", "$1,050"]
+        [
+          "Regular processing",
+          "$0",
+          "$300"
+        ],
+        [
+          "Standard expedited",
+          "$50",
+          "$350"
+        ],
+        [
+          "Next business day",
+          "$500",
+          "$800"
+        ],
+        [
+          "Same day",
+          "$750",
+          "$1,050"
+        ]
       ]
     },
     "afterTable": [
@@ -245,7 +327,10 @@
     "example": "You contribute $80,000 toward starting a business, and your business partner contributes $20,000. You may agree that ownership will be divided 80/20, or you may agree to split the company equally because your partner will be responsible for operating the business.",
     "action": "Simply listing both of your names on Form 205 does not resolve that question. Your ownership arrangement should be documented in your operating agreement and supporting company records, along with how profits will be distributed, how decisions will be made, and what happens if either of you decides to leave.",
     "links": [
-      ["Membership interest", "/glossary/membership-interest"],
+      [
+        "Membership interest",
+        "/glossary/membership-interest"
+      ],
       [
         "Do I need an operating agreement for my Texas LLC?",
         "/insights/texas-llc-operating-agreement-checklist"
@@ -263,7 +348,12 @@
     "aliases": "lawyer legal help start myself without hiring required formation",
     "title": "Do I need an attorney to form an LLC in Texas?",
     "answer": "No. Texas does not require you to hire an attorney to form an LLC, and many business owners are perfectly capable of completing the filing themselves.",
-    "sources": [["Form 205 instructions", "https://www.sos.texas.gov/business/form-205-instructions"]],
+    "sources": [
+      [
+        "Form 205 instructions",
+        "https://www.sos.texas.gov/business/form-205-instructions"
+      ]
+    ],
     "paragraphs": [
       "If you are starting a straightforward single-member LLC, you may be comfortable handling the formation on your own.",
       "Where I believe an attorney becomes particularly valuable is when multiple owners are involved, someone is contributing significantly more capital than another owner, an investor is coming into the business, or the company will own valuable intellectual property or real estate."
@@ -289,7 +379,12 @@
     "reviewDue": "2027-03-20",
     "example": "You form a company called North Texas Hospitality, LLC and open a restaurant called The Corner Table. North Texas Hospitality, LLC is the legal entity operating the restaurant, and The Corner Table is its assumed name.",
     "action": "The company still owns the restaurant, enters into contracts, employs workers, and remains responsible for the obligations of the business. Filing a DBA does not create another company.",
-    "links": [["Limited liability company", "/glossary/limited-liability-company"]]
+    "links": [
+      [
+        "Limited liability company",
+        "/glossary/limited-liability-company"
+      ]
+    ]
   },
   {
     "id": "Q470",
@@ -317,7 +412,12 @@
       "If you conduct business under your LLC’s existing legal name, you generally do not need a separate DBA.",
       "Texas LLCs file assumed name certificates with the Texas Secretary of State. They are no longer required to make an additional filing with the county clerk."
     ],
-    "links": [["Forming a Texas LLC", "/faq/formation-cost"]]
+    "links": [
+      [
+        "Forming a Texas LLC",
+        "/faq/formation-cost"
+      ]
+    ]
   },
   {
     "id": "Q471",
@@ -331,7 +431,10 @@
         "Form 503 (PDF)",
         "https://www.sos.texas.gov/sites/default/files/form-library/documents/503_boc_1.pdf"
       ],
-      ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
+      [
+        "Form 503 instructions",
+        "https://www.sos.texas.gov/business/form-503-instructions"
+      ]
     ],
     "destination": "/faq/assumed-name",
     "status": "published",
@@ -342,12 +445,27 @@
     ],
     "table": {
       "caption": "Standard Texas assumed name filing fees",
-      "headers": ["Number of DBAs", "Standard state filing fees"],
+      "headers": [
+        "Number of DBAs",
+        "Standard state filing fees"
+      ],
       "rows": [
-        ["One", "$25"],
-        ["Two", "$50"],
-        ["Three", "$75"],
-        ["Four", "$100"]
+        [
+          "One",
+          "$25"
+        ],
+        [
+          "Two",
+          "$50"
+        ],
+        [
+          "Three",
+          "$75"
+        ],
+        [
+          "Four",
+          "$100"
+        ]
       ]
     },
     "afterTable": [
@@ -361,15 +479,27 @@
     "title": "Can one Texas LLC have multiple DBAs?",
     "aliases": "different brands business nickname trade names more than one assumed name two several dbas businesses companies",
     "answer": "Yes. A single Texas LLC can operate under multiple assumed names.",
-    "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
+    "sources": [
+      [
+        "Form 503 instructions",
+        "https://www.sos.texas.gov/business/form-503-instructions"
+      ]
+    ],
     "destination": "/faq/assumed-name",
     "status": "published",
     "reviewedOn": "2026-12-20",
     "reviewDue": "2027-03-20",
     "example": "North Texas Hospitality, LLC could operate three restaurants under three different names, each with its own website, employees, branding, and customer base. The LLC would file a separate assumed name certificate for each restaurant.",
-    "paragraphs": ["Each business still operates through the same legal entity."],
+    "paragraphs": [
+      "Each business still operates through the same legal entity."
+    ],
     "action": "If one restaurant becomes involved in a lawsuit and the plaintiff obtains a judgment against the LLC, assets owned by that LLC in connection with its other restaurants may also be available to satisfy the judgment. Separate branding does not create separate liability protection.",
-    "links": [["Series LLC vs. separate LLCs", "/insights/series-llc-vs-separate-llcs-in-texas"]]
+    "links": [
+      [
+        "Series LLC vs. separate LLCs",
+        "/insights/series-llc-vs-separate-llcs-in-texas"
+      ]
+    ]
   },
   {
     "id": "Q472",
@@ -378,7 +508,12 @@
     "title": "Should I file a DBA or form another LLC?",
     "aliases": "dba vs llc separate companies liability risk assets structure protection",
     "answer": "If you are introducing another brand, offering a related service, or operating under a more marketable business name, a DBA may accomplish everything you need.",
-    "sources": [["Texas filing fees", "https://www.sos.texas.gov/business/fee-schedule"]],
+    "sources": [
+      [
+        "Texas filing fees",
+        "https://www.sos.texas.gov/business/fee-schedule"
+      ]
+    ],
     "destination": "/faq/assumed-name",
     "status": "published",
     "reviewedOn": "2026-12-20",
@@ -389,14 +524,42 @@
     ],
     "table": {
       "caption": "Operating another brand under an existing Texas LLC compared with forming a separate LLC",
-      "headers": ["Consideration", "DBA under existing LLC", "Separate Texas LLC"],
+      "headers": [
+        "Consideration",
+        "DBA under existing LLC",
+        "Separate Texas LLC"
+      ],
       "rows": [
-        ["Standard state filing fee", "$25", "$300"],
-        ["Creates a separate legal entity", "No", "Yes"],
-        ["Allows different branding", "Yes", "Yes"],
-        ["Creates a separate liability boundary", "No", "Generally"],
-        ["Can have its own ownership structure", "No", "Yes"],
-        ["Requires separate entity administration", "No", "Yes"]
+        [
+          "Standard state filing fee",
+          "$25",
+          "$300"
+        ],
+        [
+          "Creates a separate legal entity",
+          "No",
+          "Yes"
+        ],
+        [
+          "Allows different branding",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Creates a separate liability boundary",
+          "No",
+          "Generally"
+        ],
+        [
+          "Can have its own ownership structure",
+          "No",
+          "Yes"
+        ],
+        [
+          "Requires separate entity administration",
+          "No",
+          "Yes"
+        ]
       ]
     },
     "afterTable": [
@@ -404,7 +567,10 @@
     ],
     "personal": "Personally, if a client is starting a substantially different business, I generally favor evaluating a separate entity before placing both operations under the same LLC. Saving $275 in state filing fees becomes considerably less appealing when you consider the value of the business you have already built and the additional exposure you may be introducing.",
     "links": [
-      ["Entity formation and restructuring", "/services/company-ownership/entity-formation-restructuring"]
+      [
+        "Entity formation and restructuring",
+        "/services/company-ownership/entity-formation-restructuring"
+      ]
     ]
   },
   {
@@ -419,7 +585,10 @@
         "Texas Business & Commerce Code § 71.157",
         "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.157"
       ],
-      ["USPTO trademark search", "https://www.uspto.gov/trademarks/search"]
+      [
+        "USPTO trademark search",
+        "https://www.uspto.gov/trademarks/search"
+      ]
     ],
     "destination": "/faq/assumed-name",
     "status": "published",
@@ -429,7 +598,12 @@
       "The Texas Secretary of State may accept your assumed name certificate even though another business is already using the same or a similar name.",
       "Before spending money on signage, packaging, advertising, uniforms, and a website, determine whether another business may already have rights to the name you intend to use. That investigation should extend beyond searching for an identical name in the Secretary of State’s records."
     ],
-    "links": [["Intellectual property risks for startups", "/insights/intellectual-property-risks-startups"]]
+    "links": [
+      [
+        "Intellectual property risks for startups",
+        "/insights/intellectual-property-risks-startups"
+      ]
+    ]
   },
   {
     "id": "Q214",
@@ -438,7 +612,12 @@
     "title": "Can I deposit a check made payable to my DBA?",
     "aliases": "checks payments bank account accept brand before filing invoices sign contract signature block",
     "answer": "Generally, yes, provided your bank recognizes the assumed name as belonging to the company that owns the account. Your bank may require a filed assumed name certificate and additional documentation before allowing you to deposit checks under that name.",
-    "sources": [["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]],
+    "sources": [
+      [
+        "Form 503 instructions",
+        "https://www.sos.texas.gov/business/form-503-instructions"
+      ]
+    ],
     "destination": "/faq/assumed-name",
     "status": "published",
     "reviewedOn": "2026-12-20",
@@ -487,7 +666,10 @@
         "Texas Business & Commerce Code § 71.152",
         "https://tcss.legis.texas.gov/resources/BC/htm/BC.71.htm#71.152"
       ],
-      ["Form 503 instructions", "https://www.sos.texas.gov/business/form-503-instructions"]
+      [
+        "Form 503 instructions",
+        "https://www.sos.texas.gov/business/form-503-instructions"
+      ]
     ],
     "destination": "/faq/assumed-name",
     "status": "published",
@@ -517,7 +699,12 @@
     "reviewDue": "2027-03-20",
     "example": "Suppose North Texas Hospitality, LLC converts into North Texas Hospitality, Inc. The restaurant sign still says The Corner Table. The assumed name certificate on file still identifies an LLC.",
     "action": "Check each assumed name filing against the company’s new legal name and entity type. Update the information your bank, vendors, and customers use to identify the company as well.",
-    "links": [["Entity conversion", "/glossary/entity-conversion"]]
+    "links": [
+      [
+        "Entity conversion",
+        "/glossary/entity-conversion"
+      ]
+    ]
   },
   {
     "id": "Q213",
@@ -531,7 +718,10 @@
         "Form 504 (PDF)",
         "https://www.sos.texas.gov/sites/default/files/form-library/documents/504_boc_1.pdf"
       ],
-      ["Form 504 instructions", "https://www.sos.texas.gov/business/form-504-instructions"]
+      [
+        "Form 504 instructions",
+        "https://www.sos.texas.gov/business/form-504-instructions"
+      ]
     ],
     "destination": "/faq/assumed-name",
     "status": "published",
@@ -569,7 +759,12 @@
       "An intentional violation of Texas’s assumed name filing requirements can constitute a Class A misdemeanor under Section 71.202 of the Texas Business & Commerce Code. Simply discovering that a certificate expired or that a filing was overlooked does not, by itself, establish an intentional violation."
     ],
     "action": "If you discover that your business has been operating under an unregistered assumed name, address the filing issue promptly, particularly if a contractual dispute has already developed.",
-    "links": [["Collecting an unpaid invoice in Texas", "/insights/client-wont-pay-invoice-texas"]]
+    "links": [
+      [
+        "Collecting an unpaid invoice in Texas",
+        "/insights/client-wont-pay-invoice-texas"
+      ]
+    ]
   },
   {
     "id": "Q198",
@@ -637,7 +832,10 @@
     "example": "An employee works 45 hours one week and 35 the next. That normally produces five overtime hours even though the pay period totals 80 hours.",
     "action": "Check the workweek boundary in your payroll system. Calculate each week separately and verify the regular rate used for overtime.",
     "sources": [
-      ["U.S. Department of Labor · Overtime", "https://www.dol.gov/general/topic/workhours/overtime"]
+      [
+        "U.S. Department of Labor · Overtime",
+        "https://www.dol.gov/general/topic/workhours/overtime"
+      ]
     ]
   },
   {
@@ -651,7 +849,12 @@
     "answer": "Yes. You can use ™ for goods or SM for services to signal a claim before federal registration. Reserve ® for a federally registered mark used with the covered goods or services.",
     "example": "A clothing brand with a pending application can put ™ on its tags. Filing an application alone does not authorize the registration symbol.",
     "action": "Check packaging, product listings and website graphics before launch. Even after registration, match the symbol to the particular mark and goods covered.",
-    "sources": [["USPTO · Trademark symbols", "https://www.uspto.gov/trademarks/basics/what-trademark"]]
+    "sources": [
+      [
+        "USPTO · Trademark symbols",
+        "https://www.uspto.gov/trademarks/basics/what-trademark"
+      ]
+    ]
   },
   {
     "id": "Q201",
@@ -665,7 +868,10 @@
     "reviewDue": "2027-03-20",
     "answer": "Under the Texas Payday Law, the deadline for issuing an employee’s final paycheck generally depends on who initiated the separation. These rules apply to most private employers in Texas.",
     "sources": [
-      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
+      [
+        "Texas Labor Code § 61.014",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"
+      ],
       [
         "Texas Workforce Commission · Final pay",
         "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
@@ -673,13 +879,31 @@
     ],
     "table": {
       "caption": "Texas final paycheck deadlines by type of separation",
-      "headers": ["Type of separation", "Final paycheck deadline"],
+      "headers": [
+        "Type of separation",
+        "Final paycheck deadline"
+      ],
       "rows": [
-        ["Discharge", "Six calendar days after discharge"],
-        ["Layoff", "Six calendar days after layoff"],
-        ["Voluntary resignation", "Next scheduled payday"],
-        ["Voluntary retirement", "Next scheduled payday"],
-        ["Job abandonment", "Generally next scheduled payday"]
+        [
+          "Discharge",
+          "Six calendar days after discharge"
+        ],
+        [
+          "Layoff",
+          "Six calendar days after layoff"
+        ],
+        [
+          "Voluntary resignation",
+          "Next scheduled payday"
+        ],
+        [
+          "Voluntary retirement",
+          "Next scheduled payday"
+        ],
+        [
+          "Job abandonment",
+          "Generally next scheduled payday"
+        ]
       ]
     },
     "afterTable": [
@@ -687,7 +911,12 @@
       "The six-day period includes weekends. If the deadline falls on a day your business is normally closed, the Texas Workforce Commission allows payment on the next regular workday.",
       "Certain compensation arrangements, including commissions and bonuses, may have separate payment requirements."
     ],
-    "links": [["Commissions after separation", "#commissions"]]
+    "links": [
+      [
+        "Commissions after separation",
+        "#commissions"
+      ]
+    ]
   },
   {
     "id": "Q485",
@@ -701,7 +930,10 @@
     "reviewDue": "2027-03-20",
     "answer": "If you give an employee the choice between resigning immediately and being fired, you should generally treat the separation as involuntary for purposes of determining when their final paycheck is due.",
     "sources": [
-      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
+      [
+        "Texas Labor Code § 61.014",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"
+      ],
       [
         "Texas Workforce Commission · Final pay",
         "https://efte.twc.texas.gov/final_pay_severance_benefits.html"
@@ -723,8 +955,14 @@
     "reviewDue": "2027-03-20",
     "answer": "Only if your regular payroll cycle allows you to meet the applicable final paycheck deadline.",
     "sources": [
-      ["Texas Labor Code § 61.014", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"],
-      ["Texas Labor Code § 61.017", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.017"]
+      [
+        "Texas Labor Code § 61.014",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.014"
+      ],
+      [
+        "Texas Labor Code § 61.017",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.017"
+      ]
     ],
     "paragraphs": [
       "If you terminate an employee immediately after processing payroll and your next scheduled payday is two weeks away, you will generally need to arrange an off-cycle payment.",
@@ -744,14 +982,23 @@
     "reviewDue": "2027-03-20",
     "answer": "Generally, no. An employee’s failure to return a company laptop, cell phone, vehicle, keys, or other equipment does not automatically authorize you to withhold their final paycheck.",
     "sources": [
-      ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
-      ["TWC · Wage deductions", "https://efte.twc.texas.gov/texas_payday_law_deduction_summary.html"]
+      [
+        "Texas Labor Code § 61.018",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"
+      ],
+      [
+        "TWC · Wage deductions",
+        "https://efte.twc.texas.gov/texas_payday_law_deduction_summary.html"
+      ]
     ],
     "example": "An employee leaves your company with a $2,500 laptop and is owed $1,800 in outstanding wages. You may have a legitimate claim against the employee for the return of your equipment. That does not necessarily give you the right to keep their $1,800 paycheck.",
     "action": "Texas law restricts an employer’s ability to withhold or divert earned wages. Unless you have a legally sufficient basis for a deduction, you should address the outstanding wages and recovery of company property separately.",
     "personal": "Personally, I would much rather have a client pursue the recovery of a company laptop separately than create a wage dispute over the employee’s final paycheck. You may have a perfectly legitimate claim against the employee and still expose your business to unnecessary liability through the way you attempt to collect it.",
     "links": [
-      ["Confidentiality and IP assignment", "/services/people-operations/confidentiality-ip-assignment"]
+      [
+        "Confidentiality and IP assignment",
+        "/services/people-operations/confidentiality-ip-assignment"
+      ]
     ]
   },
   {
@@ -766,7 +1013,10 @@
     "reviewDue": "2027-03-20",
     "answer": "Possibly, but you need to establish that the deduction is legally authorized. Under Texas law, an employer generally cannot deduct wages unless one of the following applies.",
     "sources": [
-      ["Texas Labor Code § 61.018", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"],
+      [
+        "Texas Labor Code § 61.018",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.018"
+      ],
       [
         "40 Tex. Admin. Code § 821.28",
         "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-28"
@@ -799,12 +1049,18 @@
     "reviewDue": "2027-03-20",
     "answer": "Texas generally does not require private employers to pay out unused vacation or PTO unless a written agreement or written company policy specifically provides for payment upon separation.",
     "sources": [
-      ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
+      [
+        "Texas Labor Code § 61.001",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"
+      ],
       [
         "40 Tex. Admin. Code § 821.25",
         "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-25"
       ],
-      ["TWC · Accrued leave payouts", "https://efte.twc.texas.gov/accrued_leave_payouts.html"]
+      [
+        "TWC · Accrued leave payouts",
+        "https://efte.twc.texas.gov/accrued_leave_payouts.html"
+      ]
     ],
     "paragraphs": [
       "Your employee handbook can create that obligation. Consider the following two hypothetical policies."
@@ -821,7 +1077,12 @@
     ],
     "action": "An employee terminated for misconduct could be entitled to payment under the first policy and ineligible under the second, assuming the policies are applicable and enforceable. Before issuing a final paycheck, review the actual language of your policy, any employment agreement, and the employee’s accrued leave balance.",
     "personal": "I generally recommend that employers decide how they intend to handle unused vacation before hiring their first employee. If you intend to condition payment on advance notice, the circumstances of the separation, or another requirement, address it clearly in your written policy. Waiting until an employee leaves to decide what you meant is considerably more expensive.",
-    "links": [["Hiring your first employee in Texas", "/insights/first-employee-texas-legal-checklist"]]
+    "links": [
+      [
+        "Hiring your first employee in Texas",
+        "/insights/first-employee-texas-legal-checklist"
+      ]
+    ]
   },
   {
     "id": "Q202",
@@ -835,7 +1096,10 @@
     "reviewDue": "2027-03-20",
     "answer": "You may. One of the first questions to answer is when the employee earned the commission under the applicable compensation agreement.",
     "sources": [
-      ["Texas Labor Code § 61.015", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.015"],
+      [
+        "Texas Labor Code § 61.015",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.015"
+      ],
       [
         "40 Tex. Admin. Code § 821.26",
         "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-26"
@@ -855,7 +1119,12 @@
     ],
     "action": "Before refusing to pay a former employee’s commission, review the compensation agreement, sales records, payment history, and communications surrounding the transaction.",
     "personal": "If you compensate employees through commissions, I would encourage you to review your compensation agreement before a dispute develops. A sentence promising an employee 10% of sales leaves several important questions unanswered. What constitutes a sale? What happens if the customer cancels? What happens if the employee leaves before the customer pays? Those questions become considerably more expensive once there is a substantial commission at stake.",
-    "links": [["Employment agreement services", "/services/people-operations/employment-agreements"]]
+    "links": [
+      [
+        "Employment agreement services",
+        "/services/people-operations/employment-agreements"
+      ]
+    ]
   },
   {
     "id": "Q310",
@@ -896,7 +1165,10 @@
     "reviewDue": "2027-03-20",
     "answer": "Generally, no. Texas private employers are ordinarily not required to offer severance simply because they terminate an employee.",
     "sources": [
-      ["Texas Labor Code § 61.001", "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"],
+      [
+        "Texas Labor Code § 61.001",
+        "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm#61.001"
+      ],
       [
         "40 Tex. Admin. Code § 821.25",
         "https://www.law.cornell.edu/regulations/texas/40-Tex-Admin-Code-SS-821-25"
@@ -920,18 +1192,17 @@
     "label": "How much does outside general counsel cost?",
     "aliases": "outside general counsel fractional GC Outside counsel fees pricing costs lawyer fees",
     "title": "How much does outside general counsel cost?",
-    "status": "preview",
-    "answer": "Estimate the recurring work first. If your company needs six hours of advice at an illustrative $350 per hour, that is $2,100. Compare that with a monthly proposal covering those same assignments. A lower monthly figure can be misleading if it excludes negotiations or revisions.",
+    "status": "published",
+    "answer": "Start with what your business already spends. Suppose a company paid its current law firm $7,500 last quarter. If $6,000 went toward one lawsuit, only $1,500 went toward other work. Compare a monthly proposal with the recurring work it would actually cover, including any negotiations and revisions.",
     "sources": [
-      [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
       [
         "Compare your own costs",
         "/services/people-operations/outside-general-counsel#cost-comparison"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q503",
@@ -940,18 +1211,21 @@
     "label": "Is outside general counsel billed hourly or monthly?",
     "aliases": "outside general counsel fractional GC Outside counsel fees",
     "title": "Is outside general counsel billed hourly or monthly?",
-    "status": "preview",
+    "status": "published",
     "answer": "Either arrangement can work. Hourly billing may suit a company with an occasional contract. If your sales team negotiates customer agreements every week, compare a monthly scope against the last three months of actual invoices.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
         "Texas Ethics Opinion 701",
         "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ],
+      [
+        "Compare your own costs",
+        "/services/people-operations/outside-general-counsel#cost-comparison"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q504",
@@ -960,14 +1234,17 @@
     "label": "What is included in a monthly legal fee?",
     "aliases": "outside general counsel fractional GC Outside counsel fees",
     "title": "What is included in a monthly legal fee?",
-    "status": "preview",
+    "status": "published",
     "answer": "The engagement should identify covered work, any limits and who can request assistance. For a contract review, ask whether the fee includes a written markup, a call with your team and negotiations with the customer.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Day-to-day legal decisions",
+        "/services/people-operations/outside-general-counsel#review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q505",
@@ -976,14 +1253,17 @@
     "label": "What happens if I need more legal work than anticipated?",
     "aliases": "outside general counsel fractional GC Outside counsel fees",
     "title": "What happens if I need more legal work than anticipated?",
-    "status": "preview",
+    "status": "published",
     "answer": "Ask when you will receive notice, who can authorize more work and how additional fees will be calculated. Discussing whether to buy a competitor is considerably different from preparing the purchase agreement and managing the closing.",
     "sources": [
       [
-        "Compare arrangements",
+        "How scope affects fees",
         "/services/people-operations/outside-general-counsel#pricing"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q506",
@@ -992,18 +1272,21 @@
     "label": "Do unused legal hours carry over?",
     "aliases": "outside general counsel fractional GC Outside counsel fees",
     "title": "Do unused legal hours carry over?",
-    "status": "preview",
+    "status": "published",
     "answer": "Check the written agreement. Some engagements include an allocation of time and others cover specific tasks. If you regularly use only a small part of the agreed scope, revisit the arrangement. How unused capacity is handled during a completed month is a separate question from how unearned fees are handled at termination.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
         "Texas Ethics Opinion 701",
         "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ],
+      [
+        "How scope affects fees",
+        "/services/people-operations/outside-general-counsel#pricing"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q507",
@@ -1012,18 +1295,17 @@
     "label": "Is outside counsel less expensive than hiring an in-house attorney?",
     "aliases": "outside general counsel fractional GC Outside counsel fees",
     "title": "Is outside counsel less expensive than hiring an in-house attorney?",
-    "status": "preview",
+    "status": "published",
     "answer": "It can be, particularly when demand varies. Compare outside fees and any specialist costs with salary, benefits, payroll costs and support for an employee. Determine what work you would still outsource after making the hire.",
     "sources": [
-      [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
       [
         "Compare your own costs",
         "/services/people-operations/outside-general-counsel#cost-comparison"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q508",
@@ -1032,14 +1314,17 @@
     "label": "When should a small business hire outside general counsel?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "When should a small business hire outside general counsel?",
-    "status": "preview",
+    "status": "published",
     "answer": "Consider it when the same issues keep interrupting operations. If every sales contract requires the owner to negotiate liability limits from scratch, a common set of terms and a process for escalating exceptions may save considerable time.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Check which arrangement fits",
+        "/services/people-operations/outside-general-counsel#assessment"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q509",
@@ -1048,14 +1333,17 @@
     "label": "How much revenue should a company generate before hiring general counsel?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "How much revenue should a company generate before hiring general counsel?",
-    "status": "preview",
+    "status": "published",
     "answer": "Revenue alone tells you very little about legal workload. A small software company reviewing enterprise customer agreements may have more work for counsel than a larger company selling through a standard order form.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Outside counsel in practice",
+        "/insights/fractional-general-counsel"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q510",
@@ -1064,14 +1352,17 @@
     "label": "Does a business with fewer than ten employees need ongoing representation?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "Does a business with fewer than ten employees need ongoing representation?",
-    "status": "preview",
+    "status": "published",
     "answer": "It depends on the decisions those employees make. A team authorized to sign vendor agreements, manage sensitive customer information or supervise contractors may benefit from recurring advice. One isolated agreement may justify only a project.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Authority to bind a company",
+        "/glossary/authority-to-bind-a-company"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q511",
@@ -1080,14 +1371,17 @@
     "label": "Can a startup hire fractional general counsel?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "Can a startup hire fractional general counsel?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes. Start with what is happening over the next quarter. A founder preparing for a financing round while hiring developers may need coordinated advice. If the immediate issue is a single development agreement, ask for a project estimate first.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q512",
@@ -1096,14 +1390,17 @@
     "label": "Can I begin with a single legal project?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "Can I begin with a single legal project?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes. A customer agreement is a good starting point. After the first negotiation, identify which changes are likely to come up again and which provisions your team can handle using agreed instructions.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q513",
@@ -1112,18 +1409,17 @@
     "label": "How do I estimate how much legal assistance I need?",
     "aliases": "outside general counsel fractional GC Hiring counsel",
     "title": "How do I estimate how much legal assistance I need?",
-    "status": "preview",
+    "status": "published",
     "answer": "List the legal questions from your last 90 days. Separate unusual matters from recurring work, then add upcoming hires, renewals and transactions. Ask counsel to estimate the routine work separately from major projects.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
-        "Compare your own costs",
-        "/services/people-operations/outside-general-counsel#cost-comparison"
+        "Annual business review checklist",
+        "/services/people-operations/outside-general-counsel#annual-review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q514",
@@ -1132,14 +1428,17 @@
     "label": "What does outside general counsel handle for a small business?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "What does outside general counsel handle for a small business?",
-    "status": "preview",
+    "status": "published",
     "answer": "Your agreement might cover customer and vendor contracts, employee questions, owner approvals and early dispute assessment. Identify what you want handled each month and which decisions require an additional estimate or another attorney.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Day-to-day legal decisions",
+        "/services/people-operations/outside-general-counsel#review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q515",
@@ -1148,14 +1447,17 @@
     "label": "Can outside counsel review all my customer contracts?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "Can outside counsel review all my customer contracts?",
-    "status": "preview",
+    "status": "published",
     "answer": "You can agree on that service. First compare typical volume and deadlines with available capacity. If most customers use your form, you may prefer to have counsel prepare an approval guide and review only requested changes.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Master services agreements",
+        "/services/contracts-transactions/master-services-agreements"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q516",
@@ -1164,18 +1466,21 @@
     "label": "Can employees contact the company’s attorney directly?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "Can employees contact the company’s attorney directly?",
-    "status": "preview",
+    "status": "published",
     "answer": "The company can designate contacts for particular matters. For example, a sales manager may send redlines while only the owner can approve a settlement. Make sure everyone knows who can authorize additional fees.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
         "Texas Rule 1.12",
         "https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/organization-as-a-client/"
+      ],
+      [
+        "Authority to bind a company",
+        "/glossary/authority-to-bind-a-company"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q517",
@@ -1184,14 +1489,17 @@
     "label": "Can outside counsel help with employment matters?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "Can outside counsel help with employment matters?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes, when included in the engagement. A useful starting point is an actual decision, such as changing a commission plan. Counsel can examine existing commitments and help management decide what to document before announcing a change.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Employment agreements",
+        "/services/people-operations/employment-agreements"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q518",
@@ -1200,18 +1508,21 @@
     "label": "Does the company’s attorney also represent its owners?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "Does the company’s attorney also represent its owners?",
-    "status": "preview",
+    "status": "published",
     "answer": "When the company retains a lawyer, the company is the client. An owner should not assume that the lawyer also represents them individually. If owners disagree about a buyout, clarify whom counsel represents before discussing personal negotiating positions.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
         "Texas Rule 1.12",
         "https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/organization-as-a-client/"
+      ],
+      [
+        "Company and ownership",
+        "/services/company-ownership"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q519",
@@ -1220,14 +1531,17 @@
     "label": "Does outside general counsel handle lawsuits?",
     "aliases": "outside general counsel fractional GC Scope of representation",
     "title": "Does outside general counsel handle lawsuits?",
-    "status": "preview",
+    "status": "published",
     "answer": "Check the engagement before assuming a lawsuit is covered. Initial assessment, settlement discussions and appearing in court are different assignments. If you receive court papers, promptly confirm who is handling the response and the deadline.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Disputes and litigation",
+        "/services/disputes-litigation"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q520",
@@ -1236,14 +1550,17 @@
     "label": "How quickly should I expect a response?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "How quickly should I expect a response?",
-    "status": "preview",
+    "status": "published",
     "answer": "Agree on how to flag a deadline and how the attorney will acknowledge it. Confirming receipt of an email is different from completing a contract review. Include the actual deadline and whether it can be moved when you send a request.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q521",
@@ -1252,14 +1569,17 @@
     "label": "How frequently should I meet with my business attorney?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "How frequently should I meet with my business attorney?",
-    "status": "preview",
+    "status": "published",
     "answer": "Match the meeting schedule to the decisions you face. A monthly review may cover renewals and hiring plans. During a financing or acquisition, a shorter weekly call may be more useful until closing.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q522",
@@ -1268,14 +1588,17 @@
     "label": "Can outside counsel attend management meetings?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "Can outside counsel attend management meetings?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes, if that is part of the arrangement. Send the agenda in advance and identify the decisions that could benefit from legal input. A lawyer may only need to attend the portion covering a proposed transaction.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q523",
@@ -1284,14 +1607,17 @@
     "label": "What documents should I provide when establishing the relationship?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "What documents should I provide when establishing the relationship?",
-    "status": "preview",
+    "status": "published",
     "answer": "Start with an ownership summary, current agreements, renewal dates and outstanding disputes. For the initial inquiry, keep the description general. Wait for conflict clearance and secure delivery instructions before sending confidential documents.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Annual business review checklist",
+        "/services/people-operations/outside-general-counsel#annual-review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q524",
@@ -1300,14 +1626,17 @@
     "label": "Can counsel work with my CPA and insurance broker?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "Can counsel work with my CPA and insurance broker?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes, with appropriate authorization. Before a lease negotiation, for instance, your broker can assess available coverage while counsel reviews the insurance obligations. Agree with your attorney on what information should be shared.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Annual business review checklist",
+        "/services/people-operations/outside-general-counsel#annual-review"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q525",
@@ -1316,14 +1645,17 @@
     "label": "How do I transition from my existing business attorney?",
     "aliases": "outside general counsel fractional GC Working with counsel",
     "title": "How do I transition from my existing business attorney?",
-    "status": "preview",
+    "status": "published",
     "answer": "Identify every active matter, upcoming deadline and person responsible. Confirm the effective date of the new engagement and arrange file transfer. Do not assume a pending case has changed hands simply because you hired another lawyer.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q526",
@@ -1332,14 +1664,17 @@
     "label": "What is the difference between outside and fractional general counsel?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "What is the difference between outside and fractional general counsel?",
-    "status": "preview",
+    "status": "published",
     "answer": "The terms overlap. Fractional counsel often describes more regular involvement in management decisions. Ask whether the lawyer joins planning meetings, reviews agreements on request or oversees ongoing projects. The written scope gives you a better comparison than the title.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Outside counsel in practice",
+        "/insights/fractional-general-counsel"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q527",
@@ -1348,14 +1683,17 @@
     "label": "How does general counsel differ from a business attorney?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "How does general counsel differ from a business attorney?",
-    "status": "preview",
+    "status": "published",
     "answer": "A business attorney might handle a particular lease or acquisition. General counsel describes a continuing role with the company. The same attorney can handle an initial project and later take on continuing responsibilities.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Check which arrangement fits",
+        "/services/people-operations/outside-general-counsel#assessment"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q528",
@@ -1364,18 +1702,21 @@
     "label": "How does a monthly fee differ from a retainer?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "How does a monthly fee differ from a retainer?",
-    "status": "preview",
+    "status": "published",
     "answer": "Ask what the payment covers. A deposit toward future hourly work is different from a recurring fee for specified services. Clarify when fees are earned, how invoices are credited and what happens to any unearned balance if the engagement ends.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
-      ],
-      [
         "Texas Ethics Opinion 701",
         "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ],
+      [
+        "How scope affects fees",
+        "/services/people-operations/outside-general-counsel#pricing"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q529",
@@ -1384,14 +1725,17 @@
     "label": "Can I retain different attorneys for different matters?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "Can I retain different attorneys for different matters?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes. You might use one attorney for commercial agreements and another for a specialized dispute. Decide who coordinates the work and how each lawyer will communicate with the company so assignments and deadlines do not fall between them.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Outside counsel in practice",
+        "/insights/fractional-general-counsel"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q530",
@@ -1400,14 +1744,17 @@
     "label": "When should I hire my first in-house attorney?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "When should I hire my first in-house attorney?",
-    "status": "preview",
+    "status": "published",
     "answer": "Look at the last year of legal work. If one attorney could spend most of the week on recurring assignments requiring daily coordination, compare the full cost of hiring with your outside spending. Remove specialist work that would remain outsourced.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Compare your own costs",
+        "/services/people-operations/outside-general-counsel#cost-comparison"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   },
   {
     "id": "Q531",
@@ -1416,13 +1763,16 @@
     "label": "Can outside general counsel manage other attorneys?",
     "aliases": "outside general counsel fractional GC Comparing counsel",
     "title": "Can outside general counsel manage other attorneys?",
-    "status": "preview",
+    "status": "published",
     "answer": "Yes, if the company assigns that responsibility. Agree on who selects specialists, reviews bills, tracks deadlines and reports back to ownership. Specify which decisions, such as accepting a settlement, remain with the company.",
     "sources": [
       [
-        "Compare arrangements",
-        "/services/people-operations/outside-general-counsel#pricing"
+        "Plan the first 90 days",
+        "/services/people-operations/outside-general-counsel#first-90-days"
       ]
-    ]
+    ],
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21"
   }
 ]
