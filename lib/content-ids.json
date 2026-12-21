@@ -163,5 +163,10 @@
   "/faq": "V161",
   "/faq/formation-cost": "V162",
   "/faq/assumed-name": "V163",
-  "/faq/final-pay": "V164"
+  "/faq/final-pay": "V164",
+  "/faq/counsel-cost": "V165",
+  "/faq/counsel-fit": "V166",
+  "/faq/counsel-scope": "V167",
+  "/faq/working-with-counsel": "V168",
+  "/faq/counsel-options": "V169"
 }

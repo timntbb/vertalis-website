@@ -15,7 +15,7 @@ const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
 });
 
 type Props = {
-  topic: "lease" | "llc" | "software" | "sow" | "partnership" | "withdrawal" | "lockout" | "removal" | "hiring" | "classification" | "faq-final-pay";
+  topic: "lease" | "llc" | "software" | "sow" | "partnership" | "withdrawal" | "lockout" | "removal" | "hiring" | "classification" | "faq-final-pay" | "gc-service" | "gc-insight";
   heading: string;
   description: string;
 };
@@ -51,7 +51,7 @@ export default function AttorneyConsultation({ topic, heading, description }: Pr
             <strong>Choose a time with Tim</strong>
             <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">Open calendar in a new tab <ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
-          {topic === "faq-final-pay" && <p>{consultationScope}</p>}
+          {(topic === "faq-final-pay" || topic.startsWith("gc-")) && <p>{consultationScope}</p>}
           <p>Please omit confidential details. Booking does not create an attorney-client relationship.</p>
           {activated && <Calendar name="" email="" namespace={id} />}
           <Link className={styles.message} href="/consultation?view=message">Send a message instead</Link>

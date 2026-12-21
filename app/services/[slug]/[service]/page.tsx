@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
+import { CounselPage } from "@/components/Counsel";
 import ServiceIntro from "../../ServiceIntro";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
@@ -98,6 +99,7 @@ export default async function OfferingPage({ params }: Props) {
           <><Link href={href}>{title}</Link> <span aria-hidden="true"> /</span></>}
       </li>)}</ol>
     </nav>
+    {service === "outside-general-counsel" ? <CounselPage /> : <>
     <div className="service-opening">
       <div className="page-content service-spread">
         <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />
@@ -150,5 +152,6 @@ export default async function OfferingPage({ params }: Props) {
       </div>
     </section>
     <div className="site-container service-closing"><VertalisTextBox /></div>
+    </>}
   </main>;
 }

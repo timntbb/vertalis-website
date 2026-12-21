@@ -26,7 +26,7 @@ export default function FAQ() {
             <span className="display-accent">Quick answers.</span>
           </>
         }
-        description="Find the filing fee, form or deadline you need and see how it applies to your business."
+        description="Search by the question you have or choose a topic to see related answers."
       >
         <nav aria-label="Business law resources" className={s.nav}>
           <Link href="/insights">Articles &amp; guides</Link>

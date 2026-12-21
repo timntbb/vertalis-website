@@ -78,6 +78,9 @@ export function startAnalytics() {
 }
 
 const actions = {
+  counsel_assessment: {},
+  counsel_comparison: {},
+  counsel_print: {},
   consultation_click: {},
   consultation_mode_change: {},
   calendar_external: { method: "cal_external" },

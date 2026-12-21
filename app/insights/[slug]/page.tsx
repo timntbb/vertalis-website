@@ -121,6 +121,14 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     ["series-llc-vs-separate-llcs-in-texas", ["/faq/assumed-name#multiple-dbas", "Can one LLC operate under several DBAs?"]],
     ["first-employee-texas-legal-checklist", ["/faq/final-pay#paycheck-deadline", "When is a final paycheck due?"]],
   ]).get(post.slug);
+  const recurring = new Map([
+    ["contract-chaos", "Who reviews exceptions when your standard agreements change?"],
+    ["master-services-agreement-drafting", "Are you negotiating the same clauses with every customer?"],
+    ["statement-of-work-drafting", "Who handles changes in scope across your projects?"],
+    ["first-employee-texas-legal-checklist", "Who will advise your managers as the team grows?"],
+    ["employee-vs-contractor-structure", "Do you regularly bring on employees and contractors?"],
+    ["you-paid-a-developer-to-build-your-app", "How do you handle recurring software and licensing agreements?"],
+  ]).get(post.slug);
   const articleUrl = `${siteUrl}/insights/${post.slug}`;
   const publishedIso = insightDateToIso(post.date);
   const updatedIso = insightDateToIso(post.updatedDate);
@@ -227,6 +235,10 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         </div>
       </section>}
 
+      {recurring && <aside className="site-container py-8" data-markdown="omit">
+        <p className="mb-3 text-lg">{recurring}</p>
+        <Link className="text-link" href="/services/people-operations/outside-general-counsel">Explore Outside General Counsel ↗</Link>
+      </aside>}
       <RelatedGlossaryTerms insightSlug={post.slug} />
       <section className="insight-related-services border-y border-white/10 py-10" aria-labelledby="related-services-heading">
         <div className="site-container">

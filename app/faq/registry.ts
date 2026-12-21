@@ -49,6 +49,151 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "counsel-cost",
+    "status": "preview",
+    "area": "people-operations",
+    "topic": "Outside counsel fees",
+    "title": "How much does outside",
+    "accent": "general counsel cost?",
+    "summary": "Compare hourly fees, monthly arrangements and additional work using the requests your business actually makes.",
+    "lead": "Compare hourly fees, monthly arrangements and additional work using the requests your business actually makes.",
+    "related": [
+      [
+        "Outside General Counsel",
+        "/services/people-operations/outside-general-counsel"
+      ],
+      [
+        "What is fractional general counsel?",
+        "/insights/fractional-general-counsel"
+      ],
+      [
+        "Hiring counsel",
+        "/faq/counsel-fit"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What keeps coming up in your business?",
+      "description": "Bring a few examples of decisions your team has faced recently. We can discuss how often you need legal input and whether a single project or an ongoing engagement makes sense."
+    }
+  },
+  {
+    "slug": "counsel-fit",
+    "status": "preview",
+    "area": "people-operations",
+    "topic": "Hiring counsel",
+    "title": "When should you hire",
+    "accent": "outside general counsel?",
+    "summary": "Look at the decisions that repeatedly interrupt your week and how often you need legal input.",
+    "lead": "Look at the decisions that repeatedly interrupt your week and how often you need legal input.",
+    "related": [
+      [
+        "Outside General Counsel",
+        "/services/people-operations/outside-general-counsel"
+      ],
+      [
+        "What is fractional general counsel?",
+        "/insights/fractional-general-counsel"
+      ],
+      [
+        "Scope of representation",
+        "/faq/counsel-scope"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What keeps coming up in your business?",
+      "description": "Bring a few examples of decisions your team has faced recently. We can discuss how often you need legal input and whether a single project or an ongoing engagement makes sense."
+    }
+  },
+  {
+    "slug": "counsel-scope",
+    "status": "preview",
+    "area": "people-operations",
+    "topic": "Scope of representation",
+    "title": "What does outside",
+    "accent": "general counsel handle?",
+    "summary": "Decide which questions your team can send directly to counsel and what requires a separate engagement.",
+    "lead": "Decide which questions your team can send directly to counsel and what requires a separate engagement.",
+    "related": [
+      [
+        "Outside General Counsel",
+        "/services/people-operations/outside-general-counsel"
+      ],
+      [
+        "What is fractional general counsel?",
+        "/insights/fractional-general-counsel"
+      ],
+      [
+        "Working with counsel",
+        "/faq/working-with-counsel"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What keeps coming up in your business?",
+      "description": "Bring a few examples of decisions your team has faced recently. We can discuss how often you need legal input and whether a single project or an ongoing engagement makes sense."
+    }
+  },
+  {
+    "slug": "working-with-counsel",
+    "status": "preview",
+    "area": "people-operations",
+    "topic": "Working with counsel",
+    "title": "How do you work",
+    "accent": "with outside counsel?",
+    "summary": "Agree on who gives instructions, what needs attention first and how your attorney will work with your team.",
+    "lead": "Agree on who gives instructions, what needs attention first and how your attorney will work with your team.",
+    "related": [
+      [
+        "Outside General Counsel",
+        "/services/people-operations/outside-general-counsel"
+      ],
+      [
+        "What is fractional general counsel?",
+        "/insights/fractional-general-counsel"
+      ],
+      [
+        "Comparing counsel",
+        "/faq/counsel-options"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What keeps coming up in your business?",
+      "description": "Bring a few examples of decisions your team has faced recently. We can discuss how often you need legal input and whether a single project or an ongoing engagement makes sense."
+    }
+  },
+  {
+    "slug": "counsel-options",
+    "status": "preview",
+    "area": "people-operations",
+    "topic": "Comparing counsel",
+    "title": "Which legal arrangement",
+    "accent": "fits your company?",
+    "summary": "Compare project work, recurring support and hiring an attorney inside the business.",
+    "lead": "Compare project work, recurring support and hiring an attorney inside the business.",
+    "related": [
+      [
+        "Outside General Counsel",
+        "/services/people-operations/outside-general-counsel"
+      ],
+      [
+        "What is fractional general counsel?",
+        "/insights/fractional-general-counsel"
+      ],
+      [
+        "Outside counsel fees",
+        "/faq/counsel-cost"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What keeps coming up in your business?",
+      "description": "Bring a few examples of decisions your team has faced recently. We can discuss how often you need legal input and whether a single project or an ongoing engagement makes sense."
+    }
+  },
+  {
     slug: "formation-cost",
     status: "published",
     reviewedOn: "2026-12-20",

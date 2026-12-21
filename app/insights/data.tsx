@@ -663,11 +663,11 @@ export const insightPosts: InsightPost[] = [
     category: "Legal Strategy",
     title: "What Exactly Is Fractional General Counsel?",
     excerpt:
-      "Why fractional general counsel matters for startups, how it differs from traditional outside counsel, and when founders should integrate legal guidance into the business.",
+      "How outside counsel can work with your management team, what to compare in a monthly proposal and when one project may be enough.",
     date: "May 2026",
-    readTime: "8 min read",
-    subtitle:
-      "Instead of hiring a lawyer only when problems arise, founders gain ongoing access to legal guidance from someone who already understands the company.",
+    readTime: "6 min read",
+    updatedDate: "December 21, 2026",
+    subtitle: "How often are you paying an attorney to get familiar with a business you’ve already explained?",
     sections: [],
     content: <FractionalGeneralCounselArticle />,
   },

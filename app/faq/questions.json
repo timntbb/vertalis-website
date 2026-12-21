@@ -912,5 +912,517 @@
       "If you are considering offering severance, distinguish between compensation the employee has already earned and additional compensation you are offering in exchange for the agreement."
     ],
     "action": "You should not condition payment of wages the employee is already entitled to receive on their willingness to sign a release."
+  },
+  {
+    "id": "Q502",
+    "destination": "/faq/counsel-cost",
+    "anchor": "budget",
+    "label": "How much does outside general counsel cost?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees pricing costs lawyer fees",
+    "title": "How much does outside general counsel cost?",
+    "status": "preview",
+    "answer": "Estimate the recurring work first. If your company needs six hours of advice at an illustrative $350 per hour, that is $2,100. Compare that with a monthly proposal covering those same assignments. A lower monthly figure can be misleading if it excludes negotiations or revisions.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Compare your own costs",
+        "/services/people-operations/outside-general-counsel#cost-comparison"
+      ]
+    ]
+  },
+  {
+    "id": "Q503",
+    "destination": "/faq/counsel-cost",
+    "anchor": "billing",
+    "label": "Is outside general counsel billed hourly or monthly?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees",
+    "title": "Is outside general counsel billed hourly or monthly?",
+    "status": "preview",
+    "answer": "Either arrangement can work. Hourly billing may suit a company with an occasional contract. If your sales team negotiates customer agreements every week, compare a monthly scope against the last three months of actual invoices.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Texas Ethics Opinion 701",
+        "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ]
+    ]
+  },
+  {
+    "id": "Q504",
+    "destination": "/faq/counsel-cost",
+    "anchor": "included",
+    "label": "What is included in a monthly legal fee?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees",
+    "title": "What is included in a monthly legal fee?",
+    "status": "preview",
+    "answer": "The engagement should identify covered work, any limits and who can request assistance. For a contract review, ask whether the fee includes a written markup, a call with your team and negotiations with the customer.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q505",
+    "destination": "/faq/counsel-cost",
+    "anchor": "extra-work",
+    "label": "What happens if I need more legal work than anticipated?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees",
+    "title": "What happens if I need more legal work than anticipated?",
+    "status": "preview",
+    "answer": "Ask when you will receive notice, who can authorize more work and how additional fees will be calculated. Discussing whether to buy a competitor is considerably different from preparing the purchase agreement and managing the closing.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q506",
+    "destination": "/faq/counsel-cost",
+    "anchor": "unused-time",
+    "label": "Do unused legal hours carry over?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees",
+    "title": "Do unused legal hours carry over?",
+    "status": "preview",
+    "answer": "Check the written agreement. Some engagements include an allocation of time and others cover specific tasks. If you regularly use only a small part of the agreed scope, revisit the arrangement. How unused capacity is handled during a completed month is a separate question from how unearned fees are handled at termination.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Texas Ethics Opinion 701",
+        "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ]
+    ]
+  },
+  {
+    "id": "Q507",
+    "destination": "/faq/counsel-cost",
+    "anchor": "in-house-cost",
+    "label": "Is outside counsel less expensive than hiring an in-house attorney?",
+    "aliases": "outside general counsel fractional GC Outside counsel fees",
+    "title": "Is outside counsel less expensive than hiring an in-house attorney?",
+    "status": "preview",
+    "answer": "It can be, particularly when demand varies. Compare outside fees and any specialist costs with salary, benefits, payroll costs and support for an employee. Determine what work you would still outsource after making the hire.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Compare your own costs",
+        "/services/people-operations/outside-general-counsel#cost-comparison"
+      ]
+    ]
+  },
+  {
+    "id": "Q508",
+    "destination": "/faq/counsel-fit",
+    "anchor": "when",
+    "label": "When should a small business hire outside general counsel?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "When should a small business hire outside general counsel?",
+    "status": "preview",
+    "answer": "Consider it when the same issues keep interrupting operations. If every sales contract requires the owner to negotiate liability limits from scratch, a common set of terms and a process for escalating exceptions may save considerable time.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q509",
+    "destination": "/faq/counsel-fit",
+    "anchor": "revenue",
+    "label": "How much revenue should a company generate before hiring general counsel?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "How much revenue should a company generate before hiring general counsel?",
+    "status": "preview",
+    "answer": "Revenue alone tells you very little about legal workload. A small software company reviewing enterprise customer agreements may have more work for counsel than a larger company selling through a standard order form.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q510",
+    "destination": "/faq/counsel-fit",
+    "anchor": "small-team",
+    "label": "Does a business with fewer than ten employees need ongoing representation?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "Does a business with fewer than ten employees need ongoing representation?",
+    "status": "preview",
+    "answer": "It depends on the decisions those employees make. A team authorized to sign vendor agreements, manage sensitive customer information or supervise contractors may benefit from recurring advice. One isolated agreement may justify only a project.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q511",
+    "destination": "/faq/counsel-fit",
+    "anchor": "startup",
+    "label": "Can a startup hire fractional general counsel?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "Can a startup hire fractional general counsel?",
+    "status": "preview",
+    "answer": "Yes. Start with what is happening over the next quarter. A founder preparing for a financing round while hiring developers may need coordinated advice. If the immediate issue is a single development agreement, ask for a project estimate first.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q512",
+    "destination": "/faq/counsel-fit",
+    "anchor": "single-project",
+    "label": "Can I begin with a single legal project?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "Can I begin with a single legal project?",
+    "status": "preview",
+    "answer": "Yes. A customer agreement is a good starting point. After the first negotiation, identify which changes are likely to come up again and which provisions your team can handle using agreed instructions.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q513",
+    "destination": "/faq/counsel-fit",
+    "anchor": "estimate",
+    "label": "How do I estimate how much legal assistance I need?",
+    "aliases": "outside general counsel fractional GC Hiring counsel",
+    "title": "How do I estimate how much legal assistance I need?",
+    "status": "preview",
+    "answer": "List the legal questions from your last 90 days. Separate unusual matters from recurring work, then add upcoming hires, renewals and transactions. Ask counsel to estimate the routine work separately from major projects.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Compare your own costs",
+        "/services/people-operations/outside-general-counsel#cost-comparison"
+      ]
+    ]
+  },
+  {
+    "id": "Q514",
+    "destination": "/faq/counsel-scope",
+    "anchor": "coverage",
+    "label": "What does outside general counsel handle for a small business?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "What does outside general counsel handle for a small business?",
+    "status": "preview",
+    "answer": "Your agreement might cover customer and vendor contracts, employee questions, owner approvals and early dispute assessment. Identify what you want handled each month and which decisions require an additional estimate or another attorney.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q515",
+    "destination": "/faq/counsel-scope",
+    "anchor": "contracts",
+    "label": "Can outside counsel review all my customer contracts?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "Can outside counsel review all my customer contracts?",
+    "status": "preview",
+    "answer": "You can agree on that service. First compare typical volume and deadlines with available capacity. If most customers use your form, you may prefer to have counsel prepare an approval guide and review only requested changes.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q516",
+    "destination": "/faq/counsel-scope",
+    "anchor": "team",
+    "label": "Can employees contact the company’s attorney directly?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "Can employees contact the company’s attorney directly?",
+    "status": "preview",
+    "answer": "The company can designate contacts for particular matters. For example, a sales manager may send redlines while only the owner can approve a settlement. Make sure everyone knows who can authorize additional fees.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Texas Rule 1.12",
+        "https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/organization-as-a-client/"
+      ]
+    ]
+  },
+  {
+    "id": "Q517",
+    "destination": "/faq/counsel-scope",
+    "anchor": "employment",
+    "label": "Can outside counsel help with employment matters?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "Can outside counsel help with employment matters?",
+    "status": "preview",
+    "answer": "Yes, when included in the engagement. A useful starting point is an actual decision, such as changing a commission plan. Counsel can examine existing commitments and help management decide what to document before announcing a change.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q518",
+    "destination": "/faq/counsel-scope",
+    "anchor": "client",
+    "label": "Does the company’s attorney also represent its owners?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "Does the company’s attorney also represent its owners?",
+    "status": "preview",
+    "answer": "When the company retains a lawyer, the company is the client. An owner should not assume that the lawyer also represents them individually. If owners disagree about a buyout, clarify whom counsel represents before discussing personal negotiating positions.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Texas Rule 1.12",
+        "https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/organization-as-a-client/"
+      ]
+    ]
+  },
+  {
+    "id": "Q519",
+    "destination": "/faq/counsel-scope",
+    "anchor": "litigation",
+    "label": "Does outside general counsel handle lawsuits?",
+    "aliases": "outside general counsel fractional GC Scope of representation",
+    "title": "Does outside general counsel handle lawsuits?",
+    "status": "preview",
+    "answer": "Check the engagement before assuming a lawsuit is covered. Initial assessment, settlement discussions and appearing in court are different assignments. If you receive court papers, promptly confirm who is handling the response and the deadline.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q520",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "response",
+    "label": "How quickly should I expect a response?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "How quickly should I expect a response?",
+    "status": "preview",
+    "answer": "Agree on how to flag a deadline and how the attorney will acknowledge it. Confirming receipt of an email is different from completing a contract review. Include the actual deadline and whether it can be moved when you send a request.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q521",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "meetings",
+    "label": "How frequently should I meet with my business attorney?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "How frequently should I meet with my business attorney?",
+    "status": "preview",
+    "answer": "Match the meeting schedule to the decisions you face. A monthly review may cover renewals and hiring plans. During a financing or acquisition, a shorter weekly call may be more useful until closing.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q522",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "leadership",
+    "label": "Can outside counsel attend management meetings?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "Can outside counsel attend management meetings?",
+    "status": "preview",
+    "answer": "Yes, if that is part of the arrangement. Send the agenda in advance and identify the decisions that could benefit from legal input. A lawyer may only need to attend the portion covering a proposed transaction.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q523",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "documents",
+    "label": "What documents should I provide when establishing the relationship?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "What documents should I provide when establishing the relationship?",
+    "status": "preview",
+    "answer": "Start with an ownership summary, current agreements, renewal dates and outstanding disputes. For the initial inquiry, keep the description general. Wait for conflict clearance and secure delivery instructions before sending confidential documents.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q524",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "advisors",
+    "label": "Can counsel work with my CPA and insurance broker?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "Can counsel work with my CPA and insurance broker?",
+    "status": "preview",
+    "answer": "Yes, with appropriate authorization. Before a lease negotiation, for instance, your broker can assess available coverage while counsel reviews the insurance obligations. Agree with your attorney on what information should be shared.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q525",
+    "destination": "/faq/working-with-counsel",
+    "anchor": "transition",
+    "label": "How do I transition from my existing business attorney?",
+    "aliases": "outside general counsel fractional GC Working with counsel",
+    "title": "How do I transition from my existing business attorney?",
+    "status": "preview",
+    "answer": "Identify every active matter, upcoming deadline and person responsible. Confirm the effective date of the new engagement and arrange file transfer. Do not assume a pending case has changed hands simply because you hired another lawyer.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q526",
+    "destination": "/faq/counsel-options",
+    "anchor": "fractional",
+    "label": "What is the difference between outside and fractional general counsel?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "What is the difference between outside and fractional general counsel?",
+    "status": "preview",
+    "answer": "The terms overlap. Fractional counsel often describes more regular involvement in management decisions. Ask whether the lawyer joins planning meetings, reviews agreements on request or oversees ongoing projects. The written scope gives you a better comparison than the title.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q527",
+    "destination": "/faq/counsel-options",
+    "anchor": "business-attorney",
+    "label": "How does general counsel differ from a business attorney?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "How does general counsel differ from a business attorney?",
+    "status": "preview",
+    "answer": "A business attorney might handle a particular lease or acquisition. General counsel describes a continuing role with the company. The same attorney can handle an initial project and later take on continuing responsibilities.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q528",
+    "destination": "/faq/counsel-options",
+    "anchor": "retainer",
+    "label": "How does a monthly fee differ from a retainer?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "How does a monthly fee differ from a retainer?",
+    "status": "preview",
+    "answer": "Ask what the payment covers. A deposit toward future hourly work is different from a recurring fee for specified services. Clarify when fees are earned, how invoices are credited and what happens to any unearned balance if the engagement ends.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ],
+      [
+        "Texas Ethics Opinion 701",
+        "https://www.legalethicstexas.com/resources/opinions/opinion-701/"
+      ]
+    ]
+  },
+  {
+    "id": "Q529",
+    "destination": "/faq/counsel-options",
+    "anchor": "specialists",
+    "label": "Can I retain different attorneys for different matters?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "Can I retain different attorneys for different matters?",
+    "status": "preview",
+    "answer": "Yes. You might use one attorney for commercial agreements and another for a specialized dispute. Decide who coordinates the work and how each lawyer will communicate with the company so assignments and deadlines do not fall between them.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q530",
+    "destination": "/faq/counsel-options",
+    "anchor": "in-house",
+    "label": "When should I hire my first in-house attorney?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "When should I hire my first in-house attorney?",
+    "status": "preview",
+    "answer": "Look at the last year of legal work. If one attorney could spend most of the week on recurring assignments requiring daily coordination, compare the full cost of hiring with your outside spending. Remove specialist work that would remain outsourced.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
+  },
+  {
+    "id": "Q531",
+    "destination": "/faq/counsel-options",
+    "anchor": "coordination",
+    "label": "Can outside general counsel manage other attorneys?",
+    "aliases": "outside general counsel fractional GC Comparing counsel",
+    "title": "Can outside general counsel manage other attorneys?",
+    "status": "preview",
+    "answer": "Yes, if the company assigns that responsibility. Agree on who selects specialists, reviews bills, tracks deadlines and reports back to ownership. Specify which decisions, such as accepting a settlement, remain with the company.",
+    "sources": [
+      [
+        "Compare arrangements",
+        "/services/people-operations/outside-general-counsel#pricing"
+      ]
+    ]
   }
 ]

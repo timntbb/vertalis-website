@@ -1,3 +1,4 @@
+import { CounselFeature } from "@/components/Counsel";
 import ClientReviews from "@/components/home/ClientReviews";
 import CompanySpotlight from "@/components/CompanySpotlight";
 import Image from "next/image";
@@ -98,6 +99,7 @@ export default function Home() {
         </div>
       </section>
 
+      <CounselFeature />
       <section id="about" aria-labelledby="home-approach-title" className={`${styles.block} ${styles.approach}`}>
         <div className={styles.wrap}>
           <p className={styles.kicker}>The Vertalis approach</p>

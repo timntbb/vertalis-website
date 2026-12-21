@@ -818,8 +818,8 @@
     "name": "Fractional General Counsel",
     "slug": "fractional-general-counsel",
     "category": "Business Counsel",
-    "aliases": [],
-    "definition": "An attorney or legal team engaged to provide ongoing, integrated company counsel for part of the time or capacity of a full-time legal department. The arrangement can cover contracts, governance, people, transactions, and legal risk. Its scope, availability, fees, and relationship to specialist counsel depend on the engagement.",
+    "aliases": ["Outside general counsel", "Outsourced general counsel", "Fractional GC"],
+    "definition": "A lawyer who advises a company on a continuing basis without joining its staff full time. For example, the same attorney might negotiate a customer agreement and help the sales team decide when a proposed change needs legal review. The engagement determines the work, availability and fees.",
     "sections": [
       {
         "id": "outside-general-counsel",
