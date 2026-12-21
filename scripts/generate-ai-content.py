@@ -240,6 +240,8 @@ def category(path):
         return "Legal services"
     if path.startswith("/insights"):
         return "Legal insights"
+    if path.startswith("/faq"):
+        return "Small business FAQ"
     if path.startswith("/glossary"):
         return "Business law glossary"
     if path.startswith("/about") or path == "/":

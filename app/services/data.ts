@@ -154,9 +154,9 @@ export const practices: Practice[] = [
       },
       {
         slug: "outside-general-counsel",
-        title: "Policies & Ongoing Business Counsel",
+        title: "Outside General Counsel",
         description:
-          "Develop practical policies and obtain responsive guidance as hiring, operations, and day-to-day legal questions evolve.",
+          "Work with an attorney who knows your agreements, your team and the decisions your business faces each month.",
       },
     ],
   },

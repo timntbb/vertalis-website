@@ -31,7 +31,7 @@ function client(path = lease, options = {}) {
   };
   class Element {}
   const context = { exports: {}, window, Element, URL, Date: { now: () => now },
-    document: { referrer: options.referrer ?? "" },
+    document: { referrer: options.referrer ?? "", getElementById: options.section },
     require: name => { assert.equal(name, "./content-ids.json"); return ids; } };
   vm.runInNewContext(code, context);
   const api = context.exports;
@@ -177,6 +177,7 @@ test("article disclosure mounts the calendar only after opening, then keeps it a
     "next/dynamic": () => "calendar",
     "@/lib/analytics": c.api, "./AttorneyConsultation.module.css": {},
   };
+  imports["@/lib/consultation-scope"] = {consultationScope:"Scope"};
   const ctx = { exports:{}, require:k=>imports[k], window:{matchMedia:()=>({matches:true})} };
   vm.runInNewContext(compile("app/insights/content/AttorneyConsultation.tsx"),ctx);
   function nodes(n) {
@@ -242,4 +243,38 @@ test("Article calendar and fallback keep V068 attribution", () => {
     assert.equal(params.origin_id, "V068");
     assert.equal(params.cta_location, "attorney_card");
   }
+});
+
+test("FAQ events use approved identifiers only and respect preview suppression", () => {
+  const preview = client("/faq", { preview: true });
+  preview.api.trackFaq("faq_copy", "Q191");
+  assert.equal(preview.events.length, 0);
+  const c = client("/faq?term=private#private");
+  c.api.trackFaq("faq_search", "private");
+  c.api.trackFaq("private", "Q191");
+  c.api.trackFaq("faq_select", "Q191");
+  assert.equal(c.events.length, 2);
+  assert.equal(c.events[1][2].question_id, "Q191");
+  assert.equal(c.events[1][2].content_id, "V161");
+  assert.ok(!JSON.stringify(c.events).includes("private"));
+  const pay = client("/faq/final-pay");
+  pay.api.trackAttorneyCard();
+  assert.equal(pay.events[0][2].origin_id, "V164");
+});
+
+test("FAQ attribution uses rendered question IDs for inline and scheduled bookings", () => {
+  const section = anchor => anchor === "commissions" ? {dataset:{questionId:"Q202"}} : undefined;
+  const c = client("/faq/final-pay#commissions", {section});
+  c.api.trackAttorneyCard();
+  c.api.trackBooking({uid:"private", status:"ACCEPTED"});
+  assert.equal(c.events.at(-1)[2].question_id, "Q202");
+  c.click("/consultation?view=schedule");
+  const d = client("/consultation", {storage:c.storage,referrer:site+"/faq/final-pay"});
+  d.api.trackBooking({uid:"hidden",status:"ACCEPTED"});
+  assert.equal(d.events.at(-1)[2].question_id, "Q202");
+  assert.doesNotMatch(JSON.stringify(d.events), /commissions|hidden/);
+  c.window.location.hash = "#private";
+  c.api.trackAttorneyCard();
+  assert.equal(c.events.at(-1)[2].question_id, undefined);
+  assert.doesNotMatch(JSON.stringify(c.events), /private/);
 });

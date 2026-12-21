@@ -3,6 +3,7 @@ import { siteUrl } from "@/lib/site";
 import CompanySpotlight from "@/components/CompanySpotlight";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import PracticePanel from "./PracticePanel";
+import { CounselFeature } from "@/components/Counsel";
 import type { Metadata } from "next";
 import PracticeArtwork from "@/components/PracticeArtwork";
 import ServiceIntro from "./ServiceIntro";
@@ -97,6 +98,7 @@ export default function ServicesPage() {
           />
         </div>
       </div>
+      <CounselFeature compact />
       <section id="practice-heading" aria-labelledby="directory-title" className="practice-directory">
         <div className="page-content">
           <h2 id="directory-title">Five practice areas</h2>

@@ -116,6 +116,19 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
   const seoPost = post as typeof post & {
     seoDescription?: string;
   };
+  const faqLink = new Map([
+    ["texas-llc-operating-agreement-checklist", ["/faq/formation-cost#managers-or-members", "Who goes on Form 205?"]],
+    ["series-llc-vs-separate-llcs-in-texas", ["/faq/assumed-name#multiple-dbas", "Can one LLC operate under several DBAs?"]],
+    ["first-employee-texas-legal-checklist", ["/faq/final-pay#paycheck-deadline", "When is a final paycheck due?"]],
+  ]).get(post.slug);
+  const recurring = new Map([
+    ["contract-chaos", "Who reviews exceptions when your standard agreements change?"],
+    ["master-services-agreement-drafting", "Are you negotiating the same clauses with every customer?"],
+    ["statement-of-work-drafting", "Who handles changes in scope across your projects?"],
+    ["first-employee-texas-legal-checklist", "Who will advise your managers as the team grows?"],
+    ["employee-vs-contractor-structure", "Do you regularly bring on employees and contractors?"],
+    ["you-paid-a-developer-to-build-your-app", "How do you handle recurring software and licensing agreements?"],
+  ]).get(post.slug);
   const articleUrl = `${siteUrl}/insights/${post.slug}`;
   const publishedIso = insightDateToIso(post.date);
   const updatedIso = insightDateToIso(post.updatedDate);
@@ -222,11 +235,16 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         </div>
       </section>}
 
+      {recurring && <aside className="site-container py-8" data-markdown="omit">
+        <p className="mb-3 text-lg">{recurring}</p>
+        <Link className="text-link" href="/services/people-operations/outside-general-counsel">Explore Outside General Counsel ↗</Link>
+      </aside>}
       <RelatedGlossaryTerms insightSlug={post.slug} />
       <section className="insight-related-services border-y border-white/10 py-10" aria-labelledby="related-services-heading">
         <div className="site-container">
           <p className="section-kicker">Related legal services</p>
           <h2 id="related-services-heading" className="mt-3 text-2xl font-semibold tracking-tight text-white">Practical counsel for the next step.</h2>
+          {faqLink && <Link className="text-link mt-5 inline-block" href={faqLink[0]}>{faqLink[1]}</Link>}
           <div className="mt-5 flex flex-wrap gap-3"><RelatedOfferings kind="insights" slug={post.slug} />{relatedServices.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="button-secondary">{service.title}</Link>)}</div>
         </div>
       </section>

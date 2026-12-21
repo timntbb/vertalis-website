@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
+import { CounselPage } from "@/components/Counsel";
 import ServiceIntro from "../../ServiceIntro";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import { JsonLd, buildOrganizationSchema } from "@/components/StructuredData";
@@ -98,6 +99,7 @@ export default async function OfferingPage({ params }: Props) {
           <><Link href={href}>{title}</Link> <span aria-hidden="true"> /</span></>}
       </li>)}</ol>
     </nav>
+    {service === "outside-general-counsel" ? <CounselPage /> : <>
     <div className="service-opening">
       <div className="page-content service-spread">
         <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />
@@ -120,6 +122,12 @@ export default async function OfferingPage({ params }: Props) {
         <p className="services-copy">{item.scenario}</p>
         <h2 className="section-kicker">How Vertalis helps</h2>
         <p className="services-copy">{item.work}</p>
+        {service === "entity-formation-restructuring" && (
+          <p className="services-copy">Compare <Link href="/faq/formation-cost">Texas LLC formation costs</Link> and consider <Link href="/faq/assumed-name">when a DBA might be enough</Link>.</p>
+        )}
+        {service === "employment-agreements" && (
+          <p className="services-copy">Review <Link href="/faq/final-pay#commissions">when commissions may be due after an employee leaves</Link>.</p>
+        )}
         {service === "indemnity-guarantees" && (
           <p className="services-copy">See how an indemnification exception can affect a <Link href="/insights/master-services-agreement-drafting">negotiated liability cap on a $50,000 contract</Link>.</p>
         )}
@@ -144,5 +152,6 @@ export default async function OfferingPage({ params }: Props) {
       </div>
     </section>
     <div className="site-container service-closing"><VertalisTextBox /></div>
+    </>}
   </main>;
 }

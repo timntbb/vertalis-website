@@ -9,6 +9,7 @@ import PracticeArtwork from "./PracticeArtwork";
 import styles from "./SiteHeader.module.css";
 import VertalisWord from "./VertalisWord";
 
+const counsel = "/services/people-operations/outside-general-counsel";
 const services = [
   ["Company & Ownership", "/services/company-ownership"],
   ["Contracts & Transactions", "/services/contracts-transactions"],
@@ -30,6 +31,7 @@ const about = [
 const resources = [
   ["Articles & practical guides", "/insights"],
   ["Business law glossary", "/glossary"],
+  ...(process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" ? [["Small business FAQ", "/faq"] as const] : []),
 ] as const;
 
 type Disclosure = "services" | "about" | "resources";
@@ -122,7 +124,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
 
   function desktopDisclosure(id: Disclosure, label: string, items: NavigationItems, href?: string): ReactNode {
     const expanded = desktopOpen === id;
-    const selected = href ? active(href) || (id === "resources" && active("/glossary")) : active("/about");
+    const selected = href ? (active(href) && !active(counsel)) || (id === "resources" && (active("/glossary") || active("/faq"))) : active("/about");
     return (
       <div className={styles.group} data-current={selected} data-open={expanded}
         onBlur={event => {
@@ -170,6 +172,7 @@ function HeaderContent({ pathname }: { pathname: string }) {
 
         <nav ref={desktopNavigation} aria-label="Main navigation" className={styles.nav}>
           {desktopDisclosure("services", "Services", services, "/services")}
+          <Link href={counsel} onClick={closeNavigation} data-current={active(counsel)} className={`${styles.group} ${styles.navLink}`}>Outside Counsel</Link>
           {desktopDisclosure("about", "About", about)}
           {desktopDisclosure("resources", "Insights", resources, "/insights")}
           <Link href={contactHref} onClick={closeNavigation} className={`${styles.group} ${styles.navLink}`} data-current={active("/consultation")}>Contact</Link>
@@ -216,8 +219,10 @@ function HeaderContent({ pathname }: { pathname: string }) {
               </button>
               <ul id="mobile-about-links" hidden={mobileSection !== "about"} className={styles.mobilePanel}>{navigationLinks(about)}</ul>
             </div>
+            <Link href={counsel} onClick={closeNavigation} data-current={active(counsel)} className={styles.menuLink}>Outside General Counsel</Link>
             <Link href="/insights" onClick={closeNavigation} data-current={active("/insights")} className={`${styles.menuLink} text-neutral-300`}>Insights & guides</Link>
             <Link href="/glossary" onClick={closeNavigation} data-current={active("/glossary")} className={`${styles.menuLink} text-neutral-300`}>Business law glossary</Link>
+            {process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" && <Link href="/faq" onClick={closeNavigation} data-current={active("/faq")} className={`${styles.menuLink} text-neutral-300`}>Small business FAQ</Link>}
             <Link href={contactHref} onClick={closeNavigation} data-current={active("/consultation")} className={`${styles.menuLink} text-neutral-300`}>Contact</Link>
           </nav>
           <Link href={bookingHref} onClick={closeNavigation} className={`${styles.cta} mt-4 w-full`}>Schedule a free consultation</Link>

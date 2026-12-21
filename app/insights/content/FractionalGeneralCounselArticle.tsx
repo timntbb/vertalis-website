@@ -1,3 +1,4 @@
+import AttorneyConsultation from "./AttorneyConsultation";
 import Link from "next/link";
 
 export default function FractionalGeneralCounselArticle() {
@@ -22,11 +23,7 @@ export default function FractionalGeneralCounselArticle() {
         </p>
 
         <p className="mt-4 leading-8">
-          An experienced in-house attorney can easily cost a company $250,000 to
-          $400,000 per year once salary, bonuses, benefits, and equity are
-          considered. Early-stage startups and closely held businesses rarely need
-          that level of full-time legal integration, but they still face many of the
-          same legal and structural risks.
+          When you compare the cost of hiring an attorney with your current legal bills, separate out the work you would still send to another firm. If a lawsuit accounted for half of last year’s legal expenses, hiring a transactional attorney may have very little impact on that expense.
         </p>
 
         <p className="mt-4 leading-8">
@@ -49,37 +46,10 @@ export default function FractionalGeneralCounselArticle() {
         </p>
 
         <p className="mt-4 leading-8">
-          The difference matters.
+          Take a company that installs equipment at customer locations. If I know your customers routinely postpone installation because the building isn’t ready, I want to know what your contract says about storage costs, rescheduling a crew and when you can invoice for equipment you’ve already purchased.
         </p>
-
         <p className="mt-4 leading-8">
-          Traditional outside counsel is often reactive. A founder encounters a
-          problem, sends an email to a lawyer unfamiliar with the business, waits
-          for context to be gathered, and receives advice limited to the specific
-          issue presented. That approach can work for isolated legal tasks, but it
-          often fails to address the broader operational and structural decisions
-          shaping the company behind the scenes.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Fractional General Counsel operates differently.
-        </p>
-
-        <p className="mt-4 leading-8">
-          A fractional GC is integrated closely enough to understand how the
-          business actually functions day to day. They understand the company&#39;s
-          contracts, ownership structure, fundraising goals, vendor relationships,
-          employment model, operational risks, and decision-making dynamics. Because
-          of that integration, legal guidance becomes faster, more strategic, and
-          more practical.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Instead of merely reacting to legal problems after they happen, a
-          fractional GC helps identify risk before it becomes litigation, helps
-          structure deals before they become disputes, and helps founders make
-          decisions with a clearer understanding of downstream legal and business
-          consequences.
+          Once we’ve addressed that issue in your standard agreement, your project manager needs to know what to do the next time a customer calls to move an installation date.
         </p>
       </section>
 
@@ -124,40 +94,16 @@ export default function FractionalGeneralCounselArticle() {
 
       <section className="mt-12">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          Fractional General Counsel vs Traditional Outside Counsel
+          What’s the difference between fractional and outside general counsel?
         </h2>
-
-        <p className="mt-6 leading-8">
-          The primary difference between fractional general counsel and traditional
-          outside counsel is integration.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Traditional law firms are often engaged for isolated legal tasks. A
-          contract needs review. A dispute arises. A demand letter arrives. Legal
-          help is requested after the issue already exists.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Fractional General Counsel is proactive instead of reactive.
-        </p>
-
-        <p className="mt-4 leading-8">
-          Because the attorney already understands the business, legal guidance
-          becomes operationally aligned with the company&#39;s long-term growth.
-          Decisions can be evaluated not only for immediate legal risk, but also for
-          their impact on governance, fundraising, scalability, ownership control,
-          employment exposure, and future litigation risk.
-        </p>
-
-        <p className="mt-4 leading-8">
-          For growing startups, that level of continuity can be extremely valuable.
-        </p>
+        <p className="mt-6 leading-8">You will frequently hear the terms fractional general counsel, outside general counsel, and outsourced general counsel used interchangeably.</p>
+        <p className="mt-4 leading-8">I would pay closer attention to the relationship you are establishing. If your sales manager receives a revised agreement on Thursday and the customer expects a response Friday, who sends it to the attorney? Who can approve changes? Is negotiating with the customer included in the fee?</p>
+        <p className="mt-4 leading-8">Those answers will tell you considerably more about the arrangement than the title the attorney uses. You can <Link href="/services/people-operations/outside-general-counsel#pricing">compare hourly and monthly costs</Link> using your company’s own figures.</p>
       </section>
-
+      <AttorneyConsultation topic="gc-insight" heading="Would an ongoing relationship make sense?" description="Think about the last few times you needed an attorney. We can discuss which issues are likely to recur and what you would want counsel to handle." />
       <section className="mt-12">
         <h2 className="text-2xl font-semibold tracking-[-0.03em] text-white md:text-3xl">
-          When Should a Startup Hire Fractional General Counsel?
+          When Should a Business Hire Fractional General Counsel?
         </h2>
 
         <p className="mt-6 leading-8">
@@ -237,11 +183,7 @@ export default function FractionalGeneralCounselArticle() {
         </p>
 
         <p className="mt-4 leading-8">
-          At Vertalis Legal Counsel, fractional general counsel is approached as
-          more than outsourced legal support. The focus is on helping founders build
-          scalable legal infrastructure, stronger governance systems, cleaner
-          operational structures, and better long-term positioning as the company
-          grows.
+          If you have one contract to review, start there. If you are sending substantially the same agreement to an attorney every week, it may be time to discuss <Link href="/services/people-operations/outside-general-counsel">ongoing representation</Link>.
         </p>
       </section>
     </article>

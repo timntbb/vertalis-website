@@ -14,6 +14,7 @@ const serviceLinks = [
 const resourceLinks = [
   { label: "Business Insights", href: "/insights" },
   { label: "Business Law Glossary", href: "/glossary" },
+  ...(process.env.NEXT_PUBLIC_FAQ_ENABLED === "true" ? [{ label: "Small Business FAQ", href: "/faq" }] : []),
 ] as const;
 
 const firmLinks = [
