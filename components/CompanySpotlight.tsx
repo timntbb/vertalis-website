@@ -13,6 +13,8 @@ const companies = [
   { file: "km-construction-pros", name: "KM Construction Pros", width: 86 },
   { file: "stylized-a", name: "Auto Mastery", width: 50 },
   { file: "dhg-and-co", name: "DHG & Co.", width: 78 },
+  { file: "snipeon", name: "SnipeOn", width: 46, monochrome: true },
+  { file: "vivawise", name: "VivaWise", width: 46, monochrome: true },
 ];
 
 export default function CompanySpotlight({ compact = false }: { compact?: boolean }) {
@@ -49,11 +51,11 @@ export default function CompanySpotlight({ compact = false }: { compact?: boolea
         </div>
         <div aria-hidden="true" className={styles.rule} />
         <ul ref={logos} className={styles.logos} aria-labelledby="company-heading">
-          {companies.map(({ file, name, width }, index) => (
+          {companies.map(({ file, name, width, monochrome }, index) => (
             <li key={file} style={{ "--sequence": index, "--size": width + "%" } as CSSProperties}>
               <span className="sr-only">{name}</span>
               <div className={styles.mark}>
-                <Image src={`/companies/${file}.webp`} alt="" fill unoptimized />
+                <Image className={monochrome ? styles.monochrome : undefined} src={`/companies/${file}.webp`} alt="" fill unoptimized />
               </div>
             </li>
           ))}

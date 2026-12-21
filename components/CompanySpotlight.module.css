@@ -3,7 +3,7 @@
   color: #faf6f1;
   overflow: clip;
   border-block: 1px solid #ffffff15;
-  --duration: 12s;
+  --duration: 16s;
 }
 .inner {
   width: 100%;
@@ -66,7 +66,7 @@
 }
 .logos {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   align-items: center;
   list-style: none;
 }
@@ -80,6 +80,7 @@
   opacity: 0;
 }
 .mark { width: var(--size); height: clamp(6rem, 10vw, 10rem); position: relative; margin: auto; }
+.monochrome { filter: brightness(0) invert(1); }
 .mark img { object-fit: contain; opacity: .84; }
 .showcase[data-compact=true] { background: #111113; }
 .showcase[data-compact=true] .inner { max-width: 74rem; padding-block: 1.75rem 1.2rem; }
@@ -87,7 +88,7 @@
 .showcase[data-compact=true] .logos { margin-top: .8rem; }
 .showcase[data-compact=true] .mark { height: 5.2rem; }
 @media (max-width: 980px) {
-  .logos { grid-template-columns: repeat(3,minmax(0,1fr)); row-gap: .8rem; }
+  .logos { grid-template-columns: repeat(4,minmax(0,1fr)); row-gap: .8rem; }
   .mark { height: clamp(5.2rem, 13vw, 7rem); max-width: 9rem; }
   .title em { display: block; }
   .heading { padding-inline: 3rem; }
@@ -102,7 +103,6 @@
   .logos { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: .35rem; }
   .mark { height: clamp(5rem, 22vw, 6.3rem); }
   .showcase[data-compact=true] h2 { text-align: center; padding: 0; }
-  .showcase[data-compact=true] .logos { grid-template-columns: repeat(3,minmax(0,1fr)); }
   .showcase[data-compact=true] .mark { height: 3.8rem; }
 }
 @keyframes draw {
@@ -115,12 +115,12 @@
   to { opacity: 1; transform: translateY(0); }
 }
 @keyframes light {
-  0%, 34%, 100% { opacity: 0; }
-  17% { opacity: 1; }
+  0%, 25%, 100% { opacity: 0; }
+  12.5% { opacity: 1; }
 }
 @keyframes shine {
-  0%, 34%, 100% { opacity: .74; }
-  17% { opacity: 1; }
+  0%, 25%, 100% { opacity: .74; }
+  12.5% { opacity: 1; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .control { display: flex; }
@@ -128,7 +128,7 @@
   .showcase[data-started=true] .mark { animation: reveal .68s ease-out calc(.13s + var(--sequence) * .28s) both; }
   .showcase[data-started=true] li::before,
   .showcase[data-started=true] .mark img {
-    animation: light var(--duration) ease-in-out calc(1.75s + var(--sequence) * var(--duration) / 6) infinite;
+    animation: light var(--duration) ease-in-out calc(1.75s + var(--sequence) * var(--duration) / 8) infinite;
   }
   .showcase[data-started=true] .mark img { animation-name: shine; }
   .showcase[data-paused=true] :is(.mark, .mark img),
