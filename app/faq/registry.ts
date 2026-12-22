@@ -50,7 +50,10 @@ type Topic = Review & {
 const topics: Topic[] = [
   {
     "slug": "website-terms-of-use",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "Website terms",
     "title": "What terms does",
@@ -79,7 +82,10 @@ const topics: Topic[] = [
   },
   {
     "slug": "online-contract-acceptance",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "Electronic acceptance",
     "title": "How do I prove a customer",
@@ -108,7 +114,10 @@ const topics: Topic[] = [
   },
   {
     "slug": "subscription-cancellation-refunds",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "Subscription billing",
     "title": "Can I automatically",

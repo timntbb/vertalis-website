@@ -101,11 +101,9 @@ export default function OnlineTermsArticle() {
       <p className="mt-4 leading-8">Your <Link href="/insights/website-mobile-app-privacy-policy">privacy policy</Link>, <Link href="/insights/api-agreements-customer-data">API agreements</Link>, payment processing agreements and customer-facing terms may all establish obligations affecting those activities.</p>
       <p className="mt-4 leading-8">Depending on the <Link href="/services/contracts-transactions/contract-drafting-review">scope of the engagement</Link>, it may make sense to provide your development team with instructions concerning where the agreement should appear, how customers should indicate acceptance, what disclosures should accompany particular transactions and what information should be maintained following acceptance.</p>
       <p className="mt-4 leading-8">Once those changes have been implemented, I would generally recommend reviewing the completed process before making it available to customers. Technical testing and security work should be scoped separately.</p>
-      {process.env.VERCEL_ENV === "preview" && (
-        <p className="mt-6 leading-8">
-          Related questions about <Link href="/faq/website-terms-of-use">website terms</Link>, <Link href="/faq/online-contract-acceptance">electronic acceptance</Link> and <Link href="/faq/subscription-cancellation-refunds">subscriptions, cancellations and refunds</Link>.
-        </p>
-      )}
+      <p className="mt-6 leading-8">
+        Related questions about <Link href="/faq/website-terms-of-use">website terms</Link>, <Link href="/faq/online-contract-acceptance">electronic acceptance</Link> and <Link href="/faq/subscription-cancellation-refunds">subscriptions, cancellations and refunds</Link>.
+      </p>
       <AttorneyConsultation
         topic="online-terms"
         heading="Are your customers agreeing to the terms you intend to enforce?"

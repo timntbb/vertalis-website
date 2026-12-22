@@ -2515,7 +2515,9 @@
     "paragraphs": [
       "For a paid product, identify who can subscribe, what access includes, how long it lasts and what happens when payment fails. Check separately for disclosures required by law or a platform agreement."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Business contract formation",
@@ -2540,7 +2542,9 @@
     "paragraphs": [
       "If your homepage links to website terms and your checkout links to separate subscription terms, specify which governs the purchase. Make sure a customer can tell which version applies before paying."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "HomeAdvisor v. Waddell",
@@ -2569,7 +2573,9 @@
     "paragraphs": [
       "A marketplace can restrict a seller’s use of a buyer’s shipping address in the seller agreement and describe that disclosure in the privacy policy. Separately evaluate any consent required for marketing or other data processing."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Website and app privacy",
@@ -2594,7 +2600,9 @@
     "paragraphs": [
       "Try following a customer through checkout and cancellation using the proposed terms. If they direct the customer to a billing screen that does not exist in your application, correct the process before launch."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Business contract formation",
@@ -2619,7 +2627,9 @@
     "paragraphs": [
       "A generator may assume you sell directly to a buyer. If another seller sets the price and ships the product, you need to explain who owes a refund and what your marketplace agrees to do."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Business contract formation",
@@ -2644,7 +2654,9 @@
     "paragraphs": [
       "Preserve the prior version. Before applying a new arbitration clause or price to a prepaid account, consider the existing commitment and whether affirmative acceptance is appropriate. A revision date alone tells you little about an individual customer’s agreement."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Carey v. 24 Hour Fitness",
@@ -2673,7 +2685,9 @@
     "paragraphs": [
       "Put the link beside the acceptance language and retain evidence of what the customer selected. Confirm that a new account cannot bypass required acceptance by using a different sign-in option."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas electronic transactions law",
@@ -2702,7 +2716,9 @@
     "paragraphs": [
       "For a material purchase I would generally prefer an affirmative step. Separate acceptance of the agreement from any additional billing authorization you need to obtain. Do not assume one checkbox satisfies every legal requirement."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "HomeAdvisor v. Waddell",
@@ -2727,7 +2743,9 @@
     "paragraphs": [
       "Follow an advertisement directly to the payment screen. If that route avoids the homepage entirely, evaluate the language that appears on the payment screen itself. Retain a record of the flow that existed when the transaction occurred."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "StubHub v. Ball",
@@ -2752,7 +2770,9 @@
     "paragraphs": [
       "Test guest checkout and expedited payment separately. If the customer can pay before reaching the notice, move the notice and any required acceptance step earlier. Check disclosure timing independently for recurring payments."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "HomeAdvisor v. Waddell",
@@ -2781,7 +2801,9 @@
     "paragraphs": [
       "Try reconstructing a purchase made before the most recent redesign. A link that always opens today’s terms will not reproduce the original. Avoid retaining unnecessary payment or personal information simply to document acceptance."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "StubHub v. Ball",
@@ -2810,7 +2832,9 @@
     "paragraphs": [
       "For a substantial annual commitment, consider obtaining a signed order form from an authorized representative. Check whether an existing agreement limits who can add services or approve an upgrade."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Company authority",
@@ -2835,7 +2859,9 @@
     "paragraphs": [
       "Show the price, frequency and cancellation terms where the customer makes the decision. Review any additional requirements applicable to the product and customer’s location. Keep evidence of the authorization and the renewal schedule."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "15 U.S.C. § 8403",
@@ -2864,7 +2890,9 @@
     "paragraphs": [
       "Show the trial duration, first charge date, amount, billing frequency and how to avoid the charge before collecting billing information. Compare those dates with the processor’s schedule, including the cutoff time and time zone."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "15 U.S.C. § 8403",
@@ -2889,7 +2917,9 @@
     "paragraphs": [
       "Test cancellation on a phone and through any external subscription provider. I would generally make cancellation available through the same method used to subscribe and give staff a way to confirm the next charge has been stopped."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "15 U.S.C. § 8403",
@@ -2914,7 +2944,9 @@
     "paragraphs": [
       "Separate a request for a refund of the current payment from a request to stop future payments. Explain who handles each request and how a support employee confirms the outcome before responding to the customer."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Payment terms",
@@ -2943,7 +2975,9 @@
     "paragraphs": [
       "Use a test subscription to verify the result of account deletion. If the two actions are separate, explain both steps while the customer can still access them and provide a way to resolve failed cancellations."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "15 U.S.C. § 8403",
@@ -2968,7 +3002,9 @@
     "paragraphs": [
       "Shortening a cancellation window for an existing prepaid subscriber raises different concerns from changing a support email address. Preserve the notice sent and the response. Review pending requests under the terms that applied when the customer acted."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Carey v. 24 Hour Fitness",

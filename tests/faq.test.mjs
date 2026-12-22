@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4E.3 releases 88 approved answers on twelve pages", () => {
+test("4E.4 releases 106 approved answers on fifteen pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 12);
+    assert.equal(published.length, 15);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, env === "preview" ? 15 : 12);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 106 : 88);
+    assert.equal(pages.length, 15);
+    assert.equal(directory.flatMap((t) => t.items).length, 106);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -180,9 +180,10 @@ test("4E.3 privacy groups have distinct anchors, searchable answers and register
 });
 
 test("4E.4 terms, acceptance and subscription groups have working links, search and separate anchors", () => {
-  const { pages, directory } = load("registry", "preview");
+  const { pages, directory } = load("registry", "production");
   const { rank } = load("search");
   const article = read("app/insights/content/OnlineTermsArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
   for (const path of ["/faq/website-terms-of-use", "/faq/online-contract-acceptance", "/faq/subscription-cancellation-refunds"]) {
     const group = pages.find(p => p.path === path);
     assert.equal(group.items.length, 6);
