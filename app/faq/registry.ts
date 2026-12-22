@@ -49,6 +49,102 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "online-marketplace-seller-agreements",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Seller agreements",
+    "title": "What should my marketplace",
+    "accent": "require of sellers?",
+    "summary": "Set expectations for eligible sellers, listings, insurance and unfinished orders before closing an account.",
+    "lead": "Set expectations for eligible sellers, listings, insurance and unfinished orders before closing an account.",
+    "related": [
+      [
+        "Calculate marketplace chargeback exposure",
+        "/insights/online-marketplace-seller-chargebacks"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Marketplace disputes",
+        "/faq/marketplace-chargebacks-refunds"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "What do you require before a seller can list a product?",
+      "description": "We can discuss a sample transaction and identify which agreements and payment procedures may need review. Please leave out customer and bank information."
+    }
+  },
+  {
+    "slug": "marketplace-chargebacks-refunds",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Marketplace disputes",
+    "title": "Who pays for a",
+    "accent": "marketplace chargeback?",
+    "summary": "Work through refunds, dispute fees, seller reimbursement and the records needed to respond to a disputed sale.",
+    "lead": "Work through refunds, dispute fees, seller reimbursement and the records needed to respond to a disputed sale.",
+    "related": [
+      [
+        "Calculate marketplace chargeback exposure",
+        "/insights/online-marketplace-seller-chargebacks"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Seller payouts",
+        "/faq/marketplace-payments-reserves"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Who covers a disputed sale after payout?",
+      "description": "We can discuss a sample transaction and identify which agreements and payment procedures may need review. Please leave out customer and bank information."
+    }
+  },
+  {
+    "slug": "marketplace-payments-reserves",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Seller payouts",
+    "title": "When can a marketplace",
+    "accent": "hold seller proceeds?",
+    "summary": "Compare delayed payouts, rolling reserves and deductions. Identify when handling customer funds warrants licensing review.",
+    "lead": "Compare delayed payouts, rolling reserves and deductions. Identify when handling customer funds warrants licensing review.",
+    "related": [
+      [
+        "Calculate marketplace chargeback exposure",
+        "/insights/online-marketplace-seller-chargebacks"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Seller agreements",
+        "/faq/online-marketplace-seller-agreements"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "How does your marketplace pay sellers?",
+      "description": "We can discuss a sample transaction and identify which agreements and payment procedures may need review. Please leave out customer and bank information."
+    }
+  },
+  {
     "slug": "website-terms-of-use",
     "status": "published",
     "reviewedOn": "2026-12-21",

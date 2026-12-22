@@ -448,7 +448,7 @@
     "slug": "contract-termination",
     "category": "Contracts",
     "aliases": [],
-    "definition": "The ending of a contractual relationship under a contractual right, mutual agreement, or applicable law. It generally stops specified future performance but may leave accrued payments, claims, and surviving obligations in place. Termination is different from rescission, which seeks to unwind the transaction.",
+    "definition": "The ending of a contractual relationship under a contractual right, mutual agreement, or applicable law. It generally stops specified future performance but may leave accrued payments, claims, and surviving obligations in place. Termination is different from rescission, which seeks to unwind the transaction. A seller may close an account before a buyer disputes an order. Specify which repayment and recordkeeping obligations continue after closure.",
     "sections": [
       {
         "id": "termination-for-cause",
@@ -470,7 +470,8 @@
       "breach-of-contract",
       "cure-period",
       "payment-terms",
-      "confidentiality-agreement"
+      "confidentiality-agreement",
+      "negative-account-balance"
     ],
     "insightSlug": "master-services-agreement-drafting",
     "searchTerms": [
@@ -480,7 +481,8 @@
       "Survival Clause"
     ],
     "additionalInsightSlugs": [
-      "can-a-business-cancel-a-contract-after-signing-it-in-texas"
+      "can-a-business-cancel-a-contract-after-signing-it-in-texas",
+      "online-marketplace-seller-chargebacks"
     ]
   },
   {
@@ -998,12 +1000,13 @@
     "slug": "indemnification",
     "category": "Contracts",
     "aliases": [],
-    "definition": "An obligation to cover specified losses, liabilities, or claims suffered by another party. A clause may also address defense obligations, procedures, and settlement control, but those duties should not be assumed from the label alone. Scope and enforceability depend on wording, context, and applicable law.",
+    "definition": "An obligation to cover specified losses, liabilities, or claims suffered by another party. A clause may also address defense obligations, procedures, and settlement control, but those duties should not be assumed from the label alone. Scope and enforceability depend on wording, context, and applicable law. For a marketplace, address repayment of disputed proceeds directly rather than relying on language covering third-party claims.",
     "sections": [],
     "relatedSlugs": [
       "limitation-of-liability",
       "master-services-agreement",
-      "release"
+      "release",
+      "seller-agreement"
     ],
     "insightSlug": "master-services-agreement-drafting",
     "searchTerms": [
@@ -1012,7 +1015,8 @@
     "additionalInsightSlugs": [
       "three-contracts-before-your-first-customer",
       "contract-chaos",
-      "contract-red-flags-texas-business-owners"
+      "contract-red-flags-texas-business-owners",
+      "online-marketplace-seller-chargebacks"
     ]
   },
   {
@@ -1120,13 +1124,14 @@
     "slug": "limitation-of-liability",
     "category": "Contracts",
     "aliases": [],
-    "definition": "A provision restricting specified financial exposure or categories of damages under a contract. It may establish a monetary cap, exclude certain losses, and create exceptions. It does not automatically eliminate liability; wording, interaction with indemnities, statutory rules, and enforceability limits must be considered. For an online service, compare any negotiated liability cap with the website terms and confirm which document controls. Check the version accepted before the event giving rise to a dispute.",
+    "definition": "A provision restricting specified financial exposure or categories of damages under a contract. It may establish a monetary cap, exclude certain losses, and create exceptions. It does not automatically eliminate liability; wording, interaction with indemnities, statutory rules, and enforceability limits must be considered. For an online service, compare any negotiated liability cap with the website terms and confirm which document controls. Check the version accepted before the event giving rise to a dispute. Check whether a dollar cap also limits reimbursement of disputed sales. A cap based on commissions may cover only a fraction of the amount reversed.",
     "sections": [],
     "relatedSlugs": [
       "indemnification",
       "liquidated-damages",
       "master-services-agreement",
-      "electronic-assent"
+      "electronic-assent",
+      "chargeback"
     ],
     "insightSlug": "master-services-agreement-drafting",
     "searchTerms": [
@@ -1134,7 +1139,8 @@
     ],
     "additionalInsightSlugs": [
       "contract-red-flags-texas-business-owners",
-      "website-terms-of-use-texas"
+      "website-terms-of-use-texas",
+      "online-marketplace-seller-chargebacks"
     ]
   },
   {
@@ -1442,7 +1448,7 @@
     "slug": "payment-terms",
     "category": "Contracts",
     "aliases": [],
-    "definition": "The agreed rules governing amounts owed, billing, due dates, deposits, expenses, late charges, and related payment procedures. They should coordinate with acceptance, suspension, and dispute provisions. Adding a new fee to an invoice does not necessarily make it enforceable if the customer never agreed to it. A free trial should identify when the first charge occurs, the recurring amount and how a customer can stop future charges. Compare the disclosure with the actual billing schedule.",
+    "definition": "The agreed rules governing amounts owed, billing, due dates, deposits, expenses, late charges, and related payment procedures. They should coordinate with acceptance, suspension, and dispute provisions. Adding a new fee to an invoice does not necessarily make it enforceable if the customer never agreed to it. A free trial should identify when the first charge occurs, the recurring amount and how a customer can stop future charges. Compare the disclosure with the actual billing schedule. For marketplace sales, distinguish the customer’s payment date from the date the processor makes funds available and the date the seller receives them.",
     "sections": [
       {
         "id": "milestone-payments",
@@ -1454,7 +1460,8 @@
       "customer-order-form",
       "demand-letter",
       "statement-of-work",
-      "negative-option-billing"
+      "negative-option-billing",
+      "payout-schedule"
     ],
     "insightSlug": "three-contracts-before-your-first-customer",
     "searchTerms": [
@@ -1465,7 +1472,8 @@
       "customer-order-form-drafting",
       "client-wont-pay-invoice-texas",
       "statement-of-work-drafting",
-      "website-terms-of-use-texas"
+      "website-terms-of-use-texas",
+      "online-marketplace-seller-chargebacks"
     ]
   },
   {
@@ -2709,6 +2717,221 @@
       "Negative Option Billing",
       "online agreements",
       "negative option billing"
+    ]
+  },
+  {
+    "name": "Chargeback",
+    "slug": "chargeback",
+    "category": "Contracts",
+    "aliases": [
+      "Card dispute",
+      "Charge back"
+    ],
+    "definition": "A chargeback is a reversal of a card payment through the card issuer’s dispute process. For example, a buyer who paid for a laptop that never arrived may dispute the purchase with the issuer. The processor may deduct the purchase price before the dispute is resolved. Who initially funds the reversal depends on the payment arrangement. A separate agreement may require a seller who received the proceeds to reimburse the marketplace.",
+    "sections": [],
+    "relatedSlugs": [
+      "merchant-of-record",
+      "payment-processor",
+      "negative-account-balance"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Chargeback",
+      "online marketplace",
+      "chargeback"
+    ]
+  },
+  {
+    "name": "Merchant of Record",
+    "slug": "merchant-of-record",
+    "category": "Contracts",
+    "aliases": [
+      "MoR"
+    ],
+    "definition": "The merchant of record is the business identified as responsible to the customer for a transaction. On a marketplace, that business might be the platform or an individual seller. Check how the payment is configured and whose name appears at checkout, on the receipt and on the card statement. If a buyer disputes the purchase, the processor may initially debit the platform even when the seller is identified as the merchant.",
+    "sections": [],
+    "relatedSlugs": [
+      "chargeback",
+      "seller-agreement"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Merchant of Record",
+      "online marketplace",
+      "merchant of record"
+    ]
+  },
+  {
+    "name": "Payment Processor",
+    "slug": "payment-processor",
+    "category": "Contracts",
+    "aliases": [
+      "Card processor"
+    ],
+    "definition": "A payment processor helps a business accept and process payments. For example, a marketplace may use a processor to collect a card payment, allocate the platform’s commission and distribute the balance to a seller. Review the processor’s agreement for fees, restricted activities and responsibility for disputed payments. An agreement between the platform and a seller generally cannot change what the platform has separately agreed to pay the processor.",
+    "sections": [],
+    "relatedSlugs": [
+      "merchant-of-record",
+      "connected-account",
+      "money-transmission"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Payment Processor",
+      "online marketplace",
+      "payment processor"
+    ]
+  },
+  {
+    "name": "Connected Account",
+    "slug": "connected-account",
+    "category": "Contracts",
+    "aliases": [
+      "Seller account"
+    ],
+    "definition": "A connected account is an account a seller or other participant uses through a platform’s payment integration. A seller may receive funds in its connected account before those funds reach its bank. Depending on the processor and setup, the seller or the platform may control when payouts occur. A transaction history showing that the platform transferred $900 to a connected account does not necessarily establish that the seller’s bank received the money.",
+    "sections": [],
+    "relatedSlugs": [
+      "payment-processor",
+      "payout-schedule"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Connected Account",
+      "online marketplace",
+      "connected account"
+    ]
+  },
+  {
+    "name": "Rolling Reserve",
+    "slug": "rolling-reserve",
+    "category": "Contracts",
+    "aliases": [
+      "Seller reserve"
+    ],
+    "definition": "A rolling reserve is a portion of proceeds held back for a defined period against potential losses. For example, if an authorized reserve retains 10% of daily seller proceeds for 60 days, the portion retained on Monday becomes eligible for release before Tuesday’s portion. The agreement should explain whether the percentage applies to gross sales or proceeds after commissions, which claims can reduce the reserve and how the remaining balance is released.",
+    "sections": [],
+    "relatedSlugs": [
+      "payout-schedule",
+      "chargeback",
+      "seller-agreement"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Rolling Reserve",
+      "online marketplace",
+      "rolling reserve"
+    ]
+  },
+  {
+    "name": "Seller Agreement",
+    "slug": "seller-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "Marketplace seller terms"
+    ],
+    "definition": "A seller agreement establishes the terms under which a business or individual can list and sell products or services through a marketplace. It may address prohibited listings, shipping deadlines, seller fees, refunds and payment disputes. For example, a platform may require a seller to provide proof of delivery within two business days after receiving notice of a dispute. Compare that deadline with the time the processor allows the marketplace to submit its response.",
+    "sections": [],
+    "relatedSlugs": [
+      "chargeback",
+      "rolling-reserve",
+      "right-of-setoff"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Seller Agreement",
+      "online marketplace",
+      "seller agreement"
+    ]
+  },
+  {
+    "name": "Payout Schedule",
+    "slug": "payout-schedule",
+    "category": "Contracts",
+    "aliases": [
+      "Seller payouts"
+    ],
+    "definition": "A payout schedule describes when available funds are sent to a seller’s bank account. A weekly payout arrangement may cover only transactions that have cleared a separate availability period. For example, a sale made Thursday might miss Friday’s payout even though the customer was charged immediately. Identify the event that starts the clock, how weekends affect the calculation and whether any reserve applies before telling sellers when they can expect payment.",
+    "sections": [],
+    "relatedSlugs": [
+      "connected-account",
+      "rolling-reserve"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Payout Schedule",
+      "online marketplace",
+      "payout schedule"
+    ]
+  },
+  {
+    "name": "Negative Account Balance",
+    "slug": "negative-account-balance",
+    "category": "Contracts",
+    "aliases": [
+      "Negative balance"
+    ],
+    "definition": "A negative account balance means debits exceed available credits in an account. Assume a seller has $200 available when the processor deducts $800 for a disputed sale. The resulting balance is negative $600. The processor agreement and account settings help determine how that shortfall will be funded. If a marketplace covers the shortage, its ability to collect from the seller may depend on separate reimbursement terms and whether the seller has additional funds available.",
+    "sections": [],
+    "relatedSlugs": [
+      "right-of-setoff",
+      "chargeback"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Negative Account Balance",
+      "online marketplace",
+      "negative account balance"
+    ]
+  },
+  {
+    "name": "Right of Setoff",
+    "slug": "right-of-setoff",
+    "category": "Contracts",
+    "aliases": [
+      "Set-off"
+    ],
+    "definition": "A right of setoff permits a party, under applicable law or an agreement, to apply an amount it owes against a debt owed to it. A marketplace that owes a seller $1,000 might apply $200 toward an eligible unpaid obligation and remit $800. Check that the debts involve the appropriate parties and that any conditions on deduction have been satisfied. A right to reduce a future payment does not itself authorize a withdrawal from a bank account.",
+    "sections": [],
+    "relatedSlugs": [
+      "seller-agreement",
+      "negative-account-balance"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Right of Setoff",
+      "online marketplace",
+      "right of setoff"
+    ]
+  },
+  {
+    "name": "Money Transmission",
+    "slug": "money-transmission",
+    "category": "Contracts",
+    "aliases": [
+      "Money transmitter"
+    ],
+    "definition": "Money transmission can include receiving money or monetary value for transmission to another person or location. A platform collecting a buyer’s payment and later sending funds to an independent seller should examine who receives and controls the money and when the buyer’s obligation is satisfied. Texas law provides exclusions subject to specific conditions. Federal requirements need separate consideration. Calling an arrangement a payment service or escrow does not determine whether licensing requirements apply.",
+    "sections": [],
+    "relatedSlugs": [
+      "payment-processor",
+      "payout-schedule"
+    ],
+    "insightSlug": "online-marketplace-seller-chargebacks",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Money Transmission",
+      "online marketplace",
+      "money transmission"
     ]
   }
 ]

@@ -201,5 +201,19 @@
   "/glossary/browsewrap-agreement": "V199",
   "/glossary/sign-in-wrap-agreement": "V200",
   "/glossary/electronic-assent": "V201",
-  "/glossary/negative-option-billing": "V202"
+  "/glossary/negative-option-billing": "V202",
+  "/insights/online-marketplace-seller-chargebacks": "V203",
+  "/faq/online-marketplace-seller-agreements": "V204",
+  "/faq/marketplace-chargebacks-refunds": "V205",
+  "/faq/marketplace-payments-reserves": "V206",
+  "/glossary/chargeback": "V207",
+  "/glossary/merchant-of-record": "V208",
+  "/glossary/payment-processor": "V209",
+  "/glossary/connected-account": "V210",
+  "/glossary/rolling-reserve": "V211",
+  "/glossary/seller-agreement": "V212",
+  "/glossary/payout-schedule": "V213",
+  "/glossary/negative-account-balance": "V214",
+  "/glossary/right-of-setoff": "V215",
+  "/glossary/money-transmission": "V216"
 }

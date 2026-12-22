@@ -1,0 +1,22 @@
+.demo{margin:2rem 0;border:1px solid #ae855c88;border-radius:6px;background:#18191a;padding:clamp(16px,4vw,32px);color:#e9e4df;font:400 16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.demo p{margin:10px 0!important;font:inherit!important;color:inherit!important}
+.kicker{color:#f6ad74;letter-spacing:.15em;text-transform:uppercase;font-size:12px;font-weight:650}
+.title{display:block;font:400 clamp(25px,4vw,34px)/1.18 Georgia,serif;color:white;margin-top:8px}
+.demo button,.checks label,.checks input{cursor:pointer}
+.demo button:focus-visible,.demo input:focus-visible{outline:3px solid #d76d27;outline-offset:3px}
+.demo{scroll-margin-top:110px;container-type:inline-size}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.grid label{display:flex;flex-direction:column;justify-content:space-between;font-size:15px;gap:6px}
+.grid input{width:100%;background:#fffaf4;color:#24211e;border-radius:3px;border:1px solid #c9b19a;padding:10px;font-size:16px;min-height:44px}
+.grid input:invalid{outline:2px solid #ff977e}
+.demo button{color:#ffd6b4;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.paper{border-radius:4px;padding:14px;background:#faf6f1;color:#24211e;font-size:15px}
+.paper dt{font-size:13px;margin-top:12px}
+.paper dd{margin:0;font-variant-numeric:tabular-nums}
+.paper dd strong{color:#813904;font-size:20px}
+@container (max-width:540px){
+.grid{grid-template-columns:1fr}
+.paper dl{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;gap:6px;margin-top:10px}
+.paper dt{margin:0}
+.paper dd{text-align:right}
+}
