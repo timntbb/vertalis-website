@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4A releases 62 approved answers on eight pages", () => {
+test("4E.2 releases 74 approved answers on ten pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 8);
+    assert.equal(published.length, 10);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 8);
-    assert.equal(directory.flatMap((t) => t.items).length, 62);
+    assert.equal(pages.length, 10);
+    assert.equal(directory.flatMap((t) => t.items).length, 74);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -141,6 +141,22 @@ test("4A publishes all five counsel groups with working service anchors", () => 
     assert.equal(group.items.length,6);
     for (const q of group.items) for (const [,url] of q.sources) {
       if(url.startsWith("/services/") && url.includes("#")) assert.ok(service.includes('id="'+url.split("#")[1]+'"'));
+    }
+  }
+});
+
+test("4E.2 API groups are searchable, dated and linked from the production Insight", () => {
+  const { published, directory } = load("registry", "production");
+  const article = read("app/insights/content/ApiAgreementArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
+  for (const path of ["/faq/api-access", "/faq/api-data"]) {
+    const page = published.find(p => p.path === path);
+    assert.ok(article.includes('href="' + path + '"'));
+    assert.equal(page.items.length, 6);
+    assert.ok(page.reviewDue > page.reviewedOn);
+    for (const q of page.items) {
+      assert.ok(directory.some(group => group.items.some(item => item.id === q.id)));
+      for (const [, url] of q.links) assert.ok(url in ids);
     }
   }
 });

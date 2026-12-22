@@ -50,7 +50,10 @@ type Topic = Review & {
 const topics: Topic[] = [
   {
     "slug": "api-access",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "API access",
     "title": "Can I sell software built",
@@ -79,7 +82,10 @@ const topics: Topic[] = [
   },
   {
     "slug": "api-data",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "API data",
     "title": "Can I store or share",

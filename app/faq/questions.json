@@ -1785,7 +1785,9 @@
     "paragraphs": [
       "Identify the API, the account making the request and the purpose of the connection. Save the terms you accepted and check whether the provider incorporates additional product policies."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, sections 1 and 2 (example)",
@@ -1810,7 +1812,9 @@
     "paragraphs": [
       "Compare your proposed order form with the permitted uses, resale restrictions and partner requirements. A fee bundled into a subscription may still qualify as commercial use."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, sections 4 and 5 (example)",
@@ -1835,7 +1839,9 @@
     "paragraphs": [
       "Before quoting a price, check the provider’s commercial plan, usage limits and any approval requirements for your particular application."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 2 (example)",
@@ -1860,7 +1866,9 @@
     "paragraphs": [
       "For example, permission to retrieve shipping dates for the customer’s own report may leave open whether you can pool those dates with other companies’ records."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, sections 1 and 2 (example)",
@@ -1885,7 +1893,9 @@
     "paragraphs": [
       "Compare the time you would have to replace the connection with the service commitments you made to your customers. Check what data you can still return if access ends immediately."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 8 (example)",
@@ -1910,7 +1920,9 @@
     "paragraphs": [
       "Show the provider the proposed functionality if its permission is needed. If the agreement prohibits that use, check the amendment requirements before relying on a general approval to connect."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 4 (example)",
@@ -1935,7 +1947,9 @@
     "paragraphs": [
       "An order record, a licensed product image and a delivery score may appear on the same screen while being subject to different restrictions."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 5 (example)",
@@ -1960,7 +1974,9 @@
     "paragraphs": [
       "Ask your developer to identify copies in logs, backups and test environments. A deletion process that only clears the main database may leave other copies behind."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 5 (example)",
@@ -1985,7 +2001,9 @@
     "paragraphs": [
       "Compare a sample report with the definitions of derived data, redistribution and commercial use. Identify any confidentiality or privacy restrictions before selling the report."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 5 (example)",
@@ -2010,7 +2028,9 @@
     "paragraphs": [
       "Google Workspace’s developer policy limits transfers of covered data and certain model uses. Review the rules for your integration, identify any additional providers and remove fields the feature does not need."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google Workspace developer policy",
@@ -2035,7 +2055,9 @@
     "paragraphs": [
       "A customer who knows its own shipping times may be able to calculate a competitor’s results from a two-company average. Review the actual report, audience and applicable privacy requirements before sharing it."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google Workspace developer policy",
@@ -2060,7 +2082,9 @@
     "paragraphs": [
       "Identify what must be returned or deleted, applicable deadlines and any independent legal preservation duties. Include providers holding copies in your plan and document completion."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, section 8 (example)",

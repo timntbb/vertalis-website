@@ -104,11 +104,9 @@ export default function ApiAgreementArticle() {
       </ul>
       <p className="mt-4 leading-8">For a straightforward integration, a <Link href="/services/contracts-transactions/contract-drafting-review">review of the API agreement</Link> may be sufficient. Before committing substantial capital, you may benefit from a written analysis of how the licensing terms affect your business model. As you add integrations, that review may become part of an <Link href="/services/people-operations/outside-general-counsel">ongoing outside general counsel relationship</Link>.</p>
       <p className="mt-4 leading-8">If your business depends on continued access to another company’s software, the agreement governing that relationship deserves the same attention you would give any other agreement critical to operating your business.</p>
-      {process.env.VERCEL_ENV === "preview" && (
-        <p className="mt-6 leading-8">
-          Related questions about <Link href="/faq/api-access">commercial API access</Link> and <Link href="/faq/api-data">storing and sharing API data</Link>.
-        </p>
-      )}
+      <p className="mt-6 leading-8">
+        Related questions about <Link href="/faq/api-access">commercial API access</Link> and <Link href="/faq/api-data">storing and sharing API data</Link>.
+      </p>
       <AttorneyConsultation
         topic="api"
         heading="Does your software depend on a third-party API?"
