@@ -15,7 +15,7 @@ const Calendar = dynamic(() => import("../../consultation/BookingCalendar"), {
 });
 
 type Props = {
-  topic: "lease" | "llc" | "software" | "sow" | "partnership" | "withdrawal" | "lockout" | "removal" | "hiring" | "classification" | "faq-final-pay" | "gc-service" | "gc-insight";
+  topic: "api" | "lease" | "llc" | "software" | "sow" | "partnership" | "withdrawal" | "lockout" | "removal" | "hiring" | "classification" | "faq-final-pay" | "gc-service" | "gc-insight";
   heading: string;
   description: string;
 };

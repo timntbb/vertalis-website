@@ -49,6 +49,64 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "api-access",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "API access",
+    "title": "Can I sell software built",
+    "accent": "on a third-party API?",
+    "summary": "Check commercial use, customer permissions and competing products before committing to a subscription or relying on continued access.",
+    "lead": "Check commercial use, customer permissions and competing products before committing to a subscription or relying on continued access.",
+    "related": [
+      [
+        "Using API data in your software",
+        "/insights/api-agreements-customer-data"
+      ],
+      [
+        "Licensing agreements",
+        "/services/contracts-transactions/licensing-agreements"
+      ],
+      [
+        "API data and privacy",
+        "/faq/api-data"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Preparing to launch an integration?",
+      "description": "We can discuss the feature you plan to offer and identify which provider and customer agreements need review. Please use sample records if you describe how your software works."
+    }
+  },
+  {
+    "slug": "api-data",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "API data",
+    "title": "Can I store or share",
+    "accent": "customer API data?",
+    "summary": "Review data retention, customer reports, AI processing and deletion obligations before moving records outside a customer’s account.",
+    "lead": "Review data retention, customer reports, AI processing and deletion obligations before moving records outside a customer’s account.",
+    "related": [
+      [
+        "Using API data in your software",
+        "/insights/api-agreements-customer-data"
+      ],
+      [
+        "Licensing agreements",
+        "/services/contracts-transactions/licensing-agreements"
+      ],
+      [
+        "Commercial API access",
+        "/faq/api-access"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Preparing to launch an integration?",
+      "description": "We can discuss the feature you plan to offer and identify which provider and customer agreements need review. Please use sample records if you describe how your software works."
+    }
+  },
+  {
     "slug": "counsel-cost",
     "status": "published",
     "reviewedOn": "2026-12-21",

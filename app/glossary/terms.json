@@ -818,7 +818,11 @@
     "name": "Fractional General Counsel",
     "slug": "fractional-general-counsel",
     "category": "Business Counsel",
-    "aliases": ["Outside general counsel", "Outsourced general counsel", "Fractional GC"],
+    "aliases": [
+      "Outside general counsel",
+      "Outsourced general counsel",
+      "Fractional GC"
+    ],
     "definition": "A lawyer who advises a company on a continuing basis without joining its staff full time. For example, the same attorney might negotiate a customer agreement and help the sales team decide when a proposed change needs legal review. The engagement determines the work, availability and fees.",
     "sections": [
       {
@@ -2212,6 +2216,159 @@
     "additionalInsightSlugs": [
       "contract-chaos",
       "first-employee-texas-legal-checklist"
+    ]
+  },
+  {
+    "name": "Application Programming Interface (API)",
+    "slug": "application-programming-interface",
+    "category": "Contracts",
+    "aliases": [
+      "API"
+    ],
+    "definition": "An application programming interface allows one software application to request information or perform functions through another. For example, a warehouse dashboard might use an API to retrieve shipping dates from your inventory system without giving the dashboard access to every record in your account. The functions a developer can technically perform may be broader than the uses the provider permits. Check which account authorizes the connection and what happens when that authorization ends.",
+    "sections": [],
+    "relatedSlugs": [
+      "api-licensing-agreement",
+      "commercial-use"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Application Programming Interface (API)",
+      "application programming interface"
+    ]
+  },
+  {
+    "name": "API Licensing Agreement",
+    "slug": "api-licensing-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "API agreement"
+    ],
+    "definition": "An API licensing agreement establishes the terms under which a business can connect its software to another provider’s service. It may incorporate developer policies, usage limits and requirements for commercial partners. A license that permits a business to build a reporting tool for its employees may require separate approval to offer that same tool to other customers. Before pricing a subscription, check the license against the features you intend to sell and the records you plan to retain.",
+    "sections": [],
+    "relatedSlugs": [
+      "application-programming-interface",
+      "commercial-use",
+      "data-retention"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "API Licensing Agreement",
+      "api licensing agreement"
+    ]
+  },
+  {
+    "name": "Commercial Use",
+    "slug": "commercial-use",
+    "category": "Contracts",
+    "aliases": [],
+    "definition": "Commercial use generally involves using a product, service or information for a business purpose. The particular license may define the term more narrowly or broadly. An application offered at no additional charge may still support a paid subscription or attract customers to another service. If a developer agreement limits commercial use, review the definition and any applicable exceptions before assuming that removing a separate charge for the integration resolves the issue.",
+    "sections": [],
+    "relatedSlugs": [
+      "api-licensing-agreement",
+      "derived-data"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Commercial Use",
+      "commercial use"
+    ]
+  },
+  {
+    "name": "Derived Data",
+    "slug": "derived-data",
+    "category": "Contracts",
+    "aliases": [],
+    "definition": "Derived data is information created by analyzing or transforming other information. A warehouse operator might use order and delivery dates to calculate a reliability score for each supplier. An agreement may allow the operator to keep its scores while requiring deletion of the underlying records. Another agreement may extend the same restrictions to both. Check how the agreement defines the covered information before promising customers access to historical reports after a connection ends.",
+    "sections": [],
+    "relatedSlugs": [
+      "aggregated-data",
+      "data-retention"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Derived Data",
+      "derived data"
+    ]
+  },
+  {
+    "name": "Aggregated Data",
+    "slug": "aggregated-data",
+    "category": "Contracts",
+    "aliases": [],
+    "definition": "Aggregated data combines information from multiple records or sources to produce a summary. A report showing the average delivery time across 500 warehouses is one example. Combining records does not necessarily prevent someone from identifying a business or individual. A distributor that knows its own performance may be able to infer a competitor’s results from an average covering only two distributors. Review any limits on pooling customer information before offering comparisons as a paid feature.",
+    "sections": [],
+    "relatedSlugs": [
+      "derived-data",
+      "data-processing-agreement"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Aggregated Data",
+      "aggregated data"
+    ]
+  },
+  {
+    "name": "Data Retention",
+    "slug": "data-retention",
+    "category": "Contracts",
+    "aliases": [],
+    "definition": "Data retention describes how long a business keeps information and the circumstances under which it deletes or returns it. A customer may expect access to several years of reports even though an API license allows temporary storage of the underlying records. Before agreeing to a retention period, identify where the information is stored, including logs and backups, and whether the same restrictions apply to calculations, exports and copies held by your service providers.",
+    "sections": [],
+    "relatedSlugs": [
+      "data-processing-agreement",
+      "api-licensing-agreement"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Data Retention",
+      "data retention"
+    ]
+  },
+  {
+    "name": "Data Processing Agreement",
+    "slug": "data-processing-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "DPA"
+    ],
+    "definition": "A data processing agreement sets out how one party handles personal data on behalf of another. It can address permitted instructions, confidentiality, security, assistance with customer requests, subcontractors and the return or deletion of records. For example, a software company may engage a hosting provider to store customer information. The obligations the software company accepts should reflect what the hosting provider can actually do. Applicable privacy laws may require specific provisions depending on the parties and processing involved.",
+    "sections": [],
+    "relatedSlugs": [
+      "subprocessor",
+      "data-retention"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Data Processing Agreement",
+      "data processing agreement"
+    ]
+  },
+  {
+    "name": "Subprocessor",
+    "slug": "subprocessor",
+    "category": "Contracts",
+    "aliases": [
+      "Sub-processor"
+    ],
+    "definition": "A subprocessor is a provider engaged by a processor to handle personal data on behalf of a controller. For example, a software company processing a retailer’s orders might engage another company to host those records. The retailer’s agreement may require notice or approval before the software company adds another provider. A vendor’s role depends on what it actually does with the information. A provider using records for its own purposes may have a different role for that activity.",
+    "sections": [],
+    "relatedSlugs": [
+      "data-processing-agreement",
+      "application-programming-interface"
+    ],
+    "insightSlug": "api-agreements-customer-data",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Subprocessor",
+      "subprocessor"
     ]
   }
 ]

@@ -168,5 +168,16 @@
   "/faq/counsel-fit": "V166",
   "/faq/counsel-scope": "V167",
   "/faq/working-with-counsel": "V168",
-  "/faq/counsel-options": "V169"
+  "/faq/counsel-options": "V169",
+  "/insights/api-agreements-customer-data": "V170",
+  "/faq/api-access": "V171",
+  "/faq/api-data": "V172",
+  "/glossary/application-programming-interface": "V173",
+  "/glossary/api-licensing-agreement": "V174",
+  "/glossary/commercial-use": "V175",
+  "/glossary/derived-data": "V176",
+  "/glossary/aggregated-data": "V177",
+  "/glossary/data-retention": "V178",
+  "/glossary/data-processing-agreement": "V179",
+  "/glossary/subprocessor": "V180"
 }
