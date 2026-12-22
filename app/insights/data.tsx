@@ -1,3 +1,4 @@
+import ApiAgreementArticle from "./content/ApiAgreementArticle";
 import WorkerClassificationArticle from "./content/WorkerClassificationArticle";
 import Link from "next/link";
 import ContractRedFlagsChecklistArticle from "./content/ContractRedFlagsChecklistArticle";
@@ -54,6 +55,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "api-agreements-customer-data",
+    category: "Contracts",
+    title: "Can I Use a Customer’s API Data in My Software?",
+    subtitle: "Your customer may own the information you need to operate your software. Whether you can access, store, analyze and commercially benefit from that information is a separate consideration.",
+    excerpt: "What happens when a custom integration becomes a subscription business? Review the permissions you need to use customer data and keep your product running.",
+    seoTitle: "Can I Use a Customer’s API Data in My Software? | Vertalis",
+    seoDescription: "Before building software around a third-party API, understand how licensing agreements, customer authorization, data restrictions and AI integration can affect your business.",
+    date: "December 21, 2026",
+    readTime: "8 min read",
+    sections: [],
+    content: <ApiAgreementArticle />,
+  },
   {
     slug: "contract-red-flags-texas-business-owners",
     category: "Contract Strategy",

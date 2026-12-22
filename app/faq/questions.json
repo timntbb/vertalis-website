@@ -1774,5 +1774,329 @@
     "reviewedOn": "2026-12-21",
     "reviewDue": "2027-03-21",
     "updated": "2026-12-21"
+  },
+  {
+    "id": "Q532",
+    "destination": "/faq/api-access",
+    "anchor": "permission",
+    "label": "Permission",
+    "title": "Do I need permission to use another company’s API?",
+    "answer": "Check what the provider already authorizes. Registering an application and accepting the developer agreement may be sufficient for one use, while access to additional records may require a separate approval.",
+    "paragraphs": [
+      "Identify the API, the account making the request and the purpose of the connection. Save the terms you accepted and check whether the provider incorporates additional product policies."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, sections 1 and 2 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Permission API Do I need permission to use another company’s API?",
+    "links": [
+      [
+        "Application Programming Interface (API)",
+        "/glossary/application-programming-interface"
+      ]
+    ]
+  },
+  {
+    "id": "Q533",
+    "destination": "/faq/api-access",
+    "anchor": "fees",
+    "label": "Charging customers",
+    "title": "Can I charge customers for software that uses a third-party API?",
+    "answer": "That depends on what you are selling and the scope of the license. Charging for a reporting application may be treated differently from reselling access to the provider’s records.",
+    "paragraphs": [
+      "Compare your proposed order form with the permitted uses, resale restrictions and partner requirements. A fee bundled into a subscription may still qualify as commercial use."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, sections 4 and 5 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Charging customers API Can I charge customers for software that uses a third-party API?",
+    "links": [
+      [
+        "Commercial Use",
+        "/glossary/commercial-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q534",
+    "destination": "/faq/api-access",
+    "anchor": "public",
+    "label": "Public APIs",
+    "title": "Does a publicly available API mean I can use it commercially?",
+    "answer": "No. Public documentation may explain how to connect without granting permission to operate a paid service. A free testing account may also have limits that do not apply to a production license.",
+    "paragraphs": [
+      "Before quoting a price, check the provider’s commercial plan, usage limits and any approval requirements for your particular application."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 2 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Public APIs API Does a publicly available API mean I can use it commercially?",
+    "links": [
+      [
+        "API Licensing Agreement",
+        "/glossary/api-licensing-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q535",
+    "destination": "/faq/api-access",
+    "anchor": "customer",
+    "label": "Customer approval",
+    "title": "Can a customer authorize me to access their software account?",
+    "answer": "A customer may be able to authorize a connection through the provider’s approved process. Confirm that the person granting access can act for the customer and that the developer agreement permits the proposed use.",
+    "paragraphs": [
+      "For example, permission to retrieve shipping dates for the customer’s own report may leave open whether you can pool those dates with other companies’ records."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, sections 1 and 2 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Customer approval API Can a customer authorize me to access their software account?",
+    "links": [
+      [
+        "Application Programming Interface (API)",
+        "/glossary/application-programming-interface"
+      ]
+    ]
+  },
+  {
+    "id": "Q536",
+    "destination": "/faq/api-access",
+    "anchor": "revocation",
+    "label": "Revocation",
+    "title": "Can an API provider revoke my access?",
+    "answer": "Some providers reserve broad termination rights. Section 8 of Google’s general APIs Terms of Service is one example. Check any specific terms that apply to your integration, including notice and opportunities to correct a violation.",
+    "paragraphs": [
+      "Compare the time you would have to replace the connection with the service commitments you made to your customers. Check what data you can still return if access ends immediately."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 8 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Revocation API Can an API provider revoke my access?",
+    "links": [
+      [
+        "API Licensing Agreement",
+        "/glossary/api-licensing-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q537",
+    "destination": "/faq/api-access",
+    "anchor": "competition",
+    "label": "Competing products",
+    "title": "Can I build software that competes with an API provider?",
+    "answer": "Review the license for restrictions on competing services, copying features and substituting your product for the provider’s service. A competing application developed independently may raise different issues from one relying on the provider’s API.",
+    "paragraphs": [
+      "Show the provider the proposed functionality if its permission is needed. If the agreement prohibits that use, check the amendment requirements before relying on a general approval to connect."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 4 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Competing products API Can I build software that competes with an API provider?",
+    "links": [
+      [
+        "Commercial Use",
+        "/glossary/commercial-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q538",
+    "destination": "/faq/api-data",
+    "anchor": "ownership",
+    "label": "Data ownership",
+    "title": "Who owns information obtained through an API?",
+    "answer": "There is no single answer for every record. Separate the customer’s original information from content supplied by the platform and calculations your software creates. Review the rights each party claims and the licenses each grants.",
+    "paragraphs": [
+      "An order record, a licensed product image and a delivery score may appear on the same screen while being subject to different restrictions."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 5 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Data ownership API Who owns information obtained through an API?",
+    "links": [
+      [
+        "Derived Data",
+        "/glossary/derived-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q539",
+    "destination": "/faq/api-data",
+    "anchor": "storage",
+    "label": "Storage",
+    "title": "Can I store information retrieved through an API?",
+    "answer": "Some licenses allow temporary caching but restrict permanent copies. Check any retention period, permitted purposes and exceptions before designing a historical reporting feature.",
+    "paragraphs": [
+      "Ask your developer to identify copies in logs, backups and test environments. A deletion process that only clears the main database may leave other copies behind."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 5 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Storage API Can I store information retrieved through an API?",
+    "links": [
+      [
+        "Data Retention",
+        "/glossary/data-retention"
+      ]
+    ]
+  },
+  {
+    "id": "Q540",
+    "destination": "/faq/api-data",
+    "anchor": "reports",
+    "label": "Paid reports",
+    "title": "Can I sell reports generated from customer data?",
+    "answer": "Check whether your customer agreement and provider license permit the particular report and audience. A report prepared for one customer may be permitted even when selling benchmarks to other companies is restricted.",
+    "paragraphs": [
+      "Compare a sample report with the definitions of derived data, redistribution and commercial use. Identify any confidentiality or privacy restrictions before selling the report."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 5 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Paid reports API Can I sell reports generated from customer data?",
+    "links": [
+      [
+        "Derived Data",
+        "/glossary/derived-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q541",
+    "destination": "/faq/api-data",
+    "anchor": "ai",
+    "label": "AI providers",
+    "title": "Can I send API data to an AI provider?",
+    "answer": "Confirm permission to transfer and process the records for that purpose. A vendor’s promise to exclude your information from model training does not establish that the original provider or customer allows the transfer.",
+    "paragraphs": [
+      "Google Workspace’s developer policy limits transfers of covered data and certain model uses. Review the rules for your integration, identify any additional providers and remove fields the feature does not need."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google Workspace developer policy",
+        "https://developers.google.com/workspace/workspace-api-user-data-developer-policy"
+      ]
+    ],
+    "aliases": "AI providers API Can I send API data to an AI provider?",
+    "links": [
+      [
+        "Subprocessor",
+        "/glossary/subprocessor"
+      ]
+    ]
+  },
+  {
+    "id": "Q542",
+    "destination": "/faq/api-data",
+    "anchor": "analytics",
+    "label": "Anonymized analytics",
+    "title": "Can I use anonymized customer information for analytics?",
+    "answer": "Check whether the agreement permits analytics and whether its restrictions extend to aggregated or derived records. Removing names alone may leave customers identifiable.",
+    "paragraphs": [
+      "A customer who knows its own shipping times may be able to calculate a competitor’s results from a two-company average. Review the actual report, audience and applicable privacy requirements before sharing it."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google Workspace developer policy",
+        "https://developers.google.com/workspace/workspace-api-user-data-developer-policy"
+      ]
+    ],
+    "aliases": "Anonymized analytics API Can I use anonymized customer information for analytics?",
+    "links": [
+      [
+        "Aggregated Data",
+        "/glossary/aggregated-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q543",
+    "destination": "/faq/api-data",
+    "anchor": "deletion",
+    "label": "Deletion",
+    "title": "Do I have to delete customer information when an integration ends?",
+    "answer": "Check the terms governing disconnection, termination and withdrawal of consent. Each event may trigger different obligations. Section 8 of Google’s general APIs Terms, for example, addresses deletion of certain cached or stored content.",
+    "paragraphs": [
+      "Identify what must be returned or deleted, applicable deadlines and any independent legal preservation duties. Include providers holding copies in your plan and document completion."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google APIs Terms, section 8 (example)",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Deletion API Do I have to delete customer information when an integration ends?",
+    "links": [
+      [
+        "Data Retention",
+        "/glossary/data-retention"
+      ]
+    ]
   }
 ]
