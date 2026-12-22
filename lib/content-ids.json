@@ -215,5 +215,19 @@
   "/glossary/payout-schedule": "V213",
   "/glossary/negative-account-balance": "V214",
   "/glossary/right-of-setoff": "V215",
-  "/glossary/money-transmission": "V216"
+  "/glossary/money-transmission": "V216",
+  "/insights/online-marketplace-launch-documents": "V217",
+  "/faq/software-development-agreements": "V218",
+  "/faq/starting-an-online-marketplace": "V219",
+  "/faq/software-ownership-developer-access": "V220",
+  "/glossary/acceptance-criteria": "V221",
+  "/glossary/change-order": "V222",
+  "/glossary/deemed-acceptance": "V223",
+  "/glossary/software-development-agreement": "V224",
+  "/glossary/source-code": "V225",
+  "/glossary/source-code-repository": "V226",
+  "/glossary/background-intellectual-property": "V227",
+  "/glossary/service-level-agreement": "V228",
+  "/glossary/marketplace-provider": "V229",
+  "/glossary/high-volume-third-party-seller": "V230"
 }

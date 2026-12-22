@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4E.5 releases 127 approved answers on eighteen pages", () => {
+test("4E.6 releases 148 approved answers on twenty-one pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 18);
+    assert.equal(published.length, 21);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 18);
-    assert.equal(directory.flatMap((t) => t.items).length, 127);
+    assert.equal(pages.length, 21);
+    assert.equal(directory.flatMap((t) => t.items).length, 148);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -229,4 +229,47 @@ test("Marketplace exposure separates liquidity, lost commissions, reserves, reco
   assert.equal(partial.scenarios[1].months, null);
   assert.equal(exposure(["50","0","20","0","100","5"]).scenarios[0].loss, 500);
   for (const bad of ["", "-1", "101", "Infinity", "0.001"]) assert.equal(exposure(["50",bad,"20","0","0","0"]), null);
+});
+test("4E.6 launch groups have working links, search and separate anchors", () => {
+  const { pages, directory } = load("registry", "production");
+  const { rank } = load("search");
+  const article = read("app/insights/content/LaunchArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
+  for (const path of ["/faq/software-development-agreements", "/faq/starting-an-online-marketplace", "/faq/software-ownership-developer-access"]) {
+    const group = pages.find(p => p.path === path);
+    assert.equal(group.items.length, 7);
+    assert.equal(new Set(group.items.map(q => q.anchor)).size, 7);
+    assert.ok(article.includes('href="' + path + '"'));
+    for (const q of group.items) {
+      const entry = directory.flatMap(t => t.items).find(t => t.id === q.id);
+      assert.ok(rank(q.title, entry) > 0);
+      for (const [, href] of q.links) assert.ok(href in ids);
+    }
+  }
+  for (const [, href] of article.matchAll(/href="(\/[^"]+)"/g)) assert.ok(href in ids, href);
+});
+
+test("Launch assessment branches include unresolved risks without assigning a compliance score", () => {
+  const { questions, checklist } = load("../insights/content/readiness");
+  assert.equal(questions.length, 15);
+  assert.equal(checklist(["No"]).length, 0);
+  const answers = Array(15).fill("No");
+  const stages = () => checklist(answers).map(([stage]) => stage);
+  assert.ok(!stages().includes("Subscriptions"));
+  assert.ok(stages().includes("Agreement records"));
+  answers[8] = "Yes";
+  assert.ok(stages().includes("Unrecovered payments"));
+  answers[9] = "Unsure";
+  assert.ok(stages().includes("Payout restrictions"));
+  answers.fill("Yes");
+  assert.ok(stages().includes("Enterprise customers"));
+  assert.ok(!stages().includes("Agreement records"));
+  for (let i = 0; i < questions.length; i++) {
+    answers.fill("No");
+    const before = JSON.stringify(checklist(answers));
+    answers[i] = "Yes";
+    assert.notEqual(JSON.stringify(checklist(answers)), before, questions[i]);
+  }
+  const component = read("app/insights/content/LaunchAssessment.tsx");
+  assert.doesNotMatch(component, /localStorage|sessionStorage|fetch\(|navigator\.sendBeacon|analytics|document\.cookie/);
 });

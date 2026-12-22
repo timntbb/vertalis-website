@@ -1,3 +1,4 @@
+import LaunchArticle from "./content/LaunchArticle";
 import MarketplaceArticle from "./content/MarketplaceArticle";
 import OnlineTermsArticle from "./content/OnlineTermsArticle";
 import PrivacyPolicyArticle from "./content/PrivacyPolicyArticle";
@@ -58,6 +59,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "online-marketplace-launch-documents",
+    category: "Contracts",
+    title: "What Legal Documents Do I Need to Start an Online Marketplace?",
+    subtitle: "The agreements you enter into while developing your application can be just as important as the agreements your customers and sellers accept when using it.",
+    excerpt: "Review your developer’s scope, seller terms and payment flow. Build a personalized checklist before you launch.",
+    seoTitle: "Legal Documents for an Online Marketplace | Vertalis",
+    seoDescription: "Planning an online marketplace in Texas? Review your MSA, SOW, software ownership and seller terms with a free interactive launch checklist.",
+    date: "December 21, 2026",
+    readTime: "14 min read",
+    sections: [],
+    content: <LaunchArticle />,
+  },
   {
     slug: "online-marketplace-seller-chargebacks",
     category: "Contracts",

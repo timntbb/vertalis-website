@@ -3682,5 +3682,669 @@
         "/glossary/money-transmission"
       ]
     ]
+  },
+  {
+    "id": "Q623",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "written-contract",
+    "label": "Before hiring",
+    "title": "Do I need a contract before hiring an app developer?",
+    "answer": "I would put the agreement in writing before authorizing development. Identify the company buying the work, the developer responsible for delivering it, the price and the rights your business receives.",
+    "paragraphs": [
+      "A proposal for a working app may leave out source code delivery, account access and maintenance. If your company expects a copyright transfer, review the signed assignment language before making a deposit."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "17 U.S.C. § 204",
+        "https://www.law.cornell.edu/uscode/text/17/204"
+      ],
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Before hiring Do I need a contract before hiring an app developer?",
+    "links": [
+      [
+        "Software Development Agreement",
+        "/glossary/software-development-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q624",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "msa-sow",
+    "label": "MSA and SOW",
+    "title": "Do I need both an MSA and an SOW?",
+    "answer": "One integrated agreement may suffice for an isolated project. An MSA with individual statements of work can be useful when the same developer will build additional features or provide ongoing support.",
+    "paragraphs": [
+      "Check which document controls a conflict. A new project description should not inadvertently change ownership of earlier work or expand the liability limit for unrelated projects."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Master services agreements",
+        "/insights/master-services-agreement-drafting"
+      ],
+      [
+        "Statements of work",
+        "/insights/statement-of-work-drafting"
+      ]
+    ],
+    "aliases": "MSA and SOW Do I need both an MSA and an SOW?",
+    "links": [
+      [
+        "Master Services Agreement",
+        "/glossary/master-services-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q625",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "specifications",
+    "label": "Project scope",
+    "title": "What should an app development statement of work include?",
+    "answer": "Specify functionality, exclusions, dependencies, integrations, delivery dates, testing procedures and handoff requirements. Identify who supplies accounts, content and third-party approvals.",
+    "paragraphs": [
+      "If a feature involves payments, include the expected result when the transaction fails or a refund is issued after payout. Require the developer to demonstrate the result using test data."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Statements of work",
+        "/insights/statement-of-work-drafting"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Project scope What should an app development statement of work include?",
+    "links": [
+      [
+        "Acceptance Criteria",
+        "/glossary/acceptance-criteria"
+      ]
+    ]
+  },
+  {
+    "id": "Q626",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "extras",
+    "label": "Additional charges",
+    "title": "Can a developer charge me for additional features?",
+    "answer": "That depends on the agreed scope, pricing model and change procedure. Compare the request with the accepted specifications before deciding whether the developer is correcting a defect or adding a feature.",
+    "paragraphs": [
+      "For additional work, ask for the cost and effect on delivery in writing. Identify the person allowed to approve that expense and preserve the agreed revision."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Statements of work",
+        "/insights/statement-of-work-drafting"
+      ]
+    ],
+    "aliases": "Additional charges Can a developer charge me for additional features?",
+    "links": [
+      [
+        "Change Order",
+        "/glossary/change-order"
+      ]
+    ]
+  },
+  {
+    "id": "Q627",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "deposit",
+    "label": "Deposits",
+    "title": "Should I pay my developer upfront?",
+    "answer": "A reasonable deposit can make sense. I would generally tie additional payments to measurable progress and negotiate the final installment around acceptance and delivery of the agreed materials.",
+    "paragraphs": [
+      "For example, make a milestone depend on a working test checkout instead of the passage of thirty days. Include what happens if you delay the project by failing to provide necessary access."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Statements of work",
+        "/insights/statement-of-work-drafting"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Deposits Should I pay my developer upfront?",
+    "links": [
+      [
+        "Statement of Work",
+        "/glossary/statement-of-work"
+      ]
+    ]
+  },
+  {
+    "id": "Q628",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "deadline",
+    "label": "Missed deadlines",
+    "title": "What happens if my developer misses a deadline?",
+    "answer": "Check whether the date was a firm obligation or an estimate. Review extensions, customer dependencies, notice and cure requirements, available remedies and any limitation of liability.",
+    "paragraphs": [
+      "Preserve the project timeline and correspondence. If written notice is required, follow the provision before relying on a phone call. A missed target alone may not entitle you to terminate."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "James Construction v. Westlake",
+        "https://law.justia.com/cases/texas/supreme-court/2022/20-0079.html"
+      ],
+      [
+        "Master services agreements",
+        "/insights/master-services-agreement-drafting"
+      ]
+    ],
+    "aliases": "Missed deadlines What happens if my developer misses a deadline?",
+    "links": [
+      [
+        "Cure Period",
+        "/glossary/cure-period"
+      ]
+    ]
+  },
+  {
+    "id": "Q629",
+    "destination": "/faq/software-development-agreements",
+    "anchor": "termination",
+    "label": "Early termination",
+    "title": "Can I terminate my software developer before the project is completed?",
+    "answer": "Review your termination rights first. Ending for convenience and ending for default can carry different notice, payment and cure requirements. Determine whether the agreement transfers rights to unfinished work.",
+    "paragraphs": [
+      "Plan a permitted handoff of current files, credentials and documentation. Check what licenses continue and what payments are disputed before disabling accounts the developer still needs to perform."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "James Construction v. Westlake",
+        "https://law.justia.com/cases/texas/supreme-court/2022/20-0079.html"
+      ],
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Early termination Can I terminate my software developer before the project is completed?",
+    "links": [
+      [
+        "Contract Termination",
+        "/glossary/contract-termination"
+      ]
+    ]
+  },
+  {
+    "id": "Q630",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "entity",
+    "label": "Business entity",
+    "title": "Do I need an LLC to start an online marketplace?",
+    "answer": "An LLC is one way to organize the business. The appropriate entity depends on ownership, funding and the obligations you plan to assume. Decide who will sign the development contract and own the software before committing funds.",
+    "paragraphs": [
+      "If you signed personally before forming a company, review whether rights need to be assigned and whether the other party must agree to release you from liability."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas LLC checklist",
+        "/insights/texas-llc-operating-agreement-checklist"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Business entity Do I need an LLC to start an online marketplace?",
+    "links": [
+      [
+        "Limited Liability Company",
+        "/glossary/limited-liability-company"
+      ]
+    ]
+  },
+  {
+    "id": "Q631",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "licenses",
+    "label": "Licensing",
+    "title": "Do online marketplaces need special business licenses?",
+    "answer": "Licensing depends on what the marketplace actually does, what is sold and where it operates. Identify any regulated products, professional services or payment activities before opening registration.",
+    "paragraphs": [
+      "A website that introduces buyers to sellers may raise different issues from a platform that receives funds in its operating account and pays sellers later. Review that arrangement separately from seller licensing."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas Finance Code Chapter 152",
+        "https://tcss.legis.texas.gov/resources/FI/htm/FI.152.htm"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Licensing Do online marketplaces need special business licenses?",
+    "links": [
+      [
+        "Money Transmission",
+        "/glossary/money-transmission"
+      ]
+    ]
+  },
+  {
+    "id": "Q632",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "roles",
+    "label": "Buyer and seller roles",
+    "title": "Do I need separate agreements for buyers and sellers?",
+    "answer": "The responsibilities differ enough that I generally recommend distinct seller terms, either in a separate agreement or an addendum. Both can incorporate the same marketplace rules.",
+    "paragraphs": [
+      "When an existing customer becomes a seller, present the new financial obligations for acceptance. Retain the version accepted and the date the account was authorized to sell."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Online agreement acceptance",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Seller agreement FAQs",
+        "/faq/online-marketplace-seller-agreements"
+      ]
+    ],
+    "aliases": "Buyer and seller roles Do I need separate agreements for buyers and sellers?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q633",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "mobile",
+    "label": "Website and app",
+    "title": "Can I use the same legal documents for my website and mobile app?",
+    "answer": "Often, if they accurately address both products and satisfy applicable distribution and provider requirements. Compare the data each collects, how purchases are made and how customers cancel.",
+    "paragraphs": [
+      "If mobile users subscribe through a store while website users pay you directly, describe the correct procedure for each group. Check the acceptance screens on both platforms."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google API data policy",
+        "https://developers.google.com/terms/api-services-user-data-policy"
+      ],
+      [
+        "Online agreement acceptance",
+        "/insights/website-terms-of-use-texas"
+      ]
+    ],
+    "aliases": "Website and app Can I use the same legal documents for my website and mobile app?",
+    "links": [
+      [
+        "Terms of Use",
+        "/glossary/terms-of-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q634",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "verification",
+    "label": "Seller verification",
+    "title": "Does my marketplace need to verify sellers?",
+    "answer": "Covered marketplaces have federal collection and verification duties for qualifying high-volume third-party sellers. Payment processors may require checks separately. Confirm what information your processor collects and what obligations remain with you.",
+    "paragraphs": [
+      "For the INFORM Consumers Act, track qualifying sales of new or unused consumer products and revenue by seller. The seller verification threshold and the additional public disclosure threshold are different."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "INFORM Consumers Act",
+        "https://www.law.cornell.edu/uscode/text/15/45f"
+      ]
+    ],
+    "aliases": "Seller verification Does my marketplace need to verify sellers?",
+    "links": [
+      [
+        "High-Volume Third-Party Seller",
+        "/glossary/high-volume-third-party-seller"
+      ]
+    ]
+  },
+  {
+    "id": "Q635",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "sales-tax",
+    "label": "Texas sales tax",
+    "title": "Who collects sales tax on an online marketplace in Texas?",
+    "answer": "A qualifying marketplace provider engaged in business in Texas generally collects and remits applicable tax on taxable marketplace sales and certifies its responsibilities to sellers. Check whether the platform meets the statutory definition and whether an exception applies.",
+    "paragraphs": [
+      "A seller should keep the certification and separately evaluate its own website sales. Have a tax professional confirm how taxable items, refunds and reporting will be handled."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas Tax Code § 151.0242",
+        "https://tcss.legis.texas.gov/resources/TX/htm/TX.151.htm#151.0242"
+      ],
+      [
+        "Texas Comptroller",
+        "https://comptroller.texas.gov/taxes/sales/marketplace-providers-sellers.php"
+      ]
+    ],
+    "aliases": "Texas sales tax Who collects sales tax on an online marketplace in Texas?",
+    "links": [
+      [
+        "Marketplace Provider",
+        "/glossary/marketplace-provider"
+      ]
+    ]
+  },
+  {
+    "id": "Q636",
+    "destination": "/faq/starting-an-online-marketplace",
+    "anchor": "testing",
+    "label": "Before launch",
+    "title": "Can I launch my marketplace before my legal documents are finalized?",
+    "answer": "Distinguish internal testing with fictional records from inviting real users, collecting information or accepting payments. A beta label does not postpone obligations that already apply to those activities.",
+    "paragraphs": [
+      "Before each feature goes live, confirm that you have the necessary provider permissions, disclosures and agreements. Test retrieval of the terms a customer or seller accepted."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Google API data policy",
+        "https://developers.google.com/terms/api-services-user-data-policy"
+      ],
+      [
+        "Aerotek v. Boyd",
+        "https://law.justia.com/cases/texas/supreme-court/2021/20-0290.html"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Before launch Can I launch my marketplace before my legal documents are finalized?",
+    "links": [
+      [
+        "Electronic Assent",
+        "/glossary/electronic-assent"
+      ]
+    ]
+  },
+  {
+    "id": "Q637",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "copyright",
+    "label": "Copyright",
+    "title": "Does paying a developer mean I own the source code?",
+    "answer": "Payment alone does not establish copyright ownership. Review who created the code, whether it qualifies as work made for hire and whether you have an effective written assignment or license.",
+    "paragraphs": [
+      "Check whether a transfer depends on payment and whether subcontractor contributions were covered. Receiving files and obtaining the right to modify and distribute them are separate issues."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "17 U.S.C. § 204",
+        "https://www.law.cornell.edu/uscode/text/17/204"
+      ],
+      [
+        "17 U.S.C. § 101",
+        "https://www.law.cornell.edu/uscode/text/17/101"
+      ],
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Copyright Does paying a developer mean I own the source code?",
+    "links": [
+      [
+        "IP Assignment",
+        "/glossary/ip-assignment"
+      ]
+    ]
+  },
+  {
+    "id": "Q638",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "repository",
+    "label": "GitHub ownership",
+    "title": "Should my developer own my GitHub repository?",
+    "answer": "Where practical, establish the repository under your company’s organization and grant the developer appropriate access. Keep an independent administrator and recovery procedure under company control.",
+    "paragraphs": [
+      "Confirm your team can retrieve the project history and build the current version. Repository control alone does not transfer copyright or the right to use third-party components."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "GitHub ownership Should my developer own my GitHub repository?",
+    "links": [
+      [
+        "Source Code Repository",
+        "/glossary/source-code-repository"
+      ]
+    ]
+  },
+  {
+    "id": "Q639",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "accounts",
+    "label": "Essential accounts",
+    "title": "Who should control my domain and hosting accounts?",
+    "answer": "I generally recommend company control over registration, hosting, billing and recovery contacts. Give the developer individual permissions appropriate to the work instead of sharing an administrator password.",
+    "paragraphs": [
+      "If an agency hosts multiple customers in one account, agree on a migration process, timing and costs. Verify who can change domain records and keep renewals current."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ],
+      [
+        "Marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ]
+    ],
+    "aliases": "Essential accounts Who should control my domain and hosting accounts?",
+    "links": [
+      [
+        "Software Development Agreement",
+        "/glossary/software-development-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q640",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "reuse",
+    "label": "Code reuse",
+    "title": "Can my developer reuse code from my application?",
+    "answer": "That depends on ownership, retained licenses, confidentiality obligations and the specific code. Identify preexisting libraries separately from custom work assigned to your company.",
+    "paragraphs": [
+      "A right to reuse a generic reporting component does not necessarily authorize use of your confidential pricing formulas or customer information. Document the distinction in the agreement."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "17 U.S.C. § 204",
+        "https://www.law.cornell.edu/uscode/text/17/204"
+      ],
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Code reuse Can my developer reuse code from my application?",
+    "links": [
+      [
+        "Background Intellectual Property",
+        "/glossary/background-intellectual-property"
+      ]
+    ]
+  },
+  {
+    "id": "Q641",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "replacement",
+    "label": "New developers",
+    "title": "Can I hire another developer to finish my application?",
+    "answer": "Check termination and exclusivity provisions, ownership of unfinished work and whether another developer may access and modify licensed components. Arrange the transition before assuming the replacement can use the existing code.",
+    "paragraphs": [
+      "Ask the new team to identify missing build instructions and service dependencies using authorized access. Resolve any gaps in permissions before disclosing confidential materials."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ],
+      [
+        "Master services agreements",
+        "/insights/master-services-agreement-drafting"
+      ]
+    ],
+    "aliases": "New developers Can I hire another developer to finish my application?",
+    "links": [
+      [
+        "Source Code",
+        "/glossary/source-code"
+      ]
+    ]
+  },
+  {
+    "id": "Q642",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "licenses",
+    "label": "Open source",
+    "title": "What if my developer used open-source software?",
+    "answer": "Request a list of components, versions, modifications and applicable licenses. The obligations can depend on how your business uses, combines, distributes or makes the software available.",
+    "paragraphs": [
+      "Some licenses require preserving notices. Others can require making certain source code available under specific circumstances. Check the actual license before promising a customer exclusive rights to the entire product."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Open source What if my developer used open-source software?",
+    "links": [
+      [
+        "Open-Source License",
+        "/glossary/open-source-license"
+      ]
+    ]
+  },
+  {
+    "id": "Q643",
+    "destination": "/faq/software-ownership-developer-access",
+    "anchor": "handoff",
+    "label": "Project handoff",
+    "title": "What should I receive when my developer finishes the project?",
+    "answer": "Agree on delivery of the current code, documentation, deployment instructions, rights and licenses, account access and an outstanding issues list. Identify who will handle warranty work and future maintenance.",
+    "paragraphs": [
+      "Have an authorized person other than the original developer demonstrate a release in a test environment. Verify account recovery and arrange secure transfer or rotation of credentials."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Statements of work",
+        "/insights/statement-of-work-drafting"
+      ],
+      [
+        "Developer ownership",
+        "/insights/you-paid-a-developer-to-build-your-app"
+      ]
+    ],
+    "aliases": "Project handoff What should I receive when my developer finishes the project?",
+    "links": [
+      [
+        "Acceptance Criteria",
+        "/glossary/acceptance-criteria"
+      ]
+    ]
   }
 ]

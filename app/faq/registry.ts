@@ -49,6 +49,102 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "software-development-agreements",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Development contracts",
+    "title": "What should I agree to",
+    "accent": "before hiring a developer?",
+    "summary": "Compare the proposed work, milestones, change requests and payment obligations before signing a development agreement.",
+    "lead": "Compare the proposed work, milestones, change requests and payment obligations before signing a development agreement.",
+    "related": [
+      [
+        "Build a marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Marketplace launches",
+        "/faq/starting-an-online-marketplace"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Are you reviewing a development proposal?",
+      "description": "We can discuss your proposed project and identify which agreements may need review. Please leave out customer and bank information."
+    }
+  },
+  {
+    "slug": "starting-an-online-marketplace",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Marketplace launches",
+    "title": "What do I need to",
+    "accent": "launch a marketplace?",
+    "summary": "Check seller onboarding, taxes and agreements before accepting orders through a website or app.",
+    "lead": "Check seller onboarding, taxes and agreements before accepting orders through a website or app.",
+    "related": [
+      [
+        "Build a marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Software ownership",
+        "/faq/software-ownership-developer-access"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Are you preparing to launch a marketplace?",
+      "description": "We can discuss your proposed project and identify which agreements may need review. Please leave out customer and bank information."
+    }
+  },
+  {
+    "slug": "software-ownership-developer-access",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "area": "contracts-transactions",
+    "topic": "Software ownership",
+    "title": "Who controls my",
+    "accent": "application and code?",
+    "summary": "Review copyright, access to essential accounts and the handoff to a replacement developer.",
+    "lead": "Review copyright, access to essential accounts and the handoff to a replacement developer.",
+    "related": [
+      [
+        "Build a marketplace launch checklist",
+        "/insights/online-marketplace-launch-documents"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Development contracts",
+        "/faq/software-development-agreements"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Can someone else maintain your application?",
+      "description": "We can discuss your proposed project and identify which agreements may need review. Please leave out customer and bank information."
+    }
+  },
+  {
     "slug": "online-marketplace-seller-agreements",
     "status": "published",
     "reviewedOn": "2026-12-21",
