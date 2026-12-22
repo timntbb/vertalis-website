@@ -1,0 +1,19 @@
+.demo{margin:2rem 0;border:1px solid #ae855c88;border-radius:6px;background:#18191a;padding:clamp(16px,4vw,32px);color:#e9e4df;font:400 16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.demo p{margin:10px 0!important;font:inherit!important;color:inherit!important}
+.kicker{color:#f6ad74;letter-spacing:.15em;text-transform:uppercase;font-size:12px;font-weight:650}
+.title{display:block;font:400 clamp(25px,4vw,34px)/1.18 Georgia,serif;color:white;margin-top:8px}
+.demo,.prompt{scroll-margin-top:120px}
+.prompt{margin:22px 0}
+.demo button{min-height:46px;border-radius:4px;padding:8px 12px;color:inherit;font:inherit;cursor:pointer}
+.demo button:focus-visible,.prompt:focus-visible{outline:3px solid #efa266;outline-offset:4px}
+.options,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.options button{flex:1 1 70px;border:1px solid #a19b92}
+.options button[aria-pressed=true],.demo .next{background:#f5d7bc;color:#211914;font-weight:600}
+.actions button:not(.next){text-decoration:underline;text-underline-offset:4px}
+.demo .next{margin-left:auto}
+.demo button:disabled{opacity:.55;cursor:default}
+.list{background:#faf6f1;color:#282423;padding:0 18px;border-radius:4px}
+.list div{padding:15px 0}
+.list div+div{border-top:1px solid #d3c5ba}
+.list dt{font-weight:650;color:#803806}
+.list dd{margin:3px 0 0}

@@ -913,7 +913,7 @@
     "aliases": [
       "Intellectual Property Assignment"
     ],
-    "definition": "A transfer of ownership of identified intellectual property rights from one person or entity to another. It differs from a license, which grants permission to use rights without necessarily transferring ownership. The agreement should identify the rights, exclusions, effective transfer language, and any required further documentation.",
+    "definition": "A transfer of ownership of identified intellectual property rights from one person or entity to another. It differs from a license, which grants permission to use rights without necessarily transferring ownership. The agreement should identify the rights, exclusions, effective transfer language, and any required further documentation. Separate new code from technology the developer previously owned. Verify when the assignment takes effect and what licenses survive termination.",
     "sections": [
       {
         "id": "invention-assignment",
@@ -945,7 +945,8 @@
       "work-made-for-hire",
       "copyright",
       "open-source-license",
-      "employment-agreement"
+      "employment-agreement",
+      "background-intellectual-property"
     ],
     "insightSlug": "you-paid-a-developer-to-build-your-app",
     "searchTerms": [
@@ -961,7 +962,8 @@
       "contract-chaos",
       "intellectual-property-risks-startups",
       "intellectual-property-employees-ownership-problem",
-      "first-employee-texas-legal-checklist"
+      "first-employee-texas-legal-checklist",
+      "online-marketplace-launch-documents"
     ]
   },
   {
@@ -969,7 +971,7 @@
     "slug": "incorporation-by-reference-and-order-of-precedence",
     "category": "Contracts",
     "aliases": [],
-    "definition": "Two drafting tools that help multiple contract documents work together. Incorporation by reference makes an identified document part of the agreement. An order-of-precedence clause establishes which terms control if the documents conflict. Both require clear language suited to the particular transaction.",
+    "definition": "Two drafting tools that help multiple contract documents work together. Incorporation by reference makes an identified document part of the agreement. An order-of-precedence clause establishes which terms control if the documents conflict. Both require clear language suited to the particular transaction. Address whether a later project change can override a general ownership clause and who has authority to approve that exception.",
     "sections": [
       {
         "id": "incorporation-by-reference",
@@ -985,7 +987,8 @@
     "relatedSlugs": [
       "master-services-agreement",
       "statement-of-work",
-      "customer-order-form"
+      "customer-order-form",
+      "change-order"
     ],
     "insightSlug": "customer-order-form-drafting",
     "searchTerms": [
@@ -993,7 +996,9 @@
       "Incorporation by Reference",
       "Order of Precedence"
     ],
-    "additionalInsightSlugs": []
+    "additionalInsightSlugs": [
+      "online-marketplace-launch-documents"
+    ]
   },
   {
     "name": "Indemnification",
@@ -1200,7 +1205,7 @@
       "MSA",
       "Master Service Agreement"
     ],
-    "definition": "A contract setting the general legal and commercial terms for a services relationship, often across multiple projects or purchases. Separate SOWs or order forms can define individual engagements. The documents should identify how they fit together and which terms control if they conflict.",
+    "definition": "A contract setting the general legal and commercial terms for a services relationship, often across multiple projects or purchases. Separate SOWs or order forms can define individual engagements. The documents should identify how they fit together and which terms control if they conflict. For recurring development work, compare the general ownership provisions with the deliverables and licensing terms in each project.",
     "sections": [
       {
         "id": "warranty-disclaimer",
@@ -1212,7 +1217,8 @@
       "statement-of-work",
       "customer-order-form",
       "incorporation-by-reference-and-order-of-precedence",
-      "limitation-of-liability"
+      "limitation-of-liability",
+      "software-development-agreement"
     ],
     "insightSlug": "master-services-agreement-drafting",
     "searchTerms": [
@@ -1222,7 +1228,8 @@
       "Warranty Disclaimer"
     ],
     "additionalInsightSlugs": [
-      "three-contracts-before-your-first-customer"
+      "three-contracts-before-your-first-customer",
+      "online-marketplace-launch-documents"
     ]
   },
   {
@@ -1383,19 +1390,21 @@
     "slug": "open-source-license",
     "category": "Intellectual Property",
     "aliases": [],
-    "definition": "Terms granting permissions to use, copy, modify, or distribute software made available under an open-source license. Conditions differ and may include notices, attribution, or source-disclosure obligations in particular circumstances. Open source is not the same as public domain, and using a component does not transfer its ownership to the business.",
+    "definition": "Terms granting permissions to use, copy, modify, or distribute software made available under an open-source license. Conditions differ and may include notices, attribution, or source-disclosure obligations in particular circumstances. Open source is not the same as public domain, and using a component does not transfer its ownership to the business. Have your developer identify the components, versions and licenses used in the application before distributing it.",
     "sections": [],
     "relatedSlugs": [
       "ip-assignment",
       "copyright",
-      "work-made-for-hire"
+      "work-made-for-hire",
+      "source-code"
     ],
     "insightSlug": "you-paid-a-developer-to-build-your-app",
     "searchTerms": [
       "Open-Source License"
     ],
     "additionalInsightSlugs": [
-      "intellectual-property-risks-startups"
+      "intellectual-property-risks-startups",
+      "online-marketplace-launch-documents"
     ]
   },
   {
@@ -1766,18 +1775,21 @@
     "slug": "scope-creep",
     "category": "Contracts",
     "aliases": [],
-    "definition": "The gradual expansion of requested work beyond the originally agreed scope without a corresponding agreed adjustment to price, resources, or timing. It is an operational problem that can become a contract dispute. Defined deliverables and consistent change-order procedures help distinguish included work from additional services.",
+    "definition": "The gradual expansion of requested work beyond the originally agreed scope without a corresponding agreed adjustment to price, resources, or timing. It is an operational problem that can become a contract dispute. Defined deliverables and consistent change-order procedures help distinguish included work from additional services. Compare requests against the agreed specifications before approving new charges. Corrections to an existing deliverable may already be included.",
     "sections": [],
     "relatedSlugs": [
       "statement-of-work",
       "contract-modification",
-      "contract-formation"
+      "contract-formation",
+      "change-order"
     ],
     "insightSlug": "statement-of-work-drafting",
     "searchTerms": [
       "Scope Creep"
     ],
-    "additionalInsightSlugs": []
+    "additionalInsightSlugs": [
+      "online-marketplace-launch-documents"
+    ]
   },
   {
     "name": "Series LLC",
@@ -1825,7 +1837,7 @@
     "aliases": [
       "SOW"
     ],
-    "definition": "A project-specific document describing services, deliverables, responsibilities, milestones, acceptance, and related terms. It can operate under an MSA or serve within another contracting structure. A useful SOW explains both what is included and how changes are approved, rather than relying only on a general description of the project.",
+    "definition": "A project-specific document describing services, deliverables, responsibilities, milestones, acceptance, and related terms. It can operate under an MSA or serve within another contracting structure. A useful SOW explains both what is included and how changes are approved, rather than relying only on a general description of the project. Specify how the developer will demonstrate each feature. For a marketplace, include refunds after seller payout in the acceptance tests.",
     "sections": [
       {
         "id": "scope-of-work",
@@ -1847,7 +1859,8 @@
       "master-services-agreement",
       "customer-order-form",
       "scope-creep",
-      "contract-modification"
+      "contract-modification",
+      "acceptance-criteria"
     ],
     "insightSlug": "statement-of-work-drafting",
     "searchTerms": [
@@ -1859,7 +1872,8 @@
     ],
     "additionalInsightSlugs": [
       "three-contracts-before-your-first-customer",
-      "contract-red-flags-texas-business-owners"
+      "contract-red-flags-texas-business-owners",
+      "online-marketplace-launch-documents"
     ]
   },
   {
@@ -2185,19 +2199,21 @@
     "slug": "work-made-for-hire",
     "category": "Intellectual Property",
     "aliases": [],
-    "definition": "A copyright category in which the employer or qualifying commissioning party is treated as the legal author. It can apply to employee work within the scope of employment and certain specially commissioned categories with the required signed agreement. Hiring and paying an independent developer does not automatically make all software work made for hire.",
+    "definition": "A copyright category in which the employer or qualifying commissioning party is treated as the legal author. It can apply to employee work within the scope of employment and certain specially commissioned categories with the required signed agreement. Hiring and paying an independent developer does not automatically make all software work made for hire. For commissioned software, examine the statutory categories and obtain an express assignment where appropriate.",
     "sections": [],
     "relatedSlugs": [
       "copyright",
       "ip-assignment",
-      "independent-contractor"
+      "independent-contractor",
+      "source-code"
     ],
     "insightSlug": "you-paid-a-developer-to-build-your-app",
     "searchTerms": [
       "Work Made for Hire"
     ],
     "additionalInsightSlugs": [
-      "intellectual-property-employees-ownership-problem"
+      "intellectual-property-employees-ownership-problem",
+      "online-marketplace-launch-documents"
     ]
   },
   {
@@ -2835,15 +2851,18 @@
     "aliases": [
       "Marketplace seller terms"
     ],
-    "definition": "A seller agreement establishes the terms under which a business or individual can list and sell products or services through a marketplace. It may address prohibited listings, shipping deadlines, seller fees, refunds and payment disputes. For example, a platform may require a seller to provide proof of delivery within two business days after receiving notice of a dispute. Compare that deadline with the time the processor allows the marketplace to submit its response.",
+    "definition": "A seller agreement establishes the terms under which a business or individual can list and sell products or services through a marketplace. It may address prohibited listings, shipping deadlines, seller fees, refunds and payment disputes. For example, a platform may require a seller to provide proof of delivery within two business days after receiving notice of a dispute. Compare that deadline with the time the processor allows the marketplace to submit its response. Check whether your application can identify sellers subject to verification requirements and retain evidence of the seller terms accepted.",
     "sections": [],
     "relatedSlugs": [
       "chargeback",
       "rolling-reserve",
-      "right-of-setoff"
+      "right-of-setoff",
+      "high-volume-third-party-seller"
     ],
     "insightSlug": "online-marketplace-seller-chargebacks",
-    "additionalInsightSlugs": [],
+    "additionalInsightSlugs": [
+      "online-marketplace-launch-documents"
+    ],
     "searchTerms": [
       "Seller Agreement",
       "online marketplace",
@@ -2932,6 +2951,216 @@
       "Money Transmission",
       "online marketplace",
       "money transmission"
+    ]
+  },
+  {
+    "name": "Acceptance Criteria",
+    "slug": "acceptance-criteria",
+    "category": "Contracts",
+    "aliases": [
+      "Acceptance tests"
+    ],
+    "definition": "Acceptance criteria are the agreed conditions used to determine whether a deliverable meets the contract. For example, a marketplace might require its developer to demonstrate a partial refund after a seller has been paid and show the resulting balance in the seller’s account. Identify the test environment, required evidence and person authorized to accept the work. Establish how deficiencies will be reported and when corrections will be tested again.",
+    "sections": [],
+    "relatedSlugs": [
+      "change-order",
+      "deemed-acceptance"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Acceptance Criteria",
+      "marketplace launch",
+      "acceptance criteria"
+    ]
+  },
+  {
+    "name": "Change Order",
+    "slug": "change-order",
+    "category": "Contracts",
+    "aliases": [
+      "Change request"
+    ],
+    "definition": "A change order documents an agreed adjustment to a project. Assume a development proposal covers collecting payments and the customer later adds recurring subscriptions. The parties can identify the additional work, price, effect on the delivery date and revised acceptance tests in a change order. Check the original agreement for who can approve changes and in what form. A request to correct an existing defect may already be covered by the original price.",
+    "sections": [],
+    "relatedSlugs": [
+      "acceptance-criteria",
+      "software-development-agreement"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Change Order",
+      "marketplace launch",
+      "change order"
+    ]
+  },
+  {
+    "name": "Deemed Acceptance",
+    "slug": "deemed-acceptance",
+    "category": "Contracts",
+    "aliases": [
+      "Automatic acceptance"
+    ],
+    "definition": "Deemed acceptance is a contract provision treating specified conduct or inaction as approval of a deliverable. For example, an agreement may treat software as accepted if the customer fails to identify material deficiencies in writing within five business days after delivery. Review what starts that period, the required notice procedure and the effect of acceptance on payment and warranty rights. Acceptance of a milestone does not necessarily resolve every later dispute about performance.",
+    "sections": [],
+    "relatedSlugs": [
+      "acceptance-criteria",
+      "software-development-agreement"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Deemed Acceptance",
+      "marketplace launch",
+      "deemed acceptance"
+    ]
+  },
+  {
+    "name": "Software Development Agreement",
+    "slug": "software-development-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "App development contract"
+    ],
+    "definition": "A software development agreement sets out what a developer will build and the rights and responsibilities of each party. It can combine the legal terms and project specifications in one document or incorporate a separate statement of work. For example, a business commissioning an app may require delivery of code, deployment instructions and access to its hosting account. Address how development ends if either party decides to discontinue the project before launch.",
+    "sections": [],
+    "relatedSlugs": [
+      "acceptance-criteria",
+      "background-intellectual-property"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Software Development Agreement",
+      "marketplace launch",
+      "software development agreement"
+    ]
+  },
+  {
+    "name": "Source Code",
+    "slug": "source-code",
+    "category": "Contracts",
+    "aliases": [
+      "Software code"
+    ],
+    "definition": "Source code is the set of instructions developers write to create or modify software. A business may have access to a functioning application without possessing the underlying files needed to maintain it. Receiving a copy of the files does not establish copyright ownership. When arranging a handoff, identify the version delivered, rights to modify it and any third-party components or build instructions needed to produce the application customers actually use.",
+    "sections": [],
+    "relatedSlugs": [
+      "source-code-repository",
+      "background-intellectual-property"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Source Code",
+      "marketplace launch",
+      "source code"
+    ]
+  },
+  {
+    "name": "Source Code Repository",
+    "slug": "source-code-repository",
+    "category": "Contracts",
+    "aliases": [
+      "Git repository"
+    ],
+    "definition": "A source code repository is a location where developers maintain code and typically track revisions. For example, a business can establish a GitHub organization and authorize an outside developer to work within a particular repository. Verify who controls administrator access and account recovery. A repository may contain the complete history of the application without providing access to the hosting service, domain or signing credentials needed to publish a new version.",
+    "sections": [],
+    "relatedSlugs": [
+      "software-development-agreement",
+      "source-code"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Source Code Repository",
+      "marketplace launch",
+      "source code repository"
+    ]
+  },
+  {
+    "name": "Background Intellectual Property",
+    "slug": "background-intellectual-property",
+    "category": "Contracts",
+    "aliases": [
+      "Background IP"
+    ],
+    "definition": "Background intellectual property generally refers to technology, materials or other rights a party brings to a project independently of the commissioned work. For example, a developer may use an existing reporting library in a marketplace dashboard. The agreement can identify that library separately from new custom code. Review whether the customer’s license allows a replacement developer to maintain the application and whether continued use is permitted after the services agreement ends.",
+    "sections": [],
+    "relatedSlugs": [
+      "software-development-agreement",
+      "source-code"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Background Intellectual Property",
+      "marketplace launch",
+      "background intellectual property"
+    ]
+  },
+  {
+    "name": "Service Level Agreement",
+    "slug": "service-level-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "SLA"
+    ],
+    "definition": "A service level agreement, or SLA, establishes measurable commitments concerning availability, support or other aspects of service. A software company may agree to respond to a critical outage within an hour. That commitment differs from a promise to restore service within an hour. Check when the clock starts, how incidents are classified, what maintenance is excluded and what remedies are available if the provider misses the agreed service level.",
+    "sections": [],
+    "relatedSlugs": [
+      "acceptance-criteria",
+      "software-development-agreement"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Service Level Agreement",
+      "marketplace launch",
+      "service level agreement"
+    ]
+  },
+  {
+    "name": "Marketplace Provider",
+    "slug": "marketplace-provider",
+    "category": "Contracts",
+    "aliases": [
+      "Texas marketplace provider"
+    ],
+    "definition": "Under Texas Tax Code Section 151.0242, a marketplace provider owns or operates a marketplace and directly or indirectly processes sales or payments for marketplace sellers. The Texas definition concerns sales of taxable items through the marketplace. A website displaying advertisements may operate differently from one processing orders for independent merchants. Review the transaction, applicable exceptions, tax collection responsibilities and required seller certifications with a tax professional before launch.",
+    "sections": [],
+    "relatedSlugs": [
+      "high-volume-third-party-seller",
+      "software-development-agreement"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Marketplace Provider",
+      "marketplace launch",
+      "marketplace provider"
+    ]
+  },
+  {
+    "name": "High-Volume Third-Party Seller",
+    "slug": "high-volume-third-party-seller",
+    "category": "Contracts",
+    "aliases": [
+      "INFORM Consumers Act"
+    ],
+    "definition": "Under the federal INFORM Consumers Act, a qualifying third-party seller reaches high-volume status with at least 200 qualifying sales or transactions of new or unused consumer products and at least $5,000 in gross revenue in any continuous twelve months within the prior twenty-four months. The marketplace need only count transactions through it where it processed payment directly or through its processor. Status can trigger information collection and verification duties. Additional seller disclosure rules have a separate revenue threshold.",
+    "sections": [],
+    "relatedSlugs": [
+      "marketplace-provider",
+      "software-development-agreement"
+    ],
+    "insightSlug": "online-marketplace-launch-documents",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "High-Volume Third-Party Seller",
+      "marketplace launch",
+      "high-volume third-party seller"
     ]
   }
 ]

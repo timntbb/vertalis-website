@@ -16,7 +16,18 @@ import { getDisplayCategoryLabel, getDisplayCategorySlug } from "../categories";
 import { practices } from "../../services/data";
 
 // Curated relationships: only show relevant published articles, never generic recent posts.
+const launchNotes: Record<string, string> = {
+  "master-services-agreement-drafting": "Hiring a developer for your marketplace? Compare the MSA with the obligations you intend to assume toward buyers and sellers.",
+  "statement-of-work-drafting": "If your developer is integrating payments, include a test for a refund after the seller has been paid.",
+  "you-paid-a-developer-to-build-your-app": "Before final payment, check whether a replacement developer could release an update using accounts your company controls.",
+  "api-agreements-customer-data": "Planning to turn seller inventory data into a paid reporting feature? Review the permissions before pricing development.",
+  "website-mobile-app-privacy-policy": "For a marketplace, include seller verification and buyer communications when identifying the information your application handles.",
+  "website-terms-of-use-texas": "When a buyer becomes a seller, consider how your application will record acceptance of the additional terms.",
+  "online-marketplace-seller-chargebacks": "Before approving your developer’s work, test the payout and recovery procedures described in your seller agreement."
+};
+
 const relatedInsightSlugs: Record<string, string[]> = {
+  "online-marketplace-launch-documents": ["master-services-agreement-drafting", "statement-of-work-drafting", "online-marketplace-seller-chargebacks"],
   "contract-red-flags-texas-business-owners": ["contract-chaos", "master-services-agreement-drafting", "can-a-business-cancel-a-contract-after-signing-it-in-texas"],
   "texas-llc-operating-agreement-checklist": ["operating-agreement-backbone-of-your-company", "how-to-remove-a-member-from-a-texas-llc", "50-50-founder-equity-splits-hidden-risk-startup-deadlocks"],
   "first-employee-texas-legal-checklist": ["employee-vs-contractor-structure", "intellectual-property-employees-ownership-problem"],
@@ -224,6 +235,14 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
             </div>
           </div>
         </section>
+      )}
+
+      {launchNotes[post.slug] && (
+        <aside className="site-container pb-10 text-neutral-300">
+          <p className="max-w-[70ch] leading-8">{launchNotes[post.slug]}{" "}
+            <Link className="text-link" href="/insights/online-marketplace-launch-documents">Review the marketplace launch checklist</Link>
+          </p>
+        </aside>
       )}
 
       {sidebarPosts.length > 0 && <section aria-labelledby="related-reading-heading" className="insight-related border-t border-white/10 py-10 md:py-12">

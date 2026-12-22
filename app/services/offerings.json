@@ -273,7 +273,8 @@
       "are-oral-email-and-text-agreements-enforceable-in-texas",
       "website-mobile-app-privacy-policy",
       "website-terms-of-use-texas",
-      "online-marketplace-seller-chargebacks"
+      "online-marketplace-seller-chargebacks",
+      "online-marketplace-launch-documents"
     ],
     "terms": [
       "contract-formation",
@@ -325,6 +326,10 @@
       {
         "question": "Can you prepare a seller agreement for my online marketplace?",
         "answer": "Yes. We can draft seller terms or walk through a sample sale with you and compare your checkout, refund procedures and payout settings with the obligations in your agreements."
+      },
+      {
+        "question": "Can you review the agreements for a marketplace launch?",
+        "answer": "Yes. We can review an individual agreement or compare the proposed development work with your buyer terms, seller obligations, API permissions and payment procedures before launch."
       }
     ]
   },
@@ -340,7 +345,8 @@
       "statement-of-work-drafting",
       "customer-order-form-drafting",
       "three-contracts-before-your-first-customer",
-      "website-terms-of-use-texas"
+      "website-terms-of-use-texas",
+      "online-marketplace-launch-documents"
     ],
     "terms": [
       "master-services-agreement",
@@ -384,6 +390,10 @@
       {
         "question": "What if our customer accepts online terms after negotiating an MSA?",
         "answer": "Compare the documents and any order of precedence or amendment provisions. Address what account administrators can accept, which terms govern a renewal and how your software handles negotiated exceptions before allowing an online upgrade."
+      },
+      {
+        "question": "Should I use the same MSA to hire a developer and to serve enterprise customers?",
+        "answer": "The responsibilities differ. When buying development work, you may need handoff rights and access to source code. When providing implementation services, consider what reusable technology your business must retain. We can review both agreements and their statements of work."
       }
     ]
   },
