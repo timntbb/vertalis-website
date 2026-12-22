@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4E.4 releases 106 approved answers on fifteen pages", () => {
+test("4E.5 releases 127 approved answers on eighteen pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 15);
+    assert.equal(published.length, 18);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 15);
-    assert.equal(directory.flatMap((t) => t.items).length, 106);
+    assert.equal(pages.length, 18);
+    assert.equal(directory.flatMap((t) => t.items).length, 127);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -196,4 +196,37 @@ test("4E.4 terms, acceptance and subscription groups have working links, search 
     }
   }
   for (const [, href] of article.matchAll(/href="(\/[^"]+)"/g)) assert.ok(href in ids, href);
+});
+test("4E.5 marketplace groups have working links, search and separate anchors", () => {
+  const { pages, directory } = load("registry", "production");
+  const { rank } = load("search");
+  const article = read("app/insights/content/MarketplaceArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
+  for (const path of ["/faq/online-marketplace-seller-agreements", "/faq/marketplace-chargebacks-refunds", "/faq/marketplace-payments-reserves"]) {
+    const group = pages.find(p => p.path === path);
+    assert.equal(group.items.length, 7);
+    assert.equal(new Set(group.items.map(q => q.anchor)).size, 7);
+    assert.ok(article.includes('href="' + path + '"'));
+    for (const q of group.items) {
+      const entry = directory.flatMap(t => t.items).find(t => t.id === q.id);
+      assert.ok(rank(q.title, entry) > 0);
+      for (const [, href] of q.links) assert.ok(href in ids);
+    }
+  }
+  for (const [, href] of article.matchAll(/href="(\/[^"]+)"/g)) assert.ok(href in ids, href);
+});
+
+test("Marketplace exposure separates liquidity, lost commissions, reserves, recoveries and fees", () => {
+  const { exposure } = load("../insights/content/exposure");
+  const defaults = ["100000", "10", "25000", "20", "0", "0"];
+  const result = exposure(defaults);
+  assert.equal(result.debit, 2500000);
+  assert.equal(result.commission, 250000);
+  assert.equal(result.scenarios[0].months, 2.25);
+  assert.deepEqual(Array.from(result.scenarios, s => s.loss), [2250000, 1800000, 0]);
+  const partial = exposure(["0","10","1000","20","50","15.01"]);
+  assert.equal(partial.scenarios[1].loss, 37501);
+  assert.equal(partial.scenarios[1].months, null);
+  assert.equal(exposure(["50","0","20","0","100","5"]).scenarios[0].loss, 500);
+  for (const bad of ["", "-1", "101", "Infinity", "0.001"]) assert.equal(exposure(["50",bad,"20","0","0","0"]), null);
 });

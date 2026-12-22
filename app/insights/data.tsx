@@ -1,3 +1,4 @@
+import MarketplaceArticle from "./content/MarketplaceArticle";
 import OnlineTermsArticle from "./content/OnlineTermsArticle";
 import PrivacyPolicyArticle from "./content/PrivacyPolicyArticle";
 import ApiAgreementArticle from "./content/ApiAgreementArticle";
@@ -57,6 +58,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "online-marketplace-seller-chargebacks",
+    category: "Contracts",
+    title: "Who Is Responsible for Chargebacks on an Online Marketplace?",
+    subtitle: "Your marketplace may earn a relatively small percentage of each transaction while assuming financial exposure for the entire purchase price.",
+    excerpt: "Follow a $1,000 order through a dispute and compare what your marketplace could lose under three seller payout arrangements.",
+    seoTitle: "Who Pays for Online Marketplace Chargebacks? | Vertalis",
+    seoDescription: "Learn how online marketplaces can address chargebacks, seller payouts, payment disputes, refunds and financial exposure through properly structured agreements.",
+    date: "December 21, 2026",
+    readTime: "10 min read",
+    sections: [],
+    content: <MarketplaceArticle />,
+  },
   {
     slug: "website-terms-of-use-texas",
     category: "Contracts",

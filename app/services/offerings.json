@@ -272,7 +272,8 @@
       "contract-red-flags-texas-business-owners",
       "are-oral-email-and-text-agreements-enforceable-in-texas",
       "website-mobile-app-privacy-policy",
-      "website-terms-of-use-texas"
+      "website-terms-of-use-texas",
+      "online-marketplace-seller-chargebacks"
     ],
     "terms": [
       "contract-formation",
@@ -320,6 +321,10 @@
       {
         "question": "Can you help my developer implement our terms of use?",
         "answer": "Depending on the scope, we can review signup and checkout, prepare acceptance language and developer instructions, and review the customer-facing process after implementation. Technical testing and security reviews are separate."
+      },
+      {
+        "question": "Can you prepare a seller agreement for my online marketplace?",
+        "answer": "Yes. We can draft seller terms or walk through a sample sale with you and compare your checkout, refund procedures and payout settings with the obligations in your agreements."
       }
     ]
   },
@@ -499,7 +504,8 @@
     "work": "We read the indemnity, exclusions, insurance requirements and liability limits together, then walk through what a claim could cost you relative to the value of the deal. We can propose narrower triggers and clearer procedures, flag industry-specific restrictions and identify questions for your insurance professional about actual coverage.",
     "insights": [
       "personal-guarantee-for-a-business-loan",
-      "when-can-a-texas-llc-owner-be-held-personally-liable"
+      "when-can-a-texas-llc-owner-be-held-personally-liable",
+      "online-marketplace-seller-chargebacks"
     ],
     "terms": [
       "indemnification",
@@ -540,6 +546,10 @@
       {
         "question": "What should I review before personally guaranteeing a business lease or loan?",
         "answer": "Determine which obligations are covered, when the guaranty ends and what happens after a renewal, default or sale. Compare that exposure with the proposed cap or release terms."
+      },
+      {
+        "question": "Will an indemnity clause cover chargebacks on my marketplace?",
+        "answer": "That depends on the wording and the claim. We can address direct reimbursement, dispute fees, credits and authorized deductions separately from the treatment of third-party claims."
       }
     ]
   },

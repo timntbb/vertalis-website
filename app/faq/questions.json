@@ -3022,5 +3022,665 @@
         "/glossary/electronic-assent"
       ]
     ]
+  },
+  {
+    "id": "Q591",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "separate",
+    "label": "Separate terms",
+    "title": "Does an online marketplace need a separate seller agreement?",
+    "answer": "A separate document is not always required. Sellers typically have obligations that do not apply to customers. Give them terms they can identify and accept before listing products.",
+    "paragraphs": [
+      "If customers can later become sellers, preserve the version of the seller terms they accepted when they activated that feature. A record of buyer registration alone may tell you very little about their agreement to reimburse disputed sales."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Online agreement acceptance",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Separate terms Does an online marketplace need a separate seller agreement?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q592",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "contents",
+    "label": "Core provisions",
+    "title": "What should a marketplace seller agreement include?",
+    "answer": "Address eligibility, permitted listings, fulfillment, returns, commissions, payout timing, reserves, dispute evidence, repayment and account closure. Explain how changes to the rules take effect.",
+    "paragraphs": [
+      "Use a sample transaction. If a seller receives $900 from a $1,000 order and the buyer gets a full refund, the agreement should explain who absorbs the remaining $100 and any fees."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe Connect disputes",
+        "https://docs.stripe.com/connect/disputes"
+      ],
+      [
+        "Stripe Connect payment types",
+        "https://docs.stripe.com/connect/charges"
+      ]
+    ],
+    "aliases": "Core provisions What should a marketplace seller agreement include?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q593",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "verification",
+    "label": "Identity checks",
+    "title": "Can I require sellers to verify their identity?",
+    "answer": "Generally, yes. Identify the individual or company behind the account and the person authorized to act for it. Check which verification steps the processor already handles and whether separate legal duties apply to your marketplace.",
+    "paragraphs": [
+      "Tell sellers what happens if verification is incomplete. If a processor collects identification directly, consider whether your business needs another copy and how you would protect it."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe Connect payment types",
+        "https://docs.stripe.com/connect/charges"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Identity checks Can I require sellers to verify their identity?",
+    "links": [
+      [
+        "Connected Account",
+        "/glossary/connected-account"
+      ]
+    ]
+  },
+  {
+    "id": "Q594",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "products",
+    "label": "Restricted listings",
+    "title": "Can I prohibit sellers from selling certain products?",
+    "answer": "Yes, subject to applicable law. Identify prohibited products and categories that require approval. Check the processor’s restrictions before allowing a new category, even if the product can be sold lawfully elsewhere.",
+    "paragraphs": [
+      "Address what happens to active listings and paid orders when a violation is discovered. Removing a listing does not resolve a customer’s outstanding payment."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe restricted businesses",
+        "https://stripe.com/legal/restricted-businesses"
+      ]
+    ],
+    "aliases": "Restricted listings Can I prohibit sellers from selling certain products?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q595",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "suspension",
+    "label": "Account suspension",
+    "title": "Can I suspend or terminate a seller’s account?",
+    "answer": "You may have that right under the agreement and applicable law. Distinguish temporarily blocking new orders from ending the relationship or withholding an existing balance.",
+    "paragraphs": [
+      "Document the reason, follow required notice and cure procedures and preserve the seller’s access to records needed to resolve open claims. Decide who will communicate with customers awaiting delivery."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Online agreement acceptance",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Account suspension Can I suspend or terminate a seller’s account?",
+    "links": [
+      [
+        "Contract Termination",
+        "/glossary/contract-termination"
+      ]
+    ]
+  },
+  {
+    "id": "Q596",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "insurance",
+    "label": "Insurance",
+    "title": "Can I require sellers to maintain insurance?",
+    "answer": "Generally, yes. Tailor the coverage to the products or services offered. A seller installing equipment in a customer’s home presents different risks from one selling downloadable artwork.",
+    "paragraphs": [
+      "Specify coverage limits, evidence of renewal and any required endorsements. Have an insurance professional confirm what the policy covers. A certificate alone does not establish that your platform is covered for a particular claim."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Insurance Can I require sellers to maintain insurance?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q597",
+    "destination": "/faq/online-marketplace-seller-agreements",
+    "anchor": "closure",
+    "label": "After closure",
+    "title": "Can a seller remain responsible for obligations after closing their account?",
+    "answer": "Yes. Identify which duties continue, including outstanding orders, dispute cooperation, refunds and reimbursement for earlier sales. Provide a way to exchange records after login access ends.",
+    "paragraphs": [
+      "If a ticket seller leaves your platform in March, explain who will handle a cancelled performance in July and how any remaining balance will be reconciled."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe dispute deadlines",
+        "https://docs.stripe.com/disputes/how-disputes-work"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "After closure Can a seller remain responsible for obligations after closing their account?",
+    "links": [
+      [
+        "Negative Account Balance",
+        "/glossary/negative-account-balance"
+      ]
+    ]
+  },
+  {
+    "id": "Q275",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "responsibility",
+    "label": "Who pays",
+    "title": "Who is responsible for a chargeback on an online marketplace?",
+    "answer": "The processor’s rules and payment setup determine which balance is initially debited. The seller agreement may give the marketplace a separate claim against the seller.",
+    "paragraphs": [
+      "For example, Stripe may debit the platform for a destination charge even when the seller is the merchant of record. Check whether a transfer reversal is available and whether the seller has funds left."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe Connect disputes",
+        "https://docs.stripe.com/connect/disputes"
+      ],
+      [
+        "Stripe merchant of record",
+        "https://docs.stripe.com/connect/merchant-of-record"
+      ]
+    ],
+    "aliases": "Who pays Who is responsible for a chargeback on an online marketplace?",
+    "links": [
+      [
+        "Merchant of Record",
+        "/glossary/merchant-of-record"
+      ]
+    ]
+  },
+  {
+    "id": "Q598",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "repayment",
+    "label": "Reimbursement",
+    "title": "Can I require sellers to reimburse my marketplace for chargebacks?",
+    "answer": "Generally, yes, if properly agreed and permitted. Specify the covered events, amount, payment deadline and what happens if the dispute is won. Include a direct repayment obligation where appropriate.",
+    "paragraphs": [
+      "A clause addressing third-party claims may leave questions about a debt between the platform and seller. Credit any amount already recovered through a transfer reversal or reserve."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Claybar v. Samson Exploration",
+        "https://law.justia.com/cases/texas/ninth-court-of-appeals/2018/09-16-00435-cv.html"
+      ],
+      [
+        "Stripe Connect disputes",
+        "https://docs.stripe.com/connect/disputes"
+      ]
+    ],
+    "aliases": "Reimbursement Can I require sellers to reimburse my marketplace for chargebacks?",
+    "links": [
+      [
+        "Indemnification",
+        "/glossary/indemnification"
+      ]
+    ]
+  },
+  {
+    "id": "Q599",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "fees",
+    "label": "Dispute fees",
+    "title": "Can I charge a seller for payment processing and dispute fees?",
+    "answer": "That depends on the agreement, processor rules and applicable law. Identify which fees can be passed through and whether they are returned if the dispute is resolved in the seller’s favor.",
+    "paragraphs": [
+      "Separate the fee charged by your processor from the commission your marketplace earned. Decide who bears the cost of a duplicate charge caused by your own checkout software."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe Connect disputes",
+        "https://docs.stripe.com/connect/disputes"
+      ],
+      [
+        "Stripe dispute deadlines",
+        "https://docs.stripe.com/disputes/how-disputes-work"
+      ]
+    ],
+    "aliases": "Dispute fees Can I charge a seller for payment processing and dispute fees?",
+    "links": [
+      [
+        "Payment Processor",
+        "/glossary/payment-processor"
+      ]
+    ]
+  },
+  {
+    "id": "Q600",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "contact",
+    "label": "Customer contact",
+    "title": "Can I require customers to contact my business before filing a chargeback?",
+    "answer": "Encourage direct contact, but avoid presenting it as a universal prerequisite. For covered consumer credit billing errors involving goods not accepted or not delivered as agreed, Regulation Z does not require the consumer to contact the merchant first.",
+    "paragraphs": [
+      "A complaint about quality after acceptance may involve different rules. Provide a working support channel without suggesting that contacting you extends the issuer’s deadlines."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Regulation Z and official commentary",
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/13/"
+      ],
+      [
+        "Texas Business and Commerce Code Chapter 17",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm"
+      ]
+    ],
+    "aliases": "Customer contact Can I require customers to contact my business before filing a chargeback?",
+    "links": [
+      [
+        "Chargeback",
+        "/glossary/chargeback"
+      ]
+    ]
+  },
+  {
+    "id": "Q601",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "prior-refund",
+    "label": "Prior refund",
+    "title": "What happens if a customer files a chargeback after receiving a refund?",
+    "answer": "Match the credit to the disputed payment. Respond through the processor by its deadline with the refund confirmation, date, amount and reference number.",
+    "paragraphs": [
+      "For a partial credit, explain what remained unpaid to the customer. Check the dispute status before issuing another credit. Stripe does not allow a separate refund on a charge while its dispute is open."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe dispute responses",
+        "https://docs.stripe.com/disputes/responding"
+      ],
+      [
+        "Stripe dispute deadlines",
+        "https://docs.stripe.com/disputes/how-disputes-work"
+      ]
+    ],
+    "aliases": "Prior refund What happens if a customer files a chargeback after receiving a refund?",
+    "links": [
+      [
+        "Chargeback",
+        "/glossary/chargeback"
+      ]
+    ]
+  },
+  {
+    "id": "Q602",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "evidence",
+    "label": "Evidence",
+    "title": "What evidence should sellers maintain to dispute a chargeback?",
+    "answer": "Keep the order, applicable terms, relevant customer communications and evidence of performance. Match the evidence to the dispute reason. Proof of delivery may do little to address a duplicate charge.",
+    "paragraphs": [
+      "For an event, retain attendance records where appropriate. Require sellers to respond early enough for your team to review and submit evidence before the processor’s deadline."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe dispute responses",
+        "https://docs.stripe.com/disputes/responding"
+      ],
+      [
+        "Stripe dispute deadlines",
+        "https://docs.stripe.com/disputes/how-disputes-work"
+      ]
+    ],
+    "aliases": "Evidence What evidence should sellers maintain to dispute a chargeback?",
+    "links": [
+      [
+        "Seller Agreement",
+        "/glossary/seller-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q603",
+    "destination": "/faq/marketplace-chargebacks-refunds",
+    "anchor": "refunds",
+    "label": "Refund requests",
+    "title": "Can a marketplace prohibit customers from requesting refunds?",
+    "answer": "A marketplace can establish a return policy subject to applicable law, its promises and processor rules. A final-sale term for a change of mind does not eliminate every remedy for nondelivery or incorrect charges.",
+    "paragraphs": [
+      "Explain which party approves returns and where to send a request. Compare the checkout language with the seller’s listing before denying a claim based on a conflicting policy."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas Business and Commerce Code Chapter 17",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.17.htm"
+      ],
+      [
+        "Regulation Z and official commentary",
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/13/"
+      ]
+    ],
+    "aliases": "Refund requests Can a marketplace prohibit customers from requesting refunds?",
+    "links": [
+      [
+        "Terms of Use",
+        "/glossary/terms-of-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q604",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "delay",
+    "label": "Delayed payouts",
+    "title": "Can an online marketplace delay payments to sellers?",
+    "answer": "Potentially. Confirm that the agreement, applicable law and processor allow the proposed delay. Identify whether you are delaying a transfer to a seller’s account or a payout to its bank.",
+    "paragraphs": [
+      "Set a release event the processor can support. For a future event, compare the performance date with the processor’s maximum holding period before promising payment after the event."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe manual payouts",
+        "https://docs.stripe.com/connect/manual-payouts"
+      ],
+      [
+        "Stripe Connect payment types",
+        "https://docs.stripe.com/connect/charges"
+      ]
+    ],
+    "aliases": "Delayed payouts Can an online marketplace delay payments to sellers?",
+    "links": [
+      [
+        "Payout Schedule",
+        "/glossary/payout-schedule"
+      ]
+    ]
+  },
+  {
+    "id": "Q605",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "percentage",
+    "label": "Percentage held",
+    "title": "Can I retain a percentage of each seller’s proceeds?",
+    "answer": "Only if you have authority and a payment arrangement that permits it. Define the percentage, calculation base, covered losses, release dates and review process.",
+    "paragraphs": [
+      "On a $1,000 sale with a $100 commission, withholding 20% of seller proceeds means retaining $180. Withholding 20% of gross sales would retain $200. The seller statement should reflect the method agreed upon."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe manual payouts",
+        "https://docs.stripe.com/connect/manual-payouts"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Percentage held Can I retain a percentage of each seller’s proceeds?",
+    "links": [
+      [
+        "Rolling Reserve",
+        "/glossary/rolling-reserve"
+      ]
+    ]
+  },
+  {
+    "id": "Q606",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "rolling",
+    "label": "Rolling reserves",
+    "title": "What is a rolling reserve?",
+    "answer": "A rolling reserve holds back part of each batch of proceeds for a specified period. Older amounts become eligible for release as new sales enter the reserve.",
+    "paragraphs": [
+      "For a 60-day reserve, track each day’s contribution separately. Explain how a claim reduces the balance and what happens to the remaining amounts if the seller stops accepting orders."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Rolling reserves What is a rolling reserve?",
+    "links": [
+      [
+        "Rolling Reserve",
+        "/glossary/rolling-reserve"
+      ]
+    ]
+  },
+  {
+    "id": "Q607",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "deductions",
+    "label": "Deductions",
+    "title": "Can I deduct outstanding balances from future seller payments?",
+    "answer": "You may be able to apply eligible debts against amounts payable to the same seller. Check the right of setoff, notice requirements, processor permissions and any legal restrictions before deducting funds.",
+    "paragraphs": [
+      "Show the original debt and each credit on the statement. If the seller stops selling, future deductions will not resolve the remaining shortfall."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe account debits",
+        "https://docs.stripe.com/connect/account-debits"
+      ],
+      [
+        "Marketplace chargebacks and seller agreements",
+        "/insights/online-marketplace-seller-chargebacks"
+      ]
+    ],
+    "aliases": "Deductions Can I deduct outstanding balances from future seller payments?",
+    "links": [
+      [
+        "Right of Setoff",
+        "/glossary/right-of-setoff"
+      ]
+    ]
+  },
+  {
+    "id": "Q608",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "bank",
+    "label": "Bank withdrawals",
+    "title": "Can I withdraw money from a seller’s bank account?",
+    "answer": "A debt alone does not give you permission to debit a bank account. Confirm valid authorization for the proposed debit and comply with the processor’s requirements and applicable banking rules.",
+    "paragraphs": [
+      "Debiting an available processor balance is different from initiating a bank withdrawal. Check what the seller actually authorized, who can initiate the debit and whether authorization remains effective."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe account debits",
+        "https://docs.stripe.com/connect/account-debits"
+      ],
+      [
+        "Stripe ACH authorizations",
+        "https://docs.stripe.com/payments/ach-direct-debit"
+      ]
+    ],
+    "aliases": "Bank withdrawals Can I withdraw money from a seller’s bank account?",
+    "links": [
+      [
+        "Connected Account",
+        "/glossary/connected-account"
+      ]
+    ]
+  },
+  {
+    "id": "Q609",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "delivery",
+    "label": "Holding funds",
+    "title": "Can I hold customer funds until a product is delivered?",
+    "answer": "Possibly, depending on who receives the money, the processor’s permitted arrangements and applicable law. A manual payout schedule is not automatically an escrow arrangement.",
+    "paragraphs": [
+      "Map the flow of funds before launch. If a buyer’s money will enter your operating account while you wait for a seller to deliver, obtain advice on the proposed arrangement before accepting payments."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Stripe manual payouts",
+        "https://docs.stripe.com/connect/manual-payouts"
+      ],
+      [
+        "Texas Finance Code Chapter 152",
+        "https://tcss.legis.texas.gov/resources/FI/htm/FI.152.htm"
+      ]
+    ],
+    "aliases": "Holding funds Can I hold customer funds until a product is delivered?",
+    "links": [
+      [
+        "Money Transmission",
+        "/glossary/money-transmission"
+      ]
+    ]
+  },
+  {
+    "id": "Q610",
+    "destination": "/faq/marketplace-payments-reserves",
+    "anchor": "licensing",
+    "label": "Licensing",
+    "title": "Does an online marketplace need a money transmitter license?",
+    "answer": "It depends on what the marketplace actually does. Texas Finance Code Chapter 152 addresses licensing and exclusions. An agent-of-payee analysis includes written appointment, how the payee presents the agent publicly and whether payment discharges the customer’s obligation without risk of nonremittance.",
+    "paragraphs": [
+      "Have counsel review the agreements and actual flow of funds. Federal money services business requirements require a separate analysis. Using a processor does not establish that the platform qualifies for an exclusion."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "updated": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas Finance Code Chapter 152",
+        "https://tcss.legis.texas.gov/resources/FI/htm/FI.152.htm"
+      ],
+      [
+        "FinCEN payment processor ruling",
+        "https://www.fincen.gov/resources/statutes-regulations/administrative-rulings/application-money-services-business"
+      ]
+    ],
+    "aliases": "Licensing Does an online marketplace need a money transmitter license?",
+    "links": [
+      [
+        "Money Transmission",
+        "/glossary/money-transmission"
+      ]
+    ]
   }
 ]
