@@ -2318,14 +2318,17 @@
     "slug": "data-retention",
     "category": "Contracts",
     "aliases": [],
-    "definition": "Data retention describes how long a business keeps information and the circumstances under which it deletes or returns it. A customer may expect access to several years of reports even though an API license allows temporary storage of the underlying records. Before agreeing to a retention period, identify where the information is stored, including logs and backups, and whether the same restrictions apply to calculations, exports and copies held by your service providers.",
+    "definition": "Data retention describes how long a business keeps information and the circumstances under which it deletes or returns it. A customer may expect access to several years of reports even though an API license allows temporary storage of the underlying records. Before agreeing to a retention period, identify where the information is stored, including logs and backups, and whether the same restrictions apply to calculations, exports and copies held by your service providers. For an online account, distinguish removing the public profile from retaining order records needed to resolve a pending dispute.",
     "sections": [],
     "relatedSlugs": [
       "data-processing-agreement",
-      "api-licensing-agreement"
+      "api-licensing-agreement",
+      "privacy-policy"
     ],
     "insightSlug": "api-agreements-customer-data",
-    "additionalInsightSlugs": [],
+    "additionalInsightSlugs": [
+      "website-mobile-app-privacy-policy"
+    ],
     "searchTerms": [
       "Data Retention",
       "data retention"
@@ -2338,14 +2341,17 @@
     "aliases": [
       "DPA"
     ],
-    "definition": "A data processing agreement sets out how one party handles personal data on behalf of another. It can address permitted instructions, confidentiality, security, assistance with customer requests, subcontractors and the return or deletion of records. For example, a software company may engage a hosting provider to store customer information. The obligations the software company accepts should reflect what the hosting provider can actually do. Applicable privacy laws may require specific provisions depending on the parties and processing involved.",
+    "definition": "A data processing agreement sets out how one party handles personal data on behalf of another. It can address permitted instructions, confidentiality, security, assistance with customer requests, subcontractors and the return or deletion of records. For example, a software company may engage a hosting provider to store customer information. The obligations the software company accepts should reflect what the hosting provider can actually do. Applicable privacy laws may require specific provisions depending on the parties and processing involved. Compare the time allowed for handling a deletion request with the time your vendor has agreed to take to assist you.",
     "sections": [],
     "relatedSlugs": [
       "subprocessor",
-      "data-retention"
+      "data-retention",
+      "data-processor"
     ],
     "insightSlug": "api-agreements-customer-data",
-    "additionalInsightSlugs": [],
+    "additionalInsightSlugs": [
+      "website-mobile-app-privacy-policy"
+    ],
     "searchTerms": [
       "Data Processing Agreement",
       "data processing agreement"
@@ -2358,17 +2364,208 @@
     "aliases": [
       "Sub-processor"
     ],
-    "definition": "A subprocessor is a provider engaged by a processor to handle personal data on behalf of a controller. For example, a software company processing a retailer’s orders might engage another company to host those records. The retailer’s agreement may require notice or approval before the software company adds another provider. A vendor’s role depends on what it actually does with the information. A provider using records for its own purposes may have a different role for that activity.",
+    "definition": "A subprocessor is a provider engaged by a processor to handle personal data on behalf of a controller. For example, a software company processing a retailer’s orders might engage another company to host those records. The retailer’s agreement may require notice or approval before the software company adds another provider. A vendor’s role depends on what it actually does with the information. A provider using records for its own purposes may have a different role for that activity. Check whether a proposed AI integration adds a provider to a list you agreed to maintain for your customers.",
     "sections": [],
     "relatedSlugs": [
       "data-processing-agreement",
-      "application-programming-interface"
+      "application-programming-interface",
+      "data-processor"
     ],
     "insightSlug": "api-agreements-customer-data",
-    "additionalInsightSlugs": [],
+    "additionalInsightSlugs": [
+      "website-mobile-app-privacy-policy"
+    ],
     "searchTerms": [
       "Subprocessor",
       "subprocessor"
+    ]
+  },
+  {
+    "name": "Privacy Policy",
+    "slug": "privacy-policy",
+    "category": "Contracts",
+    "aliases": [
+      "Privacy notice"
+    ],
+    "definition": "A privacy policy explains how a business handles information about people who use its website, application or services. A marketplace may collect a delivery address and provide it to a seller to fulfill an order. If the seller also receives an email address for marketing, the business should examine what it tells buyers and what the seller is permitted to do. The disclosures a company needs can depend on contracts with technology providers as well as applicable law.",
+    "sections": [],
+    "relatedSlugs": [
+      "personal-data",
+      "data-controller",
+      "tracking-pixel"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Privacy Policy",
+      "website privacy",
+      "privacy policy"
+    ]
+  },
+  {
+    "name": "Personal Data",
+    "slug": "personal-data",
+    "category": "Contracts",
+    "aliases": [],
+    "definition": "Under Chapter 541 of the Texas Business & Commerce Code, personal data includes information linked or reasonably linkable to an identified or identifiable individual. It can include pseudonymous information when combined with additional information that reasonably links it to someone. Replacing a customer’s name with an account number may accomplish very little if your company can use that number to retrieve their entire profile. The Texas definition excludes publicly available information and deidentified data as those terms are defined by the statute.",
+    "sections": [],
+    "relatedSlugs": [
+      "sensitive-data",
+      "data-controller"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Personal Data",
+      "website privacy",
+      "personal data"
+    ]
+  },
+  {
+    "name": "Sensitive Data",
+    "slug": "sensitive-data",
+    "category": "Contracts",
+    "aliases": [
+      "Sensitive personal data"
+    ],
+    "definition": "Sensitive data is a category of personal data that receives additional protection under Texas privacy law. Examples include precise geolocation, personal data collected from a known child and certain information revealing a health diagnosis. The rules depend on the activity and the business involved. A qualifying small business generally needs consent before selling sensitive consumer data. A controller subject to the broader Texas requirements generally needs consent to process sensitive data, with distinct rules for known children.",
+    "sections": [],
+    "relatedSlugs": [
+      "precise-geolocation-data",
+      "data-protection-assessment"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Sensitive Data",
+      "website privacy",
+      "sensitive data"
+    ]
+  },
+  {
+    "name": "Data Controller",
+    "slug": "data-controller",
+    "category": "Contracts",
+    "aliases": [
+      "Controller"
+    ],
+    "definition": "A controller determines why and how personal data is processed, either alone or with others. A marketplace that decides to collect a buyer’s shipping address to fulfill an order may act as a controller for that activity even if it hires another company to host its database. When reviewing an agreement, identify who makes the decisions about each use of the information. One company may perform different roles in different parts of the same transaction.",
+    "sections": [],
+    "relatedSlugs": [
+      "data-processor",
+      "data-protection-assessment"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Data Controller",
+      "website privacy",
+      "data controller"
+    ]
+  },
+  {
+    "name": "Data Processor",
+    "slug": "data-processor",
+    "category": "Contracts",
+    "aliases": [
+      "Processor"
+    ],
+    "definition": "A processor handles personal data on behalf of a controller. For example, a service may send order confirmations using email addresses provided by a marketplace and follow the marketplace’s instructions concerning delivery and deletion. If the service also uses those addresses to develop its own advertising audience, evaluate that activity separately. Calling the service a processor in the contract will not resolve what role it actually performs. Texas law specifies contract requirements for processing subject to Chapter 541.",
+    "sections": [],
+    "relatedSlugs": [
+      "data-controller",
+      "personal-data"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Data Processor",
+      "website privacy",
+      "data processor"
+    ]
+  },
+  {
+    "name": "Targeted Advertising",
+    "slug": "targeted-advertising",
+    "category": "Contracts",
+    "aliases": [
+      "Behavioral advertising"
+    ],
+    "definition": "Under Texas privacy law, targeted advertising generally involves selecting an advertisement using personal data about a consumer’s activities over time across unaffiliated websites or applications to predict interests or preferences. An advertisement based on the product someone is currently viewing is different from one selected using that person’s browsing history across other businesses. Texas also excludes processing solely to measure or report advertising performance, reach or frequency. Review how the advertising company actually uses the information it receives.",
+    "sections": [],
+    "relatedSlugs": [
+      "tracking-pixel",
+      "data-protection-assessment"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Targeted Advertising",
+      "website privacy",
+      "targeted advertising"
+    ]
+  },
+  {
+    "name": "Tracking Pixel",
+    "slug": "tracking-pixel",
+    "category": "Contracts",
+    "aliases": [
+      "Advertising pixel"
+    ],
+    "definition": "A tracking pixel is a tool that can notify another system when someone views a page or completes an action. An online store might use a pixel to tell an advertising service that a purchase followed a particular advertisement. The information transmitted depends on the implementation and can include a page address, identifiers and transaction details. Test a purchase using fictional information and inspect the outgoing request before describing the activity in a privacy policy. Check for separate transfers from your server as well.",
+    "sections": [],
+    "relatedSlugs": [
+      "targeted-advertising",
+      "privacy-policy"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Tracking Pixel",
+      "website privacy",
+      "tracking pixel"
+    ]
+  },
+  {
+    "name": "Precise Geolocation Data",
+    "slug": "precise-geolocation-data",
+    "category": "Contracts",
+    "aliases": [
+      "Precise location"
+    ],
+    "definition": "Texas law generally treats technology-derived information that directly identifies an individual’s specific location within a radius of 1,750 feet as precise geolocation data. The definition excludes communications content and certain utility-related data. Precise geolocation is sensitive data under Chapter 541. A marketplace that helps buyers find nearby inventory should compare the accuracy the feature needs with the location information it actually requests. Allowing the buyer to select a city may be sufficient for an initial search.",
+    "sections": [],
+    "relatedSlugs": [
+      "sensitive-data",
+      "data-protection-assessment"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Precise Geolocation Data",
+      "website privacy",
+      "precise geolocation data"
+    ]
+  },
+  {
+    "name": "Data Protection Assessment",
+    "slug": "data-protection-assessment",
+    "category": "Contracts",
+    "aliases": [
+      "Privacy impact assessment"
+    ],
+    "definition": "A data protection assessment is a documented evaluation of the benefits and risks associated with a particular use of personal data. Texas law requires covered controllers to conduct assessments for specified activities, including targeted advertising, sales of personal data and processing sensitive data. For a marketplace planning a location feature, the assessment could address who benefits from collecting precise coordinates, what harm might follow from disclosing them and whether approximate distances or shorter retention would reduce that risk.",
+    "sections": [],
+    "relatedSlugs": [
+      "sensitive-data",
+      "data-controller"
+    ],
+    "insightSlug": "website-mobile-app-privacy-policy",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Data Protection Assessment",
+      "website privacy",
+      "data protection assessment"
     ]
   }
 ]

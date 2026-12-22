@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4E.2 releases 74 approved answers on ten pages", () => {
+test("4E.3 releases 88 approved answers on twelve pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 10);
+    assert.equal(published.length, 12);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 10);
-    assert.equal(directory.flatMap((t) => t.items).length, 74);
+    assert.equal(pages.length, 12);
+    assert.equal(directory.flatMap((t) => t.items).length, 88);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -157,6 +157,24 @@ test("4E.2 API groups are searchable, dated and linked from the production Insig
     for (const q of page.items) {
       assert.ok(directory.some(group => group.items.some(item => item.id === q.id)));
       for (const [, url] of q.links) assert.ok(url in ids);
+    }
+  }
+});
+
+test("4E.3 privacy groups have distinct anchors, searchable answers and registered links in production", () => {
+  const { pages, directory } = load("registry", "production");
+  const { rank } = load("search");
+  const article = read("app/insights/content/PrivacyPolicyArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
+  for (const path of ["/faq/privacy-policy-requirements", "/faq/website-tracking-customer-data"]) {
+    const group = pages.find(p => p.path === path);
+    assert.equal(group.items.length, 7);
+    assert.equal(new Set(group.items.map(q => q.anchor)).size, 7);
+    assert.ok(article.includes('href="' + path + '"'));
+    for (const q of group.items) {
+      const entry = directory.flatMap(t => t.items).find(t => t.id === q.id);
+      assert.ok(rank(q.title, entry) > 0);
+      for (const [, href] of q.links) assert.ok(href in ids);
     }
   }
 });
