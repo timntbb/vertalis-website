@@ -49,6 +49,93 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "website-terms-of-use",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "Website terms",
+    "title": "What terms does",
+    "accent": "my website need?",
+    "summary": "Decide what belongs in your online agreement, how it differs from your privacy policy and how to update it as your product changes.",
+    "lead": "Decide what belongs in your online agreement, how it differs from your privacy policy and how to update it as your product changes.",
+    "related": [
+      [
+        "Compare three checkout designs",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Online acceptance",
+        "/faq/online-contract-acceptance"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "How do your customers sign up and pay?",
+      "description": "We can discuss how your checkout works and which agreements or disclosures may need review. Use sample information when describing a transaction."
+    }
+  },
+  {
+    "slug": "online-contract-acceptance",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "Electronic acceptance",
+    "title": "How do I prove a customer",
+    "accent": "accepted my terms?",
+    "summary": "Compare checkboxes, links and mobile checkout. Learn what to preserve when someone buys for a company or disputes an agreement.",
+    "lead": "Compare checkboxes, links and mobile checkout. Learn what to preserve when someone buys for a company or disputes an agreement.",
+    "related": [
+      [
+        "Compare three checkout designs",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Subscription billing",
+        "/faq/subscription-cancellation-refunds"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "How do your customers sign up and pay?",
+      "description": "We can discuss how your checkout works and which agreements or disclosures may need review. Use sample information when describing a transaction."
+    }
+  },
+  {
+    "slug": "subscription-cancellation-refunds",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "Subscription billing",
+    "title": "Can I automatically",
+    "accent": "renew a subscription?",
+    "summary": "Review trial conversions, recurring charges, cancellation methods and refund requests before your next billing cycle.",
+    "lead": "Review trial conversions, recurring charges, cancellation methods and refund requests before your next billing cycle.",
+    "related": [
+      [
+        "Compare three checkout designs",
+        "/insights/website-terms-of-use-texas"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Website terms",
+        "/faq/website-terms-of-use"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "How do your customers sign up and pay?",
+      "description": "We can discuss how your checkout works and which agreements or disclosures may need review. Use sample information when describing a transaction."
+    }
+  },
+  {
     "slug": "privacy-policy-requirements",
     "status": "published",
     "reviewedOn": "2026-12-21",

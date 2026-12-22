@@ -1,0 +1,28 @@
+.demo{margin:2rem 0;border:1px solid #ae855c88;border-radius:6px;background:#18191a;padding:clamp(16px,4vw,32px);color:#e9e4df;font:400 16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.demo p{margin:10px 0!important;font:inherit!important;color:inherit!important}
+.kicker{color:#f6ad74;letter-spacing:.15em;text-transform:uppercase;font-size:12px;font-weight:650}
+.title{display:block;font:400 clamp(25px,4vw,34px)/1.18 Georgia,serif;color:white;margin-top:8px}
+.demo button,.checks label,.checks input{cursor:pointer}
+.demo button:focus-visible,.demo input:focus-visible{outline:3px solid #d76d27;outline-offset:3px}
+.choices{display:flex;gap:6px;margin:22px 0 12px;flex-wrap:wrap}
+.choices button{padding:9px 6px;flex:1 1 max-content;font-size:14px;color:#faf6f1;border:1px solid #797470;min-height:44px;border-radius:3px;background:transparent}
+.choices button[aria-pressed=true]{color:#171717;background:#f5d7bc;border-color:#f5d7bc;font-weight:650}
+.paper{background:#faf6f1;color:#24211e;padding:clamp(16px,4vw,26px);border-radius:4px;font-size:15px}
+.paper .kicker{color:#844011}
+.price{display:flex;justify-content:space-between;gap:4px 20px;flex-wrap:wrap;margin:12px 0 8px;font-size:18px}
+.notice,.checks,.sample{margin-top:18px}
+.link,.reset{background:transparent;padding:0;border:0;text-decoration:underline;text-underline-offset:3px;font:inherit}
+.link{color:#803506;font-weight:600}
+.checks>div{display:flex;gap:12px;align-items:flex-start;margin:14px 0}
+.checks input{appearance:auto;width:20px;height:20px;flex-shrink:0;margin-top:2px;accent-color:#863d0a}
+.buy{margin:18px 0 4px;width:100%;color:white;background:#27221e;min-height:48px;padding:10px;border-radius:3px;font-weight:600}
+.buy:disabled{background:#d8d2cb;color:#58504b;cursor:not-allowed}
+.foot{margin-top:22px;text-align:center;font-size:14px}
+.sample{border-top:1px solid #bca993;padding-top:14px}
+.note{margin:22px 0 6px;padding-left:14px;border-left:2px solid #c06020}
+.record{margin-top:20px;background:#101112;padding:16px}
+.record dl{margin-top:10px}
+.record dl div{padding:9px 0;border-top:1px solid #ffffff2b;display:flex;gap:4px 16px;flex-wrap:wrap;justify-content:space-between}
+.record dt{font-size:14px;color:#d1b799}
+.record dd{margin:0;font-size:14px}
+.reset{color:#f6ad74;min-height:44px;font-size:14px}

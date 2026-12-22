@@ -1,3 +1,4 @@
+import OnlineTermsArticle from "./content/OnlineTermsArticle";
 import PrivacyPolicyArticle from "./content/PrivacyPolicyArticle";
 import ApiAgreementArticle from "./content/ApiAgreementArticle";
 import WorkerClassificationArticle from "./content/WorkerClassificationArticle";
@@ -56,6 +57,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "website-terms-of-use-texas",
+    category: "Contracts",
+    title: "Are Your Website’s Terms of Use Actually Enforceable?",
+    subtitle: "Having an attorney prepare your terms of use is only part of establishing an enforceable agreement with the people using your website or application.",
+    excerpt: "Compare three checkout designs and see which records could help you prove what a customer agreed to when purchasing a subscription.",
+    seoTitle: "Are Your Website’s Terms of Use Enforceable? | Vertalis",
+    seoDescription: "Learn how Texas courts evaluate online terms, try three sample checkouts and see which records to keep when customers subscribe, renew or cancel.",
+    date: "December 21, 2026",
+    readTime: "10 min read",
+    sections: [],
+    content: <OnlineTermsArticle />,
+  },
   {
     slug: "website-mobile-app-privacy-policy",
     category: "Contracts",

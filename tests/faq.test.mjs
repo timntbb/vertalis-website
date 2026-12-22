@@ -32,8 +32,8 @@ test("4E.3 releases 88 approved answers on twelve pages", () => {
     const { pages, published, directory } = load("registry", env);
     assert.equal(published.length, 12);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 12);
-    assert.equal(directory.flatMap((t) => t.items).length, 88);
+    assert.equal(pages.length, env === "preview" ? 15 : 12);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 106 : 88);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -177,4 +177,22 @@ test("4E.3 privacy groups have distinct anchors, searchable answers and register
       for (const [, href] of q.links) assert.ok(href in ids);
     }
   }
+});
+
+test("4E.4 terms, acceptance and subscription groups have working links, search and separate anchors", () => {
+  const { pages, directory } = load("registry", "preview");
+  const { rank } = load("search");
+  const article = read("app/insights/content/OnlineTermsArticle.tsx");
+  for (const path of ["/faq/website-terms-of-use", "/faq/online-contract-acceptance", "/faq/subscription-cancellation-refunds"]) {
+    const group = pages.find(p => p.path === path);
+    assert.equal(group.items.length, 6);
+    assert.equal(new Set(group.items.map(q => q.anchor)).size, 6);
+    assert.ok(article.includes('href="' + path + '"'));
+    for (const q of group.items) {
+      const entry = directory.flatMap(t => t.items).find(t => t.id === q.id);
+      assert.ok(rank(q.title, entry) > 0);
+      for (const [, href] of q.links) assert.ok(href in ids);
+    }
+  }
+  for (const [, href] of article.matchAll(/href="(\/[^"]+)"/g)) assert.ok(href in ids, href);
 });
