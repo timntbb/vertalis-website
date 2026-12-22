@@ -2098,5 +2098,383 @@
         "/glossary/data-retention"
       ]
     ]
+  },
+  {
+    "id": "Q550",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "when-required",
+    "label": "When a policy is required",
+    "title": "Does every business need a privacy policy?",
+    "answer": "A website alone does not create a universal obligation to publish a privacy policy. The services you use can require one even if you qualify for a small business exemption under Texas law.",
+    "paragraphs": [
+      "Check the agreements your developer accepted when connecting analytics, registering an API client or submitting an app. A Google Analytics installation alone can change the answer for a simple landing page."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Google Analytics terms, §7",
+        "https://marketingplatform.google.com/about/analytics/terms/us/"
+      ],
+      [
+        "Google APIs Terms, §3",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "When a policy is required Does every business need a privacy policy?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q283",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "texas-small-business",
+    "label": "Small business exemption",
+    "title": "Does every Texas small business have to comply with the Texas Data Privacy and Security Act?",
+    "answer": "Many SBA-defined small businesses fall outside most of Chapter 541. Check your industry’s size standard, receipts or employee counts, affiliates and any other statutory exclusions.",
+    "paragraphs": [
+      "Section 541.107 still restricts sales of sensitive consumer data by qualifying small businesses. For example, review any exchange involving precise location information before providing it to an advertiser."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ],
+      [
+        "SBA industry size standards",
+        "https://www.sba.gov/document/support-table-size-standards"
+      ]
+    ],
+    "aliases": "Small business exemption TDPSA small business exception",
+    "links": [
+      [
+        "Sensitive Data",
+        "/glossary/sensitive-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q551",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "email",
+    "label": "Email addresses",
+    "title": "Do I need a privacy policy if I only collect email addresses?",
+    "answer": "An email address linked to an individual can be personal data. Whether a policy is required depends on the applicable laws and agreements. Start with the service collecting your signups.",
+    "paragraphs": [
+      "A waitlist might send addresses to a mailing service and also trigger an advertising event. Check what happens when someone submits the form and whether any information leaves the page before submission."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ],
+      [
+        "Google Analytics terms, §7",
+        "https://marketingplatform.google.com/about/analytics/terms/us/"
+      ]
+    ],
+    "aliases": "Email addresses Do I need a privacy policy if I only collect email addresses?",
+    "links": [
+      [
+        "Personal Data",
+        "/glossary/personal-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q552",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "mobile-app",
+    "label": "Mobile apps",
+    "title": "Do I need a privacy policy for a mobile app?",
+    "answer": "Apple requires a privacy policy link in App Store Connect and easy access to the policy within your application. Check the requirements for each store through which you plan to distribute the app.",
+    "paragraphs": [
+      "Compare your store disclosures with a new account, a purchase and a deletion request using sample records. Include the activity of software libraries your developer added to the product."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Apple App Review Guidelines, §5.1.1",
+        "https://developer.apple.com/app-store/review/guidelines/"
+      ]
+    ],
+    "aliases": "Mobile apps Do I need a privacy policy for a mobile app?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q553",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "generators",
+    "label": "Policy generators",
+    "title": "Can I use a free privacy policy generator?",
+    "answer": "A generator may be a reasonable starting point for a straightforward website. Its usefulness depends on the questions it asks and how accurately you can answer them.",
+    "paragraphs": [
+      "If the generator asks who receives personal information, consider the buyer’s address sent to a marketplace seller as well as the vendors you pay. Compare the draft with your actual checkout process and provider agreements."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Google APIs Terms, §3",
+        "https://developers.google.com/terms"
+      ],
+      [
+        "Google Analytics terms, §7",
+        "https://marketingplatform.google.com/about/analytics/terms/us/"
+      ]
+    ],
+    "aliases": "Policy generators Can I use a free privacy policy generator?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q554",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "copying",
+    "label": "Competitor policies",
+    "title": "Can I copy another company’s privacy policy?",
+    "answer": "I would discourage it. Even a direct competitor may handle payments differently, allow different uses of customer information or promise a deletion process your business cannot perform.",
+    "paragraphs": [
+      "Compare your own agreements and the screens your customers use before making representations about confidentiality. Inaccurate statements about sharing information can raise consumer protection concerns."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "FTC order involving BetterHelp",
+        "https://www.ftc.gov/news-events/news/press-releases/2023/07/ftc-gives-final-approval-order-banning-betterhelp-sharing-sensitive-health-data-advertising"
+      ],
+      [
+        "Federal Trade Commission Act",
+        "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act"
+      ]
+    ],
+    "aliases": "Competitor policies Can I copy another company’s privacy policy?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q555",
+    "destination": "/faq/privacy-policy-requirements",
+    "anchor": "updates",
+    "label": "Policy updates",
+    "title": "How frequently should I update my privacy policy?",
+    "answer": "Review the policy before materially changing your product or introducing a new use of customer information. A periodic review also helps identify changes made by marketing staff or developers.",
+    "paragraphs": [
+      "Adding local pickup to a marketplace could disclose a seller’s address to buyers for the first time. Review what customers see and whether additional permission is required before activating the feature."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ],
+      [
+        "Google APIs Terms, §3",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Policy updates How frequently should I update my privacy policy?",
+    "links": [
+      [
+        "Precise Geolocation Data",
+        "/glossary/precise-geolocation-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q556",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "cookies",
+    "label": "Cookie banners",
+    "title": "Does my website need a cookie banner?",
+    "answer": "Texas law does not require the same cookie banner on every website. Identify the tools in use, the people you serve and whether you must provide notice, obtain consent or offer an opt-out.",
+    "paragraphs": [
+      "For covered businesses, check how qualifying consumer opt-out requests for sales or targeted advertising are handled, including those submitted through authorized agents using browser technology. Test what the site transmits after the visitor makes a choice."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ]
+    ],
+    "aliases": "Cookie banners Does my website need a cookie banner?",
+    "links": [
+      [
+        "Targeted Advertising",
+        "/glossary/targeted-advertising"
+      ]
+    ]
+  },
+  {
+    "id": "Q557",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "analytics",
+    "label": "Google Analytics",
+    "title": "Does using Google Analytics require a privacy policy?",
+    "answer": "Yes. Google’s U.S. Analytics terms require an appropriate published policy that you follow. It must address the technologies used to collect data and disclose your use of Analytics and how it processes information.",
+    "paragraphs": [
+      "Check the terms against the particular features you enable. A policy describing basic traffic measurements may leave out additional information sent when you connect advertising features."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Google Analytics terms, §7",
+        "https://marketingplatform.google.com/about/analytics/terms/us/"
+      ]
+    ],
+    "aliases": "Google Analytics Does using Google Analytics require a privacy policy?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q284",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "pixels",
+    "label": "Tracking pixels",
+    "title": "How do I determine what tracking pixels collect?",
+    "answer": "Ask your developer and marketing team for a list of tags, the events that activate them and the recipients. Test a page visit, signup and purchase using fictional information.",
+    "paragraphs": [
+      "Inspect the actual requests, including page addresses, identifiers and event details. Compare the results before and after privacy selections. Check transfers made by your server that a browser inspection would miss."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "FTC guidance on tracking pixels",
+        "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2023/03/lurking-beneath-surface-hidden-impacts-pixel-tracking"
+      ]
+    ],
+    "aliases": "Tracking pixels How do I determine what tracking pixels collect?",
+    "links": [
+      [
+        "Tracking Pixel",
+        "/glossary/tracking-pixel"
+      ]
+    ]
+  },
+  {
+    "id": "Q558",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "payments",
+    "label": "Payment processors",
+    "title": "Is sharing information with a payment processor considered selling data?",
+    "answer": "Texas excludes a disclosure to a processor handling personal data on your behalf from the definition of a sale. Review the payment company’s actual role in each activity before relying on that exclusion.",
+    "paragraphs": [
+      "Processing a checkout transaction and independently using a buyer’s information to advertise another service can present different issues. Identify the recipient, the exchange of value and any applicable exceptions for each use."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ]
+    ],
+    "aliases": "Payment processors Is sharing information with a payment processor considered selling data?",
+    "links": [
+      [
+        "Data Processor",
+        "/glossary/data-processor"
+      ]
+    ]
+  },
+  {
+    "id": "Q287",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "location",
+    "label": "Location services",
+    "title": "Does collecting location information require consent?",
+    "answer": "Texas treats precise geolocation as sensitive data. A covered controller generally needs consent to process a consumer’s sensitive data. Special rules apply to known children. Qualifying small businesses should separately check Section 541.107 concerning sales.",
+    "paragraphs": [
+      "Determine how accurately the feature locates the user and who receives the coordinates. A request for permission to find nearby sellers may leave other uses, such as advertising, unresolved."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ]
+    ],
+    "aliases": "Location services Does collecting location information require consent?",
+    "links": [
+      [
+        "Precise Geolocation Data",
+        "/glossary/precise-geolocation-data"
+      ]
+    ]
+  },
+  {
+    "id": "Q559",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "retention",
+    "label": "Record retention",
+    "title": "How long can I retain customer information?",
+    "answer": "There is no single retention period for every customer record. Review the purpose of each record, any duties to preserve it, applicable privacy requirements and storage limits in vendor agreements.",
+    "paragraphs": [
+      "A marketplace may need an order record to resolve a chargeback without needing to keep a buyer’s precise location history. Identify which records are held by your vendors and when backup copies expire."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ],
+      [
+        "Google APIs Terms, §3",
+        "https://developers.google.com/terms"
+      ]
+    ],
+    "aliases": "Record retention How long can I retain customer information?",
+    "links": [
+      [
+        "Data Retention",
+        "/glossary/data-retention"
+      ]
+    ]
+  },
+  {
+    "id": "Q286",
+    "destination": "/faq/website-tracking-customer-data",
+    "anchor": "deletion",
+    "label": "Deletion requests",
+    "title": "What should I do when a customer requests deletion?",
+    "answer": "Record the date, authenticate the requester using commercially reasonable means and identify copies held by your providers. Check applicable exceptions before promising deletion. A covered Texas controller generally must respond without undue delay and within 45 days.",
+    "paragraphs": [
+      "A single additional 45 days may be available when reasonably necessary, with notice and reasons within the initial period. If declining to act, explain why and how to appeal within the original 45 days. A written appeal response is due within 60 days of receiving the appeal."
+    ],
+    "status": "preview",
+    "sources": [
+      [
+        "Texas Business & Commerce Code, Chapter 541",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm"
+      ]
+    ],
+    "aliases": "Deletion requests What should I do when a customer requests deletion?",
+    "links": [
+      [
+        "Data Controller",
+        "/glossary/data-controller"
+      ]
+    ]
   }
 ]

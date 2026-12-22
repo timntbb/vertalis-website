@@ -270,7 +270,8 @@
     "work": "We walk through the deal with your team, from the first sales promise to the final invoice, and draft or review the contract against that process. We can mark up the other side’s form, identify the provisions worth negotiating and suggest fallback language. For this deal, that might mean objective acceptance tests, a review window and a process for correcting specific defects.",
     "insights": [
       "contract-red-flags-texas-business-owners",
-      "are-oral-email-and-text-agreements-enforceable-in-texas"
+      "are-oral-email-and-text-agreements-enforceable-in-texas",
+      "website-mobile-app-privacy-policy"
     ],
     "terms": [
       "contract-formation",
@@ -310,6 +311,10 @@
       {
         "question": "Can I revise a business contract template I found online?",
         "answer": "A template can provide a starting point. Compare its assumptions with how you quote, deliver, invoice and handle cancellations, then check whether any referenced schedules or policies are missing."
+      },
+      {
+        "question": "Can you review my website or application before launch?",
+        "answer": "A review can cover a privacy policy on its own or extend to your terms of use, seller agreements and the disclosures customers see at registration and checkout. A walkthrough with sample information helps identify which documents and screens need attention. A technical security audit is a separate engagement."
       }
     ]
   },
@@ -427,7 +432,8 @@
     "work": "We ask which customers and markets you want to keep open as we review the commercial rights to your software, content or other assets. We can define permitted uses, exclusivity, sublicensing, fees, reporting and termination. We also check whether third-party terms limit what you can grant and involve specialist counsel for patent, complex privacy or industry-specific issues.",
     "insights": [
       "intellectual-property-risks-startups",
-      "you-paid-a-developer-to-build-your-app"
+      "you-paid-a-developer-to-build-your-app",
+      "website-mobile-app-privacy-policy"
     ],
     "terms": [
       "copyright",
@@ -467,6 +473,10 @@
       {
         "question": "What should I check before agreeing to an exclusive license?",
         "answer": "Look at the covered products, territory, customers and term. Consider sales milestones and a way to end exclusivity if the partner misses them."
+      },
+      {
+        "question": "Does my privacy policy cover the permissions I need from an API provider?",
+        "answer": "Your privacy policy can explain a proposed use to customers. The API provider may separately limit what you can retain or send to another company. We can compare a proposed integration with the license and identify permissions to address before development."
       }
     ]
   },

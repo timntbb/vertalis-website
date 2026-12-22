@@ -1,3 +1,4 @@
+import PrivacyPolicyArticle from "./content/PrivacyPolicyArticle";
 import ApiAgreementArticle from "./content/ApiAgreementArticle";
 import WorkerClassificationArticle from "./content/WorkerClassificationArticle";
 import Link from "next/link";
@@ -55,6 +56,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "website-mobile-app-privacy-policy",
+    category: "Contracts",
+    title: "Does My Website or Mobile App Need a Privacy Policy?",
+    subtitle: "How API agreements, third-party integrations, advertising services and privacy laws affect your business.",
+    excerpt: "Your platform agreements may require a privacy policy before your first sale. Follow a marketplace transaction to see what your customers need to know.",
+    seoTitle: "Does My Website or App Need a Privacy Policy? | Vertalis",
+    seoDescription: "Learn when Google Analytics, API terms, App Store rules and Texas law require privacy disclosures for a website, SaaS product or mobile app.",
+    date: "December 21, 2026",
+    readTime: "9 min read",
+    sections: [],
+    content: <PrivacyPolicyArticle />,
+  },
   {
     slug: "api-agreements-customer-data",
     category: "Contracts",

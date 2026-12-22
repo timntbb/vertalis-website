@@ -49,6 +49,64 @@ type Topic = Review & {
 };
 const topics: Topic[] = [
   {
+    "slug": "privacy-policy-requirements",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "Privacy policies",
+    "title": "Does my website or app",
+    "accent": "need a privacy policy?",
+    "summary": "Check your analytics, app distribution and API agreements before relying on a small business exemption or a template.",
+    "lead": "Check your analytics, app distribution and API agreements before relying on a small business exemption or a template.",
+    "related": [
+      [
+        "Website and app privacy policies",
+        "/insights/website-mobile-app-privacy-policy"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Tracking and customer information",
+        "/faq/website-tracking-customer-data"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Planning a new feature or a website launch?",
+      "description": "We can discuss the information your product collects and which agreements, disclosures or customer controls may need review."
+    }
+  },
+  {
+    "slug": "website-tracking-customer-data",
+    "status": "preview",
+    "area": "contracts-transactions",
+    "topic": "Website tracking",
+    "title": "What information does",
+    "accent": "my website share?",
+    "summary": "Review cookies, pixels, location services and payment providers. Check how your business handles retention and deletion requests.",
+    "lead": "Review cookies, pixels, location services and payment providers. Check how your business handles retention and deletion requests.",
+    "related": [
+      [
+        "Website and app privacy policies",
+        "/insights/website-mobile-app-privacy-policy"
+      ],
+      [
+        "Contract drafting and review",
+        "/services/contracts-transactions/contract-drafting-review"
+      ],
+      [
+        "Privacy policy requirements",
+        "/faq/privacy-policy-requirements"
+      ]
+    ],
+    "invitation": {
+      "kind": "inline",
+      "heading": "Planning a new feature or a website launch?",
+      "description": "We can discuss the information your product collects and which agreements, disclosures or customer controls may need review."
+    }
+  },
+  {
     "slug": "api-access",
     "status": "published",
     "reviewedOn": "2026-12-21",

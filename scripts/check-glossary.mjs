@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 
 const terms = JSON.parse(readFileSync("app/glossary/terms.json", "utf8"));
-assert.equal(terms.length, 92, "Expected 92 canonical glossary entries.");
+assert.equal(terms.length, 101, "Expected 101 canonical glossary entries.");
 const slugs = new Set(terms.map((term) => term.slug));
 assert.equal(slugs.size, terms.length, "Glossary slugs must be unique.");
 assert.equal(new Set(terms.map((term) => term.name.toLowerCase())).size, terms.length, "Term names must be unique.");
