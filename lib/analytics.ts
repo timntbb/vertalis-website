@@ -78,6 +78,8 @@ export function startAnalytics() {
 }
 
 const actions = {
+  contract_check_start: {},
+  contract_check_complete: {},
   counsel_assessment: {},
   counsel_comparison: {},
   counsel_print: {},

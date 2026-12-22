@@ -1229,7 +1229,8 @@
     ],
     "additionalInsightSlugs": [
       "three-contracts-before-your-first-customer",
-      "online-marketplace-launch-documents"
+      "online-marketplace-launch-documents",
+      "business-contract-drafting-cost"
     ]
   },
   {
@@ -1873,7 +1874,8 @@
     "additionalInsightSlugs": [
       "three-contracts-before-your-first-customer",
       "contract-red-flags-texas-business-owners",
-      "online-marketplace-launch-documents"
+      "online-marketplace-launch-documents",
+      "business-contract-drafting-cost"
     ]
   },
   {
@@ -2988,7 +2990,9 @@
       "software-development-agreement"
     ],
     "insightSlug": "online-marketplace-launch-documents",
-    "additionalInsightSlugs": [],
+    "additionalInsightSlugs": [
+      "business-contract-drafting-cost"
+    ],
     "searchTerms": [
       "Change Order",
       "marketplace launch",

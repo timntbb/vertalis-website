@@ -4346,5 +4346,205 @@
         "/glossary/acceptance-criteria"
       ]
     ]
+  },
+  {
+    "id": "Q658",
+    "destination": "/faq/business-contract-package",
+    "anchor": "cost",
+    "label": "Flat fees",
+    "title": "How much does a business contract package cost?",
+    "answer": "Vertalis quotes $1,200 to $2,500 for qualifying engagements. After discussing how you work, we give you one flat fee for the documents and revisions identified in the proposal.",
+    "paragraphs": [
+      "The quote reflects the complexity of your customer relationships and the work needed to coordinate the forms. Individual drafting and specialized work can be priced separately."
+    ],
+    "aliases": "flat fee fixed price business contract package Flat fees",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q659",
+    "destination": "/faq/business-contract-package",
+    "anchor": "forms",
+    "label": "Included forms",
+    "title": "How many contracts will I receive?",
+    "answer": "We identify the specific documents before you hire us. There is no guaranteed document count. A consultant might need an agreement and a short project form. An agency may also need a change order.",
+    "paragraphs": [
+      "You receive editable Word documents, written instructions and an attorney walkthrough. The instructions explain what to complete for each new job."
+    ],
+    "aliases": "flat fee fixed price business contract package Included forms",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q660",
+    "destination": "/faq/business-contract-package",
+    "anchor": "time",
+    "label": "Turnaround",
+    "title": "Can I get contracts drafted within two business days?",
+    "answer": "For qualifying projects, we target initial drafts within one to two business days after engagement, advance payment and complete intake. We confirm availability before you hire us.",
+    "paragraphs": [
+      "Tell us about an upcoming deadline during the consultation. Final timing depends on the feedback and revisions needed. Scheduling a call does not reserve a delivery date."
+    ],
+    "aliases": "flat fee fixed price business contract package Turnaround",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q661",
+    "destination": "/faq/business-contract-package",
+    "anchor": "existing",
+    "label": "Existing forms",
+    "title": "Can I use my existing proposals and contracts?",
+    "answer": "Yes. We can discuss what works in your existing materials, what causes confusion and whether revision or new drafting makes more sense.",
+    "paragraphs": [
+      "Have a typical job in mind for the call. Leave confidential information out of the booking form and wait for instructions before sending documents."
+    ],
+    "aliases": "flat fee fixed price business contract package Existing forms",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q662",
+    "destination": "/faq/business-contract-package",
+    "anchor": "reuse",
+    "label": "Repeat work",
+    "title": "Can I reuse the contracts with new customers?",
+    "answer": "We prepare the agreed forms for repeat use within your business. A new customer generally needs to accept the applicable terms. A returning customer may only need a new project form under a continuing agreement.",
+    "paragraphs": [
+      "Use your instructions to identify what changes. A different service, buyer, payment arrangement or unusual risk can warrant further review."
+    ],
+    "aliases": "flat fee fixed price business contract package Repeat work",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q663",
+    "destination": "/faq/business-contract-package",
+    "anchor": "revision",
+    "label": "Revisions",
+    "title": "What if I need changes after receiving my drafts?",
+    "answer": "The written proposal identifies included revisions and the walkthrough. Send consolidated feedback about the agreed work so the forms can be updated together.",
+    "paragraphs": [
+      "Additional service lines, later updates and negotiations with another party are separately scoped. We obtain your approval before undertaking work outside the agreement."
+    ],
+    "aliases": "flat fee fixed price business contract package Revisions",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q664",
+    "destination": "/faq/business-contract-package",
+    "anchor": "payment",
+    "label": "Payment",
+    "title": "When do I pay the flat fee?",
+    "answer": "We discuss scope and pricing before engagement and request the agreed amount in advance. Payment instructions and the terms governing fees are in the written engagement agreement.",
+    "paragraphs": [
+      "The free consultation is an opportunity to discuss fit and timing. It does not include drafting, a full document review or negotiation with your customer."
+    ],
+    "aliases": "flat fee fixed price business contract package Payment",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
+  },
+  {
+    "id": "Q665",
+    "destination": "/faq/business-contract-package",
+    "anchor": "negotiation",
+    "label": "Customer changes",
+    "title": "Will you negotiate with my customer for this price?",
+    "answer": "Negotiations are separate. If your customer has already sent a contract or redlines, tell us about that before selecting a package.",
+    "paragraphs": [
+      "A review of the document you actually need to sign may be more useful. Complex licensing, regulated matters and agreements involving multiple parties may need their own proposal."
+    ],
+    "aliases": "flat fee fixed price business contract package Customer changes",
+    "status": "preview",
+    "sources": [
+      [
+        "Vertalis package scope and pricing",
+        "/services/business-contract-package"
+      ]
+    ],
+    "links": [
+      [
+        "Compare drafting fees",
+        "/insights/business-contract-drafting-cost"
+      ]
+    ]
   }
 ]

@@ -1,3 +1,4 @@
+import { PackageCard } from "@/components/ContractPackage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
@@ -204,6 +205,7 @@ export default async function FAQPage(props: Props) {
           </article>
         </div>
       </div>
+      <PackageCard slug={p.slug} />
     </main>
   );
 }

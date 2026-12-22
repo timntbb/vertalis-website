@@ -1,3 +1,4 @@
+import ContractCostArticle from "./content/ContractCostArticle";
 import LaunchArticle from "./content/LaunchArticle";
 import MarketplaceArticle from "./content/MarketplaceArticle";
 import OnlineTermsArticle from "./content/OnlineTermsArticle";
@@ -59,6 +60,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "business-contract-drafting-cost",
+    category: "Contracts",
+    title: "How Much Does It Cost to Have a Business Contract Drafted in Texas?",
+    subtitle: "What you need for one customer may be considerably different from what you need for the next forty.",
+    excerpt: "Compare a single agreement with a reusable set of contracts for repeat customers, changing assignments and extra work.",
+    seoTitle: "Business Contract Drafting Costs in Texas | Vertalis",
+    seoDescription: "Compare a one-time contract with a flat-fee package for a Texas service business. See what changes the price and which questions to ask before hiring counsel.",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    sections: [],
+    content: <ContractCostArticle />,
+  },
   {
     slug: "online-marketplace-launch-documents",
     category: "Contracts",

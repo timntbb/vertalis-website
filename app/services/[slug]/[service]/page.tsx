@@ -1,3 +1,4 @@
+import { PackageCard } from "@/components/ContractPackage";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -141,6 +142,7 @@ export default async function OfferingPage({ params }: Props) {
         <ReadingList heading="Connected services" links={related} />
       </aside>
     </div>
+    <PackageCard slug={service} />
     <section className="offering-questions" aria-labelledby="questions-title">
       <div className="page-content">
         <h2 className="section-kicker" id="questions-title">Questions about {item.title}</h2>

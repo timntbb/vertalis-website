@@ -1,0 +1,55 @@
+.page,.wrap,.feature{color:#f7f4ef;background:#111216;line-height:1.65;overflow-wrap:anywhere;--ink:#ffb47c;--rule:#ffffff38}
+.page :is(section,details),.prompt{scroll-margin-top:7rem}
+.page p+p,.feature p+p,.promo p+p{margin-top:1rem}
+.hero{padding-block:clamp(3.5rem,7vw,7rem);background:linear-gradient(93deg,#101115 4%,#101115ed 38%,#10111540),url("/design/structure.webp") center right/cover}
+.hero h1,.heading{font-family:var(--font-display),Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.035em;margin:.9rem 0 1.6rem;text-wrap:balance}
+.hero h1{font-size:clamp(2.8rem,6.4vw,6.7rem);max-width:17ch}
+.hero h1 em,.heading em{color:var(--ink)}
+.heading{font-size:clamp(2.2rem,4.4vw,4.4rem)}
+.label{color:var(--ink);letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;font-weight:650}
+.lead{font-size:clamp(1.1rem,1.45vw,1.32rem);max-width:53ch}
+.price{font:400 clamp(2rem,3.2vw,3.15rem)/1.12 var(--font-display),Georgia,serif;display:flex;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;color:var(--ink);padding-top:.7rem}
+.price span{font:600 .97rem/1.5 var(--font-geist-sans,Arial),Arial,sans-serif;color:inherit}
+.small{font-size:.97rem;max-width:60ch}
+.actions,.nav{display:flex;gap:1rem 1.5rem;align-items:center;flex-wrap:wrap;margin-top:1.8rem}
+.primary,.link,.nav button,.options button{display:inline-flex;justify-content:center;align-items:center;gap:.6rem;min-height:46px;cursor:pointer;font:600 .98rem/1.45 var(--font-geist-sans,Arial),Arial,sans-serif}
+.primary,.nav .primary{background:#a84911;color:white;border-radius:3px;text-decoration:none;padding:.85rem 1.3rem;text-align:center}
+.primary svg{flex:none}
+.primary:hover,.nav .primary:hover{background:#923c0b}
+.link,.nav button:not(.primary){color:var(--ink);text-decoration:underline;text-underline-offset:.3rem}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:7%;align-items:start;padding-block:clamp(3rem,6vw,6rem);font-size:1.08rem}
+.ivory,.feature,.tool{background:#f7f5f0;color:#242325;--ink:#914014;--rule:#cec5b7}
+.steps li{display:flex;gap:1.25rem;padding:1.3rem 0;border-top:1px solid var(--rule)}
+.steps li span{color:var(--ink);font-size:1.15rem}
+.split h3{font-weight:600;font-size:1.18rem;line-height:1.4;margin-bottom:.5rem}
+.included li{position:relative;padding:.85rem 0 .85rem 1.7rem;border-top:1px solid var(--rule)}
+.included li:before{content:"✓";position:absolute;left:0;color:var(--ink)}
+.included{margin-bottom:1.5rem}
+.ivory details{border-block-start:1px solid var(--rule);padding:1.1rem 0}
+.ivory summary{cursor:pointer;font-size:1.18rem;font-weight:600;padding:.5rem 0}
+.ivory summary::marker{color:var(--ink)}
+.ivory details[open] summary{margin-bottom:.6rem;color:var(--ink)}
+.tool{padding:clamp(1rem,3vw,2.4rem);border-top:4px solid #b6551f}
+.prompt h3{font:400 clamp(1.6rem,2.4vw,2.25rem)/1.15 var(--font-display),Georgia,serif;margin:1rem 0 1.6rem}
+.options{display:grid;gap:.7rem}
+.options button{padding:.85rem 1rem;justify-content:flex-start;text-align:left;border:1px solid #998f82;border-radius:3px;color:#252324}
+.options button[aria-pressed=true]{color:white;background:#252324;border-color:#252324}
+.options button:hover{border-color:var(--ink)}
+.nav{gap:.6rem 1rem}
+.nav .primary{margin-left:auto}
+.nav .primary:disabled{opacity:.5;cursor:default}
+.tool dl{margin:1rem 0}
+.tool dl div{padding:1rem 0;border-top:1px solid var(--rule)}
+.tool dt{color:var(--ink);font-weight:650}
+.end{max-width:58rem;padding-block:clamp(2rem,4vw,4rem)}
+.wrap{padding:1.8rem var(--site-gutter,1rem);border-block:1px solid var(--rule);container-type:inline-size}
+.promo{max-width:69rem;margin:auto;border-left:2px solid #c06020;padding:1rem 0 1rem clamp(1rem,3vw,2rem)}
+.promo .heading{font-size:clamp(2rem,4cqw,3.25rem)}
+.promo p{max-width:70ch}
+.promo .price{font-size:2rem}
+@media(max-width:800px){
+.split{grid-template-columns:1fr;gap:2rem}
+.hero{background-position:70%;background-image:linear-gradient(#101115cf,#101115ed),url("/design/structure.webp")}
+.actions{align-items:flex-start;flex-direction:column;gap:.6rem}
+}
+@media(max-width:420px){.nav .primary{width:100%}.promo{padding-left:.7rem}.price{font-size:1.8rem}}

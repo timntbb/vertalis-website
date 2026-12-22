@@ -47,7 +47,35 @@ type Topic = Review & {
   related: [string, string][];
   invitation?: { kind: "inline" | "card"; heading: string; description: string; example?: string; followUp?: string };
 };
-const topics: Topic[] = [
+const topics: Topic[] = [{
+  "slug": "business-contract-package",
+  "status": "preview",
+  "area": "contracts-transactions",
+  "topic": "Contract packages",
+  "title": "How does a flat-fee",
+  "accent": "contract package work?",
+  "summary": "Review the price, timing, revisions and deliverables for a Texas service business.",
+  "lead": "Find out how we agree on scope, when drafts are available and what happens if your customer requests changes.",
+  "related": [
+    [
+      "Business Contract Package",
+      "/services/business-contract-package"
+    ],
+    [
+      "Compare drafting fees",
+      "/insights/business-contract-drafting-cost"
+    ],
+    [
+      "Individual contract review",
+      "/services/contracts-transactions/contract-drafting-review"
+    ]
+  ],
+  "invitation": {
+    "kind": "inline",
+    "heading": "What do you send customers today?",
+    "description": "Tell us how you sell and when you need your forms. We can discuss fit and confirm availability before you commit."
+  }
+},
   {
     "slug": "software-development-agreements",
     "status": "published",

@@ -32,8 +32,8 @@ test("4E.6 releases 148 approved answers on twenty-one pages", () => {
     const { pages, published, directory } = load("registry", env);
     assert.equal(published.length, 21);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, 21);
-    assert.equal(directory.flatMap((t) => t.items).length, 148);
+    assert.equal(pages.length, env === "preview" ? 22 : 21);
+    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 156 : 148);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -272,4 +272,22 @@ test("Launch assessment branches include unresolved risks without assigning a co
   }
   const component = read("app/insights/content/LaunchAssessment.tsx");
   assert.doesNotMatch(component, /localStorage|sessionStorage|fetch\(|navigator\.sendBeacon|analytics|document\.cookie/);
+});
+
+test("4E.7 personalized discussion lists cannot quote a price or submit answers", () => {
+  const { checks, packagePlan } = load("../../components/packagePlan");
+  assert.equal(checks.length, 6);
+  assert.equal(packagePlan([]), null);
+  const result = packagePlan([1,1,1,1,2,0]);
+  assert.equal(result.separate, false);
+  assert.equal(result.items.length, 6);
+  assert.equal(packagePlan([0,0,2,0,3,1]).separate, true);
+  assert.equal(packagePlan([2,2,2,0,3,2]).separate, true);
+  assert.equal(packagePlan([0,0,2,0,3,0]).items.length, 2);
+  assert.doesNotMatch(read("components/PackageCheck.tsx"), /fetch\(|storage|cookie|sendBeacon|\$\d/i);
+  const group = load("registry","preview").pages.find(p => p.path === "/faq/business-contract-package");
+  assert.equal(group.items.length,8);
+  for (const file of ["app/services/business-contract-package/page.tsx","app/insights/content/ContractCostArticle.tsx"]) {
+    for (const [, href] of read(file).matchAll(/href="(\/[^"]+)"/g)) assert.ok(href.split("?")[0] in ids,href);
+  }
 });

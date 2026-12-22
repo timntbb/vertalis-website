@@ -278,3 +278,13 @@ test("FAQ attribution uses rendered question IDs for inline and scheduled bookin
   assert.equal(c.events.at(-1)[2].question_id, undefined);
   assert.doesNotMatch(JSON.stringify(c.events), /private/);
 });
+
+test("4E.7 tracks assessment milestones and package consultation without answers", () => {
+  const c = client("/services/business-contract-package");
+  c.api.trackEvent("contract_check_start");
+  c.api.trackEvent("contract_check_complete", { choices: "sensitive" });
+  c.api.trackAttorneyCard();
+  assert.deepEqual(c.events.map(e=>e[1]),["contract_check_start","contract_check_complete","consultation_click"]);
+  assert.equal(c.events[2][2].origin_id, "V231");
+  assert.doesNotMatch(JSON.stringify(c.events),/sensitive|choices/);
+});

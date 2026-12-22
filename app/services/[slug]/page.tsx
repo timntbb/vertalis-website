@@ -1,3 +1,4 @@
+import { PackageFeature } from "@/components/ContractPackage";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import type { Metadata } from "next";
 import ServiceIntro from "../ServiceIntro";
@@ -123,6 +124,7 @@ export default async function PracticePage({ params }: PageProps) {
           <Link className="text-link" href="/consultation?view=schedule">Discuss your situation <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
       </div>
+      {slug === "contracts-transactions" && <PackageFeature />}
       <section id="related-insights" className="page-content practice-reading">
         <h2 className="section-kicker">Related Insights</h2>
         {relatedInsights.map(insight => (
