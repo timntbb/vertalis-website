@@ -191,5 +191,15 @@
   "/glossary/targeted-advertising": "V189",
   "/glossary/tracking-pixel": "V190",
   "/glossary/precise-geolocation-data": "V191",
-  "/glossary/data-protection-assessment": "V192"
+  "/glossary/data-protection-assessment": "V192",
+  "/insights/website-terms-of-use-texas": "V193",
+  "/faq/website-terms-of-use": "V194",
+  "/faq/online-contract-acceptance": "V195",
+  "/faq/subscription-cancellation-refunds": "V196",
+  "/glossary/terms-of-use": "V197",
+  "/glossary/clickwrap-agreement": "V198",
+  "/glossary/browsewrap-agreement": "V199",
+  "/glossary/sign-in-wrap-agreement": "V200",
+  "/glossary/electronic-assent": "V201",
+  "/glossary/negative-option-billing": "V202"
 }

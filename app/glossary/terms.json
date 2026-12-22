@@ -4,18 +4,21 @@
     "slug": "arbitration",
     "category": "Business Disputes",
     "aliases": [],
-    "definition": "A private dispute-resolution process in which an arbitrator or panel decides a dispute under an agreement or applicable law. An award is often binding and subject to limited judicial review. The arbitration clause can determine which claims are covered, the procedures, location, costs, and decision-maker.",
+    "definition": "A private dispute-resolution process in which an arbitrator or panel decides a dispute under an agreement or applicable law. An award is often binding and subject to limited judicial review. The arbitration clause can determine which claims are covered, the procedures, location, costs, and decision-maker. For an online subscription, consider the cost of administering multiple small claims and whether you can prove that each subscriber accepted the applicable provision.",
     "sections": [],
     "relatedSlugs": [
       "mediation",
       "governing-law",
-      "breach-of-contract"
+      "breach-of-contract",
+      "electronic-assent"
     ],
     "insightSlug": "client-wont-pay-invoice-texas",
     "searchTerms": [
       "Arbitration"
     ],
-    "additionalInsightSlugs": []
+    "additionalInsightSlugs": [
+      "website-terms-of-use-texas"
+    ]
   },
   {
     "name": "Authority to Bind a Company",
@@ -420,20 +423,24 @@
     "name": "Contract Renewal",
     "slug": "contract-renewal",
     "category": "Contracts",
-    "aliases": [],
-    "definition": "The continuation of an agreement for an additional period under its terms or a new agreement. Renewal may be automatic, optional, or subject to negotiation. Notice deadlines, pricing adjustments, and cancellation requirements determine whether a party can prevent renewal or change the terms of the next period.",
+    "aliases": [
+      "Automatic Renewal Provision"
+    ],
+    "definition": "The continuation of an agreement for an additional period under its terms or a new agreement. Renewal may be automatic, optional, or subject to negotiation. Notice deadlines, pricing adjustments, and cancellation requirements determine whether a party can prevent renewal or change the terms of the next period. An automatic renewal provision may extend the term unless someone gives timely notice. For a subscription, check whether cancelling access actually stops billing and retain the confirmation.",
     "sections": [],
     "relatedSlugs": [
       "contract-termination",
       "payment-terms",
-      "customer-order-form"
+      "customer-order-form",
+      "negative-option-billing"
     ],
     "insightSlug": "customer-order-form-drafting",
     "searchTerms": [
       "Contract Renewal"
     ],
     "additionalInsightSlugs": [
-      "contract-red-flags-texas-business-owners"
+      "contract-red-flags-texas-business-owners",
+      "website-terms-of-use-texas"
     ]
   },
   {
@@ -709,18 +716,21 @@
     "slug": "electronic-signature",
     "category": "Contracts",
     "aliases": [],
-    "definition": "An electronic sound, symbol, or process associated with a record and adopted with intent to sign it. A typed name or acceptance click may qualify in the right circumstances. Intent, attribution, consent to transact electronically, and transaction-specific legal requirements still matter; electronic format does not cure missing contract terms.",
+    "definition": "An electronic sound, symbol, or process associated with a record and adopted with intent to sign it. A typed name or acceptance click may qualify in the right circumstances. Intent, attribution, consent to transact electronically, and transaction-specific legal requirements still matter; electronic format does not cure missing contract terms. An account login may help identify the person who took an action. Preserve the accompanying language to show whether that action was intended to sign a particular record.",
     "sections": [],
     "relatedSlugs": [
       "contract-formation",
       "statute-of-frauds",
-      "contract-modification"
+      "contract-modification",
+      "electronic-assent"
     ],
     "insightSlug": "are-oral-email-and-text-agreements-enforceable-in-texas",
     "searchTerms": [
       "Electronic Signature"
     ],
-    "additionalInsightSlugs": []
+    "additionalInsightSlugs": [
+      "website-terms-of-use-texas"
+    ]
   },
   {
     "name": "Employment Agreement",
@@ -1110,19 +1120,21 @@
     "slug": "limitation-of-liability",
     "category": "Contracts",
     "aliases": [],
-    "definition": "A provision restricting specified financial exposure or categories of damages under a contract. It may establish a monetary cap, exclude certain losses, and create exceptions. It does not automatically eliminate liability; wording, interaction with indemnities, statutory rules, and enforceability limits must be considered.",
+    "definition": "A provision restricting specified financial exposure or categories of damages under a contract. It may establish a monetary cap, exclude certain losses, and create exceptions. It does not automatically eliminate liability; wording, interaction with indemnities, statutory rules, and enforceability limits must be considered. For an online service, compare any negotiated liability cap with the website terms and confirm which document controls. Check the version accepted before the event giving rise to a dispute.",
     "sections": [],
     "relatedSlugs": [
       "indemnification",
       "liquidated-damages",
-      "master-services-agreement"
+      "master-services-agreement",
+      "electronic-assent"
     ],
     "insightSlug": "master-services-agreement-drafting",
     "searchTerms": [
       "Limitation of Liability"
     ],
     "additionalInsightSlugs": [
-      "contract-red-flags-texas-business-owners"
+      "contract-red-flags-texas-business-owners",
+      "website-terms-of-use-texas"
     ]
   },
   {
@@ -1430,7 +1442,7 @@
     "slug": "payment-terms",
     "category": "Contracts",
     "aliases": [],
-    "definition": "The agreed rules governing amounts owed, billing, due dates, deposits, expenses, late charges, and related payment procedures. They should coordinate with acceptance, suspension, and dispute provisions. Adding a new fee to an invoice does not necessarily make it enforceable if the customer never agreed to it.",
+    "definition": "The agreed rules governing amounts owed, billing, due dates, deposits, expenses, late charges, and related payment procedures. They should coordinate with acceptance, suspension, and dispute provisions. Adding a new fee to an invoice does not necessarily make it enforceable if the customer never agreed to it. A free trial should identify when the first charge occurs, the recurring amount and how a customer can stop future charges. Compare the disclosure with the actual billing schedule.",
     "sections": [
       {
         "id": "milestone-payments",
@@ -1441,7 +1453,8 @@
     "relatedSlugs": [
       "customer-order-form",
       "demand-letter",
-      "statement-of-work"
+      "statement-of-work",
+      "negative-option-billing"
     ],
     "insightSlug": "three-contracts-before-your-first-customer",
     "searchTerms": [
@@ -1451,7 +1464,8 @@
     "additionalInsightSlugs": [
       "customer-order-form-drafting",
       "client-wont-pay-invoice-texas",
-      "statement-of-work-drafting"
+      "statement-of-work-drafting",
+      "website-terms-of-use-texas"
     ]
   },
   {
@@ -2566,6 +2580,135 @@
       "Data Protection Assessment",
       "website privacy",
       "data protection assessment"
+    ]
+  },
+  {
+    "name": "Terms of Use",
+    "slug": "terms-of-use",
+    "category": "Contracts",
+    "aliases": [
+      "Terms of Service",
+      "Website terms and conditions"
+    ],
+    "definition": "Terms of use describe the agreement a business intends to establish with the people using its website or software. They may address eligibility, permitted activity, payment, account suspension and dispute resolution. A marketplace may need additional terms for sellers who receive payments or handle buyer information. Making the document available is only one step. Consider how a buyer is notified of the agreement and how your company can show which version the buyer accepted.",
+    "sections": [],
+    "relatedSlugs": [
+      "clickwrap-agreement",
+      "electronic-assent",
+      "negative-option-billing"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Terms of Use",
+      "online agreements",
+      "terms of use"
+    ]
+  },
+  {
+    "name": "Clickwrap Agreement",
+    "slug": "clickwrap-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "Click-wrap"
+    ],
+    "definition": "A clickwrap agreement asks someone to take an affirmative step to accept the terms presented to them. One common example is an unchecked box next to a readable link to the agreement that the buyer must select before subscribing. If your website also offers expedited checkout, test that path separately. A record showing that a customer completed a purchase may tell you very little about acceptance if some customers can bypass the required step.",
+    "sections": [],
+    "relatedSlugs": [
+      "browsewrap-agreement",
+      "sign-in-wrap-agreement",
+      "electronic-assent"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Clickwrap Agreement",
+      "online agreements",
+      "clickwrap agreement"
+    ]
+  },
+  {
+    "name": "Browsewrap Agreement",
+    "slug": "browsewrap-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "Browse-wrap"
+    ],
+    "definition": "A browsewrap agreement attempts to establish acceptance through use of a website, often by making terms available through a link without requiring a separate indication of agreement. A customer following an advertisement directly to a product page may never encounter a link in the homepage footer. Before relying on that arrangement, consider what evidence would establish notice of the terms, what the visitor did after receiving notice and whether the visitor’s conduct communicated agreement.",
+    "sections": [],
+    "relatedSlugs": [
+      "clickwrap-agreement",
+      "sign-in-wrap-agreement"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Browsewrap Agreement",
+      "online agreements",
+      "browsewrap agreement"
+    ]
+  },
+  {
+    "name": "Sign-In Wrap Agreement",
+    "slug": "sign-in-wrap-agreement",
+    "category": "Contracts",
+    "aliases": [
+      "Sign-in-wrap"
+    ],
+    "definition": "A sign-in wrap presents language connecting an action, such as selecting Create Account, to agreement with linked terms. The customer completes the transaction without a separate checkbox. The visibility of the notice, the appearance of the link and its proximity to the button can matter. When reviewing a mobile application, check whether the notice is visible before the customer acts and whether the same notice appears when someone registers through another provider.",
+    "sections": [],
+    "relatedSlugs": [
+      "clickwrap-agreement",
+      "browsewrap-agreement"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Sign-In Wrap Agreement",
+      "online agreements",
+      "sign-in wrap agreement"
+    ]
+  },
+  {
+    "name": "Electronic Assent",
+    "slug": "electronic-assent",
+    "category": "Contracts",
+    "aliases": [
+      "Online acceptance"
+    ],
+    "definition": "Electronic assent is an indication of agreement communicated through an electronic action. Checking a box accepting a particular version of a service agreement is one example. A record showing that an individual signed in may identify the person using an account without establishing that the person agreed to a change in price. Preserve the notice presented, the action taken and the associated agreement so you can explain what the customer’s action meant at the time.",
+    "sections": [],
+    "relatedSlugs": [
+      "terms-of-use",
+      "clickwrap-agreement"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Electronic Assent",
+      "online agreements",
+      "electronic assent"
+    ]
+  },
+  {
+    "name": "Negative Option Billing",
+    "slug": "negative-option-billing",
+    "category": "Contracts",
+    "aliases": [
+      "Negative option marketing"
+    ],
+    "definition": "Negative option billing involves an arrangement in which a customer’s silence or failure to cancel is treated as acceptance of continued paid service or another offer. For example, a free trial may convert into a monthly subscription. For covered online consumer transactions, federal law requires clear disclosure of material terms before collecting billing information, express informed consent before charging and a simple way to stop recurring charges. Test the cancellation process through the payment provider as well as your application.",
+    "sections": [],
+    "relatedSlugs": [
+      "terms-of-use",
+      "electronic-assent"
+    ],
+    "insightSlug": "website-terms-of-use-texas",
+    "additionalInsightSlugs": [],
+    "searchTerms": [
+      "Negative Option Billing",
+      "online agreements",
+      "negative option billing"
     ]
   }
 ]

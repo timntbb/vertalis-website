@@ -2504,5 +2504,523 @@
         "/glossary/data-controller"
       ]
     ]
+  },
+  {
+    "id": "Q567",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "requirements",
+    "label": "When to use terms",
+    "title": "Does my website legally need terms of use?",
+    "answer": "A website that simply displays business hours and a phone number presents different issues from an application where customers pay, upload content or establish accounts. Start with what you want the customer to agree to.",
+    "paragraphs": [
+      "For a paid product, identify who can subscribe, what access includes, how long it lasts and what happens when payment fails. Check separately for disclosures required by law or a platform agreement."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Business contract formation",
+        "/insights/are-oral-email-and-text-agreements-enforceable-in-texas"
+      ]
+    ],
+    "aliases": "When to use terms Does my website legally need terms of use?",
+    "links": [
+      [
+        "Terms of Use",
+        "/glossary/terms-of-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q568",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "names",
+    "label": "Terms of service",
+    "title": "What is the difference between terms of use and terms of service?",
+    "answer": "Businesses often use these names for the same agreement. The title alone will not tell you which document governs a transaction. Check the parties, scope and language presented to the customer.",
+    "paragraphs": [
+      "If your homepage links to website terms and your checkout links to separate subscription terms, specify which governs the purchase. Make sure a customer can tell which version applies before paying."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "HomeAdvisor v. Waddell",
+        "https://law.justia.com/cases/texas/fifth-court-of-appeals/2020/05-19-00669-cv.html"
+      ],
+      [
+        "Business contract formation",
+        "/insights/are-oral-email-and-text-agreements-enforceable-in-texas"
+      ]
+    ],
+    "aliases": "Terms of service What is the difference between terms of use and terms of service?",
+    "links": [
+      [
+        "Terms of Use",
+        "/glossary/terms-of-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q561",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "privacy",
+    "label": "Privacy policies",
+    "title": "Do I need both a privacy policy and terms of use?",
+    "answer": "A commercial application will often need both. Your terms address the customer relationship. Your privacy policy explains how you handle personal information and may be required by your service providers.",
+    "paragraphs": [
+      "A marketplace can restrict a seller’s use of a buyer’s shipping address in the seller agreement and describe that disclosure in the privacy policy. Separately evaluate any consent required for marketing or other data processing."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Website and app privacy",
+        "/insights/website-mobile-app-privacy-policy"
+      ]
+    ],
+    "aliases": "Privacy policies Do I need both a privacy policy and terms of use?",
+    "links": [
+      [
+        "Privacy Policy",
+        "/glossary/privacy-policy"
+      ]
+    ]
+  },
+  {
+    "id": "Q569",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "copying",
+    "label": "Competitor language",
+    "title": "Can I copy another website’s terms and conditions?",
+    "answer": "I would avoid it. Your competitor may promise refunds your processor cannot issue automatically, collect different fees or use an entirely different dispute procedure. Copying another company’s wording can also raise intellectual property concerns.",
+    "paragraphs": [
+      "Try following a customer through checkout and cancellation using the proposed terms. If they direct the customer to a billing screen that does not exist in your application, correct the process before launch."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Business contract formation",
+        "/insights/are-oral-email-and-text-agreements-enforceable-in-texas"
+      ]
+    ],
+    "aliases": "Competitor language Can I copy another website’s terms and conditions?",
+    "links": [
+      [
+        "Payment Terms",
+        "/glossary/payment-terms"
+      ]
+    ]
+  },
+  {
+    "id": "Q570",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "generator",
+    "label": "Templates",
+    "title": "Can I use a free terms and conditions generator?",
+    "answer": "A template can help identify subjects to address. Its usefulness depends on whether it matches the transaction. For a paid application, compare the resulting agreement with your actual registration and billing screens.",
+    "paragraphs": [
+      "A generator may assume you sell directly to a buyer. If another seller sets the price and ships the product, you need to explain who owes a refund and what your marketplace agrees to do."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Business contract formation",
+        "/insights/are-oral-email-and-text-agreements-enforceable-in-texas"
+      ]
+    ],
+    "aliases": "Templates Can I use a free terms and conditions generator?",
+    "links": [
+      [
+        "Terms of Use",
+        "/glossary/terms-of-use"
+      ]
+    ]
+  },
+  {
+    "id": "Q571",
+    "destination": "/faq/website-terms-of-use",
+    "anchor": "updates",
+    "label": "Changes to terms",
+    "title": "Can I change my terms of use after a customer creates an account?",
+    "answer": "You can publish revised terms for new transactions. Applying them to existing customers requires a separate review of your agreement, the proposed change, notice and acceptance.",
+    "paragraphs": [
+      "Preserve the prior version. Before applying a new arbitration clause or price to a prepaid account, consider the existing commitment and whether affirmative acceptance is appropriate. A revision date alone tells you little about an individual customer’s agreement."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Carey v. 24 Hour Fitness",
+        "https://www.ca5.uscourts.gov/opinions/pub/10/10-20845-CV0.wpd.pdf"
+      ],
+      [
+        "Texas electronic transactions law",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.322.htm"
+      ]
+    ],
+    "aliases": "Changes to terms Can I change my terms of use after a customer creates an account?",
+    "links": [
+      [
+        "Electronic Assent",
+        "/glossary/electronic-assent"
+      ]
+    ]
+  },
+  {
+    "id": "Q572",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "clickwrap",
+    "label": "Clickwrap",
+    "title": "Are clickwrap agreements enforceable in Texas?",
+    "answer": "They can be. A clearly presented agreement and a required action indicating assent can help establish formation. The electronic format alone does not make a contract unenforceable or establish that every provision is valid.",
+    "paragraphs": [
+      "Put the link beside the acceptance language and retain evidence of what the customer selected. Confirm that a new account cannot bypass required acceptance by using a different sign-in option."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Texas electronic transactions law",
+        "https://tcss.legis.texas.gov/resources/BC/htm/BC.322.htm"
+      ],
+      [
+        "HomeAdvisor v. Waddell",
+        "https://law.justia.com/cases/texas/fifth-court-of-appeals/2020/05-19-00669-cv.html"
+      ]
+    ],
+    "aliases": "Clickwrap Are clickwrap agreements enforceable in Texas?",
+    "links": [
+      [
+        "Clickwrap Agreement",
+        "/glossary/clickwrap-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q573",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "checkbox",
+    "label": "Checkboxes",
+    "title": "Does a customer have to check a box to agree to my terms?",
+    "answer": "Not in every transaction. In HomeAdvisor v. Waddell, the Dallas court found that notice associated with the submit button and the action taken established assent on that record.",
+    "paragraphs": [
+      "For a material purchase I would generally prefer an affirmative step. Separate acceptance of the agreement from any additional billing authorization you need to obtain. Do not assume one checkbox satisfies every legal requirement."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "HomeAdvisor v. Waddell",
+        "https://law.justia.com/cases/texas/fifth-court-of-appeals/2020/05-19-00669-cv.html"
+      ]
+    ],
+    "aliases": "Checkboxes Does a customer have to check a box to agree to my terms?",
+    "links": [
+      [
+        "Sign-In Wrap Agreement",
+        "/glossary/sign-in-wrap-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q574",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "footer",
+    "label": "Footer links",
+    "title": "Is a hyperlink at the bottom of my website sufficient?",
+    "answer": "A footer link helps customers locate the terms. Standing alone, it may leave you unable to show a buyer had adequate notice or indicated agreement before completing a purchase.",
+    "paragraphs": [
+      "Follow an advertisement directly to the payment screen. If that route avoids the homepage entirely, evaluate the language that appears on the payment screen itself. Retain a record of the flow that existed when the transaction occurred."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "StubHub v. Ball",
+        "https://law.justia.com/cases/texas/fourteenth-court-of-appeals/2023/14-22-00844-cv.html"
+      ]
+    ],
+    "aliases": "Footer links Is a hyperlink at the bottom of my website sufficient?",
+    "links": [
+      [
+        "Browsewrap Agreement",
+        "/glossary/browsewrap-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q272",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "mobile",
+    "label": "Mobile checkout",
+    "title": "Where should my terms appear during mobile checkout?",
+    "answer": "Put readable acceptance language and a distinguishable link near the action that communicates agreement. Review what happens when a keyboard, wallet or other payment window covers part of the screen.",
+    "paragraphs": [
+      "Test guest checkout and expedited payment separately. If the customer can pay before reaching the notice, move the notice and any required acceptance step earlier. Check disclosure timing independently for recurring payments."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "HomeAdvisor v. Waddell",
+        "https://law.justia.com/cases/texas/fifth-court-of-appeals/2020/05-19-00669-cv.html"
+      ],
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "Mobile checkout Where should my terms appear during mobile checkout?",
+    "links": [
+      [
+        "Sign-In Wrap Agreement",
+        "/glossary/sign-in-wrap-agreement"
+      ]
+    ]
+  },
+  {
+    "id": "Q273",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "proof",
+    "label": "Proof of acceptance",
+    "title": "What records should I retain to prove a customer accepted my terms?",
+    "answer": "Keep the exact agreement, the applicable screen design and a transaction record showing the account, action, time and version. Identify how the customer was authenticated and who can explain the system.",
+    "paragraphs": [
+      "Try reconstructing a purchase made before the most recent redesign. A link that always opens today’s terms will not reproduce the original. Avoid retaining unnecessary payment or personal information simply to document acceptance."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "StubHub v. Ball",
+        "https://law.justia.com/cases/texas/fourteenth-court-of-appeals/2023/14-22-00844-cv.html"
+      ],
+      [
+        "Aerotek v. Boyd",
+        "https://law.justia.com/cases/texas/supreme-court/2021/20-0290.html"
+      ]
+    ],
+    "aliases": "Proof of acceptance What records should I retain to prove a customer accepted my terms?",
+    "links": [
+      [
+        "Electronic Signature",
+        "/glossary/electronic-signature"
+      ]
+    ]
+  },
+  {
+    "id": "Q575",
+    "destination": "/faq/online-contract-acceptance",
+    "anchor": "company",
+    "label": "Employee authority",
+    "title": "Can an employee accept online terms on behalf of their employer?",
+    "answer": "An employee may have authority to bind a business. Using a company email address alone does not resolve that question. Identify the employee’s role, the company’s instructions and what the company represented to you.",
+    "paragraphs": [
+      "For a substantial annual commitment, consider obtaining a signed order form from an authorized representative. Check whether an existing agreement limits who can add services or approve an upgrade."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Company authority",
+        "/glossary/authority-to-bind-a-company"
+      ]
+    ],
+    "aliases": "Employee authority Can an employee accept online terms on behalf of their employer?",
+    "links": [
+      [
+        "Customer Order Form",
+        "/glossary/customer-order-form"
+      ]
+    ]
+  },
+  {
+    "id": "Q576",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "renewal",
+    "label": "Automatic renewals",
+    "title": "Can I automatically renew a customer’s subscription?",
+    "answer": "Automatic renewal may be permitted. For covered online consumer transactions, disclose all material terms clearly before collecting billing information, obtain express informed consent before charging and provide a simple mechanism to stop recurring charges.",
+    "paragraphs": [
+      "Show the price, frequency and cancellation terms where the customer makes the decision. Review any additional requirements applicable to the product and customer’s location. Keep evidence of the authorization and the renewal schedule."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ],
+      [
+        "Custom Communications v. FTC",
+        "https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf"
+      ]
+    ],
+    "aliases": "Automatic renewals Can I automatically renew a customer’s subscription?",
+    "links": [
+      [
+        "Contract Renewal",
+        "/glossary/contract-renewal"
+      ]
+    ]
+  },
+  {
+    "id": "Q577",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "trial",
+    "label": "Free trials",
+    "title": "Can I automatically charge customers after a free trial?",
+    "answer": "A free trial can convert to a paid plan if you satisfy the applicable requirements. For covered consumer transactions, a disclosure buried in your terms may be insufficient. Obtain express informed consent before charging.",
+    "paragraphs": [
+      "Show the trial duration, first charge date, amount, billing frequency and how to avoid the charge before collecting billing information. Compare those dates with the processor’s schedule, including the cutoff time and time zone."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "Free trials Can I automatically charge customers after a free trial?",
+    "links": [
+      [
+        "Negative Option Billing",
+        "/glossary/negative-option-billing"
+      ]
+    ]
+  },
+  {
+    "id": "Q578",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "method",
+    "label": "How to cancel",
+    "title": "Can I require customers to cancel through their online account?",
+    "answer": "A working, simple account cancellation process may be appropriate. Check applicable requirements and what you represented during signup. Consider how a customer locked out of the account can stop billing.",
+    "paragraphs": [
+      "Test cancellation on a phone and through any external subscription provider. I would generally make cancellation available through the same method used to subscribe and give staff a way to confirm the next charge has been stopped."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "How to cancel Can I require customers to cancel through their online account?",
+    "links": [
+      [
+        "Negative Option Billing",
+        "/glossary/negative-option-billing"
+      ]
+    ]
+  },
+  {
+    "id": "Q579",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "refunds",
+    "label": "All sales final",
+    "title": "Can I make all purchases nonrefundable?",
+    "answer": "An all-sales-final policy may address a buyer changing their mind. Do not assume it resolves duplicate payments, unauthorized charges, nonperformance or rights provided by law. Review any applicable marketplace and processor rules.",
+    "paragraphs": [
+      "Separate a request for a refund of the current payment from a request to stop future payments. Explain who handles each request and how a support employee confirms the outcome before responding to the customer."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Payment terms",
+        "/glossary/payment-terms"
+      ],
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "All sales final Can I make all purchases nonrefundable?",
+    "links": [
+      [
+        "Contract Renewal",
+        "/glossary/contract-renewal"
+      ]
+    ]
+  },
+  {
+    "id": "Q580",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "account",
+    "label": "Deleting an account",
+    "title": "Does deleting an account automatically cancel a subscription?",
+    "answer": "It depends on how the systems are connected. Removing a profile may leave an active billing instruction with a payment processor or app store. Check the subscription status before confirming cancellation.",
+    "paragraphs": [
+      "Use a test subscription to verify the result of account deletion. If the two actions are separate, explain both steps while the customer can still access them and provide a way to resolve failed cancellations."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "Deleting an account Does deleting an account automatically cancel a subscription?",
+    "links": [
+      [
+        "Payment Terms",
+        "/glossary/payment-terms"
+      ]
+    ]
+  },
+  {
+    "id": "Q274",
+    "destination": "/faq/subscription-cancellation-refunds",
+    "anchor": "new-terms",
+    "label": "Revised cancellation terms",
+    "title": "Do customers have to accept changes to my cancellation policy?",
+    "answer": "Check the original agreement, the significance of the change, applicable notice requirements and when the change will take effect. Consider renewed affirmative acceptance before imposing materially different obligations.",
+    "paragraphs": [
+      "Shortening a cancellation window for an existing prepaid subscriber raises different concerns from changing a support email address. Preserve the notice sent and the response. Review pending requests under the terms that applied when the customer acted."
+    ],
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "sources": [
+      [
+        "Carey v. 24 Hour Fitness",
+        "https://www.ca5.uscourts.gov/opinions/pub/10/10-20845-CV0.wpd.pdf"
+      ],
+      [
+        "15 U.S.C. § 8403",
+        "https://uscode.house.gov/us/usc/t15/s8403/"
+      ]
+    ],
+    "aliases": "Revised cancellation terms Do customers have to accept changes to my cancellation policy?",
+    "links": [
+      [
+        "Electronic Assent",
+        "/glossary/electronic-assent"
+      ]
+    ]
   }
 ]

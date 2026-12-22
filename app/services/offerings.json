@@ -271,7 +271,8 @@
     "insights": [
       "contract-red-flags-texas-business-owners",
       "are-oral-email-and-text-agreements-enforceable-in-texas",
-      "website-mobile-app-privacy-policy"
+      "website-mobile-app-privacy-policy",
+      "website-terms-of-use-texas"
     ],
     "terms": [
       "contract-formation",
@@ -315,6 +316,10 @@
       {
         "question": "Can you review my website or application before launch?",
         "answer": "A review can cover a privacy policy on its own or extend to your terms of use, seller agreements and the disclosures customers see at registration and checkout. A walkthrough with sample information helps identify which documents and screens need attention. A technical security audit is a separate engagement."
+      },
+      {
+        "question": "Can you help my developer implement our terms of use?",
+        "answer": "Depending on the scope, we can review signup and checkout, prepare acceptance language and developer instructions, and review the customer-facing process after implementation. Technical testing and security reviews are separate."
       }
     ]
   },
@@ -329,7 +334,8 @@
       "master-services-agreement-drafting",
       "statement-of-work-drafting",
       "customer-order-form-drafting",
-      "three-contracts-before-your-first-customer"
+      "three-contracts-before-your-first-customer",
+      "website-terms-of-use-texas"
     ],
     "terms": [
       "master-services-agreement",
@@ -369,6 +375,10 @@
       {
         "question": "Can we use the same MSA with every customer?",
         "answer": "A common form can save time. Define which terms your team can adjust in an order and which changes need separate approval, especially for liability, data and intellectual property."
+      },
+      {
+        "question": "What if our customer accepts online terms after negotiating an MSA?",
+        "answer": "Compare the documents and any order of precedence or amendment provisions. Address what account administrators can accept, which terms govern a renewal and how your software handles negotiated exceptions before allowing an online upgrade."
       }
     ]
   },
