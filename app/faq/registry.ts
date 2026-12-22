@@ -50,7 +50,10 @@ type Topic = Review & {
 const topics: Topic[] = [
   {
     "slug": "privacy-policy-requirements",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "Privacy policies",
     "title": "Does my website or app",
@@ -79,7 +82,10 @@ const topics: Topic[] = [
   },
   {
     "slug": "website-tracking-customer-data",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
+    "updated": "2026-12-21",
     "area": "contracts-transactions",
     "topic": "Website tracking",
     "title": "What information does",

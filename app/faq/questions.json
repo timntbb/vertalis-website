@@ -2109,7 +2109,9 @@
     "paragraphs": [
       "Check the agreements your developer accepted when connecting analytics, registering an API client or submitting an app. A Google Analytics installation alone can change the answer for a simple landing page."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google Analytics terms, §7",
@@ -2138,7 +2140,9 @@
     "paragraphs": [
       "Section 541.107 still restricts sales of sensitive consumer data by qualifying small businesses. For example, review any exchange involving precise location information before providing it to an advertiser."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2167,7 +2171,9 @@
     "paragraphs": [
       "A waitlist might send addresses to a mailing service and also trigger an advertising event. Check what happens when someone submits the form and whether any information leaves the page before submission."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2196,7 +2202,9 @@
     "paragraphs": [
       "Compare your store disclosures with a new account, a purchase and a deletion request using sample records. Include the activity of software libraries your developer added to the product."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Apple App Review Guidelines, §5.1.1",
@@ -2221,7 +2229,9 @@
     "paragraphs": [
       "If the generator asks who receives personal information, consider the buyer’s address sent to a marketplace seller as well as the vendors you pay. Compare the draft with your actual checkout process and provider agreements."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google APIs Terms, §3",
@@ -2250,7 +2260,9 @@
     "paragraphs": [
       "Compare your own agreements and the screens your customers use before making representations about confidentiality. Inaccurate statements about sharing information can raise consumer protection concerns."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "FTC order involving BetterHelp",
@@ -2279,7 +2291,9 @@
     "paragraphs": [
       "Adding local pickup to a marketplace could disclose a seller’s address to buyers for the first time. Review what customers see and whether additional permission is required before activating the feature."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2308,7 +2322,9 @@
     "paragraphs": [
       "For covered businesses, check how qualifying consumer opt-out requests for sales or targeted advertising are handled, including those submitted through authorized agents using browser technology. Test what the site transmits after the visitor makes a choice."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2333,7 +2349,9 @@
     "paragraphs": [
       "Check the terms against the particular features you enable. A policy describing basic traffic measurements may leave out additional information sent when you connect advertising features."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Google Analytics terms, §7",
@@ -2358,7 +2376,9 @@
     "paragraphs": [
       "Inspect the actual requests, including page addresses, identifiers and event details. Compare the results before and after privacy selections. Check transfers made by your server that a browser inspection would miss."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "FTC guidance on tracking pixels",
@@ -2383,7 +2403,9 @@
     "paragraphs": [
       "Processing a checkout transaction and independently using a buyer’s information to advertise another service can present different issues. Identify the recipient, the exchange of value and any applicable exceptions for each use."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2408,7 +2430,9 @@
     "paragraphs": [
       "Determine how accurately the feature locates the user and who receives the coordinates. A request for permission to find nearby sellers may leave other uses, such as advertising, unresolved."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2433,7 +2457,9 @@
     "paragraphs": [
       "A marketplace may need an order record to resolve a chargeback without needing to keep a buyer’s precise location history. Identify which records are held by your vendors and when backup copies expire."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",
@@ -2462,7 +2488,9 @@
     "paragraphs": [
       "A single additional 45 days may be available when reasonably necessary, with notice and reasons within the initial period. If declining to act, explain why and how to appeal within the original 45 days. A written appeal response is due within 60 days of receiving the appeal."
     ],
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-21",
+    "reviewDue": "2027-03-21",
     "sources": [
       [
         "Texas Business & Commerce Code, Chapter 541",

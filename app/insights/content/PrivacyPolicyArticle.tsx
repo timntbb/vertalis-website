@@ -87,11 +87,9 @@ export default function PrivacyPolicyArticle() {
       <p className="mt-4 leading-8">Using sample information, walk me through creating an account, completing a transaction and requesting deletion of the account. Depending on the complexity of the application, it may make sense to involve your developer in that discussion.</p>
       <p className="mt-4 leading-8">You may only need a privacy policy. For a marketplace, it may make considerably more sense to <Link href="/services/contracts-transactions/contract-drafting-review">review your customer agreements</Link>, seller terms, third-party licenses and the disclosures customers see when they sign up or check out at the same time.</p>
       <p className="mt-4 leading-8">If you are investing tens of thousands of dollars developing a software application, I would consider the cost of having an attorney review the agreements governing that application, prepare your customer-facing legal documents and identify potential contractual restrictions to be a relatively ordinary cost of developing the product.</p>
-      {process.env.VERCEL_ENV === "preview" && (
-        <p className="mt-6 leading-8">
-          Related questions about <Link href="/faq/privacy-policy-requirements">privacy policy requirements</Link> and <Link href="/faq/website-tracking-customer-data">website tracking and customer information</Link>.
-        </p>
-      )}
+      <p className="mt-6 leading-8">
+        Related questions about <Link href="/faq/privacy-policy-requirements">privacy policy requirements</Link> and <Link href="/faq/website-tracking-customer-data">website tracking and customer information</Link>.
+      </p>
       <AttorneyConsultation
         topic="privacy"
         heading="Does your privacy policy reflect how your business operates?"

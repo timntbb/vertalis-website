@@ -27,13 +27,13 @@ function load(file, env) {
   vm.runInNewContext(source, ctx);
   return ctx.exports;
 }
-test("4E.2 releases 74 approved answers on ten pages", () => {
+test("4E.3 releases 88 approved answers on twelve pages", () => {
   for (const env of ["production", undefined, "preview"]) {
     const { pages, published, directory } = load("registry", env);
-    assert.equal(published.length, 10);
+    assert.equal(published.length, 12);
     assert.equal(questions.filter(q => q.status === "hold").length, 5);
-    assert.equal(pages.length, env === "preview" ? 12 : 10);
-    assert.equal(directory.flatMap((t) => t.items).length, env === "preview" ? 88 : 74);
+    assert.equal(pages.length, 12);
+    assert.equal(directory.flatMap((t) => t.items).length, 88);
     for (const page of pages) {
       for (const [, href] of page.related) assert.ok(href in ids);
       for (const q of page.items) {
@@ -161,10 +161,11 @@ test("4E.2 API groups are searchable, dated and linked from the production Insig
   }
 });
 
-test("4E.3 privacy groups have distinct anchors, searchable answers and registered links in preview", () => {
-  const { pages, directory } = load("registry", "preview");
+test("4E.3 privacy groups have distinct anchors, searchable answers and registered links in production", () => {
+  const { pages, directory } = load("registry", "production");
   const { rank } = load("search");
   const article = read("app/insights/content/PrivacyPolicyArticle.tsx");
+  assert.doesNotMatch(article, /VERCEL_ENV/);
   for (const path of ["/faq/privacy-policy-requirements", "/faq/website-tracking-customer-data"]) {
     const group = pages.find(p => p.path === path);
     assert.equal(group.items.length, 7);
