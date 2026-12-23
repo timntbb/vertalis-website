@@ -1,0 +1,16 @@
+.box{padding-block:clamp(2rem,4vw,4rem);font-size:1.08rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.cards button{display:grid;text-align:left;align-content:start;border:1px solid #b6ac9f;padding:clamp(1rem,2vw,2rem);cursor:pointer;background:#fffdf9;color:#242325;gap:.5rem;border-radius:3px;line-height:1.5}
+.cards button:hover{border-color:#924316}
+.cards button[aria-pressed=true]{background:#1c1c20;color:#fff;box-shadow:inset 0 4px #d37a43}
+.cards strong{font:400 clamp(2rem,4vw,3.6rem)/1.2 var(--font-display),Georgia,serif;color:#914014}
+.cards button[aria-pressed=true] strong{color:#ffb47c}
+.cards b{font-weight:600;display:flex;justify-content:space-between}
+.box :is(button,a,summary):focus-visible{outline:3px solid #2476bb;outline-offset:4px}
+.panel{max-width:52rem;border-top:1px solid #c9bcae;padding-top:1.2rem;margin-top:1.5rem;scroll-margin-top:7rem}
+.panel h3{font:400 1.7rem/1.25 var(--font-display),Georgia,serif;margin:.8rem 0}
+.panel ul{list-style:disc;padding-left:1.2rem}
+.panel li{margin:.45rem 0}
+.panel button{cursor:pointer}
+.panel button:disabled{cursor:default}
+@media(max-width:740px){.cards{grid-template-columns:1fr;gap:.65rem}.cards button{grid-template-columns:1fr auto;align-items:center;gap:.35rem 1rem}.cards span{grid-column:1/-1;font-size:.96rem}.cards strong{font-size:1.8rem}}
