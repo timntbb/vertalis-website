@@ -26,10 +26,17 @@ class Document(HTMLParser):
         self.labels = {"title": [], "h1": []}
         self.capture = None
         self.buffer = []
+        self.in_main = False
+        self.main_links = set()
         self.feed(source)
 
     def handle_starttag(self, tag, attributes):
-        self.tags.append((tag, dict(attributes)))
+        attrs = dict(attributes)
+        self.tags.append((tag, attrs))
+        if tag == "main":
+            self.in_main = True
+        if self.in_main and tag == "a" and attrs.get("href") and "nofollow" not in (attrs.get("rel") or "").lower().split():
+            self.main_links.add(attrs["href"])
         if tag in self.labels:
             self.capture = tag
             self.buffer = []
@@ -39,13 +46,15 @@ class Document(HTMLParser):
             self.buffer.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "main":
+            self.in_main = False
         if tag == self.capture:
             self.labels[tag].append(re.sub(r"\s+", " ", "".join(self.buffer)).strip())
             self.capture = None
 
 
 def response_info(route, expected, response):
-    return {"path": route, "status": response.status, "expected": expected,
+    return {"path": route, "redirected": urlsplit(response.url).path != route, "status": response.status, "expected": expected,
             "link": ", ".join(response.headers.get_all("Link", [])),
             "content_type": response.headers.get_content_type(),
             "x_robots_tag": response.headers.get("X-Robots-Tag", "")}
@@ -62,6 +71,35 @@ def http_check(base, route, expected):
         return {"path": route, "status": 0, "expected": expected, "error": type(error).__name__}
 
 
+def link_metrics(graph, contextual, distance):
+    """Count unique referring pages. Self links and site navigation do not inflate main counts."""
+    inbound = {path: set() for path in graph}
+    editorial = {path: set() for path in graph}
+    for source, targets in graph.items():
+        for target in targets - {source}:
+            inbound[target].add(source)
+            if target in contextual[source]:
+                editorial[target].add(source)
+    metrics = {}
+    for path in graph:
+        flags = []
+        depth = distance.get(path)
+        services = sorted(t for t in contextual[path] if t.startswith("/services/") and t != path)
+        if path != "/" and not inbound[path]:
+            flags.append("orphan")
+        if depth is None:
+            flags.append("unreachable")
+        elif depth > 3:
+            flags.append("deeper_than_three_clicks")
+        if path != "/" and len(editorial[path]) < 2:
+            flags.append("few_main_sources")
+        if path.startswith(("/faq/", "/glossary/", "/insights/")) and not services:
+            flags.append("review_service_link")
+        metrics[path] = dict(inbound_count=len(inbound[path]), main_sources=sorted(editorial[path]),
+                             main_services=services, review=flags)
+    return metrics
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", help="Optional running built server to GET, without credentials")
@@ -70,6 +108,9 @@ def main():
     build = ROOT / ".next/server/app"
     urls = re.findall(r"<loc>(.*?)</loc>", (build / "sitemap.xml.body").read_text())
     routes = [(urlsplit(url).path, True) for url in urls] + [("/connect", False), ("/_not-found", False)]
+    if not urls or len(set(urls)) != len(urls) or ORIGIN + "/" not in urls or any(
+            u != ORIGIN + urlsplit(u).path or not u.startswith(ORIGIN + "/") for u in urls):
+        raise ValueError("Expected unique canonical production URLs including the homepage")
     parsed = {}
     results = []
     issues = []
@@ -124,6 +165,7 @@ def main():
 
     # Resolve links against actual rendered routes/public files, including fragments on other pages.
     graph = {route: set() for route, public in routes if public}
+    contextual = {route: set() for route in graph}
     for route, doc in parsed.items():
         for tag, attrs in doc.tags:
             if tag != "a" or not attrs.get("href"):
@@ -133,8 +175,10 @@ def main():
             if target.netloc not in ("vertalislegal.com", "www.vertalislegal.com"):
                 continue
             path = unquote(target.path).rstrip("/") or "/"
-            if path in graph and route in graph and "nofollow" not in (attrs.get("rel") or "").split():
+            if path in graph and route in graph and "nofollow" not in (attrs.get("rel") or "").lower().split():
                 graph[route].add(path)
+                if href in doc.main_links and path != route:
+                    contextual[route].add(path)
             if path in parsed:
                 if target.fragment and unquote(target.fragment) not in {a.get("id") for _, a in parsed[path].tags}:
                     issues.append({"path": route, "check": "missing_link_fragment", "href": href})
@@ -151,7 +195,10 @@ def main():
                 queue.append(linked)
     for path in sorted(graph.keys() - distance.keys()):
         issues.append({"path": path, "check": "unreachable_from_home"})
+    metrics = link_metrics(graph, contextual, distance)
     for page in results:
+        if page["sitemap"]:
+            page.update(metrics[page["path"]])
         page["link_depth"] = distance.get(page["path"])
     for key in ("title", "description"):
         values = []
@@ -176,6 +223,11 @@ def main():
             http_results = list(executor.map(lambda item: http_check(args.base_url, *item), checks))
         for result in http_results:
             path = result["path"]
+            if args.base_url.rstrip("/") == ORIGIN and path in graph:
+                if re.search(r"\b(noindex|none)\b", result.get("x_robots_tag", ""), re.I):
+                    issues.append({"path": path, "check": "production_noindex"})
+                if result.get("redirected"):
+                    issues.append({"path": path, "check": "production_redirect"})
             if path in sources:
                 target = f'<{ORIGIN}{sources[path]}>; rel="canonical"'
                 if target not in result.get("link", "") or result.get("content_type") != "text/markdown":
@@ -187,7 +239,8 @@ def main():
             if result["status"] != result["expected"]:
                 issues.append({"path": result["path"], "check": "http_status", "actual": result["status"], "expected": result["expected"]})
 
-    report = {"summary": {"sitemap_pages": len(urls), "max_link_depth": max(distance.values()), "rendered_pages_checked": len(results),
+    report = {"summary": {"review_counts": dict(Counter(flag for m in metrics.values() for flag in m["review"])),
+                           "sitemap_pages": len(urls), "max_link_depth": max(distance.values()), "rendered_pages_checked": len(results),
                            "http_routes_checked": len(http_results), "issue_count": len(issues)},
               "scope": "Built HTML, internal page/file links, fragment targets, metadata uniqueness, landmarks, basic text alternatives and optional local-server GET status. This is not a full browser accessibility or mobile-device audit.",
               "pages": results, "http": http_results, "issues": issues}

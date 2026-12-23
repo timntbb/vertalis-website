@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
-import { JsonLd } from "@/components/StructuredData";
-import { siteUrl } from "@/lib/site";
+import { buildOrganizationSchema, JsonLd } from "@/components/StructuredData";
+import { organizationId, siteUrl } from "@/lib/site";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import { path as contractPath, fee } from "@/components/ContractPackage";
 import { agreementPath, fees, tiers } from "@/components/llcFees";
@@ -42,9 +42,13 @@ const projects = [
 
 export default function FlatFeeProjects() {
   return <main id="main-content" tabIndex={-1} className={s.page}>
-    <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage",name:title,url,description,
-      mainEntity:{"@type":"ItemList",itemListElement:projects.map((project,index)=>({
+    <JsonLd data={buildOrganizationSchema()} />
+    <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage","@id":url,name:title,url,description,
+      isPartOf:{"@id":siteUrl+"/#website"},publisher:{"@id":organizationId},
+      mainEntity:{"@type":"ItemList","@id":url+"#projects",numberOfItems:projects.length,itemListElement:projects.map((project,index)=>({
         "@type":"ListItem",position:index+1,name:project.name,url:siteUrl+project.href,
+        item:{"@type":"Service","@id":siteUrl+project.href+"#service",url:siteUrl+project.href,
+          name:project.name,provider:{"@id":organizationId}},
       }))}}}/>
     <header className={s.hero}>
       <div className="site-container">
