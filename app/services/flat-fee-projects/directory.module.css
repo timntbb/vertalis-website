@@ -1,0 +1,30 @@
+.page{background:#111216;color:#f7f4ef;line-height:1.6}
+.hero{padding-block:clamp(3rem,5vw,5rem);background:linear-gradient(95deg,#101115 8%,#101115ed 43%,#10111555),url("/design/structure.webp") center right/cover}
+.back,.action{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600;font-size:.97rem}
+.back{color:#ffb47c}
+.page :is(h1,h2){font-family:var(--font-display),Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.hero h1{font-size:clamp(3rem,6vw,6rem);margin:.8rem 0 1rem}
+.hero em{color:#ffb47c}
+.page p{font-size:1.05rem;max-width:55ch}
+.hero p{font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:51ch}
+.paper{color:#242325;background:#f7f5f0}
+.row{display:grid;grid-template-columns:2rem minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:1.4rem 4%;padding-block:clamp(2.5rem,4.5vw,5rem)}
+.row+.row{border-top:1px solid #cfc5b9}
+.number,.action,.prices svg{color:#913d11}
+.number{padding-top:.45rem;font-weight:600;letter-spacing:.1em}
+.page h2{font-size:clamp(2rem,3.25vw,3.5rem);margin-bottom:1rem}
+.action{margin-top:.7rem}
+.prices{align-self:center;list-style:none;margin:0;padding:0;border-top:1px solid #cfc5b9}
+.prices a{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.8rem;align-items:center;padding:1rem .1rem;border-bottom:1px solid #cfc5b9}
+.prices a:hover{background:#eee8df}
+.prices strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+.page a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.page :is(.action,.back,h2 a):hover{text-decoration:underline;text-underline-offset:.22em}
+.end{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-block:clamp(3rem,5vw,5rem)}
+@media(max-width:850px){
+.hero{background-image:linear-gradient(#101115e8,#101115da),url("/design/structure.webp")}
+.row{grid-template-columns:1fr;gap:.6rem}
+.number{padding:0}
+.prices a{gap:.5rem}
+}
+@media(max-width:420px){.prices a{font-size:.95rem}.end a{white-space:normal}}

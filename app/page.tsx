@@ -95,6 +95,10 @@ export default function Home() {
       <section id="services" aria-labelledby="home-services-title" className={`${styles.block} ${styles.services}`}>
         <div className={styles.wrap}>
           <h2 data-reveal id="home-services-title" className={styles.kicker}>Legal services</h2>
+          <Link href="/services/flat-fee-projects" className={styles.flatFeePrompt}>
+            <span className={styles.flatFeeTitle}>Have a specific project in mind?</span>
+            <span className={styles.flatFeeButton}>Explore flat-fee options <ArrowUpRight size={19} aria-hidden="true" /></span>
+          </Link>
           <PracticeExplorer practices={homepagePractices} />
         </div>
       </section>

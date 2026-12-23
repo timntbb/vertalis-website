@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/about/employees` },
     { url: `${siteUrl}/about/ip` },
     { url: `${siteUrl}/services` },
+    { url: `${siteUrl}/services/flat-fee-projects` },
     { url: `${siteUrl}/services/business-contract-package` },
     { url: `${siteUrl}/services/website-legal-package` },
     { url: `${siteUrl}/consultation` },
