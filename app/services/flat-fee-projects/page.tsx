@@ -1,3 +1,4 @@
+import { reviewProject } from "@/components/reviews/plans";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
@@ -12,7 +13,7 @@ import s from "./directory.module.css";
 const path = "/services/flat-fee-projects";
 const url = siteUrl + path;
 const title = "Flat-Fee Legal Projects for Texas Businesses | Vertalis";
-const description = "Compare fees for Texas LLC operating agreements, business contracts, website terms and privacy policies. See what each project includes and how pricing works.";
+const description = "Compare flat fees for Texas contract review and drafting, LLC operating agreements, commercial lease review and website legal packages.";
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
   openGraph: { ...sharedOpenGraph, title, description, url, type: "website" },
@@ -20,18 +21,20 @@ export const metadata: Metadata = {
 };
 
 const projects = [
-  {
-    name: "LLC operating agreements", href: agreementPath,
-    intro: "Decide who can sign for the company, how owners get paid and what happens if a member leaves. Pricing covers a custom agreement or a straightforward restatement.",
-    action: "Compare fees by member count",
-    options: tiers.map((tier,i) => ({ label: tier.members, price: fees[i], href: agreementPath+"#fees" })),
-  },
+  reviewProject("contract"),
   {
     name: "Business contract package", href: contractPath,
     intro: "Set the terms for your next customer project. Depending on how you work, your package may include a reusable services agreement, statement of work and change order.",
     action: "See what the package covers",
     options: [{ label: "Custom contract package", price: fee, href: contractPath }],
   },
+  {
+    name: "LLC operating agreements", href: agreementPath,
+    intro: "Decide who can sign for the company, how owners get paid and what happens if a member leaves. Pricing covers a custom agreement or a straightforward restatement.",
+    action: "Compare fees by member count",
+    options: tiers.map((tier,i) => ({ label: tier.members, price: fees[i], href: agreementPath+"#fees" })),
+  },
+  reviewProject("lease"),
   {
     name: "Website legal packages", href: websitePath,
     intro: "Match your terms and privacy policy to what customers do on your site, from requesting a quote to subscribing to software or selling through a marketplace.",

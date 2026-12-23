@@ -248,6 +248,10 @@ def main():
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report["summary"]))
+    for page in results:
+        if page["path"].startswith("/services/") and page["sitemap"]:
+            print("Service discovery", page["path"], "depth", page["link_depth"],
+                  "inbound", page["inbound_count"], "main", len(page["main_sources"]))
     for issue in issues[:30]:
         print(json.dumps(issue))
     raise SystemExit(1 if issues else 0)

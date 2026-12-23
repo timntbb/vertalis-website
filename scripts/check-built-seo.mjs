@@ -135,7 +135,7 @@ for (const url of urls) {
     services++;
   }
 }
-assert.ok(projectIds.size >= 3);
+assert.ok(projectIds.size >= 5);
 assert.deepEqual(projectIds, feeServices);
 assert.deepEqual(listedServices, serviceIds);
 assert.ok(!manifest.routes["/about-test"], "test route must not ship");
@@ -169,7 +169,23 @@ for (const path of paths) {
   assert.ok(fingerprints[canonical] && directory.includes(canonical + ".md") && full.includes(canonical), path);
   const exported = publicFile(path.slice(1) + ".md");
   const agreement = path.endsWith("/operating-agreements");
-  assert.ok(directory.includes(item.seoDescription), path);
+  const review = /\/(contract-drafting-review|commercial-leases)$/.test(path);
+  const rendered = read("server/app"+path+".html");
+  const description = rendered.match(/<meta name="description" content="([^"]+)"/)?.[1];
+  assert.ok(description, path);
+  assert.ok(directory.includes(review ? description : item.seoDescription), path);
+  if (review) {
+    const expected = path.endsWith("/commercial-leases") ? [1500,1900,3500] : [750,1250,2500];
+    const source = [...rendered.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
+      .map(m=>JSON.parse(m[1])).find(node=>node["@type"]==="Service");
+    assert.deepEqual(source.offers.map(o=>o.priceSpecification.minPrice),expected,path);
+    for (const offer of source.offers) {
+      const id = new URL(offer.url).hash.slice(1);
+      assert.ok(id && rendered.includes('id="'+id+'"'),offer.url);
+      const label = "$"+offer.priceSpecification.minPrice.toLocaleString("en-US")+"+";
+      assert.ok(exported.includes(label),path+" missing "+label);
+    }
+  }
   if (agreement) {
     for (const price of ["$500", "$1,200", "$1,800+"]) assert.ok(exported.includes(price), price);
   } else assert.ok(exported.includes(item.question), path);

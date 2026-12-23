@@ -78,6 +78,13 @@ export function startAnalytics() {
 }
 
 const actions = {
+  flat_fee_home_click: {},
+  flat_review_click: {}, flat_drafting_click: {}, flat_llc_click: {}, flat_lease_click: {}, flat_website_click: {},
+  review_check_start: {}, review_check_complete: {},
+  lease_check_start: {}, lease_check_complete: {},
+  lease_calc_start: {}, lease_calc_complete: {},
+  website_check_start: {}, website_check_complete: {},
+  llc_check_start: {}, llc_check_complete: {},
   contract_check_start: {},
   contract_check_complete: {},
   counsel_assessment: {},
@@ -163,6 +170,17 @@ export function trackLink(event: MouseEvent) {
   if (!href || href.startsWith("#")) return;
   let url: URL;
   try { url = new URL(href, window.location.href); } catch { return; }
+  if (url.origin === window.location.origin) {
+    const target=paths.get(url.pathname);
+    if (window.location.pathname==="/" && target==="V236") trackEvent("flat_fee_home_click");
+    if (page()==="V236") {
+      const projectEvents: Record<string,keyof typeof actions> = {
+        V019:"flat_review_click", V231:"flat_drafting_click", V014:"flat_llc_click",
+        V021:"flat_lease_click", V235:"flat_website_click",
+      };
+      if (target && projectEvents[target]) trackEvent(projectEvents[target]);
+    }
+  }
   if (url.origin === "https://cal.com" && url.pathname === "/vertalislc/legal-consultation") {
     trackEvent("calendar_external", "schedule");
     return;
