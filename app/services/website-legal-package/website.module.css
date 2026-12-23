@@ -1,0 +1,15 @@
+.block{padding-block:clamp(3rem,6vw,6rem)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1rem;margin:2rem 0}
+.grid details[id]{background:#fff;border:1px solid #dbd5ca;border-top:3px solid #b4521b;padding:clamp(1rem,2vw,2rem)}
+.grid details summary{display:grid;grid-template-columns:1fr auto;gap:.75rem;align-items:baseline;font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.25;list-style:none}
+.grid summary::-webkit-details-marker{display:none}
+.grid summary strong{color:var(--ink);font:400 1.8rem var(--font-display),Georgia,serif}
+.fit,.show,.hide{grid-column:1/-1;font:400 1rem/1.55 var(--font-geist-sans,Arial),Arial,sans-serif;color:#312f2e}
+.show,.hide,.inline{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:.25rem}
+.hide,.grid details[open] .show{display:none}
+.grid details[open] .hide{display:block}
+.check progress{width:100%;height:.55rem;accent-color:#a84911}
+.check{min-width:0}
+.check button:focus-visible,.grid summary:focus-visible{outline:3px solid #994412;outline-offset:4px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+@media(max-width:540px){.grid details summary{grid-template-columns:1fr}}

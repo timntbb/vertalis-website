@@ -1,3 +1,4 @@
+import WebsiteLink from "@/components/WebsiteLink";
 import { AgreementLink } from "@/components/AgreementOffer";
 import { PackageCard } from "@/components/ContractPackage";
 import RelatedOfferings from "@/components/RelatedOfferings";
@@ -241,7 +242,8 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
         </section>
       )}
 
-      <PackageCard slug={post.slug} />
+      {post.slug !== "online-marketplace-launch-documents" && <PackageCard slug={post.slug} />}
+      <WebsiteLink slug={post.slug} />
       <AgreementLink slug={post.slug} />
       {launchNotes[post.slug] && (
         <aside className="site-container pb-10 text-neutral-300">
