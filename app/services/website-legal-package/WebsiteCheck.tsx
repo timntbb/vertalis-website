@@ -1,4 +1,5 @@
 "use client";
+import { trackEvent } from "@/lib/analytics";
 import { useRef, useState } from "react";
 import { money, packages } from "./packages";
 import s from "@/components/Package.module.css";
@@ -39,7 +40,10 @@ export default function WebsiteCheck(){
   const panel=useRef<HTMLDivElement>(null);
   const q=questions[step];
   const result=q ? null : recommend(answers);
+  const started=useRef(false), completed=useRef(false);
   function go(next:number){
+    if(next===1 && !started.current){started.current=true;trackEvent("website_check_start");}
+    if(next===questions.length && !completed.current){completed.current=true;trackEvent("website_check_complete");}
     setStep(next);
     requestAnimationFrame(()=>{panel.current?.focus({preventScroll:true});panel.current?.scrollIntoView({block:"start"});});
   }
@@ -63,7 +67,7 @@ export default function WebsiteCheck(){
     </>}
     <div className={s.nav}>
       {step>0 && <button onClick={()=>go(step-1)}>Back</button>}
-      {answers.length>0 && <button onClick={()=>{setAnswers([]);go(0);}}>Start over</button>}
+      {answers.length>0 && <button onClick={()=>{setAnswers([]);go(0);started.current=false;completed.current=false;}}>Start over</button>}
       {q && <button className={s.primary} disabled={answers[step]===undefined} onClick={()=>go(step+1)}>{step===questions.length-1?"See my results":"Next"}</button>}
     </div>
   </div>;

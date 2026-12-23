@@ -1,4 +1,5 @@
 "use client";
+import { trackEvent } from "@/lib/analytics";
 import { useRef, useState } from "react";
 import { tiers, fees } from "./llcFees";
 import s from "./Package.module.css";
@@ -48,11 +49,14 @@ export default function AgreementPrep(){
   const q=questions[index];
   const summary=questions.map(([title,...options],i)=>({title,choice:options[answers[i]]}));
   const separate=answers[0]===2 || answers[questions.length-1]>0 || (tier!==0 && answers[questions.indexOf(cash)]===2);
+  const started=useRef(false), completed=useRef(false);
   function move(i:number){
+    if(i===0 && index<0 && !started.current){started.current=true;trackEvent("llc_check_start");}
+    if(i===questions.length && !completed.current){completed.current=true;trackEvent("llc_check_complete");}
     go(i);notify("");
     requestAnimationFrame(()=>{panel.current?.focus({preventScroll:true});panel.current?.scrollIntoView({block:"start"});});
   }
-  function reset(t:number|null){
+  function reset(t:number|null){started.current=false;completed.current=false;
     select(t);set([]);go(-1);notify("");
   }
   async function copy(){
