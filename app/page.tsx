@@ -94,7 +94,15 @@ export default function Home() {
       <CompanySpotlight />
       <section id="services" aria-labelledby="home-services-title" className={`${styles.block} ${styles.services}`}>
         <div className={styles.wrap}>
-          <h2 data-reveal id="home-services-title" className={styles.kicker}>Legal services</h2>
+          <div className={styles.servicesHeading}>
+            <h2 data-reveal id="home-services-title" className={styles.kicker}>Legal services</h2>
+            <div className={styles.flatFeePrompt}>
+              <span>Have a specific project in mind?</span>
+              <Link className={styles.textLink} href="/services/flat-fee-projects">
+                Explore flat-fee options <ArrowUpRight aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
           <PracticeExplorer practices={homepagePractices} />
         </div>
       </section>

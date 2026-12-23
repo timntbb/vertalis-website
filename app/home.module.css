@@ -593,3 +593,18 @@
   .reviewGrid figure { padding-block: 12px 20px; }
   .reviewGrid a { font-size: 17px; }
 }
+
+.servicesHeading, .flatFeePrompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem .75rem;
+}
+.servicesHeading { justify-content: space-between; gap: .75rem 2rem; }
+.flatFeePrompt > span { color: var(--home-muted); font-size: .95rem; }
+.flatFeePrompt .textLink { min-height: 44px; color: var(--home-foreground); gap: .45rem; }
+.flatFeePrompt .textLink:hover { color: var(--home-accent); }
+@media (max-width: 740px) {
+  .servicesHeading { flex-direction: column; align-items: flex-start; }
+  .flatFeePrompt { gap: 0 .75rem; }
+}
