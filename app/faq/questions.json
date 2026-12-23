@@ -477,7 +477,7 @@
     "anchor": "multiple-dbas",
     "label": "Multiple DBAs",
     "title": "Can one Texas LLC have multiple DBAs?",
-    "aliases": "different brands business nickname trade names more than one assumed name two several dbas businesses companies",
+    "aliases": "different brands business nickname trade names more than one assumed name two several dbas businesses companies two businesses",
     "answer": "Yes. A single Texas LLC can operate under multiple assumed names.",
     "sources": [
       [
@@ -4358,7 +4358,10 @@
       "The quote reflects the complexity of your customer relationships and the work needed to coordinate the forms. Individual drafting and specialized work can be priced separately."
     ],
     "aliases": "flat fee fixed price business contract package Flat fees",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4383,7 +4386,10 @@
       "You receive editable Word documents, written instructions and an attorney walkthrough. The instructions explain what to complete for each new job."
     ],
     "aliases": "flat fee fixed price business contract package Included forms",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4402,13 +4408,16 @@
     "destination": "/faq/business-contract-package",
     "anchor": "time",
     "label": "Turnaround",
-    "title": "Can I get contracts drafted within two business days?",
+    "title": "How quickly can I get business contracts drafted?",
     "answer": "For qualifying projects, we target initial drafts within one to two business days after engagement, advance payment and complete intake. We confirm availability before you hire us.",
     "paragraphs": [
       "Tell us about an upcoming deadline during the consultation. Final timing depends on the feedback and revisions needed. Scheduling a call does not reserve a delivery date."
     ],
     "aliases": "flat fee fixed price business contract package Turnaround",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4433,7 +4442,10 @@
       "Have a typical job in mind for the call. Leave confidential information out of the booking form and wait for instructions before sending documents."
     ],
     "aliases": "flat fee fixed price business contract package Existing forms",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4458,7 +4470,10 @@
       "Use your instructions to identify what changes. A different service, buyer, payment arrangement or unusual risk can warrant further review."
     ],
     "aliases": "flat fee fixed price business contract package Repeat work",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4483,7 +4498,10 @@
       "Additional service lines, later updates and negotiations with another party are separately scoped. We obtain your approval before undertaking work outside the agreement."
     ],
     "aliases": "flat fee fixed price business contract package Revisions",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4508,7 +4526,10 @@
       "The free consultation is an opportunity to discuss fit and timing. It does not include drafting, a full document review or negotiation with your customer."
     ],
     "aliases": "flat fee fixed price business contract package Payment",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",
@@ -4533,7 +4554,10 @@
       "A review of the document you actually need to sign may be more useful. Complex licensing, regulated matters and agreements involving multiple parties may need their own proposal."
     ],
     "aliases": "flat fee fixed price business contract package Customer changes",
-    "status": "preview",
+    "status": "published",
+    "reviewedOn": "2026-12-22",
+    "updated": "2026-12-22",
+    "reviewDue": "2027-03-22",
     "sources": [
       [
         "Vertalis package scope and pricing",

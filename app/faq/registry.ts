@@ -49,7 +49,10 @@ type Topic = Review & {
 };
 const topics: Topic[] = [{
   "slug": "business-contract-package",
-  "status": "preview",
+  "status": "published",
+  "reviewedOn": "2026-12-22",
+  "updated": "2026-12-22",
+  "reviewDue": "2027-03-22",
   "area": "contracts-transactions",
   "topic": "Contract packages",
   "title": "How does a flat-fee",
