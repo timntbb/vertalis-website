@@ -594,17 +594,42 @@
   .reviewGrid a { font-size: 17px; }
 }
 
-.servicesHeading, .flatFeePrompt {
+.flatFeePrompt {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: .25rem .75rem;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 1.5rem;
+  padding: 1.25rem clamp(1.25rem, 2.5vw, 2.5rem);
+  background: linear-gradient(105deg, #2c211c, #1b1b20 75%);
+  border: 1px solid #ffffff21;
+  border-left: 3px solid var(--home-primary);
+  color: var(--home-foreground);
+  text-decoration: none;
 }
-.servicesHeading { justify-content: space-between; gap: .75rem 2rem; }
-.flatFeePrompt > span { color: var(--home-muted); font-size: .95rem; }
-.flatFeePrompt .textLink { min-height: 44px; color: var(--home-foreground); gap: .45rem; }
-.flatFeePrompt .textLink:hover { color: var(--home-accent); }
-@media (max-width: 740px) {
-  .servicesHeading { flex-direction: column; align-items: flex-start; }
-  .flatFeePrompt { gap: 0 .75rem; }
+.flatFeeTitle {
+  font: 400 clamp(1.55rem, 2.35vw, 2.25rem)/1.16 var(--font-display), Georgia, serif;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.flatFeeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  flex: none;
+  min-height: 48px;
+  padding: .75rem 1.25rem;
+  border-radius: 3px;
+  background: #a84911;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.flatFeePrompt:is(:hover,:focus-visible) { border-color: var(--home-accent); }
+.flatFeePrompt:is(:hover,:focus-visible) .flatFeeButton { background: #913c0b; }
+@media (max-width: 720px) {
+  .flatFeePrompt { flex-direction: column; align-items: flex-start; }
+  .flatFeeButton { padding-inline: .85rem; font-size: .95rem; max-width: 100%; }
 }
