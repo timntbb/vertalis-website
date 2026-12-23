@@ -1,3 +1,5 @@
+import Review from "@/components/reviews/Review";
+import { plans } from "@/components/reviews/plans";
 import { AgreementOffer } from "@/components/AgreementOffer";
 import { tiers } from "@/components/llcFees";
 import { PackageCard } from "@/components/ContractPackage";
@@ -17,6 +19,10 @@ import { findOffering, offerings } from "../../offerings";
 import "../../services.css";
 import "./offering.css";
 
+function reviewKind(service:string){
+  return service==="commercial-leases" ? "lease" as const : service==="contract-drafting-review" ? "contract" as const : null;
+}
+
 type Props = { params: Promise<{ slug: string; service: string }> };
 
 export function generateStaticParams() {
@@ -28,7 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const item = findOffering(slug, service);
   if (!item) notFound();
   const title = service === "operating-agreements" ? item.seo + " | From $500" : item.seo + " | Vertalis";
-  const description = item.seoDescription;
+  const kind = reviewKind(service);
+  const description = kind ? plans[kind].description : item.seoDescription;
   return {
     title, description, alternates: { canonical: item.href },
     openGraph: { ...sharedOpenGraph, title, description, url: siteUrl + item.href, type: "website", siteName: "Vertalis" },
@@ -81,12 +88,15 @@ export default async function OfferingPage({ params }: Props) {
   });
   const related = offerings.filter(other => item.related.includes(other.slug) || other.related.includes(service));
 
+  const kind = reviewKind(service);
   const agreement = service === "operating-agreements";
   return <main id="main-content" tabIndex={-1} className="services-page offering">
     <JsonLd data={buildOrganizationSchema()} />
     <JsonLd data={{
       "@context": "https://schema.org", "@type": "Service", "@id": url + "#service",
-      url, mainEntityOfPage: url, name: item.title, description: item.seoDescription,
+      url, mainEntityOfPage: url, name: item.title, description: kind ? plans[kind].description : item.seoDescription,
+      ...(kind ? {offers:plans[kind].tiers.map(t=>({"@type":"Offer", name:t.name, url:url+"#"+t.id,
+        priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}}))} : {}),
       ...(agreement ? { offers: tiers.map(t=>({"@type":"Offer",name:"Custom operating agreement for "+t.members,...(t.startingAt ? {priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}} : {price:t.price,priceCurrency:"USD"}),url:url+"#fees"})) } : {}),
       serviceType: item.title, category: item.practice.title,
       isRelatedTo: { "@id": `${siteUrl}/services/${slug}#service` },
@@ -117,9 +127,10 @@ export default async function OfferingPage({ params }: Props) {
         </aside>
       </div>
     </AgreementOffer> : service === "outside-general-counsel" ? <CounselPage /> : <>
+    {kind && <Review kind={kind} />}
     <div className="service-opening">
       <div className="page-content service-spread">
-        <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />
+        {kind ? <div><h2 className="services-heading">More about {item.title}</h2><p className="services-copy">{item.intro}</p></div> : <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />}
         <section id="common-needs" aria-labelledby="needs-title">
           <h2 className="section-kicker" id="needs-title">What brings you here?</h2>
           {item.needs.map(({ situation, response }) => (

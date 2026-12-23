@@ -1,3 +1,4 @@
+import { plans, usd } from "@/components/reviews/plans";
 import WebsiteLink from "@/components/WebsiteLink";
 import { AgreementLink } from "@/components/AgreementOffer";
 import { PackageCard } from "@/components/ContractPackage";
@@ -124,6 +125,8 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     notFound();
   }
 
+  const reviewPlan = slug==="contract-red-flags-texas-business-owners" ? plans.contract :
+    slug==="what-to-review-before-signing-a-commercial-lease-in-texas" ? plans.lease : null;
   const sidebarPosts = (relatedInsightSlugs[post.slug] ?? [])
     .filter((relatedSlug) => relatedSlug !== post.slug)
     .map(getInsightPost)
@@ -243,6 +246,9 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
       )}
 
       {post.slug !== "online-marketplace-launch-documents" && <PackageCard slug={post.slug} />}
+      {reviewPlan && <aside className="site-container pb-10 text-neutral-300">
+        <Link className="text-link" href={reviewPlan.href+"#fees"}>{reviewPlan.action} from {usd(reviewPlan.tiers[0].price)}</Link>
+      </aside>}
       <WebsiteLink slug={post.slug} />
       <AgreementLink slug={post.slug} />
       {launchNotes[post.slug] && (
