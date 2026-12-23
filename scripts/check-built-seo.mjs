@@ -81,7 +81,9 @@ for (const url of urls) {
     breadcrumbs++;
   }
   if (path.startsWith("/services/")) {
-    const organization = schemas.find(item => item["@id"] === "https://vertalislegal.com/#organization");
+    const organization = schemas.find(item => item["@id"] === site + "/#organization")
+      ?? (url === directoryUrl ? byType("CollectionPage").publisher : byType("Service").provider);
+    assert.equal(organization?.["@id"], site + "/#organization", url);
     assert.equal(organization?.name, "Vertalis Legal Counsel, PLLC", url);
     assert.equal(organization?.url, "https://vertalislegal.com", url);
     if (url === directoryUrl) {

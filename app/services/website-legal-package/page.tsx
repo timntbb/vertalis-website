@@ -28,11 +28,10 @@ const questions = [
 ];
 export default function WebsitePage(){
   return <main id="main-content" tabIndex={-1} className={s.page}>
-    <JsonLd data={buildOrganizationSchema()} />
     <JsonLd data={{"@context":"https://schema.org","@type":"Service",
       "@id":url+"#service",mainEntityOfPage:url,
       isRelatedTo:{"@id":siteUrl+"/services/contracts-transactions#service"},
-      name:"Website legal packages",url,description,provider:{"@id":organizationId},areaServed:"Texas",offers:packages.map(p=>({"@type":"Offer","@id":url+"#offer-"+p.id,
+      name:"Website legal packages",url,description,provider:buildOrganizationSchema(),areaServed:"Texas",offers:packages.map(p=>({"@type":"Offer","@id":url+"#offer-"+p.id,
         seller:{"@id":organizationId},itemOffered:{"@id":url+"#service"},name:p.name,url:url+"#"+p.id,priceSpecification:{"@type":"PriceSpecification",minPrice:p.price,priceCurrency:"USD"}}))}}/>
     <section className={s.hero}><div className="site-container">
       <p className={s.label}>Vertalis Legal Counsel / Frisco, Texas</p>

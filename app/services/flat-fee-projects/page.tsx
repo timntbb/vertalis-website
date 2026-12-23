@@ -42,9 +42,8 @@ const projects = [
 
 export default function FlatFeeProjects() {
   return <main id="main-content" tabIndex={-1} className={s.page}>
-    <JsonLd data={buildOrganizationSchema()} />
     <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage","@id":url,name:title,url,description,
-      isPartOf:{"@id":siteUrl+"/#website"},publisher:{"@id":organizationId},
+      isPartOf:{"@id":siteUrl+"/#website"},publisher:buildOrganizationSchema(),
       mainEntity:{"@type":"ItemList","@id":url+"#projects",numberOfItems:projects.length,itemListElement:projects.map((project,index)=>({
         "@type":"ListItem",position:index+1,name:project.name,url:siteUrl+project.href,
         item:{"@type":"Service","@id":siteUrl+project.href+"#service",url:siteUrl+project.href,
