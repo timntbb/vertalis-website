@@ -6,11 +6,11 @@ import s from "./Package.module.css";
 import a from "./Agreement.module.css";
 
 const questions = [
-  ["cost","How much does an attorney charge for a Texas LLC operating agreement?",`Vertalis charges ${fees[0]} for one member, ${fees[1]} for two or three and ${fees[2]} for four or more. That’s the total drafting fee for one LLC. We confirm any work outside that scope in writing before you hire us.`],
+  ["cost","How much does an attorney charge for a Texas LLC operating agreement?",`Vertalis charges ${fees[0]} for one member, ${fees[1]} for two or three and ${fees[2]} for four or more. For larger LLCs, we quote the fee based on the number of members and the complexity of the agreement. We confirm the price in writing before you hire us.`],
   ["template","Can I use a free operating agreement template?","You can start with one. Try applying it to a specific decision. If one owner wants to borrow $75,000 for equipment, can that owner approve the loan alone? Check the sections on management, voting and borrowing together."],
   ["single-member","Do I need a written agreement if I’m the only owner?","Texas recognizes a single-member company agreement. You can form an LLC without a written agreement, but documenting management and signing authority can help when a lender requests proof. Check bank mandates and estate documents separately."],
   ["after-formation","Can I get an operating agreement after forming my LLC?","Yes. Bring the certificate of formation and any records of what the members previously agreed to. Texas recognizes oral and implied company agreements, so the absence of a signed document doesn’t necessarily mean you’re starting from scratch."],
-  ["restatement","Can you replace my existing agreement?","Yes. A straightforward restatement is included at the same price. We’ll review the current agreement and amendments to identify what needs to change and whose consent is required. A focused amendment may make more sense for a single change."],
+  ["restatement","Can you replace my existing agreement?","Yes. The same pricing structure applies to straightforward restatements. We’ll review the current agreement and amendments to identify what needs to change and whose consent is required. A focused amendment may make more sense for a single change."],
   ["buyout","Does the fee include buyout provisions?","Yes. We can address who may buy, how to establish the price and when payments are due. A valuation, separate purchase documents or negotiating an actual departure would be separate work."],
   ["representation","Can one attorney prepare the agreement for multiple members?","Yes. For an existing LLC, Vertalis generally represents the company. A member who needs advice about personal exposure or whether to accept the deal may need independent counsel. We confirm who the client is before starting work."],
   ["timing","How long does drafting take?","We aim to send the first draft within 3 to 5 business days after engagement and complete intake. We’ll confirm availability before you hire us. The final signing date depends on feedback and approvals."],
@@ -22,7 +22,7 @@ export function AgreementOffer({children}:{children:React.ReactNode}){
       <h1>Custom Texas LLC <em>Operating Agreements</em></h1>
       <p className={s.lead}>You put $100,000 into the business. Your partner runs it. You agreed to split ownership equally. When the company has money to distribute, do you get your $100,000 back first?</p>
       <p className={s.lead}>We draft your agreement around how you intend to run the company, pay the owners and handle a change in ownership.</p>
-      <div className={s.actions}><a className={s.primary} href="#fees">Compare flat fees from {fees[0]}</a><a className={s.link} href="#llc-consultation">Schedule a Free Consultation</a></div>
+      <div className={s.actions}><a className={s.primary} href="#fees">Compare fees from {fees[0]}</a><a className={s.link} href="#llc-consultation">Schedule a Free Consultation</a></div>
     </div></header>
     <AgreementPrep />
     <section className={"site-container "+s.split} id="review">
@@ -60,7 +60,7 @@ export function AgreementLink({slug}:{slug:string}){
   if(!prompts[slug])return null;
   return <aside className={s.wrap} aria-label="Custom operating agreements"><div className={s.promo}>
     <p className={s.label}>Texas LLC operating agreements</p><h2 className={s.heading}>{prompts[slug]}</h2>
-    <p>Compare flat fees for custom drafting and straightforward restatements. An active ownership dispute or a negotiated exit requires a separate engagement.</p>
+    <p>Compare fees for custom drafting and straightforward restatements. An active ownership dispute or a negotiated exit requires a separate engagement.</p>
     <div className={s.actions}><Link className={s.primary} href={agreementPath+"#fees"}>See fees by member count</Link>
     <Link className={s.link} href={costPath}>What does the fee cover?</Link></div>
   </div></aside>;

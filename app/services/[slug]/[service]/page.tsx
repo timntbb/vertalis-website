@@ -87,7 +87,7 @@ export default async function OfferingPage({ params }: Props) {
     <JsonLd data={{
       "@context": "https://schema.org", "@type": "Service", "@id": url + "#service",
       url, mainEntityOfPage: url, name: item.title, description: item.seoDescription,
-      ...(agreement ? { offers: tiers.map(t=>({"@type":"Offer",name:"Custom operating agreement for "+t.members,price:t.price,priceCurrency:"USD",url:url+"#fees"})) } : {}),
+      ...(agreement ? { offers: tiers.map(t=>({"@type":"Offer",name:"Custom operating agreement for "+t.members,...(t.startingAt ? {priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}} : {price:t.price,priceCurrency:"USD"}),url:url+"#fees"})) } : {}),
       serviceType: item.title, category: item.practice.title,
       isRelatedTo: { "@id": `${siteUrl}/services/${slug}#service` },
       provider: { "@id": organizationId }, areaServed: siteInfo.areaServed,

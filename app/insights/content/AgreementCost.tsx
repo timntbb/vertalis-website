@@ -3,7 +3,7 @@ import { agreementPath, fees } from "@/components/llcFees";
 
 export default function AgreementCost(){
   return <article className="text-neutral-300 leading-relaxed">
-    <p>At Vertalis, a custom <Link href={agreementPath+"#fees"}>Texas LLC operating agreement</Link> costs {fees[0]} for a single member, {fees[1]} for two or three members and {fees[2]} for four or more. The fee covers the agreement for the company. Four owners pay {fees[2]} in total.</p>
+    <p>At Vertalis, a custom <Link href={agreementPath+"#fees"}>Texas LLC operating agreement</Link> costs {fees[0]} for a single member, {fees[1]} for two or three members and {fees[2]} for four or more. That starting price applies to the LLC as a whole. A twelve-member family business that needs rules for passing ownership to the next generation may pay considerably more. We’ll confirm the fee in writing before you hire us.</p>
     <p>Before comparing that price with another quote, I would find out what the attorney intends to do with the information you provide.</p>
     <h2>What does a 50% interest entitle you to?</h2>
     <p>Assume you put $100,000 into a business. Your partner left a job paying $85,000 a year to run it. The two of you agreed to split ownership equally.</p>
@@ -23,7 +23,7 @@ export default function AgreementCost(){
     <p>Our drafting fee includes working through customary buyout terms. Suppose a departing owner’s interest is worth $200,000. The company has $35,000 in the bank and payroll is due Friday. An agreement requiring payment in full within ten days gives the remaining owners very little time to arrange financing.</p>
     <p>Consider who will buy the interest, how the price will be determined and how long the buyer will have to pay. Hiring an appraiser, negotiating an existing departure or preparing a separate purchase agreement involves additional work outside the drafting fee.</p>
     <h2>What if you already have an agreement?</h2>
-    <p>Bring the signed copy and each amendment. If you only need to change a manager’s spending authority, a limited amendment may be sufficient. If you’ve changed ownership several times and have conflicting provisions in different documents, a restatement may be easier to work with. We charge the same flat fees for straightforward restatements.</p>
+    <p>Bring the signed copy and each amendment. If you only need to change a manager’s spending authority, a limited amendment may be sufficient. If you’ve changed ownership several times and have conflicting provisions in different documents, a restatement may be easier to work with. We use the same pricing structure for straightforward restatements.</p>
     <p>Check the amendment provision before assuming a majority vote will be enough. Under <a href="https://tcss.legis.texas.gov/resources/BO/htm/BO.101.htm#101.052">Sections 101.052 through 101.054</a>, the default rule requires each member’s consent to amend, but the company agreement can generally change that rule.</p>
     <h2>What should you ask before hiring an attorney?</h2>
     <p>Ask who the attorney will represent, whether you’ll have an opportunity to discuss the draft and what happens if the owners disagree about a provision. For an existing LLC, Vertalis generally represents the company. Our fee includes an attorney walkthrough, one consolidated round of revisions and final Word and PDF copies with signing instructions. Negotiating among owners and designing specialized investor or tax arrangements require a separate scope.</p>

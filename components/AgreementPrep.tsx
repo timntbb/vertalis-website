@@ -35,7 +35,7 @@ const exit: Question = ["What should happen when someone leaves?",
   ["We haven’t decided","Work through a voluntary departure, death and disability separately."]];
 const finish: Question = ["Is there anything else to address?",
   ["Just drafting and advice on options","List the decisions you’d like to walk through with counsel."],
-  ["Negotiations or an existing disagreement","Discuss conflicts and separate representation before sharing details. Negotiation and disputes fall outside the flat fee."],
+  ["Negotiations or an existing disagreement","Discuss conflicts and separate representation before sharing details. Negotiation and disputes fall outside the drafting fee."],
   ["Tax planning or a separate transfer","Identify any CPA guidance and transfer documents needed. Additional work is quoted separately."]];
 
 export default function AgreementPrep(){
@@ -64,7 +64,7 @@ export default function AgreementPrep(){
   }
   return <section id="fees" className={s.ivory} aria-labelledby="fees-title">
     <div className={"site-container "+a.box}>
-      <p className={s.label}>Flat fee per Texas LLC</p>
+      <p className={s.label}>Drafting fees per Texas LLC</p>
       <h2 className={s.heading} id="fees-title">How many members <em>will you have?</em></h2>
       <p>Select the number of owners the agreement will cover. Count each member once, even if that person also manages the company.</p>
       <div className={a.cards} role="group" aria-label="Number of LLC members">
@@ -72,7 +72,8 @@ export default function AgreementPrep(){
           <b>{t.members}{tier===i?" ✓":""}</b><strong>{fees[i]}</strong><span>{t.focus}</span>
         </button>)}
       </div>
-      <p>Each fee covers a custom agreement or straightforward restatement. Negotiations, ownership disputes, specialized investor or tax structures, formation filings and separate transfer documents are priced separately.</p>
+      <p>For four or more members, <strong>$1,800 is the starting fee.</strong> The final quote depends on the number of owners and the complexity of your voting, buyout and succession arrangements. We’ll confirm the fee in writing before you hire us.</p>
+      <p>Pricing covers a custom agreement or straightforward restatement. Negotiations, ownership disputes, specialized investor or tax structures, formation filings and separate transfer documents are priced separately.</p>
       <div ref={panel} className={a.panel} tabIndex={-1}>
         <p aria-live="polite" className={s.label}>{tier===null?"Optional consultation checklist":tiers[tier].members+" · "+fees[tier]+" drafting fee"}</p>
         {index<0 ? <>
