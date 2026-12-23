@@ -1,4 +1,3 @@
-import { PackageFeature } from "@/components/ContractPackage";
 import { CounselFeature } from "@/components/Counsel";
 import ClientReviews from "@/components/home/ClientReviews";
 import CompanySpotlight from "@/components/CompanySpotlight";
@@ -100,7 +99,6 @@ export default function Home() {
         </div>
       </section>
 
-      <PackageFeature />
       <CounselFeature />
       <section id="about" aria-labelledby="home-approach-title" className={`${styles.block} ${styles.approach}`}>
         <div className={styles.wrap}>
