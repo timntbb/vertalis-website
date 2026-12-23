@@ -1,3 +1,5 @@
+import { AgreementOffer } from "@/components/AgreementOffer";
+import { tiers } from "@/components/llcFees";
 import { PackageCard } from "@/components/ContractPackage";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, service } = await params;
   const item = findOffering(slug, service);
   if (!item) notFound();
-  const title = item.seo + " | Vertalis";
+  const title = service === "operating-agreements" ? item.seo + " | From $500" : item.seo + " | Vertalis";
   const description = item.seoDescription;
   return {
     title, description, alternates: { canonical: item.href },
@@ -79,11 +81,13 @@ export default async function OfferingPage({ params }: Props) {
   });
   const related = offerings.filter(other => item.related.includes(other.slug) || other.related.includes(service));
 
+  const agreement = service === "operating-agreements";
   return <main id="main-content" tabIndex={-1} className="services-page offering">
     <JsonLd data={buildOrganizationSchema()} />
     <JsonLd data={{
       "@context": "https://schema.org", "@type": "Service", "@id": url + "#service",
       url, mainEntityOfPage: url, name: item.title, description: item.seoDescription,
+      ...(agreement ? { offers: tiers.map(t=>({"@type":"Offer",name:"Custom operating agreement for "+t.members,...(t.startingAt ? {priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}} : {price:t.price,priceCurrency:"USD"}),url:url+"#fees"})) } : {}),
       serviceType: item.title, category: item.practice.title,
       isRelatedTo: { "@id": `${siteUrl}/services/${slug}#service` },
       provider: { "@id": organizationId }, areaServed: siteInfo.areaServed,
@@ -100,7 +104,19 @@ export default async function OfferingPage({ params }: Props) {
           <><Link href={href}>{title}</Link> <span aria-hidden="true"> /</span></>}
       </li>)}</ol>
     </nav>
-    {service === "outside-general-counsel" ? <CounselPage /> : <>
+    {agreement ? <AgreementOffer>
+      <div className="page-content offering-grid">
+        <article><h2 className="section-kicker">Common situations</h2>
+          {item.needs.map(({situation,response})=><ServiceQuestion key={situation} prompt={situation} answer={response} />)}
+          {item.questions.filter(({question})=>question.startsWith("What if") || question.startsWith("Is an operating")).map(({question,answer})=><ServiceQuestion key={question} prompt={question} answer={answer}/>)}
+        </article>
+        <aside aria-label="Related resources">
+          <ReadingList heading="Related Insights" links={articles} />
+          <ReadingList heading="Key terms" links={terms} />
+          <ReadingList heading="Connected services" links={related} />
+        </aside>
+      </div>
+    </AgreementOffer> : service === "outside-general-counsel" ? <CounselPage /> : <>
     <div className="service-opening">
       <div className="page-content service-spread">
         <ServiceIntro title={item.title} description={item.intro} practice={item.practice} />

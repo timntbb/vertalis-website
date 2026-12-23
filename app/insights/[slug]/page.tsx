@@ -1,3 +1,4 @@
+import { AgreementLink } from "@/components/AgreementOffer";
 import { PackageCard } from "@/components/ContractPackage";
 import RelatedOfferings from "@/components/RelatedOfferings";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -28,6 +29,7 @@ const launchNotes: Record<string, string> = {
 };
 
 const relatedInsightSlugs: Record<string, string[]> = {
+  "texas-llc-operating-agreement-cost": ["texas-llc-operating-agreement-checklist", "operating-agreement-backbone-of-your-company", "50-50-founder-equity-splits-hidden-risk-startup-deadlocks"],
   "business-contract-drafting-cost": ["three-contracts-before-your-first-customer", "master-services-agreement-drafting", "statement-of-work-drafting"],
   "online-marketplace-launch-documents": ["master-services-agreement-drafting", "statement-of-work-drafting", "online-marketplace-seller-chargebacks"],
   "contract-red-flags-texas-business-owners": ["contract-chaos", "master-services-agreement-drafting", "can-a-business-cancel-a-contract-after-signing-it-in-texas"],
@@ -240,6 +242,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
       )}
 
       <PackageCard slug={post.slug} />
+      <AgreementLink slug={post.slug} />
       {launchNotes[post.slug] && (
         <aside className="site-container pb-10 text-neutral-300">
           <p className="max-w-[70ch] leading-8">{launchNotes[post.slug]}{" "}

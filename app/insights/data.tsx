@@ -1,3 +1,4 @@
+import AgreementCost from "./content/AgreementCost";
 import ContractCostArticle from "./content/ContractCostArticle";
 import LaunchArticle from "./content/LaunchArticle";
 import MarketplaceArticle from "./content/MarketplaceArticle";
@@ -60,6 +61,19 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: "texas-llc-operating-agreement-cost",
+    category: "Governance",
+    title: "How Much Does a Texas LLC Operating Agreement Cost?",
+    subtitle: "Two owners agree on a 50/50 split. Each expects a different check at the end of the year.",
+    excerpt: "Compare drafting fees by member count and see how contributions, voting thresholds and buyout terms affect the work.",
+    seoTitle: "Texas LLC Operating Agreement Cost by Member Count | Vertalis",
+    seoDescription: "Texas LLC operating agreement fees are $500 for one member, $1,200 for two or three and $1,800+ for four or more. See what affects your quote.",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    sections: [],
+    content: <AgreementCost />,
+  },
   {
     slug: "business-contract-drafting-cost",
     category: "Contracts",
