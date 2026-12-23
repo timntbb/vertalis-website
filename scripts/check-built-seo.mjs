@@ -20,7 +20,10 @@ if (isProduction) {
 }
 const site = "https://vertalislegal.com";
 const sitemapDays = new Map([...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(m => [m[1], m[2]]));
-const serviceIds = new Set(urls.filter(url => url.startsWith(site + "/services/")).map(url => url + "#service"));
+const directoryUrl = site + "/services/flat-fee-projects";
+const feeServices = new Set();
+const projectIds = new Set();
+const serviceIds = new Set(urls.filter(url => url !== directoryUrl && url.startsWith(site + "/services/")).map(url => url + "#service"));
 const listedServices = new Set();
 if (isProduction) {
   for (const bot of ["*", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"]) {
@@ -78,24 +81,62 @@ for (const url of urls) {
     breadcrumbs++;
   }
   if (path.startsWith("/services/")) {
-    const organization = schemas.find(item => item["@id"] === "https://vertalislegal.com/#organization");
+    const organization = schemas.find(item => item["@id"] === site + "/#organization")
+      ?? (url === directoryUrl ? byType("CollectionPage").publisher : byType("Service").provider);
+    assert.equal(organization?.["@id"], site + "/#organization", url);
     assert.equal(organization?.name, "Vertalis Legal Counsel, PLLC", url);
     assert.equal(organization?.url, "https://vertalislegal.com", url);
-    const service = schemas.find(item => item["@type"] === "Service");
+    if (url === directoryUrl) {
+      const page = byType("CollectionPage");
+      assert.equal(page["@id"], url);
+      assert.equal(page.publisher["@id"], organization["@id"]);
+      assert.equal(page.isPartOf["@id"], site + "/#website");
+      const list = page.mainEntity;
+      assert.equal(list.numberOfItems, list.itemListElement.length);
+      for (const { item, position } of list.itemListElement) {
+        assert.equal(position, projectIds.size + 1);
+        assert.equal(item["@id"], item.url + "#service");
+        assert.equal(item.provider["@id"], organization["@id"]);
+        assert.ok(serviceIds.has(item["@id"]) && !projectIds.has(item["@id"]), item.url);
+        assert.ok(html.includes('href="' + new URL(item.url).pathname + '"'), item.url);
+        projectIds.add(item["@id"]);
+        listedServices.add(item["@id"]);
+      }
+      continue;
+    }
+    const service = byType("Service");
     assert.equal(service?.provider["@id"], organization["@id"], url);
     assert.equal(service?.["@id"], `${url}#service`, url);
     assert.equal(service.mainEntityOfPage, url);
+    if (service.offers) {
+      feeServices.add(service["@id"]);
+      const offers = [service.offers].flat();
+      assert.ok(offers.length > 0);
+      assert.equal(new Set(offers.map(o => o["@id"])).size, offers.length);
+      for (const offer of offers) {
+        assert.ok(offer["@id"].startsWith(url + "#offer"));
+        assert.equal(offer.itemOffered["@id"], service["@id"]);
+        assert.equal(offer.seller["@id"], organization["@id"]);
+        const price = offer.priceSpecification ?? offer;
+        assert.equal(price.priceCurrency, "USD");
+        assert.ok((price.minPrice ?? price.price) > 0);
+      }
+    }
     if (Array.isArray(service.isRelatedTo)) {
       for (const child of service.isRelatedTo) {
         assert.ok(child.url.startsWith(url + "/") && child["@id"] === child.url + "#service");
         listedServices.add(child["@id"]);
       }
+    } else if (path.split("/").length === 3 && service.offers) {
+      assert.equal(service.isRelatedTo["@id"], site + "/services/contracts-transactions#service");
     } else {
       assert.equal(service.isRelatedTo["@id"], url.slice(0, url.lastIndexOf("/")) + "#service");
     }
     services++;
   }
 }
+assert.ok(projectIds.size >= 5);
+assert.deepEqual(projectIds, feeServices);
 assert.deepEqual(listedServices, serviceIds);
 assert.ok(!manifest.routes["/about-test"], "test route must not ship");
 const connect = read("server/app/connect.html");
@@ -127,9 +168,32 @@ for (const path of paths) {
   const canonical = "https://vertalislegal.com" + path;
   assert.ok(fingerprints[canonical] && directory.includes(canonical + ".md") && full.includes(canonical), path);
   const exported = publicFile(path.slice(1) + ".md");
-  assert.ok(exported.includes(item.question) && directory.includes(item.seoDescription), path);
+  const agreement = path.endsWith("/operating-agreements");
+  const review = /\/(contract-drafting-review|commercial-leases)$/.test(path);
+  const rendered = read("server/app"+path+".html");
+  const description = rendered.match(/<meta name="description" content="([^"]+)"/)?.[1];
+  assert.ok(description, path);
+  assert.ok(directory.includes(review ? description : item.seoDescription), path);
+  if (review) {
+    const expected = path.endsWith("/commercial-leases") ? [1500,1900,3500] : [750,1250,2500];
+    const source = [...rendered.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
+      .map(m=>JSON.parse(m[1])).find(node=>node["@type"]==="Service");
+    assert.deepEqual(source.offers.map(o=>o.priceSpecification.minPrice),expected,path);
+    for (const offer of source.offers) {
+      const id = new URL(offer.url).hash.slice(1);
+      assert.ok(id && rendered.includes('id="'+id+'"'),offer.url);
+      const label = "$"+offer.priceSpecification.minPrice.toLocaleString("en-US")+"+";
+      assert.ok(exported.includes(label),path+" missing "+label);
+    }
+  }
+  if (agreement) {
+    for (const price of ["$500", "$1,200", "$1,800+"]) assert.ok(exported.includes(price), price);
+  } else assert.ok(exported.includes(item.question), path);
   assert.ok(item.questions.length >= 4, path);
-  for (const { question, answer } of item.questions) {
+  const questions = agreement ? item.questions.filter(({question}) =>
+    question.startsWith("What if") || question.startsWith("Is an operating")) : item.questions;
+  assert.ok(questions.length >= 2);
+  for (const { question, answer } of questions) {
     assert.ok(exported.includes(`### ${question}\n\n${answer}`), `${path} missing FAQ: ${question}`);
   }
   const links = [

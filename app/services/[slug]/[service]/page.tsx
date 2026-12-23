@@ -95,9 +95,11 @@ export default async function OfferingPage({ params }: Props) {
     <JsonLd data={{
       "@context": "https://schema.org", "@type": "Service", "@id": url + "#service",
       url, mainEntityOfPage: url, name: item.title, description: kind ? plans[kind].description : item.seoDescription,
-      ...(kind ? {offers:plans[kind].tiers.map(t=>({"@type":"Offer", name:t.name, url:url+"#"+t.id,
+      ...(kind ? {offers:plans[kind].tiers.map(t=>({"@type":"Offer", "@id":url+"#offer-"+t.id,
+        seller:{"@id":organizationId}, itemOffered:{"@id":url+"#service"}, name:t.name, url:url+"#"+t.id,
         priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}}))} : {}),
-      ...(agreement ? { offers: tiers.map(t=>({"@type":"Offer",name:"Custom operating agreement for "+t.members,...(t.startingAt ? {priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}} : {price:t.price,priceCurrency:"USD"}),url:url+"#fees"})) } : {}),
+      ...(agreement ? { offers: tiers.map((t,i)=>({"@type":"Offer","@id":url+"#offer-"+(i+1),
+        seller:{"@id":organizationId},itemOffered:{"@id":url+"#service"},name:"Custom operating agreement for "+t.members,...(t.startingAt ? {priceSpecification:{"@type":"PriceSpecification",minPrice:t.price,priceCurrency:"USD"}} : {price:t.price,priceCurrency:"USD"}),url:url+"#fees"})) } : {}),
       serviceType: item.title, category: item.practice.title,
       isRelatedTo: { "@id": `${siteUrl}/services/${slug}#service` },
       provider: { "@id": organizationId }, areaServed: siteInfo.areaServed,

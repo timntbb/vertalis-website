@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
-import { JsonLd } from "@/components/StructuredData";
+import { buildOrganizationSchema, JsonLd } from "@/components/StructuredData";
 import { organizationId, siteUrl } from "@/lib/site";
 import { sharedOpenGraph, sharedTwitter } from "@/lib/social-metadata";
 import { fee, path, timing } from "@/components/ContractPackage";
@@ -26,7 +26,11 @@ const examples = [
 ];
 export default function PackagePage() {
   return <main id="main-content" tabIndex={-1} className={s.page}>
-    <JsonLd data={{"@context":"https://schema.org","@type":"Service",name:"Business Contract Package",description,url,provider:{"@id":organizationId},areaServed:"Texas",offers:{"@type":"Offer",url,priceSpecification:{"@type":"PriceSpecification",minPrice:1200,maxPrice:2500,priceCurrency:"USD"}}}}/>
+    <JsonLd data={{"@context":"https://schema.org","@type":"Service",
+      "@id":url+"#service",mainEntityOfPage:url,
+      isRelatedTo:{"@id":siteUrl+"/services/contracts-transactions#service"},
+      name:"Business Contract Package",description,url,provider:buildOrganizationSchema(),areaServed:"Texas",offers:{"@type":"Offer","@id":url+"#offer",
+        seller:{"@id":organizationId},itemOffered:{"@id":url+"#service"},url,priceSpecification:{"@type":"PriceSpecification",minPrice:1200,maxPrice:2500,priceCurrency:"USD"}}}}/>
     <JsonLd data={{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:["Home","Services","Business Contract Package"].map((name,i)=>({"@type":"ListItem",position:i+1,name,item:[siteUrl,siteUrl+"/services",url][i]}))}}/>
     <header className={s.hero}><div className="site-container">
       <p className={s.label}>Vertalis Legal Counsel &nbsp; / &nbsp; Frisco, Texas</p>
