@@ -1,3 +1,4 @@
+import WebsiteLink from "@/components/WebsiteLink";
 import { PackageCard } from "@/components/ContractPackage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -206,6 +207,7 @@ export default async function FAQPage(props: Props) {
         </div>
       </div>
       <PackageCard slug={p.slug} />
+      <WebsiteLink slug={p.slug} />
     </main>
   );
 }

@@ -1,3 +1,4 @@
+import WebsiteLink from "@/components/WebsiteLink";
 import { PackageFeature } from "@/components/ContractPackage";
 import { JsonLd, getPublisher } from "@/components/StructuredData";
 import { siteUrl } from "@/lib/site";
@@ -100,6 +101,7 @@ export default function ServicesPage() {
         </div>
       </div>
       <PackageFeature />
+      <WebsiteLink slug="services" />
       <CounselFeature compact />
       <section id="practice-heading" aria-labelledby="directory-title" className="practice-directory">
         <div className="page-content">
