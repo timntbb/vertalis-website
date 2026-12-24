@@ -34,7 +34,7 @@ export default function VeteransPage() {
               <h1>Where did <em>you serve?</em></h1>
               <p className={s.lead}>If we were sitting across from each other and you told me you were a veteran, that’s probably the first thing I’d ask. It’s only fair I go first.</p>
             </div>
-            <Image className={s.mark} src="/about/tim-nichols/veteran-owned.webp" alt="Vertalis Legal Counsel, PLLC · Veteran-owned" width={378} height={290} unoptimized priority />
+            <Image className={s.mark} src="/about/tim-nichols/veteran-owned.webp" alt="Vertalis Legal Counsel, PLLC · Veteran-owned" width={1432} height={1098} unoptimized priority />
           </div>
         </header>
         <div className={s.story}>

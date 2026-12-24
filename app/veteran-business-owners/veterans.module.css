@@ -26,7 +26,7 @@
 .mast h1 { margin: 1.45rem 0; }
 .paper em { display: block; color: #97420e; }
 .lead { font-size: clamp(1.12rem, 1.6vw, 1.4rem); max-width: 40ch; }
-.mark { width: 100%; max-width: 378px; height: auto; mix-blend-mode: multiply; justify-self: center; }
+.mark { width: 100%; max-width: 378px; height: auto; transform: translateX(-5.5%); justify-self: center; }
 .story, .courtesy { grid-template-columns: 1fr 1.85fr; align-items: start; }
 .story img { border-bottom: 3px solid var(--accent); width: 100%; height: auto; }
 .story figcaption { font-size: 2rem; margin-top: 1rem; }
