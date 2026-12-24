@@ -634,6 +634,7 @@
   .flatFeeButton { padding-inline: .85rem; font-size: .95rem; max-width: 100%; }
 }
 
+.block.approach { padding-bottom: 1.25rem; }
 .veteranMark {
   margin-top: clamp(2rem, 4vw, 4rem);
   border-top: 1px solid var(--home-border);
