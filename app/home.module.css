@@ -633,3 +633,16 @@
   .flatFeePrompt { flex-direction: column; align-items: flex-start; }
   .flatFeeButton { padding-inline: .85rem; font-size: .95rem; max-width: 100%; }
 }
+
+.block.approach { padding-bottom: 1.25rem; }
+.veteranMark {
+  margin-top: clamp(2rem, 4vw, 4rem);
+  border-top: 1px solid var(--home-border);
+  padding-top: 1.75rem;
+  display: flex;
+  justify-content: center;
+}
+.veteranLink { display: block; width: clamp(7.5rem, 14.4vw, 10.8rem); }
+/* Account for the extra transparent padding on the left of the artwork. */
+.veteranLink img { width: 100%; height: auto; transform: translateX(-5.5%); }
+.veteranLink:focus-visible { outline: 2px solid var(--home-accent); outline-offset: 5px; }

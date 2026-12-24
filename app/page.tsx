@@ -134,6 +134,12 @@ export default function Home() {
               </li>
             ))}
           </ol>
+
+          <div className={styles.veteranMark}>
+            <Link href="/veteran-business-owners" className={styles.veteranLink} aria-label="Vertalis Legal Counsel, veteran-owned. Resources for veteran business owners">
+              <Image src="/about/tim-nichols/veteran-owned.webp" alt="Vertalis Legal Counsel, veteran-owned" width={1432} height={1098} unoptimized />
+            </Link>
+          </div>
         </div>
       </section>
 
