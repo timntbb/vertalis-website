@@ -1,0 +1,46 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  align-items: center;
+  gap: 7%;
+  max-width: 78rem;
+  margin: auto;
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+.kicker {
+  color: var(--accent-light);
+  text-transform: uppercase;
+  font-size: .75rem;
+  letter-spacing: .14em;
+  font-weight: 650;
+}
+.hero h1, .paper h2, .row h3 {
+  font: 400 clamp(3rem, 6.3vw, 6.25rem)/1.03 var(--font-display), Georgia, serif;
+  letter-spacing: -.035em;
+}
+.hero h1 { margin-block: 1.25rem 1.75rem; }
+.hero em { color: var(--accent-light); }
+.intro { font-size: clamp(1.15rem, 1.55vw, 1.42rem); line-height: 1.5; }
+.note { color: var(--muted); margin-block: 1rem 2rem; font-size: 1.07rem; }
+.hero figure { max-width: 25rem; justify-self: end; }
+.hero img { width: 100%; height: auto; }
+.hero figcaption { border-top: 3px solid var(--accent); padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+.hero figcaption a { display: block; font: 400 1.8rem/1.4 var(--font-display), Georgia, serif; color: var(--foreground); }
+.paper { background: #f6f3ee; color: #19191b; padding-block: clamp(3rem, 6vw, 6rem); }
+.paper > div { max-width: 90rem; }
+.paper h2 { font-size: clamp(2.6rem, 5vw, 5rem); margin-bottom: 2rem; }
+.row { display: grid; grid-template-columns: 2fr 3fr; gap: 8%; padding-block: 2.25rem; border-top: 1px solid #cec6ba; }
+.row h3 { font-size: clamp(2rem, 3vw, 3rem); line-height: 1.1; }
+.row p { margin-bottom: 1rem; font-size: 1.08rem; }
+.paper a { font-weight: 650; color: #8b3908; }
+.paper svg, .hero figcaption svg { display: inline; vertical-align: middle; }
+.paper a:hover, .hero figcaption a:hover { text-decoration: underline; text-underline-offset: .22em; }
+.more { display: flex; flex-wrap: wrap; gap: 1rem 3rem; border-top: 1px solid #cec6ba; padding-top: 2rem; }
+.call { max-width: 63rem; margin: auto; padding: 1rem var(--site-gutter); }
+@media (max-width: 48rem) {
+  .hero, .row { grid-template-columns: 1fr; gap: 1.25rem; }
+  .hero figure { display: flex; align-items: center; gap: 1rem; justify-self: start; margin-top: 1rem; }
+  .hero img { width: 24%; border-radius: 50%; }
+  .hero figcaption { padding: 0; border: none; }
+  .hero figcaption a { font-size: 1.35rem; }
+}

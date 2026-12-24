@@ -136,6 +136,11 @@ export default function ServicesPage() {
               </PracticePanel>
             ))}
           </div>
+          <p className="mt-8">
+            <Link className="underline underline-offset-4" href="/veteran-business-owners">
+              Business counsel for veteran business owners <ArrowUpRight className="inline" size={18} aria-hidden="true" />
+            </Link>
+          </p>
         </div>
       </section>
       <CompanySpotlight />
