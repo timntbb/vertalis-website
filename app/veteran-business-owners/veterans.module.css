@@ -1,46 +1,56 @@
-.hero {
-  display: grid;
-  grid-template-columns: 1.55fr 1fr;
-  align-items: center;
-  gap: 7%;
-  max-width: 78rem;
-  margin: auto;
-  padding-block: clamp(3rem, 7vw, 7rem);
+.paper {
+  background: #f8f6ef;
+  color: #201f1b;
+  color-scheme: light;
 }
-.kicker {
-  color: var(--accent-light);
+.mast, .story, .courtesy, .call {
+  width: min(100% - 2 * var(--site-gutter), 69rem);
+  margin-inline: auto;
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+.mast { grid-template-columns: 1.6fr 1fr; }
+.label {
+  font-size: .76rem;
   text-transform: uppercase;
-  font-size: .75rem;
-  letter-spacing: .14em;
+  letter-spacing: .17em;
+  color: #813807;
   font-weight: 650;
 }
-.hero h1, .paper h2, .row h3 {
-  font: 400 clamp(3rem, 6.3vw, 6.25rem)/1.03 var(--font-display), Georgia, serif;
+.mast h1, .courtesy h2, .sign, .story figcaption {
+  font: 400 clamp(4rem, 7vw, 6.6rem)/1 var(--font-display), Georgia, serif;
   letter-spacing: -.035em;
 }
-.hero h1 { margin-block: 1.25rem 1.75rem; }
-.hero em { color: var(--accent-light); }
-.intro { font-size: clamp(1.15rem, 1.55vw, 1.42rem); line-height: 1.5; }
-.note { color: var(--muted); margin-block: 1rem 2rem; font-size: 1.07rem; }
-.hero figure { max-width: 25rem; justify-self: end; }
-.hero img { width: 100%; height: auto; }
-.hero figcaption { border-top: 3px solid var(--accent); padding-top: 1rem; color: var(--muted); font-size: .9rem; }
-.hero figcaption a { display: block; font: 400 1.8rem/1.4 var(--font-display), Georgia, serif; color: var(--foreground); }
-.paper { background: #f6f3ee; color: #19191b; padding-block: clamp(3rem, 6vw, 6rem); }
-.paper > div { max-width: 90rem; }
-.paper h2 { font-size: clamp(2.6rem, 5vw, 5rem); margin-bottom: 2rem; }
-.row { display: grid; grid-template-columns: 2fr 3fr; gap: 8%; padding-block: 2.25rem; border-top: 1px solid #cec6ba; }
-.row h3 { font-size: clamp(2rem, 3vw, 3rem); line-height: 1.1; }
-.row p { margin-bottom: 1rem; font-size: 1.08rem; }
-.paper a { font-weight: 650; color: #8b3908; }
-.paper svg, .hero figcaption svg { display: inline; vertical-align: middle; }
-.paper a:hover, .hero figcaption a:hover { text-decoration: underline; text-underline-offset: .22em; }
-.more { display: flex; flex-wrap: wrap; gap: 1rem 3rem; border-top: 1px solid #cec6ba; padding-top: 2rem; }
-.call { max-width: 63rem; margin: auto; padding: 1rem var(--site-gutter); }
+.mast h1 { margin: 1.45rem 0; }
+.paper em { display: block; color: #97420e; }
+.lead { font-size: clamp(1.12rem, 1.6vw, 1.4rem); max-width: 40ch; }
+.mark { width: 100%; max-width: 378px; height: auto; mix-blend-mode: multiply; justify-self: center; }
+.story, .courtesy { grid-template-columns: 1fr 1.85fr; align-items: start; }
+.story img { border-bottom: 3px solid var(--accent); width: 100%; height: auto; }
+.story figcaption { font-size: 2rem; margin-top: 1rem; }
+.story span {
+  display: block;
+  font: 500 .88rem/1.55 var(--font-geist-sans), sans-serif;
+  color: var(--muted);
+  margin-top: .5rem;
+  letter-spacing: normal;
+}
+.letter, .courtesy p { font-size: clamp(1.08rem, 1.4vw, 1.24rem); line-height: 1.73; }
+.letter p + p { margin-top: 1.35em; }
+.letter .sign { font-size: 2.65rem; font-style: italic; margin: 2rem 0 .65rem; }
+.bio { font-size: .95rem; color: var(--accent-light); }
+.bio svg { display: inline; vertical-align: middle; }
+.bio:hover, .call a:last-child { text-decoration: underline; text-underline-offset: .25em; }
+.courtesy h2 { font-size: clamp(2.6rem, 4vw, 3.8rem); }
+.call { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 3rem; padding-block: 3rem; }
 @media (max-width: 48rem) {
-  .hero, .row { grid-template-columns: 1fr; gap: 1.25rem; }
-  .hero figure { display: flex; align-items: center; gap: 1rem; justify-self: start; margin-top: 1rem; }
-  .hero img { width: 24%; border-radius: 50%; }
-  .hero figcaption { padding: 0; border: none; }
-  .hero figcaption a { font-size: 1.35rem; }
+  .mast, .story, .courtesy { grid-template-columns: 1fr; gap: 1.5rem; }
+  .mast h1 { font-size: clamp(3rem, 13vw, 4.5rem); }
+  .mark { width: min(70%, 15rem); }
+  .story figure { display: flex; gap: 1rem; align-items: center; }
+  .story img { width: 25%; max-width: 7rem; border: none; border-radius: 50%; }
+  .story figcaption { margin: 0; font-size: 1.65rem; }
+  .story span { font-size: .8rem; }
 }
