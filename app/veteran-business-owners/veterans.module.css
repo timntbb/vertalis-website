@@ -54,3 +54,30 @@
   .story figcaption { margin: 0; font-size: 1.65rem; }
   .story span { font-size: .8rem; }
 }
+
+.resources {
+  width: min(100% - 2 * var(--site-gutter), 69rem);
+  margin-inline: auto;
+  padding-bottom: clamp(2.5rem, 5vw, 5rem);
+}
+.resources ul { margin-top: 1rem; list-style: none; padding: 0; }
+.resources li { border-top: 1px solid #cdc7b9; }
+.resources li:last-child { border-bottom: 1px solid #cdc7b9; }
+.resources a {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding-block: 1.3rem;
+  color: inherit;
+  text-decoration: none;
+}
+.resources strong { font: 400 clamp(1.6rem, 2.45vw, 2rem)/1.15 var(--font-display), Georgia, serif; }
+.resources span { color: #504c46; line-height: 1.5; }
+.resources svg, .resources a:hover strong, .resources a:focus-visible strong { color: #97420e; }
+.resources a:hover strong, .resources a:focus-visible strong { text-decoration: underline; text-underline-offset: .15em; }
+@media (max-width: 48rem) {
+  .resources a { grid-template-columns: 1fr auto; gap: .45rem .75rem; }
+  .resources svg { grid-column: 2; grid-row: 1; }
+  .resources span { grid-column: 1 / -1; }
+}

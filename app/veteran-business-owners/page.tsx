@@ -59,6 +59,34 @@ export default function VeteransPage() {
           </div>
         </section>
       </article>
+      <section className={s.paper} aria-labelledby="veteran-resources">
+        <div className={s.resources}>
+          <h2 className={s.label} id="veteran-resources">Resources for veteran business owners</h2>
+          <ul>
+            <li>
+              <Link href="/insights/veteran-owned-business-texas-legal-guide">
+                <strong>Veteran Insights</strong>
+                <span>My guide to ownership, control and certification for veteran-owned businesses in Texas</span>
+                <ArrowUpRight aria-hidden="true" size={20} />
+              </Link>
+            </li>
+            <li>
+              <Link href="/faq/formation-cost#veteran-exemption">
+                <strong>Texas LLC filing fees</strong>
+                <span>Who qualifies for the veteran exemption?</span>
+                <ArrowUpRight aria-hidden="true" size={20} />
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/flat-fee-projects">
+                <strong>Flat-fee projects</strong>
+                <span>See what’s included and compare starting prices for agreements, contract reviews and more</span>
+                <ArrowUpRight aria-hidden="true" size={20} />
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
       <div className={s.call}>
         <Link href="/consultation?view=schedule" className="button-primary">Schedule a Free Consultation <ArrowUpRight aria-hidden="true" size={18} /></Link>
         <Link href="/consultation?view=message">Send me a message</Link>
