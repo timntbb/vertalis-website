@@ -135,11 +135,11 @@ export default function Home() {
             ))}
           </ol>
 
-          <Link href="/veteran-business-owners" className={styles.veteranLink}>
-            <Image src="/about/tim-nichols/veteran-owned.webp" alt="Vertalis Legal Counsel, veteran-owned" width={1432} height={1098} unoptimized />
-            <span>A note from Tim to fellow veterans</span>
-            <ArrowUpRight size={20} aria-hidden="true" />
-          </Link>
+          <div className={styles.veteranMark}>
+            <Link href="/veteran-business-owners" className={styles.veteranLink} aria-label="Vertalis Legal Counsel, veteran-owned. Resources for veteran business owners">
+              <Image src="/about/tim-nichols/veteran-owned.webp" alt="Vertalis Legal Counsel, veteran-owned" width={1432} height={1098} unoptimized />
+            </Link>
+          </div>
         </div>
       </section>
 

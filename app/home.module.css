@@ -634,19 +634,14 @@
   .flatFeeButton { padding-inline: .85rem; font-size: .95rem; max-width: 100%; }
 }
 
-.veteranLink {
+.veteranMark {
   margin-top: clamp(2rem, 4vw, 4rem);
   border-top: 1px solid var(--home-border);
   padding-top: 1.75rem;
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: clamp(.75rem, 2vw, 1.75rem);
-  text-decoration: none;
-  color: inherit;
-  font: 400 clamp(1.3rem, 2vw, 1.85rem)/1.18 var(--font-display), Georgia, serif;
 }
-.veteranLink img { width: clamp(6.25rem, 12vw, 9rem); height: auto; flex: none; transform: translateX(-5.5%); }
-.veteranLink svg { color: var(--home-accent); flex: none; }
-.veteranLink:hover span, .veteranLink:focus-visible span { text-decoration: underline; text-underline-offset: .2em; }
+.veteranLink { display: block; width: clamp(6.25rem, 12vw, 9rem); }
+/* Account for the extra transparent padding on the left of the artwork. */
+.veteranLink img { width: 100%; height: auto; transform: translateX(-5.5%); }
 .veteranLink:focus-visible { outline: 2px solid var(--home-accent); outline-offset: 5px; }
