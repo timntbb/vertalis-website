@@ -50,8 +50,53 @@ for (const url of urls) {
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
   assert.equal(html.match(/<meta property="og:url" content="([^"]+)"/)?.[1]?.replace(/\/$/, ""), url.replace(/\/$/, ""), url);
   assert.match(html, /<meta property="og:type" content="(website|article|profile)"/, url);
+  // Check all sitemap pages, including templates with several JSON-LD blocks.
+  const ids = new Set();
+  const entities = schemas.flatMap(block => {
+    assert.equal(block["@context"], "https://schema.org", url);
+    if (!("@graph" in block)) return [block];
+    assert.ok(Array.isArray(block["@graph"]) && block["@graph"].length, url);
+    return block["@graph"];
+  });
+  for (const node of entities) {
+    assert.ok(node["@type"], url);
+    if (node["@id"]) {
+      assert.ok(!ids.has(node["@id"]), `${url}: duplicate ${node["@id"]}`);
+      ids.add(node["@id"]);
+    }
+    if (node["@type"] === "BreadcrumbList") {
+      assert.ok(node.itemListElement.length >= 2, url);
+      node.itemListElement.forEach((crumb, index) => {
+        assert.equal(crumb.position, index + 1, url);
+        assert.ok(crumb.name.trim(), url);
+        assert.equal(new URL(crumb.item).origin, site, url);
+      });
+      assert.equal(node.itemListElement.at(-1).item, url, url);
+    }
+    if (node["@id"] === site + "/#organization") {
+      assert.ok(node["@type"].includes("LegalService"), url);
+      assert.match(node.telephone, /^\+1\d{10}$/, url);
+      assert.equal(node.contactPoint.telephone, node.telephone, url);
+      assert.equal(node.contactPoint.email, node.email, url);
+      assert.ok(urls.includes(node.contactPoint.url), url);
+      assert.ok(read("server/app/connect.html").includes("tel:" + node.telephone), url);
+      assert.equal(new URL(node.image).origin, site, url);
+      assert.ok(readFileSync(new URL("../public" + new URL(node.image).pathname, import.meta.url)).length, url);
+    }
+  }
+  if (path.startsWith("/glossary/")) {
+    const term = entities.find(node => node["@type"] === "DefinedTerm");
+    const page = entities.find(node => node["@type"] === "WebPage");
+    assert.equal(term?.["@id"], url + "#term", url);
+    assert.equal(page?.mainEntity?.["@id"], term["@id"], url);
+    assert.ok(ids.has(page.breadcrumb["@id"]), url);
+  }
+  if (path === "/faq" || path.startsWith("/faq/")) {
+    assert.equal(schemas.filter(node => node["@type"] === "BreadcrumbList").length, 1, url);
+  }
   const byType = type => schemas.find(item => item["@type"] === type);
   if (path === "/") {
+    assert.ok(ids.has(site + "/#organization"), url);
     assert.equal(byType("WebSite").publisher["@id"], site + "/#organization");
     assert.equal(byType("WebSite").url, site + "/");
     assert.ok(!schemas.some(schema => schema.aggregateRating || schema.review), "No self-serving review markup");
@@ -67,6 +112,17 @@ for (const url of urls) {
     const article = byType("Article");
     assert.equal(article["@id"], url + "#article", url);
     assert.equal(article.mainEntityOfPage, url);
+    const imageRoot = "/article-images/" + path.slice("/insights/".length) + "/";
+    const sizes = [["16x9", 675], ["4x3", 900], ["1x1", 1200]];
+    assert.equal(article.image.length, sizes.length, url);
+    for (const [ratio, height] of sizes) {
+      const route = imageRoot + ratio + ".png";
+      assert.ok(article.image.includes(site + route), url);
+      const png = readFileSync(new URL("../.next/server/app" + route + ".body", import.meta.url));
+      assert.equal(png.subarray(0, 8).toString("hex"), "89504e470d0a1a0a", route);
+      assert.equal(png.readUInt32BE(16), 1200, route);
+      assert.equal(png.readUInt32BE(20), height, route);
+    }
     assert.equal(article.author.url, site + "/about/tim-nichols");
     assert.equal(article.publisher.name, "Vertalis Legal Counsel, PLLC");
     assert.equal(sitemapDays.get(url), article.dateModified ?? article.datePublished, url);

@@ -11,6 +11,7 @@ import { notFound } from "next/navigation";
 import RelatedGlossaryTerms from "@/components/RelatedGlossaryTerms";
 import VertalisTextBox from "@/components/VertalisTextBox";
 import { JsonLd, getPersonReference, getPublisher } from "@/components/StructuredData";
+import { articleImages } from "@/lib/article-images";
 import { siteUrl } from "@/lib/site";
 import { insightDateToIso, insightDay } from "@/lib/insight-dates";
 import ArticleContents from "../ArticleContents";
@@ -166,6 +167,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
     isPartOf: { "@type": "CollectionPage", url: `${siteUrl}/insights`, name: "Vertalis Insights" },
     inLanguage: "en-US",
     headline: post.title,
+    image: articleImages(post.slug),
     description: seoPost.seoDescription ?? post.excerpt,
     datePublished: insightDay(post.date),
     dateModified: insightDay(post.updatedDate),
