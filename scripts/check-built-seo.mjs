@@ -52,8 +52,13 @@ for (const url of urls) {
   assert.match(html, /<meta property="og:type" content="(website|article|profile)"/, url);
   // Check all sitemap pages, including templates with several JSON-LD blocks.
   const ids = new Set();
-  for (const node of schemas) {
-    assert.equal(node["@context"], "https://schema.org", url);
+  const entities = schemas.flatMap(block => {
+    assert.equal(block["@context"], "https://schema.org", url);
+    if (!("@graph" in block)) return [block];
+    assert.ok(Array.isArray(block["@graph"]) && block["@graph"].length, url);
+    return block["@graph"];
+  });
+  for (const node of entities) {
     assert.ok(node["@type"], url);
     if (node["@id"]) {
       assert.ok(!ids.has(node["@id"]), `${url}: duplicate ${node["@id"]}`);
@@ -78,6 +83,13 @@ for (const url of urls) {
       assert.equal(new URL(node.image).origin, site, url);
       assert.ok(readFileSync(new URL("../public" + new URL(node.image).pathname, import.meta.url)).length, url);
     }
+  }
+  if (path.startsWith("/glossary/")) {
+    const term = entities.find(node => node["@type"] === "DefinedTerm");
+    const page = entities.find(node => node["@type"] === "WebPage");
+    assert.equal(term?.["@id"], url + "#term", url);
+    assert.equal(page?.mainEntity?.["@id"], term["@id"], url);
+    assert.ok(ids.has(page.breadcrumb["@id"]), url);
   }
   if (path === "/faq" || path.startsWith("/faq/")) {
     assert.equal(schemas.filter(node => node["@type"] === "BreadcrumbList").length, 1, url);
