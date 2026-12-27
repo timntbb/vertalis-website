@@ -52,6 +52,7 @@ for (const url of urls) {
   assert.match(html, /<meta property="og:type" content="(website|article|profile)"/, url);
   const byType = type => schemas.find(item => item["@type"] === type);
   if (path === "/") {
+    assert.ok(ids.has(site + "/#organization"), url);
     assert.equal(byType("WebSite").publisher["@id"], site + "/#organization");
     assert.equal(byType("WebSite").url, site + "/");
     assert.ok(!schemas.some(schema => schema.aggregateRating || schema.review), "No self-serving review markup");
@@ -67,6 +68,17 @@ for (const url of urls) {
     const article = byType("Article");
     assert.equal(article["@id"], url + "#article", url);
     assert.equal(article.mainEntityOfPage, url);
+    const imageRoot = "/article-images/" + path.slice("/insights/".length) + "/";
+    const sizes = [["16x9", 675], ["4x3", 900], ["1x1", 1200]];
+    assert.equal(article.image.length, sizes.length, url);
+    for (const [ratio, height] of sizes) {
+      const route = imageRoot + ratio + ".png";
+      assert.ok(article.image.includes(site + route), url);
+      const png = readFileSync(new URL("../.next/server/app" + route + ".body", import.meta.url));
+      assert.equal(png.subarray(0, 8).toString("hex"), "89504e470d0a1a0a", route);
+      assert.equal(png.readUInt32BE(16), 1200, route);
+      assert.equal(png.readUInt32BE(20), height, route);
+    }
     assert.equal(article.author.url, site + "/about/tim-nichols");
     assert.equal(article.publisher.name, "Vertalis Legal Counsel, PLLC");
     assert.equal(sitemapDays.get(url), article.dateModified ?? article.datePublished, url);

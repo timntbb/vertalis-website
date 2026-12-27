@@ -7,6 +7,9 @@ export const siteInfo = {
   brandName: "Vertalis",
   logo: `${siteUrl}/logo.png`,
   email: "tim@vertalislegal.com",
+  // Public call link on /connect. No inferred office address or opening hours.
+  telephone: "+14697314109",
+  image: `${siteUrl}/about/tim-nichols/talk-legal-readiness.jpg`,
   areaServed: [
     "Frisco, TX",
     "McKinney, TX",
