@@ -50,6 +50,38 @@ for (const url of urls) {
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
   assert.equal(html.match(/<meta property="og:url" content="([^"]+)"/)?.[1]?.replace(/\/$/, ""), url.replace(/\/$/, ""), url);
   assert.match(html, /<meta property="og:type" content="(website|article|profile)"/, url);
+  // Check all sitemap pages, including templates with several JSON-LD blocks.
+  const ids = new Set();
+  for (const node of schemas) {
+    assert.equal(node["@context"], "https://schema.org", url);
+    assert.ok(node["@type"], url);
+    if (node["@id"]) {
+      assert.ok(!ids.has(node["@id"]), `${url}: duplicate ${node["@id"]}`);
+      ids.add(node["@id"]);
+    }
+    if (node["@type"] === "BreadcrumbList") {
+      assert.ok(node.itemListElement.length >= 2, url);
+      node.itemListElement.forEach((crumb, index) => {
+        assert.equal(crumb.position, index + 1, url);
+        assert.ok(crumb.name.trim(), url);
+        assert.equal(new URL(crumb.item).origin, site, url);
+      });
+      assert.equal(node.itemListElement.at(-1).item, url, url);
+    }
+    if (node["@id"] === site + "/#organization") {
+      assert.ok(node["@type"].includes("LegalService"), url);
+      assert.match(node.telephone, /^\+1\d{10}$/, url);
+      assert.equal(node.contactPoint.telephone, node.telephone, url);
+      assert.equal(node.contactPoint.email, node.email, url);
+      assert.ok(urls.includes(node.contactPoint.url), url);
+      assert.ok(read("server/app/connect.html").includes("tel:" + node.telephone), url);
+      assert.equal(new URL(node.image).origin, site, url);
+      assert.ok(readFileSync(new URL("../public" + new URL(node.image).pathname, import.meta.url)).length, url);
+    }
+  }
+  if (path === "/faq" || path.startsWith("/faq/")) {
+    assert.equal(schemas.filter(node => node["@type"] === "BreadcrumbList").length, 1, url);
+  }
   const byType = type => schemas.find(item => item["@type"] === type);
   if (path === "/") {
     assert.ok(ids.has(site + "/#organization"), url);
