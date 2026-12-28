@@ -62,6 +62,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta name="business-profile-verification" content="7TIqT6LC7BSXjn2sflS2z2jKHAo2Pyd_Iy_zSr_3UVs" />
         {isProduction && <>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-FJRW82VFMM"
