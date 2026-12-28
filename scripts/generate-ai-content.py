@@ -183,8 +183,13 @@ def parse_page(html, canonical, *, descriptions=None):
     if len(canonical_links) != 1 or not canonical_links[0] or canonical_links[0].rstrip("/") != canonical.rstrip("/"):
         raise ValueError(f"Canonical mismatch: {canonical}")
     if descriptions is not None and urlsplit(canonical).path.startswith("/services/"):
+        # Outside counsel has a localized search description. Keep the original
+        # statewide service summary in llms.txt using its unchanged social metadata.
+        field, key = ("name", "description")
+        if urlsplit(canonical).path == "/services/people-operations/outside-general-counsel":
+            field, key = ("property", "og:description")
         for tag in find_all(root, "meta"):
-            if tag.attrs.get("name") == "description" and tag.attrs.get("content"):
+            if tag.attrs.get(field) == key and tag.attrs.get("content"):
                 descriptions[canonical] = clean(tag.attrs["content"])
                 break
     mains = list(find_all(root, "main"))
