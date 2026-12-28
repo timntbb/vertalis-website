@@ -1,3 +1,4 @@
+import { searchMetadata } from "@/lib/search-metadata";
 import Review from "@/components/reviews/Review";
 import { plans } from "@/components/reviews/plans";
 import { AgreementOffer } from "@/components/AgreementOffer";
@@ -37,7 +38,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const kind = reviewKind(service);
   const description = kind ? plans[kind].description : item.seoDescription;
   return {
-    title, description, alternates: { canonical: item.href },
+    title, description,
+    ...searchMetadata[item.href],
+    alternates: { canonical: item.href },
     openGraph: { ...sharedOpenGraph, title, description, url: siteUrl + item.href, type: "website", siteName: "Vertalis" },
     twitter: { ...sharedTwitter, title, description, card: "summary_large_image" },
   };
