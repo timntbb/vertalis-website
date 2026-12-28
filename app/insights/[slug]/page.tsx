@@ -1,3 +1,4 @@
+import { searchMetadata } from "@/lib/search-metadata";
 import { plans, usd } from "@/components/reviews/plans";
 import WebsiteLink from "@/components/WebsiteLink";
 import { AgreementLink } from "@/components/AgreementOffer";
@@ -100,6 +101,7 @@ export async function generateMetadata({
   return {
     title,
     description,
+    ...searchMetadata[`/insights/${post.slug}`],
     alternates: {
       canonical,
     },
