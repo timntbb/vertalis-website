@@ -16,7 +16,7 @@ import {
 import styles from "./connect.module.css";
 
 const contactLinks = [
-  { label: "Email", detail: "tim@vertalislegal.com", href: "mailto:tim@vertalislegal.com", icon: Mail },
+  { label: "Email", detail: "info@vertalislegal.com", href: "mailto:info@vertalislegal.com", icon: Mail },
   { label: "Call", detail: "(469) 731-4109", href: "tel:+14697314109", icon: Phone },
   { label: "LinkedIn", detail: "Connect", href: "https://www.linkedin.com/in/timntbb/", icon: AtSign },
   { label: "Instagram", detail: "Follow Vertalis", href: "https://www.instagram.com/tim_vertalis/", icon: Camera },
@@ -60,7 +60,7 @@ export default function ConnectClient() {
       form.reset();
     } catch {
       setStatus("error");
-      setMessage("We couldn’t confirm delivery. Your email is still here. Please try again or email tim@vertalislegal.com.");
+      setMessage("We couldn’t confirm delivery. Your email is still here. Please try again or email info@vertalislegal.com.");
     } finally {
       sending.current = false;
     }

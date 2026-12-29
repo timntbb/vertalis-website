@@ -152,7 +152,7 @@ export default function ConsultationClient() {
               <div hidden aria-hidden="true"><label>Website<input name="website" value={form.website} onChange={update} tabIndex={-1} autoComplete="off" /></label></div>
             </fieldset>
             {notice}
-            {error && <p role="alert" className="contact-error">{error} <a href={`mailto:${siteInfo.email}`}>Email Tim</a> · <a href={bookingLink} target="_blank" rel="noopener noreferrer">Open the booking calendar</a></p>}
+            {error && <p role="alert" className="contact-error">{error} <a href={`mailto:${siteInfo.email}`}>Email Vertalis</a> · <a href={bookingLink} target="_blank" rel="noopener noreferrer">Open the booking calendar</a></p>}
             {submitted && <p role="status" className="contact-success">Your message has been sent to Vertalis. Thank you for getting in touch.</p>}
             <div className="contact-submit">
               <button type="submit" disabled={submitting || submitted} className="button-primary">
