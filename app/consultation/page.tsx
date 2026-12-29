@@ -46,7 +46,7 @@ export default function ConsultationPage() {
           <Suspense fallback={
             <section className="contact-fallback" aria-label="Consultation options">
               <p role="status">Send a message or schedule a free consultation with Tim Nichols.</p>
-              <p>You can <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">open the booking calendar</a> or <a href={`mailto:${siteInfo.email}`}>email Tim</a>.</p>
+              <p>You can <a href="https://cal.com/vertalislc/legal-consultation" target="_blank" rel="noopener noreferrer">open the booking calendar</a> or <a href={`mailto:${siteInfo.email}`}>email Vertalis</a>.</p>
               <p>Please keep your inquiry general and omit confidential information. Contacting Vertalis or booking a consultation does not create an attorney-client relationship.</p>
             </section>
           }>

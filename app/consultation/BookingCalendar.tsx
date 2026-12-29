@@ -66,7 +66,7 @@ export default function BookingCalendar({ name, email, namespace = "legal-consul
   }, [namespace, theme]);
 
   if (unavailable) {
-    return <div role="status" className="calendar-status">The embedded calendar is unavailable. {namespace === "legal-consultation" ? "Please use the direct calendar link above, email Tim, or switch to “Send a message.”" : "Please use the direct calendar link above or send a message."}</div>;
+    return <div role="status" className="calendar-status">The embedded calendar is unavailable. {namespace === "legal-consultation" ? "Please use the direct calendar link above, email Vertalis, or switch to “Send a message.”" : "Please use the direct calendar link above or send a message."}</div>;
   }
 
   return (

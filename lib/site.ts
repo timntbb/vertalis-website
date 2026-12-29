@@ -6,7 +6,7 @@ export const siteInfo = {
   legalName: "Vertalis Legal Counsel, PLLC",
   brandName: "Vertalis",
   logo: `${siteUrl}/logo.png`,
-  email: "tim@vertalislegal.com",
+  email: "info@vertalislegal.com",
   // Public call link on /connect. No inferred office address or opening hours.
   telephone: "+14697314109",
   image: `${siteUrl}/about/tim-nichols/talk-legal-readiness.jpg`,

@@ -88,7 +88,7 @@ const terms: LegalSection[] = [
     "title": "Updates and Contact",
     "paragraphs": [
       {
-        "text": "We may update these Terms by posting a revised version and effective date, with additional notice when required. For questions or permission requests, email tim@vertalislegal.com. The Privacy Policy below explains our information practices."
+        "text": "We may update these Terms by posting a revised version and effective date, with additional notice when required. For questions or permission requests, email info@vertalislegal.com. The Privacy Policy below explains our information practices."
       }
     ]
   }
@@ -219,7 +219,7 @@ const privacy: LegalSection[] = [
         "text": "You may ask us to stop following up on an inquiry or request access to, correction of, or deletion of your Personal Information. Depending on your residence and whether a privacy law applies, you may also have rights to a portable copy, to opt out of certain processing, or to appeal a decision. Where processing relies on consent, you may withdraw that consent for future processing, subject to lawful retention and other applicable grounds for processing."
       },
       {
-        "text": "Email tim@vertalislegal.com with the subject \"Privacy Request,\" or submit a message marked \"Privacy Request\" through https://vertalislegal.com/consultation. Describe your request without including sensitive identification documents. We may need to verify your identity or an agent's authority."
+        "text": "Email info@vertalislegal.com with the subject \"Privacy Request,\" or submit a message marked \"Privacy Request\" through https://vertalislegal.com/consultation. Describe your request without including sensitive identification documents. We may need to verify your identity or an agent's authority."
       },
       {
         "text": "We respond within the time required by applicable law. If the Texas Data Privacy and Security Act governs your request, its response period is generally 45 days, with a permitted additional 45-day extension and timely notice. You may appeal a denial by emailing us with the subject \"Privacy Appeal.\" Appeals governed by that Act receive a written response within 60 days. If an appeal is denied, you may complain to the Texas Attorney General at https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint."
@@ -252,7 +252,7 @@ const privacy: LegalSection[] = [
     "title": "Contact Us",
     "paragraphs": [
       {
-        "text": "Vertalis Legal Counsel, PLLC Email: tim@vertalislegal.com Contact form: https://vertalislegal.com/consultation"
+        "text": "Vertalis Legal Counsel, PLLC Email: info@vertalislegal.com Contact form: https://vertalislegal.com/consultation"
       },
       {
         "text": "Contact us with privacy questions, concerns, or requests for this Policy in an accessible format."
