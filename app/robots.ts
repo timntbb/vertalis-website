@@ -12,6 +12,8 @@ export default function robots(): MetadataRoute.Robots {
     // including the existing model-training crawler permissions.
     rules: [
       { userAgent: "*", allow: "/" },
+      { userAgent: "Googlebot", allow: "/" },
+      { userAgent: "Google-Extended", allow: "/" },
       { userAgent: "OAI-SearchBot", allow: "/" },
       { userAgent: "Claude-SearchBot", allow: "/" },
       { userAgent: "Claude-User", allow: "/" },
